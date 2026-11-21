@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "arc-left",
+ "path": "/cinematic-techniques/camera-movement/arc-left",
+ "title": "Arc Left",
+ "aliases": [],
+ "definition": "An arc left is a curved dolly that travels partway around the subject while staying aimed at them. The camera's axis on the conversation or room changes without a cut, usually about a quarter-orbit.",
+ "narrative": [
+  "You change who owns the background. A three-quarter face can become a profile, a window can replace a wall, the other half of a room can arrive.",
+  "The subject stays the center; the world slides. It is the wrong tool when you needed a full spin, a straight truck, or a pan from sticks.",
+  "If radius collapses, you accidentally pushed in."
+ ],
+ "how": [
+  "Lay a curved track or walk a measured radius, always facing the figure. Keep distance roughly constant.",
+  "Ninety degrees is enough for most coverage. Prompt a 90-degree arc left around the subject, curved dolly, always facing the figure, background sliding."
+ ],
+ "when": [
+  "Use it to change the axis of a conversation or reveal the other half of a room. Concrete beat: from a frontal two-shot into a profile that discloses a listener in the doorway.",
+  "Do not complete 360 unless spectacle is the job."
+ ],
+ "vs_text": [
+  "360-Degree Orbit finishes the circle. Arc Right is the other direction: pick the side that produces the new wall.",
+  "A Dolly Left is linear, not curved, so distance to the subject will change unless they also move. Arc left is a partial azimuth on a radius."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Left or a full 360-Degree Orbit . The tell is a straight track that loses the subject, or a spin that never stops.",
+  "The fix: curved path, constant radius, about 90 degrees, lens on the person."
+ ],
+ "prompt_intro": [
+  "90-degree arc left around [Subject], curved dolly, always facing the figure, background sliding, a quarter-orbit instead of a full spin. For motion: the camera arcs left about 90 degrees around [Subject], always facing them."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/arc-right",
+   "title": "Arc Right",
+   "blurb": "Same as arc left, other side."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera arcs left about 90 degrees around [Subject], always facing them.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+arcs+left+about+90+degrees+around+[Subject],+always+facing+them.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Goodfellas* uses curved approaches as social weather, distinct from its straight Copa track. *Atonement*'s long beach and house passages include arcing camera to re-axis crowds and rooms.",
+  "Take the quarter-turn, not the whole set-piece."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Arc Left in film?",
+   "a": "It is a partial leftward orbit: the camera travels a curve around a subject while remaining aimed at them, changing background and face angle."
+  },
+  {
+   "q": "Arc Left vs 360-Degree Orbit",
+   "a": "A 360 orbit completes the circle and often becomes the event. Arc left is a coverage curve, usually about 90 degrees, to change axis."
+  },
+  {
+   "q": "When should I use Arc Left?",
+   "a": "When a conversation or a room needs a new axis without a cut. Do not use a full orbit for that job."
+  },
+  {
+   "q": "How do I prompt Arc Left for AI image or video?",
+   "a": "Write 90-degree arc left, curved dolly, always facing [Subject], constant distance, background sliding. Ban a full 360 unless you change technique."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/arc-right",
+   "title": "Arc Right"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/arc-left-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/arc-left-arc-left-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/arc-left.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/arc-left/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/arc-left-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/arc-right-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Arc Shot: Definition and Examples",
+  "description": "An arc left is a curved dolly that travels partway around the subject while staying aimed at them. The camera's axis on the conversation or room changes witho",
+  "og_title": "Arc Shot: Definition and Examples"
+ }
+}

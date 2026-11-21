@@ -1,0 +1,121 @@
+{
+ "category": "viral-looks",
+ "slug": "canvas",
+ "path": "/cinematic-techniques/viral-looks/canvas",
+ "title": "Canvas",
+ "aliases": [],
+ "definition": "Canvas, the canvas painting look, is a photographic subject wearing oil: visible bristle, canvas tooth, thicker paint in the lights, eyes that still look. It is not a slider named oil: brushwork has direction and weight.",
+ "narrative": [
+  "Portraits that should feel made by hand, credits, a memory: you still compose a shot of a person, then the stock becomes paint. The camera is usually a portrait distance, locked, so stroke direction can be read.",
+  "If you cannot see a stroke, it is a grade, not canvas. It is the wrong tool when you wanted unfinished line, optical dabs, or wet process.",
+  "Those are sketch, Monet muse, and hand-paint. A luxury ad may want magazine instead."
+ ],
+ "how": [
+  "50mm to 85mm, eye height, lock-off. North window or a large soft source, painter's studio logic.",
+  "Ask for visible bristle, canvas tooth, thicker paint in the lights, photographic structure underneath. Prompt: Canvas treatment of [Subject], visible brush, oil tooth, a painting that still has a face."
+ ],
+ "when": [
+  "A handmade portrait, a credit still, a memory that should feel painted and finished. Do not use it as a smooth painterly filter with no tooth."
+ ],
+ "vs_text": [
+  "Monet Muse is broken color mixed in the eye, light as the subject. Sketch stops before the paint.",
+  "Hand Paint shows the wet act. Akrill is plastic poster pigment sitting on top.",
+  "Canvas is finished oil as the stock."
+ ],
+ "mistakes": [
+  "Smooth plastic painterly with no tooth, or a mash with Sketch line. The tell is no stroke.",
+  "Fix it: bristle, canvas weave, thicker paint in the lights, a face that still looks."
+ ],
+ "prompt_intro": [
+  "Keep the portrait structure, then the oil. Canvas treatment of [Subject], visible brush, oil tooth, a painting that still has a face.",
+  "Add 85mm lock-off, window key, bristle direction, eyes sharp. No smooth plastic painterly."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/monet-muse",
+   "title": "Monet Muse",
+   "blurb": "Light is the subject."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/sketch",
+   "title": "Sketch",
+   "blurb": "Stop before the paint."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Canvas treatment of [Subject], visible brush, oil tooth, a painting that still has a face.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Canvas+treatment+of+[Subject],+visible+brush,+oil+tooth,+a+painting+that+still+has+a+face.",
+ "in_film_text": [
+  "*Loving Vincent* treats oil as the entire image stock while faces still look. *The Mill and the Cross* restages painted space as a living crowd.",
+  "Paint is matter, not varnish."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Canvas in film?",
+   "a": "A photographic shot whose stock is oil paint: visible bristle, canvas tooth, a face that still looks. It is material, not a mood word."
+  },
+  {
+   "q": "Canvas vs Monet Muse",
+   "a": "Canvas shows the object of painting: bristle and tooth. Monet muse dissolves the scene into optical dabs. If you see weave, you are on canvas. If you see broken color mixing, you wanted Monet muse."
+  },
+  {
+   "q": "When should I use Canvas?",
+   "a": "Handmade portraits, credits, memory. Skip unfinished sketches, wet process shots, and smooth filters with no stroke."
+  },
+  {
+   "q": "How do I prompt Canvas for AI image or video?",
+   "a": "Portrait lens, window key, then: Canvas treatment of [Subject], visible brush, oil tooth, a painting that still has a face. Demand bristle and tooth. Keep the eyes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/monet-muse",
+   "title": "Monet Muse"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/sketch",
+   "title": "Sketch"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/canvas.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/canvas/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Canvas Painting Look: Definition and Examples",
+  "description": "Canvas, the canvas painting look, is a photographic subject wearing oil: visible bristle, canvas tooth, thicker paint in the lights, eyes that still look. It ",
+  "og_title": "Canvas Painting Look: Definition and Examples"
+ }
+}

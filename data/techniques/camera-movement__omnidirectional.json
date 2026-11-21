@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "omnidirectional",
+ "path": "/cinematic-techniques/camera-movement/omnidirectional",
+ "title": "Omnidirectional",
+ "aliases": [
+  "360 video"
+ ],
+ "definition": "Omnidirectional capture uses a 360 camera to record spherical space, so the viewer can look any way and there is no behind the camera. Off-screen ceases to exist as a hiding place.",
+ "narrative": [
+  "There is no behind the camera. Staging has to work in a sphere: crew, lights, and unfinished walls cannot hide at the operator's back.",
+  "The rectangle of cinema is a later crop, or the piece is truly VR. It is the wrong tool for *classical coverage*.",
+  "If you need off-screen as a threat, you need a directed frame with edges. A 360 file that is only ever viewed as a locked wide is a waste of the sphere."
+ ],
+ "how": [
+  "A spherical rig or a pair of fisheyes stitched into an equirectangular world. Nodal point is a point in the room, not a rectangle.",
+  "Hide stands above or in set dressing; light has to live in the space. Prompt: Omnidirectional capture of [Subject], a world that can look every way, spherical space, no off-screen."
+ ],
+ "when": [
+  "Use it when the audience must be able to look anywhere: *VR cinema*, a room that is a trap in every direction. Do not use it as a fancy synonym for an orbit."
+ ],
+ "vs_text": [
+  "360-Degree Orbit is a directed camera walking a circle; there is still off-screen. First-Person is a character's bodily view, usually a rectangle with hands.",
+  "Omnidirectional is a sphere. A Pan only yaws a limited angle from sticks."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an orbit-360. The tell: a framed shot that travels around a person with a clear behind-camera.",
+  "The fix: spherical space, look-anywhere, no hidden crew, no off-screen."
+ ],
+ "prompt_intro": [
+  "Name the sphere and the lack of off-screen. Still: Omnidirectional capture of [Subject], a world that can look every way, spherical space, no off-screen.",
+  "Video: A 360-degree world around [Subject], camera able to look anywhere. Forbid a single directed pan as the whole idea."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person",
+   "blurb": "The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A 360-degree world around [Subject], camera able to look anywhere.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+360-degree+world+around+[Subject],+camera+able+to+look+anywhere.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*VR cinema* is the native grammar. *Hardcore Henry* is first-person, a cousin in subjectivity, not a sphere.",
+  "Do not cite it as 360 capture."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Omnidirectional in film?",
+   "a": "Omnidirectional capture records a sphere with a 360 camera, so the viewer can look any direction and nothing hides behind the operator."
+  },
+  {
+   "q": "Omnidirectional vs 360-Degree Orbit",
+   "a": "An orbit-360 is a normal framed camera walking a circle. Omnidirectional is spherical capture with no off-screen."
+  },
+  {
+   "q": "When should I use Omnidirectional?",
+   "a": "Use it for VR or any scene that must work in every direction. Do not use it when off-screen threat is the point."
+  },
+  {
+   "q": "How do I prompt Omnidirectional for AI image or video?",
+   "a": "Write spherical space and look-anywhere. Example: Omnidirectional capture of [Subject], a world that can look every way, spherical space, no off-screen."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/omnidirectional-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/omnidirectional-omnidirectional-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/omnidirectional.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/omnidirectional/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/first-person-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/omnidirectional-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "360 Camera: Definition and Examples",
+  "description": "Omnidirectional capture uses a 360 camera to record spherical space, so the viewer can look any way and there is no behind the camera. Off-screen ceases to ex",
+  "og_title": "360 Camera: Definition and Examples"
+ }
+}

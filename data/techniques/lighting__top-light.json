@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "top-light",
+ "path": "/cinematic-techniques/lighting/top-light",
+ "title": "Top Light",
+ "aliases": [],
+ "definition": "Top lighting is illumination from directly above the subject, falling on forehead, nose bridge, and shoulders while the eye sockets and the underside of the chin go into shadow. The source is a ceiling, a rig, or a high practical, not a frontal beauty key.",
+ "narrative": [
+  "Power sitting in a chair, or guilt: the head is a skull with a lid of light. Crime bosses, interrogations, and some night exteriors use overhead so the eyes recede.",
+  "The person is still human; the pupils must not emit. It is the wrong tool for glamour.",
+  "If you bring the source forward of the head you get butterfly . If you need a catchlight, add a tiny eye light rather than lowering the overhead until it becomes a frontal key."
+ ],
+ "how": [
+  "Hang a lamp or use a ceiling practical directly above, flagged so it does not rake the nose as a frontal. Hardness can be hard (bare bulb) for a skull, or a bit softer (shaded pendant) for a diner.",
+  "Color is often tungsten, sometimes cool industrial. Keep exposure on the forehead, not in the sockets, unless you add a separate eye glint.",
+  "Prompt: A lamp directly above [Subject], light falling on forehead and shoulders, eye sockets in shadow, human eyes, no light emitting from the pupils."
+ ],
+ "when": [
+  "Use it for a figure of power in a chair, a diner pendant, a guilty face under a garage bulb. Do not use it as beauty lighting."
+ ],
+ "vs_text": [
+  "Underlighting is the opposite direction, from below. Butterfly lighting is high but still in front of the face.",
+  "Low-key lighting is the ratio that often houses top light. Hair light is behind and above, not a downward key on the forehead.",
+  "Cameo may use a top pool but is about isolating the figure in void."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is butterfly or glowing eyes. The tell is an under-nose butterfly with open sockets, or pupils that shine like LEDs.",
+  "Fix it by moving the source truly overhead and keeping eyes as dark human surfaces with at most a tiny catch."
+ ],
+ "prompt_intro": [
+  "Put the lamp on the ceiling axis. Use: \"A lamp directly above [Subject], light falling on forehead and shoulders, eye sockets in shadow, human eyes, no light emitting from the pupils.\" Forbid frontal beauty fill."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting",
+   "blurb": "The source is fire, a screen on the floor, or a monster."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A lamp directly above [Subject], light falling on forehead and shoulders, eye sockets in shadow, human eyes, no light emitting from the pupils.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=A+lamp+directly+above+[Subject],+light+falling+on+forehead+and+shoulders,+eye+sockets+in+shadow,+human+eyes,+no+light+emitting+from+the+pupils.",
+ "in_film_text": [
+  "*The Godfather* is the famous overhead office: forehead and hands, eyes in wells. *The Batman* (2022) uses overhead rain and practicals so faces sit under lids of light.",
+  "The sockets stay dark on purpose."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is top light in film?",
+   "a": "Light from directly above that hits forehead and shoulders and drops the eye sockets into shadow. It is a downward key, not a hair rim."
+  },
+  {
+   "q": "Top light vs butterfly lighting",
+   "a": "Butterfly is high and in front, opening both eyes with a small nose shadow. Top light is overhead enough that the sockets hollow."
+  },
+  {
+   "q": "When should I use top light?",
+   "a": "Use it for power, guilt, a pendant over a table, a boss in a chair. Skip it for glamour."
+  },
+  {
+   "q": "How do I prompt top light for AI image or video?",
+   "a": "Place a lamp directly above. Light on forehead and shoulders, eye sockets in shadow, human eyes, no light from the pupils."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/top-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/top-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Top Lighting: Definition and Examples",
+  "description": "Top lighting is illumination from directly above the subject, falling on forehead, nose bridge, and shoulders while the eye sockets and the underside of the c",
+  "og_title": "Top Lighting: Definition and Examples"
+ }
+}

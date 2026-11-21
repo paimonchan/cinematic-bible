@@ -1,0 +1,162 @@
+{
+ "category": "lighting",
+ "slug": "motivated-lighting",
+ "path": "/cinematic-techniques/lighting/motivated-lighting",
+ "title": "Motivated Lighting",
+ "aliases": [
+  "Music source reveal",
+  "Source-score play"
+ ],
+ "definition": "Motivated lighting is designed to appear consistent with a visible or plausible story-world source: a window, a lamp, a sign, the sky. Hidden units may exist, but they match that source in direction, hardness, and color.",
+ "narrative": [
+  "The room feels like a world rather than a studio. A hotel sconce, a kitchen window, a sodium street, an overcast sky: the key could have come from there even if a silk outside the window is doing the real work.",
+  "Control stays; theatricality hides. It is the wrong tool when the point is frankly theatrical (a follow spot, a beauty butterfly that no lamp in the room could throw).",
+  "Motivated is not the same as using only what is already there. That is available light .",
+  "It is also not the same as showing the bulb. That is a practical ."
+ ],
+ "how": [
+  "Choose the story source first. Match camera-side direction to that window or fixture.",
+  "Match hardness: a distant sun stays hard; a sheer curtain becomes a large soft key; a bare bulb stays small. Match color: tungsten practicals around 2800 to 3200K, daylight windows nearer 5600K, sodium and neon as they are.",
+  "Hide extra units along the same axis, flagged to the same throw. Prompt: Motivated lighting on [Subject], every source justified by a window, lamp, or sign that could exist in the room."
+ ],
+ "when": [
+  "Use it for realism with control, a hotel corridor, a kitchen at 4 p.m., a car at night that should feel streetlit. Do not use it as an excuse to keep a frontal beauty key that no source in the space could explain."
+ ],
+ "vs_text": [
+  "Practical lighting is the visible fixture in frame; motivated lighting can boost or replace it from hiding. Available light uses what exists without adding units.",
+  "Naturalistic ambient is the overall wrap that hides craft. Bounce light is a method you may use to imitate a wall or ceiling the story already has.",
+  "Rembrandt and window light are patterns or sources that motivated work often chooses, not synonyms."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is unmotivated studio three-point or claiming available light while describing movie lamps. The tell is a key from a wall with no window or fixture.",
+  "Fix it by naming the story source and aligning hidden units to it."
+ ],
+ "prompt_intro": [
+  "Justify every beam. \" Name the story source, its side, hardness, and Kelvin.",
+  "Forbid an unexplained frontal beauty key."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting",
+   "blurb": "Let the set light the face."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light",
+   "blurb": "Commit to the hour you have."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A solemn traveler crosses an empty plaza accompanied by an original elegant string theme. Pan slowly to reveal a small string quartet following him on a wheeled platform, still playing the exact phrase. Their presence is treated matter-of-factly. Generate the visual reveal and synchronize an original performance in the edit.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+solemn+traveler+crosses+an+empty+plaza+accompanied+by+an+original+elegant+string+theme.+Pan+slowly+to+reveal+a+small+string+quartet+following+him+on+a+wheeled+platform,+still+playing+the+exact+phrase.+Their+presence+is+treated+matter-of-factly.+Generate+the+visual+reveal+and+synchronize+an+original+performance+in+the+edit.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* lets lamps and hotel fixtures justify interior direction. *Children of Men* keeps windows, fixtures, and available sky as the logic of the frame.",
+  "*Blade Runner 2049* and *In the Mood for Love* build rooms whose keys could be the signs, blinds, and lamps we see, even when film lights help."
+ ],
+ "scenes": [
+  {
+   "film": "Blazing Saddles",
+   "year": "1974",
+   "note": "A seemingly conventional musical accompaniment is revealed as a band in the desert.",
+   "image": ""
+  },
+  {
+   "film": "Birdman",
+   "year": "2014",
+   "note": "Visible percussion performance plays with the status of the drum soundtrack.",
+   "image": ""
+  },
+  {
+   "film": "Yi Yi",
+   "year": "2000",
+   "note": "The image eventually identifies the source of previously heard piano music.",
+   "image": ""
+  },
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "Lamps and hotel fixtures motivate much of the interior look.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/motivated-lighting/famous/00-the-shining-1980.jpg"
+  },
+  {
+   "film": "Children of Men",
+   "year": "2006",
+   "note": "Windows, fixtures and available light help maintain a grounded world.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/motivated-lighting/famous/01-children-of-men-2006.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is motivated lighting in film?",
+   "a": "Lighting designed to look as if it comes from a plausible story-world source. Extra units are allowed if they match that source's direction, hardness, and color."
+  },
+  {
+   "q": "Motivated lighting vs practical lighting",
+   "a": "A practical is a visible lamp in the set. Motivated lighting is the logic: hidden lights may imitate or reinforce that lamp or a window you may not even see."
+  },
+  {
+   "q": "When should I use motivated lighting?",
+   "a": "Use it when the scene should feel like a real room with control. Skip it for frankly theatrical spots and beauty setups the room cannot explain."
+  },
+  {
+   "q": "How do I prompt motivated lighting for AI image or video?",
+   "a": "Name the window, lamp, or sign that justifies every source. Match direction, hardness, and color to that object. No orphan movie lights."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/motivated-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/motivated-lighting/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/motivated-lighting/famous/00-the-shining-1980.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/motivated-lighting/famous/01-children-of-men-2006.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Motivated Lighting: Definition and Examples",
+  "description": "Motivated lighting is designed to appear consistent with a visible or plausible story-world source: a window, a lamp, a sign, the sky. Hidden units may exist,",
+  "og_title": "Motivated Lighting: Definition and Examples"
+ }
+}

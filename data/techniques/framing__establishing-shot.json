@@ -1,0 +1,170 @@
+{
+ "category": "framing",
+ "slug": "establishing-shot",
+ "path": "/cinematic-techniques/framing/establishing-shot",
+ "title": "Establishing Shot",
+ "aliases": [
+  "opening establishing shot",
+  "re-establishing shot",
+  "aerial establishing shot",
+  "Transitional still life",
+  "Unpeopled interval"
+ ],
+ "definition": "An establishing shot introduces or re-establishes location, geography, time of day, or social context. It is a job in the sequence, not a synonym for wide or extreme long shot.",
+ "narrative": [
+  "Before coverage begins, or when a scene has drifted, the audience needs to know where and when. An establishing shot declares the building, the street, the hour, the weather, sometimes the class of the place.",
+  "A later re-establishing shot can remind us of the same geography after the scene has moved. It is the wrong tool when you actually needed the skeleton of the action: that is a master.",
+  "It is also the wrong tool as empty postcard filler. Not every empty room is a pillow shot; placement and duration create the function.",
+  "A clock, a sign, or a doorway can establish. A huge landscape that never connects to the next cut does not."
+ ],
+ "how": [
+  "Choose a vantage that names spatial relations: who can reach which door, which way is the city, what the light is doing. Often a Wide Shot or Extreme Long Shot , sometimes a facade, an aerial, or an unpeopled interval.",
+  "Hold long enough to read time of day. Preserve ambient sound in editorial thinking even if you are prompting a still.",
+  "Prompt: Wide establishing shot of [Subject] and the location at once, time of day and spatial relations declared before coverage begins."
+ ],
+ "when": [
+  "Use it to open a scene or to tell us where and when: a hotel at blue hour, a jury building in morning smog, a re-establish after a time jump. Do not fire one on every recut if geography has not changed, and do not confuse it with a master that must play the scene."
+ ],
+ "vs_text": [
+  "A Master Shot covers the dramatic action and blocking of this scene. An establishing shot names the place and time; it does not have to contain the argument.",
+  "An Extreme Long Shot is a size that often does this job. A Wide Shot is environment-forward coverage inside a scene, not automatically an establish.",
+  "A Long Shot places a person in land; that may or may not be the first image of the location."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Master Shot (action skeleton) or a pretty Extreme Long Shot with no relation to the next cut. The tell is a landscape postcard, or a wide that already plays the whole scene and gets labeled establish.",
+  "Fix: the shot should answer where and when, then coverage can begin."
+ ],
+ "prompt_intro": [
+  "Declare place and time. Example: Wide establishing shot of [Subject] and the location at once, time of day and spatial relations declared before coverage begins.",
+  "Name the hour, the weather, and what building or street this is. For video, a small environmental motion (traffic, steam, a flag) is enough; do not tour if the job is only to plant geography."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot",
+   "blurb": "Scale is the emotion."
+  },
+  {
+   "path": "/cinematic-techniques/framing/master-shot",
+   "title": "Master Shot",
+   "blurb": "Protect the scene. You can always go tighter."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "After a daughter leaves the house, hold a static shot of the empty entryway: her shoes are gone, afternoon light remains on the floor and distant street noise continues. No person enters, no camera move, no sentimental insert music. Cut to the next scene only after the room has registered as its own space.",
+ "prompt_video_link": "/ai-video-generator?prompt=After+a+daughter+leaves+the+house,+hold+a+static+shot+of+the+empty+entryway:+her+shoes+are+gone,+afternoon+light+remains+on+the+floor+and+distant+street+noise+continues.+No+person+enters,+no+camera+move,+no+sentimental+insert+music.+Cut+to+the+next+scene+only+after+the+room+has+registered+as+its+own+space.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Blade Runner* opens on a city that is already a time and a social order. *The Shining* uses the Overlook approach as geography before the interiors take over.",
+  "*Tokyo Story* and *Late Spring* let empty rooms and streets punctuate, which is related grammar: the world persisting between people. *Peking Opera Blues* reestablishes a party in broader views.",
+  "Use those as where-and-when grammar, not as frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Tokyo Story",
+   "year": "1953",
+   "note": "Empty rooms, streets and industrial views punctuate the family narrative.",
+   "image": ""
+  },
+  {
+   "film": "Late Spring",
+   "year": "1949",
+   "note": "Still-life and room imagery interrupts or outlasts the human exchange.",
+   "image": ""
+  },
+  {
+   "film": "Peking Opera Blues",
+   "year": "1986",
+   "note": "The opening party is introduced and later reestablished in broader views.",
+   "image": ""
+  },
+  {
+   "film": "12 Angry Men",
+   "year": "1957",
+   "note": "Wider room views clarify the changing jury arrangement.",
+   "image": ""
+  },
+  {
+   "film": "Black Narcissus",
+   "year": "1947",
+   "note": "The Himalayan convent and vertiginous cliff environments.",
+   "image": ""
+  },
+  {
+   "film": "Star Wars",
+   "year": "1977",
+   "note": "Large hangar and space-station environments extend beyond the built sets.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Establishing Shot in film?",
+   "a": "An establishing shot introduces or re-establishes location, geography, time, or social context. It is a function in the edit. It is often wide, but a sign, a clock, or a building can do the same job."
+  },
+  {
+   "q": "Establishing Shot vs Master Shot",
+   "a": "A master covers the complete dramatic action and spatial blocking so you could play the scene in that one setup. An establishing shot tells you where and when, and does not have to contain the argument. You can cut from an establish into a master, or skip one if geography is already known."
+  },
+  {
+   "q": "When should I use Establishing Shot?",
+   "a": "Use it to open a scene or to re-establish after a jump in time or place. Do not insert one as decoration on every reverse, and do not use it when you actually needed the scene's action covered in a master."
+  },
+  {
+   "q": "How do I prompt Establishing Shot for AI image or video?",
+   "a": "Write Wide establishing shot of [Subject] and the location at once, and name time of day and spatial relations. Put the place in the sentence, not only the person. Keep the next coverage in mind so the geography matches."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/master-shot",
+   "title": "Master Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/establishing-shot-096-establishing-and-reestablishing-shots-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/establishing-shot.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/establishing-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Establishing Shot: Definition and Examples",
+  "description": "An establishing shot introduces or re-establishes location, geography, time of day, or social context. It is a job in the sequence, not a synonym for wide or ",
+  "og_title": "Establishing Shot: Definition and Examples"
+ }
+}

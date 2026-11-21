@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "random-glow",
+ "path": "/cinematic-techniques/viral-looks/random-glow",
+ "title": "Random Glow",
+ "aliases": [],
+ "definition": "Random glow, the random glow look, is unmotivated orbs and analog leaks: a frame haunted by lamps that will not sit still. Optical accidents as style: even diffusion is the failure.",
+ "narrative": [
+  "Dreams, nightlife, a memory with bad film: some orbs, some clean skin, a face still in the clear. Motivated lighting is the opposite discipline.",
+  "A surgical drama should not glow at random. It is the wrong tool when every lamp is explained, and the wrong tool when the whole frame floods and the subject dies.",
+  "Random means uneven."
+ ],
+ "how": [
+  "Lock off, 35mm to 50mm. Face in the clear.",
+  "Irregular blooms, colored orbs, analog leak, not full-frame wash. Prompt: Random glow on [Subject], unmotivated orbs and analog leaks, a frame haunted by lamps."
+ ],
+ "when": [
+  "A dream, nightlife, analog-horror memory. Do not use it in a surgical drama, and do not even out the glow."
+ ],
+ "vs_text": [
+  "Light Leak is a specific edge of unexposed light. Halation is red glow around highlights on film stock.",
+  "Random glow is the named mix of unmotivated orbs and leaks. Motivated practicals are the opposite job."
+ ],
+ "mistakes": [
+  "Even diffusion, or a flood that deletes the face. The tell is uniform glow.",
+  "Fix it: uneven orbs, leaks, some clean skin, subject still readable."
+ ],
+ "prompt_intro": [
+  "Uneven orbs, face clear. Random glow on [Subject], unmotivated orbs and analog leaks, a frame haunted by lamps.",
+  "Add lock-off, some clean skin, irregular blooms, analog leak. Not even diffusion.",
+  "Not a full wash."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/light-leak",
+   "title": "Light Leak",
+   "blurb": "Memory, damaged time, or analog accident."
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation",
+   "blurb": "Highlights should bleed like film, not clip like video."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Random glow on [Subject], unmotivated orbs and analog leaks, a frame haunted by lamps.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Random+glow+on+[Subject],+unmotivated+orbs+and+analog+leaks,+a+frame+haunted+by+lamps.",
+ "in_film_text": [
+  "Music-video opticals keep accidents on purpose. Analog-horror loops haunt a frame with lamps that should not be there.",
+  "Accidents you keep. Not a clip to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Random Glow in film?",
+   "a": "Unmotivated orbs and analog leaks kept as style. The frame is haunted by lamps. Even, pretty diffusion is not the look."
+  },
+  {
+   "q": "Random Glow vs Light Leak",
+   "a": "A light leak is a specific unexposed edge or flare of stock. Random glow may include leaks plus orbs that have no practical. If every bloom has a lamp, you wanted motivated light, not this."
+  },
+  {
+   "q": "When should I use Random Glow?",
+   "a": "Dreams, nightlife, analog-horror memory. Skip surgical coverage and even diffusion."
+  },
+  {
+   "q": "How do I prompt Random Glow for AI image or video?",
+   "a": "Hold the face, then: Random glow on [Subject], unmotivated orbs and analog leaks, a frame haunted by lamps. Demand uneven blooms and some clean skin."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/light-leak",
+   "title": "Light Leak"
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/random-glow-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/random-glow-random-glow-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/random-glow.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/random-glow/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/random-glow-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Random Glow Look: Definition and Examples",
+  "description": "Random glow, the random glow look, is unmotivated orbs and analog leaks: a frame haunted by lamps that will not sit still. Optical accidents as style: even di",
+  "og_title": "Random Glow Look: Definition and Examples"
+ }
+}

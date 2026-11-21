@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "pigeons",
+ "path": "/cinematic-techniques/viral-looks/pigeons",
+ "title": "Pigeons",
+ "aliases": [],
+ "definition": "Pigeons, as a pigeons video preset, is a city takeoff: a stable person and a flock bursting as confetti, wings filling the air, then settling. The flock is the move, and the person is the hold.",
+ "narrative": [
+  "City punctuation: a meeting that scatters, a fashion frame that needs weather, a square that panics and looks like joy. The still is the peak of the takeoff, face visible through wings.",
+  "Three birds on a ledge is not the recipe. The air should be mostly pigeon.",
+  "It is the wrong tool indoors, and the wrong tool if you freeze the birds unless you mean frozen-in-motion of a flock. If the camera tours the square, you lost the gag."
+ ],
+ "how": [
+  "Chest height to slightly low in a plaza, 24mm to 35mm so wings occupy volume. Lock-off or Handheld that does not chase every bird.",
+  "Key is hard sun or stone bounce. Write a burst of wings around a stable figure, feathers as particles.",
+  "Prompt still: Pigeons bursting around [Subject], a city takeoff, wings as confetti, the square exploding into birds. Motion: A flock explodes around [Subject], wings filling the air, then settling."
+ ],
+ "when": [
+  "A plaza scatter, an arrival that startles the square, a city fashion still. Do not use it in an interior, and do not settle for three birds."
+ ],
+ "vs_text": [
+  "Particles is generic bits in air (dust, sparks, pollen). Pigeons is a specific animal cloud with takeoff physics.",
+  "Handheld is the operator, not the flock. Keep the face.",
+  "The birds are weather."
+ ],
+ "mistakes": [
+  "Three birds, or a face lost in a cloud, or a cut to Particles glitter. The tell is a ledge with pigeons sitting.",
+  "Fix it: burst, volume of wings, stable figure, peak of takeoff."
+ ],
+ "prompt_intro": [
+  "Hold the person, explode the flock. Pigeons bursting around [Subject], a city takeoff, wings as confetti, the square exploding into birds.",
+  "Add plaza, 24mm, sun or stone bounce, face visible through wings. Video: A flock explodes around [Subject], wings filling the air, then settling."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles",
+   "blurb": "The air should be countable."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld",
+   "blurb": "Urgency, documentary truth, or a mind that cannot sit still."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "A flock explodes around [Subject], wings filling the air, then settling.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+flock+explodes+around+[Subject],+wings+filling+the+air,+then+settling.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Mary Poppins* uses a square of birds as urban weather around a person. Plaza takeoffs in crime films, including *The Godfather*'s public spaces, treat a flock as sudden public panic.",
+  "Grammar of air, not a frame to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pigeons in film?",
+   "a": "A named flock gag: a still person, a square exploding into birds, wings as confetti. The flock is the motion. The camera mostly holds."
+  },
+  {
+   "q": "Pigeons vs Particles",
+   "a": "Particles is dust, sparks, pollen, a weather of bits. Pigeons is animal takeoff with wings and panic. If the bits have no anatomy, you wanted particles."
+  },
+  {
+   "q": "When should I use Pigeons?",
+   "a": "City punctuation and plaza scatter. Skip interiors and any still of three birds sitting."
+  },
+  {
+   "q": "How do I prompt Pigeons for AI image or video?",
+   "a": "Plaza, stable [Subject], then: Pigeons bursting around [Subject], a city takeoff, wings as confetti, the square exploding into birds. For video, the flock explodes and settles. Keep the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pigeons-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pigeons-pigeons-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pigeons.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pigeons/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/particles-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pigeons-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pigeons Video Preset: Definition and Examples",
+  "description": "Pigeons, as a pigeons video preset, is a city takeoff: a stable person and a flock bursting as confetti, wings filling the air, then settling. The flock is th",
+  "og_title": "Pigeons Video Preset: Definition and Examples"
+ }
+}

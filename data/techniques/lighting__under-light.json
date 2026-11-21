@@ -1,0 +1,126 @@
+{
+ "category": "lighting",
+ "slug": "under-light",
+ "path": "/cinematic-techniques/lighting/under-light",
+ "title": "Underlighting",
+ "aliases": [
+  "uplighting"
+ ],
+ "definition": "Underlighting, also called uplighting, lights from below the face so shadows climb the cheekbones and the tops of the eye sockets. The modeling is the reverse of daylight and often reads as uncanny.",
+ "narrative": [
+  "The source is fire, a screen on the floor, a flashlight under a chin, or a monster. Faces invert: the brow ridge goes dark, the nostrils and chin light up.",
+  "Horror and campfire talk use the same physics; only the object changes. It is the wrong tool for ordinary conversation under a ceiling.",
+  "A candle on a table can underlight if it sits below the chin, but candlelight is a source type that can also sit beside a face. Underlighting is the direction."
+ ],
+ "how": [
+  "Place a lamp, flame, or panel below the chin, pointing up. Keep it close so inverse-square falloff hits the face and dies on the ceiling.",
+  "Hardness is often hard or small-soft (a phone screen is a smallish source). Color is flame-warm, screen-cool, or theatrical green; the climb of the shadows is the tell.",
+  "Prompt: A lamp on the table below [Subject]'s chin, pointing up. Shadows climb the cheekbones and eye sockets.",
+  "The source is under the face, not beside it."
+ ],
+ "when": [
+  "Use it when the source is fire, a floor screen, or a threat under the chin. Do not use it as a default beauty fill from a white card unless you want unease."
+ ],
+ "vs_text": [
+  "Top light is the opposite. Candlelight may underlight if the flame is low, but a candelabra at face height is more of a small frontal or side key.",
+  "Practical lighting is the visible object; underlighting is where it sits. Glam sometimes uses a weak under fill (a reflector) that must stay far below key so it does not invert the face."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is side lighting or a candle off to the side. The tell is a left-right split instead of shadows that climb.",
+  "Fix it by lowering the source below the jaw and aiming up."
+ ],
+ "prompt_intro": [
+  "Put the source under the chin. Use: \"A lamp on the table below [Subject]'s chin, pointing up.",
+  "Shadows climb the cheekbones and eye sockets. \" Name fire, screen, or bulb."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/top-light",
+   "title": "Top Light",
+   "blurb": "Power sitting in a chair, or guilt."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/candlelight",
+   "title": "Candlelight",
+   "blurb": "Period night or ritual."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A lamp on the table below [Subject]'s chin, pointing up. Shadows climb the cheekbones and eye sockets. The source is under the face, not beside it.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=A+lamp+on+the+table+below+[Subject]'s+chin,+pointing+up.+Shadows+climb+the+cheekbones+and+eye+sockets.+The+source+is+under+the+face,+not+beside+it.",
+ "in_film_text": [
+  "James Whale's *Frankenstein* (1931) underlights the creature so the brow and sockets invert. *Hereditary* uses low sources and ritual light to the same uncanny effect.",
+  "The shadows must climb, not slide sideways."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is underlighting in film?",
+   "a": "Lighting from below the face so shadows climb the cheeks and sockets. It inverts ordinary daylight modeling and often feels uncanny."
+  },
+  {
+   "q": "Underlighting vs top light",
+   "a": "Top light comes from above and hollows the eyes from overhead. Underlighting comes from below and lights the chin and nostrils while the brow goes dark."
+  },
+  {
+   "q": "When should I use underlighting?",
+   "a": "Use it for firelight below the face, a screen on the floor, or a horror invert. Skip it for ordinary daylight talk."
+  },
+  {
+   "q": "How do I prompt underlighting for AI image or video?",
+   "a": "Place the lamp or flame under the chin, pointing up. State that shadows climb the cheekbones and sockets, source under the face, not beside it."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/top-light",
+   "title": "Top Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/candlelight",
+   "title": "Candlelight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/under-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/under-light/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Underlighting: Definition and Examples",
+  "description": "Underlighting, also called uplighting, lights from below the face so shadows climb the cheekbones and the tops of the eye sockets. The modeling is the reverse",
+  "og_title": "Underlighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "category": "lighting",
+ "slug": "fill-light",
+ "path": "/cinematic-techniques/lighting/fill-light",
+ "title": "Fill Light",
+ "aliases": [],
+ "definition": "Fill light reduces contrast or adds detail in areas the key does not reach, usually from the opposite side and at a lower level. It is a ratio tool, not a second sun.",
+ "narrative": [
+  "In a scene fill decides how much of the dark you can still read: the far eye, the wall, a hand in a lap. A high fill ratio (close to the key) feels open and public.",
+  "A low fill ratio keeps mystery without crushing the face to a cut-out. It is the wrong tool when you want graphic black, or when bounce from the room already does the job.",
+  "Adding a frontal fill because a monitor looks noisy just flattens the key you spent an hour placing."
+ ],
+ "how": [
+  "Put fill opposite the key, larger and softer than the key so it does not cast a competing nose shadow. Control it with distance, scrim, or dimmer; common portrait ratios run from about 2:1 (gentle) to 8:1 (lean).",
+  "Color is often a touch cooler or neutral versus a warm key so the shadow side does not go orange. Bounce off a wall can be the fill with no extra lamp.",
+  "Prompt: Soft fill light opening the shadow side of [Subject] without flattening, a low ratio that keeps eyes alive."
+ ],
+ "when": [
+  "Use it when a keyed close-up still needs the far iris and cheek pore, for example an interview after a hard window key. Do not pour fill in until both cheeks match."
+ ],
+ "vs_text": [
+  "The key light sets direction; fill only answers it. Bounce light is a method that often becomes fill.",
+  "High-key lighting uses a lot of fill across the whole frame, not a single cheek opener. Eye light is smaller still: a catchlight, not a shadow-side wash."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a second key from camera right. The tell is a second nose shadow or a shadowless face.",
+  "Fix it by making fill larger, dimmer, and shadowless, or by bouncing it."
+ ],
+ "prompt_intro": [
+  "Say which cheek opens and how little. \" Add 2:1 or 4:1 if you need a number.",
+  "Do not ask for bright even light if you still want a key."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light",
+   "blurb": "Decide where the world is lit from. Everything else follows."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting",
+   "blurb": "Comedy, heaven, hospital, or candy."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Soft fill light opening the shadow side of [Subject] without flattening, a low ratio that keeps eyes alive.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Soft+fill+light+opening+the+shadow+side+of+[Subject]+without+flattening,+a+low+ratio+that+keeps+eyes+alive.",
+ "in_film_text": [
+  "Classical *portrait cinematography*, including close-ups in Casablanca, keeps enough fill for both eyes without erasing the key. The Age of Innocence uses soft interior fill so period rooms stay readable while lamps still feel like the source.",
+  "Borrow the ratio, not the wallpaper."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is fill light in film?",
+   "a": "Light that reduces contrast or adds detail where the key does not reach. It is dimmer and usually softer than the key."
+  },
+  {
+   "q": "Fill light vs bounce light",
+   "a": "Fill is the job (open the shadows). Bounce is a method (reflect the key off a surface) that often performs that job."
+  },
+  {
+   "q": "When should I use fill light?",
+   "a": "Use it when the keyed shadow side must stay readable. Skip it when the story wants deep, clean shadow."
+  },
+  {
+   "q": "How do I prompt fill light for AI image or video?",
+   "a": "Name the shadow side and a low ratio. Example: soft fill on camera right, two stops under the key, eyes still visible, cheeks not even."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fill-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fill-light/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fill Light: Definition and Examples",
+  "description": "Fill light reduces contrast or adds detail in areas the key does not reach, usually from the opposite side and at a lower level. It is a ratio tool, not a sec",
+  "og_title": "Fill Light: Definition and Examples"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "category": "time-and-motion",
+ "slug": "timelapse-landscape",
+ "path": "/cinematic-techniques/time-and-motion/timelapse-landscape",
+ "title": "Timelapse Landscape",
+ "aliases": [],
+ "definition": "Timelapse landscape interval-samples light and weather over a place so hours play in seconds as clouds and shadows sweep. Geography is the actor, and a person, if present, is a scale mark rather than a racing extra.",
+ "narrative": [
+  "Use it when the story is a sky, a desert, a city grid as climate, a ridge that must survive several suns. The camera is locked or on a slow, even move that does not fight the sun's path.",
+  "Buildings and rock stay solid. Clouds are the motion.",
+  "It is the wrong tool for wardrobe process, a still hero in a smoking crowd, or undercranked acting. If the camera walks the avenue in steps, you wanted a hyperlapse.",
+  "If only headlights streak under a stuck sun, you have not shown a landscape day."
+ ],
+ "how": [
+  "Choose interval from the process (clouds faster than a shadow-day, stars slower). Lock off or use a motion-control pan.",
+  "Ramp exposure for day-to-night. Keep the sun's arc continuous.",
+  "Prompt: Timelapse landscape around [Subject] or their place, clouds and shadows sweeping, hours in seconds."
+ ],
+ "when": [
+  "Use it to show the day turning over a ridge, a square, or a citadel. Do not use it as a crowd recipe with a motionless sky."
+ ],
+ "vs_text": [
+  "This is Time-Lapse aimed at weather and terrain. Aerial may carry it if the viewpoint is high, but height is not the interval.",
+  "Hyperlapse moves the camera through space in steps. Timelapse Human races people.",
+  "Fast Motion speeds a continuous take."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Fast Motion or Timelapse Human . The tell is racing people under a stuck sun, or mountains that melt.",
+  "Fix: hours in seconds, traveling shadows, solid ground, camera stable or slowly authored."
+ ],
+ "prompt_intro": [
+  "Write light and weather as the motion. Still: one honest sun angle on stable geology.",
+  "Video: Time-lapse of light and weather over the landscape of [Subject]. Shadows sweep, clouds race, architecture holds.",
+  "No morphing cliffs, no crowd-only acceleration."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial",
+   "title": "Aerial",
+   "blurb": "Open a world. Make the place bigger than the person."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Time-lapse of light and weather over the landscape of [Subject].",
+ "prompt_video_link": "/ai-video-generator?prompt=Time-lapse+of+light+and+weather+over+the+landscape+of+[Subject].",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Baraka* and *Koyaanisqatsi* are the landscape-and-city interval grammar: clouds, shadows, and human systems at non-human rates. Later nature films inherit the same sun-and-cloud contract.",
+  "The still should imply a phase of day, not a morphing mountain."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Timelapse Landscape in film?",
+   "a": "Timelapse landscape is interval photography of a place so weather, shadows, and sun travel occupy a short passage."
+  },
+  {
+   "q": "Timelapse Landscape vs Time-Lapse",
+   "a": "Time-lapse is the method. Timelapse landscape restricts the subject to geography and climate, not wardrobe or a held pedestrian."
+  },
+  {
+   "q": "When should I use Timelapse Landscape?",
+   "a": "When the day turning is the beat: clouds, shadows, night becoming morning over a stable place."
+  },
+  {
+   "q": "How do I prompt Timelapse Landscape for AI image or video?",
+   "a": "Write hours in seconds, sweeping clouds and shadows, and solid geography. Require the sun to move. Do not only speed a crowd."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial",
+   "title": "Aerial"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/06-timelapse-landscape-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/timelapse-landscape-06-timelapse-landscape-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/timelapse-landscape.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/timelapse-landscape/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/012-aerial-pursuit-and-landscape-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-timelapse-landscape-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Timelapse Landscape: Definition and Examples",
+  "description": "Timelapse landscape interval-samples light and weather over a place so hours play in seconds as clouds and shadows sweep. Geography is the actor, and a person",
+  "og_title": "Timelapse Landscape: Definition and Examples"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "category": "camera-angles",
+ "slug": "shoulder-level",
+ "path": "/cinematic-techniques/camera-angles/shoulder-level",
+ "title": "Shoulder Level",
+ "aliases": [],
+ "definition": "A shoulder-level camera sits slightly below the eyes, at the height of a walking companion. It is less formal than true Eye Level and less monumental than a Low Angle ; the face is still the target, seen from the deltoid rather than the pupil.",
+ "narrative": [
+  "You stay with a mover without dropping into chaotic Handheld grammar. The lens is where another body would be: beside them on a street, a few inches low, able to take a bump.",
+  "Hurt Locker bomb walks and *Goodfellas* nightclub approaches often live in this band because the camera can travel as a person would. It is not Over-the-Shoulder Coverage .",
+  "OTS is a foreground shoulder of a different body. Shoulder-level can be a clean Single or a Follow Shot with no near shoulder at all.",
+  "The name is pedestal height."
+ ],
+ "how": [
+  "Set the camera at clavicle or deltoid height, typically 5 to 20 cm below the subject's eyes. Keep the horizon close to level; a tiny look-up is natural from this height and should not grow into a power tilt.",
+  "A 35mm is a common walking companion. Stabilization ( Steadicam , Gimbal Shot ) keeps the height without adding shake as style.",
+  "Prompt: shoulder-level camera, slightly below the eyes, walking companion's view."
+ ],
+ "when": [
+  "Use it to stay with a mover as a companion, especially through rooms and streets. Concrete beat: walking a few feet off a soldier or a host, lens at their shoulder, face readable, floor not dominating.",
+  "Do not use it as a substitute for messy handheld, and do not call an OTS this unless the only fact you mean is height."
+ ],
+ "vs_text": [
+  "Eye Level matches the pupils and reads as equal portrait. Hip Level drops to the belt.",
+  "Low Angle pitches up on purpose. Over-the-Shoulder Coverage includes a near person's shoulder; shoulder-level need not.",
+  "Point of View removes the companion and becomes the mover's eyes. Follow Shot is the path; shoulder-level is the height of that path."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is true Eye Level (too high and formal) or a Low Angle (too much pitch). Tell: matched pupils, or a ceiling grab.",
+  "Fix: camera at the shoulder, slight look-up at most, companion distance. If a blurry shoulder of another actor eats the frame, you wrote OTS.",
+  "If hands of the subject enter as if we were them, you wrote First-Person ."
+ ],
+ "prompt_intro": [
+  "Separate height from move. Quote: Shoulder-level camera on [Subject], slightly below the eyes, a walking companion's view, less formal than true eye-level.",
+  "Add: horizon nearly level, not a low-angle, no foreground shoulder unless you also want OTS. For video, one follow at that height, no tour."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  }
+ ],
+ "prompt_example": "Shoulder-level camera on [Subject], slightly below the eyes, a walking companion's view, less formal than true eye-level.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Shoulder-level+camera+on+[Subject],+slightly+below+the+eyes,+a+walking+companion's+view,+less+formal+than+true+eye-level.",
+ "in_film_text": [
+  "*The Hurt Locker* often stays at soldier height through streets and rooms so the walk is shared, not observed from a balcony. *Goodfellas*' Copacabana approach rides at companion height through the kitchen: we arrive with Henry, not as his eyes and not as a crane.",
+  "Borrow the pedestal, not the whole tracking route."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is shoulder level in film?",
+   "a": "Shoulder-level places the camera slightly below the subject's eyes, at walking-companion height. It is a pedestal choice, usually with a nearly level horizon."
+  },
+  {
+   "q": "Shoulder level vs eye level",
+   "a": "Eye level matches the pupils and reads as equal, formal coverage. Shoulder level sits a few inches lower, like a person walking beside them, less of a portrait lock."
+  },
+  {
+   "q": "When should I use shoulder level?",
+   "a": "Use it to stay with a mover without a power tilt or a formal eye lock. Do not use it when you need peer-to-peer stillness or a holster-plane standoff."
+  },
+  {
+   "q": "How do I prompt shoulder level for AI image or video?",
+   "a": "Write: Shoulder-level camera on [Subject], slightly below the eyes, walking companion's view, horizon nearly level. Say not eye-level and not a low-angle. For motion, follow at that height."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/shoulder-level.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/shoulder-level/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Shoulder Level Camera: Definition and Examples",
+  "description": "A shoulder-level camera sits slightly below the eyes, at the height of a walking companion. It is less formal than true [[eye-level]] and less monumental than",
+  "og_title": "Shoulder Level Camera: Definition and Examples"
+ }
+}

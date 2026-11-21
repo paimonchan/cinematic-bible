@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "whip-tilt",
+ "path": "/cinematic-techniques/camera-movement/whip-tilt",
+ "title": "Whip Tilt",
+ "aliases": [],
+ "definition": "A whip tilt is a violent, motion-blurred vertical rotation of the camera, then a hard stop. It is the up-or-down cousin of a whip pan: shock through speed, not through traveling the support.",
+ "narrative": [
+  "Vertical shock instead of a horizontal whip. A body hits the floor, a face is found in a tree, a sign slams down from sky.",
+  "The middle of the move should be unreadable on purpose. It is the wrong tool for a slow reveal of a tower, and the wrong tool if you needed the camera to fall with a body.",
+  "Blurred pitch is not a crane collapse."
+ ],
+ "how": [
+  "Rotate on the horizontal axis past blur, then hard-stop on a composed frame. Match blur if you cut inside it.",
+  "Keep the tripod planted so you do not add a drop. Prompt a violent vertical whip tilt, the frame ripping up or down with motion blur, then a hard stop."
+ ],
+ "when": [
+  "Use it for vertical shock instead of a horizontal whip. Concrete beat: from a screaming mouth down onto the weapon that caused it.",
+  "Do not use it to measure a building."
+ ],
+ "vs_text": [
+  "A Whip Pan blurs on yaw. A Tilt Up or Tilt Down stays readable on the same axis.",
+  "A Crash Zoom In is optical, not a head rotation. Whip tilt is pitch speed, then a stop."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Whip Pan or a fast Tilt Down that remains readable. The tell is horizontal streaks, or a clear building in the middle of the move.",
+  "The fix: vertical blur, planted support, sharp landing."
+ ],
+ "prompt_intro": [
+  "Violent vertical whip tilt across [Subject], the frame ripping up or down with motion blur, then a hard stop. For motion: extremely fast vertical whip tilt across [Subject] with motion blur, then a hard stop."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up",
+   "blurb": "Reveal height, awe, or a face last."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Extremely fast vertical whip tilt across [Subject] with motion blur, then a hard stop.",
+ "prompt_video_link": "/ai-video-generator?prompt=Extremely+fast+vertical+whip+tilt+across+[Subject]+with+motion+blur,+then+a+hard+stop.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Evil Dead* throws the camera through violent vertical reorientations as shock grammar. *Crank* uses similar speed as body panic.",
+  "These are references for blur-and-stop, not for copying specific gags."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Whip Tilt in film?",
+   "a": "It is a tilt so fast that the image streaks vertically, then a hard stop on a new high or low composition."
+  },
+  {
+   "q": "Whip Tilt vs Whip Pan",
+   "a": "Whip pan blurs horizontally by yawing. Whip tilt blurs vertically by pitching. Both plant the support and hide the middle in speed."
+  },
+  {
+   "q": "When should I use Whip Tilt?",
+   "a": "When the shock is above or below, not beside. Do not use it for a gentle height reveal."
+  },
+  {
+   "q": "How do I prompt Whip Tilt for AI image or video?",
+   "a": "Write extremely fast vertical tilt, heavy motion blur, hard stop on a named end frame. Specify up or down. No crane travel."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/whip-tilt-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/whip-tilt-whip-tilt-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/whip-tilt.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/whip-tilt/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/whip-tilt-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Whip Tilt: Definition and Examples",
+  "description": "A whip tilt is a violent, motion-blurred vertical rotation of the camera, then a hard stop. It is the up-or-down cousin of a whip pan: shock through speed, no",
+  "og_title": "Whip Tilt: Definition and Examples"
+ }
+}

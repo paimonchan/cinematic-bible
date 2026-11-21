@@ -1,0 +1,165 @@
+{
+ "category": "camera-movement",
+ "slug": "crane-down",
+ "path": "/cinematic-techniques/camera-movement/crane-down",
+ "title": "Crane Down",
+ "aliases": [
+  "jib down",
+  "Seamless change of camera support"
+ ],
+ "definition": "A crane down shot lowers the camera on an arm from a high wide view into a human-scale frame. The world collapses from map to face because the lens occupies new heights, not because it merely nods.",
+ "narrative": [
+  "Arrive from a god-view into a person without resetting attention. What begins as an overview can become an intimate encounter in one path.",
+  "Some famous descents even hand off from crane to ground support and keep walking. It is the wrong tool when you only need to look down from a locked roof, or when a cut from aerial to close-up would be cleaner.",
+  "Do not assume every continuous-looking descent was achieved without a join."
+ ],
+ "how": [
+  "Plan the high composition and the human landing. The arm descends, often moving forward as well, with a remote head keeping the subject framed.",
+  "If you add a support handoff, match direction, speed, height, and horizon at the transfer. Prompt a crane down from a high wide view into a closer frame, map collapsing to face."
+ ],
+ "when": [
+  "Use it to arrive from god-view into a person. Concrete beat: a valley of tents, then one volunteer with a bag.",
+  "Do not tour on the way down."
+ ],
+ "vs_text": [
+  "A Crane Up leaves the person for the map. A Tilt Down only pitches from one height.",
+  "A Pedestal Down drops on a column with tilt locked and little or no boom. An Aerial Push In starts higher still, from helicopter or drone altitude."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Tilt Down or a cut from aerial to close-up. The tell is a nodding camera that never loses altitude, or a scale jump.",
+  "The fix: continuous descent of the station point, matched horizon, a readable human landing."
+ ],
+ "prompt_intro": [
+  "Crane down onto [Subject], starting high and descending into a human-scale frame, the world collapsing from map to face. For motion: the camera cranes down from a high wide view into a closer frame on [Subject]."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down",
+   "blurb": "Land on a person or object after establishing scale above."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Begin high over a lively harbor market. Descend beside a woman unloading oranges, then continue at her shoulder as she walks between stalls. The high-to-ground movement feels continuous with no sudden speed or horizon change. Plan separate crane and walking sections joined at a foreground canopy if needed.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+high+over+a+lively+harbor+market.+Descend+beside+a+woman+unloading+oranges,+then+continue+at+her+shoulder+as+she+walks+between+stalls.+The+high-to-ground+movement+feels+continuous+with+no+sudden+speed+or+horizon+change.+Plan+separate+crane+and+walking+sections+joined+at+a+foreground+canopy+if+needed.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Bound for Glory* descends from a crane in the migrant camp and continues at ground level. *Contact*'s VLA shot descends and continues with Ellie toward a building.",
+  "*I Am Cuba* traverses spaces with extraordinary continuous-looking movement. *The Shining* and *Magnolia* also use descending arms as arrival.",
+  "Check each shot's joins before claiming a single rig."
+ ],
+ "scenes": [
+  {
+   "film": "Bound for Glory",
+   "year": "1976",
+   "note": "The migrant-camp shot descends from a crane and continues at ground level.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/00-bound-for-glory-1976.jpg"
+  },
+  {
+   "film": "Contact",
+   "year": "1997",
+   "note": "The VLA shot descends and continues with Ellie toward a building.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/01-contact-1997.jpg"
+  },
+  {
+   "film": "I Am Cuba",
+   "year": "1964",
+   "note": "The hotel and funeral passages traverse spaces with extraordinary continuous-looking movement.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/02-i-am-cuba-1964.jpg"
+  },
+  {
+   "film": "Notorious",
+   "year": "1946",
+   "note": "The party shot descends from the room’s social scale toward the key in Alicia’s hand.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/00-notorious-1946.jpg"
+  },
+  {
+   "film": "Contact",
+   "year": "1997",
+   "note": "The VLA move descends and joins Ellie’s walk.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Crane Down in film?",
+   "a": "It is a physical descent of the camera on a crane or jib from a high view into a closer, human-scale composition."
+  },
+  {
+   "q": "Crane Down vs Tilt Down",
+   "a": "Tilt down looks down from a fixed height. Crane down moves the camera through height, so you actually arrive at the person."
+  },
+  {
+   "q": "When should I use Crane Down?",
+   "a": "When an overview should become an encounter without a cut. Do not use it if you only needed to glance at the floor."
+  },
+  {
+   "q": "How do I prompt Crane Down for AI image or video?",
+   "a": "Write crane down from a high wide view into a closer frame on [Subject], continuous descent, no cut to aerial. Name the landing size."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crane-down-011-crane-down-detail-reveal-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crane-down.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crane-down/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/00-bound-for-glory-1976.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/01-contact-1997.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/02-i-am-cuba-1964.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/crane-down/famous/00-notorious-1946.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/tilt-down-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crane Down Shot: Definition and Examples",
+  "description": "A crane down shot lowers the camera on an arm from a high wide view into a human-scale frame. The world collapses from map to face because the lens occupies n",
+  "og_title": "Crane Down Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "eye-light",
+ "path": "/cinematic-techniques/lighting/eye-light",
+ "title": "Eye Light",
+ "aliases": [],
+ "definition": "An eye light in eye light cinematography is a small frontal source used to put a catchlight in the irises or to lift the eyes a fraction without becoming a fill. The face can stay in shadow; the eyes remain human, not lamps.",
+ "narrative": [
+  "A dark portrait dies if the sockets are empty pits with no specular. A tiny reflection of a lamp in each iris tells you there is a person looking.",
+  "Crime close-ups and night interrogations use it so the audience can track thought while the room stays black. It is the wrong tool when you need to open a whole cheek (that is fill ) or when the character should feel blind, dead, or monstrous.",
+  "If the eyes glow, the model has turned the catchlight into an emitter."
+ ],
+ "how": [
+  "Place a small, weak source near camera, often just above the lens, dim enough that it does not flatten the key's shadow pattern. A white card, a dim LED, or a distant practical can be enough.",
+  "Color is usually white or matching the key; keep it out of the skin as much as possible. You want a pinpoint in the iris, not a beauty wash.",
+  "Prompt: A dark portrait of [Subject], face mostly in shadow, a tiny white reflection of a lamp sitting in each human iris. Eyes stay brown or grey, not glowing."
+ ],
+ "when": [
+  "Use it to keep a soul in a dark portrait, for example a close-up where the key leaves the eyes in wells. Do not turn the pupils into light sources."
+ ],
+ "vs_text": [
+  "Fill light opens the whole shadow cheek. Key light shapes the face.",
+  "Low-key lighting is the contrast environment that often needs an eye light. Top light without an eye light leaves sockets hollow on purpose."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is fill or supernatural glowing eyes. The tell is an opened face, or irises emitting light.",
+  "Fix it by dimming the frontal source to a catchlight and stating eye color as a surface."
+ ],
+ "prompt_intro": [
+  "Specify a reflection, not a glow. Use: \"A dark portrait of [Subject], face mostly in shadow, a tiny white reflection of a lamp sitting in each human iris.",
+  "\" Keep the key off-axis so the rest of the face stays dark."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light",
+   "blurb": "Decide where the world is lit from. Everything else follows."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A dark portrait of [Subject], face mostly in shadow, a tiny white reflection of a lamp sitting in each human iris. Eyes stay brown or grey, not glowing.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=A+dark+portrait+of+[Subject],+face+mostly+in+shadow,+a+tiny+white+reflection+of+a+lamp+sitting+in+each+human+iris.+Eyes+stay+brown+or+grey,+not+glowing.",
+ "in_film_text": [
+  "*The Godfather* sometimes withholds even this glint, which is why a tiny eye light in other Gordon Willis-adjacent close-ups feels like a choice. *No Country for Old Men* keeps dark rooms with human catchlights, not shining irises.",
+  "Use the physics: a reflection, not an emission."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is an eye light in film?",
+   "a": "A small frontal source that creates catchlights in the irises or slightly lifts the eyes. It does not relight the face."
+  },
+  {
+   "q": "Eye light vs fill light",
+   "a": "Fill opens the shadow side of the whole face. An eye light is smaller and only puts a specular in the eyes, or a whisper of exposure there."
+  },
+  {
+   "q": "When should I use an eye light?",
+   "a": "Use it in a dark portrait when the audience must still meet the gaze. Skip it when empty sockets are the point."
+  },
+  {
+   "q": "How do I prompt an eye light for AI image or video?",
+   "a": "Describe a tiny white lamp reflection in each human iris, face remaining in shadow, eyes a natural brown or grey, not glowing."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/eye-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/eye-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Eye Light Cinematography: Definition and Examples",
+  "description": "An eye light in eye light cinematography is a small frontal source used to put a catchlight in the irises or to lift the eyes a fraction without becoming a fi",
+  "og_title": "Eye Light Cinematography: Definition and Examples"
+ }
+}

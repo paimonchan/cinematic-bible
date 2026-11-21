@@ -1,0 +1,163 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-zoom",
+ "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+ "title": "Dolly Zoom",
+ "aliases": [
+  "vertigo effect",
+  "zolly",
+  "trombone shot",
+  "Contra-zoom",
+  "Travelling contrarié"
+ ],
+ "definition": "A dolly zoom combines camera movement and opposite zooming to preserve subject size while distorting perspective. It is not a zoom with a digital background stretch: translation and focal length work against each other.",
+ "narrative": [
+  "The person appears fixed while the world becomes unreliable. Recognition, fear, or vertigo becomes a spatial event rather than merely a reaction close-up.",
+  "Use once; repeating it turns a contradiction into a trick. It is the wrong tool for a normal approach, and the wrong tool if subject size also changes.",
+  "If the crop simply grows, you zoomed. If the person grows and the room slides, you dollied.",
+  "The effect needs both, opposed."
+ ],
+ "how": [
+  "Rehearse a dolly-in with zoom-out, or dolly-out with zoom-in. Match subject scale at both ends and coordinate focus.",
+  "Background perspective stretches or compresses while the chosen subject holds size. Prompt a dolly zoom: camera dollies while the lens counter-zooms so the figure stays the same size as the background warps."
+ ],
+ "when": [
+  "Use it for a realization that the ground is not stable, and use it once. Concrete beat: a seated watcher understands the water is no longer safe, body size holds, beach warps.",
+  "Do not use it as a stylish walk-up."
+ ],
+ "vs_text": [
+  "A Dolly In changes subject size and perspective together. A Slow Zoom In changes size without walking.",
+  "Dolly zoom holds size and breaks perspective. That opposition is the whole technique."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Slow Zoom In or a background warp in post. The tell is a changing subject size, or a stretch with no camera travel.",
+  "The fix: opposite dolly and zoom, subject scale matched at both ends, perspective actually changing."
+ ],
+ "prompt_intro": [
+  "Dolly zoom on [Subject], camera dollies in while the lens zooms out so the figure stays the same size as the background warps, vertigo spatial contradiction, sickly perspective stretch. For motion: dolly zoom on [Subject]: the camera dollies while the lens counter-zooms so the subject size holds and the background warps."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In",
+   "blurb": "Enter a mind, a room, or a threat. Geography changes because the camera walks."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out",
+   "blurb": "Reveal context, isolation, or a joke that was off-screen."
+  }
+ ],
+ "prompt_example": "One continuous six-second shot of a station attendant realizing a train is missing. Dolly straight backward while optically zooming in at the compensating rate. Keep her head exactly the same height and centered; the long platform behind her appears to compress. She barely moves. Stable facial identity, rigid architecture, no cut, no ordinary push-in.",
+ "prompt_video_link": "/ai-video-generator?prompt=One+continuous+six-second+shot+of+a+station+attendant+realizing+a+train+is+missing.+Dolly+straight+backward+while+optically+zooming+in+at+the+compensating+rate.+Keep+her+head+exactly+the+same+height+and+centered;+the+long+platform+behind+her+appears+to+compress.+She+barely+moves.+Stable+facial+identity,+rigid+architecture,+no+cut,+no+ordinary+push-in.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Vertigo* looks down the bell-tower stairwell as space flexes. *Jaws* holds Brody's size on the beach while the background warps.",
+  "*Goodfellas* uses the diner talk near the end as a trap in stretched space. *La Haine* has a well-known rooftop cousin.",
+  "Geometry, not a face to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Vertigo",
+   "year": "1958",
+   "note": "Scottie looks down the bell-tower stairwell.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/00-vertigo-1958.jpg"
+  },
+  {
+   "film": "Jaws",
+   "year": "1975",
+   "note": "Brody reacts to the shark attack while sitting on the beach.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/01-jaws-1975.jpg"
+  },
+  {
+   "film": "Goodfellas",
+   "year": "1990",
+   "note": "Henry and Jimmy talk in the diner near the end.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/02-goodfellas-1990.jpg"
+  },
+  {
+   "film": "La Haine",
+   "year": "1995",
+   "note": "The rooftop perspective change overlooking the city.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/03-la-haine-1995.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Dolly Zoom in film?",
+   "a": "It is a simultaneous dolly and opposite zoom that keeps a subject roughly the same size while the surrounding perspective stretches or compresses."
+  },
+  {
+   "q": "Dolly Zoom vs Dolly In",
+   "a": "Dolly in walks closer and the person grows. Dolly zoom walks and counter-zooms so the person holds while the world becomes geometrically untrustworthy."
+  },
+  {
+   "q": "When should I use Dolly Zoom?",
+   "a": "When fear or recognition should happen in space itself. Use it once. Do not use it as a default push."
+  },
+  {
+   "q": "How do I prompt Dolly Zoom for AI image or video?",
+   "a": "Write dolly in while zooming out (or the reverse), subject size constant, background warping. Ban a digital stretch without camera travel."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/001-dolly-zoom-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-zoom-001-dolly-zoom-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-zoom.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/00-vertigo-1958.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/01-jaws-1975.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/02-goodfellas-1990.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/dolly-zoom/famous/03-la-haine-1995.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/001-dolly-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-slow-zoom-out-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Zoom: Definition and Examples",
+  "description": "A dolly zoom combines camera movement and opposite zooming to preserve subject size while distorting perspective. It is not a zoom with a digital background s",
+  "og_title": "Dolly Zoom: Definition and Examples"
+ }
+}

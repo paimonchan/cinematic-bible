@@ -1,0 +1,145 @@
+{
+ "category": "time-and-motion",
+ "slug": "fast-motion",
+ "path": "/cinematic-techniques/time-and-motion/fast-motion",
+ "title": "Fast Motion",
+ "aliases": [
+  "undercranking"
+ ],
+ "definition": "Fast motion cinematography compresses screen duration so action plays faster than it occurred, by undercranking the camera or by retiming a normal-rate take. Crowds smear, clouds race, and labor can look absurdly efficient because too many events occupy too little time.",
+ "narrative": [
+  "Use it when real time cannot hold the life in front of the lens: a factory that never stops, a city that should feel over-efficient, a chase whose danger is relentlessness rather than one punch. Subtle acceleration can be funnier or more oppressive than a cartoon speed-up.",
+  "Keep sound on its own clock. Pitch-shifted footsteps often betray the trick.",
+  "It is the wrong tool for weather, construction, or a night becoming morning. Those need interval sampling, not sped-up continuous action.",
+  "If the camera itself steps through space while hours collapse, you wanted a hyperlapse. Do not accelerate a performance whose contacts and gravity must stay honest."
+ ],
+ "how": [
+  "Undercrank (shoot fewer frames per second than playback) or retime in the cut with a planned speed ratio. Longer exposure per frame, if the shutter stays open, increases motion blur.",
+  "Check hands, object contacts, and foot cadence after the speed change. Prompt: Undercranked fast motion of [Subject], crowds smearing, clouds racing, planned speed ratio, coherent contacts."
+ ],
+ "when": [
+  "Use it when a mailroom, assembly line, or crowd must feel over-efficient, as in a comic or cosmic crush of ordinary work. Do not use it to stand in for a day-to-night sky."
+ ],
+ "vs_text": [
+  "Fast motion speeds continuous action. Time-Lapse samples the world at long intervals so slow change (shadows, crowds as systems) plays quickly.",
+  "Hyperlapse is time-lapse plus a camera that advances through space. Slow Motion is the inverse stretch.",
+  "A Speed Ramp changes rate inside one shot rather than holding a constant acceleration."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Time-Lapse . The tell is a racing crowd under a sun and shadows that never move, or people who teleport instead of stepping.",
+  "Fix: keep continuous action and a planned speed ratio, then check contacts. If hours must collapse, change to interval photography."
+ ],
+ "prompt_intro": [
+  "State that time is compressed and what races. Still: a pose that implies acceleration (smeared extras, streaked traffic) while the subject, if they must stay readable, holds.",
+  "Video: Fast-motion view of [Subject] and the environment, time compressed, crowds and weather racing, coherent hands and footsteps, not a motionless sun over a smoking crowd."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/hyperlapse",
+   "title": "Hyperlapse",
+   "blurb": "Show duration as velocity."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "A harried mailroom worker sorts envelopes in slightly accelerated motion while maintaining physically coherent hand actions. Fixed medium-wide view, increasingly comic efficiency, no teleporting objects or time-lapse crowd trails. Retime a clean base shot if exact cadence is required.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+harried+mailroom+worker+sorts+envelopes+in+slightly+accelerated+motion+while+maintaining+physically+coherent+hand+actions.+Fixed+medium-wide+view,+increasingly+comic+efficiency,+no+teleporting+objects+or+time-lapse+crowd+trails.+Retime+a+clean+base+shot+if+exact+cadence+is+required.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Modern Times* uses factory rhythm so mechanized work feels like a speeded machine wearing a man. *A Clockwork Orange* undercranks selected passages so appetite and violence become brisk, grotesque efficiency.",
+  "*Mad Max: Fury Road* alters cadence on chosen action beats rather than running the whole film as a cartoon. *Koyaanisqatsi* is often grouped here, but its urban crush is mostly interval time-lapse."
+ ],
+ "scenes": [
+  {
+   "film": "Modern Times",
+   "year": "1936",
+   "note": "Factory rhythms exaggerate the pressure of mechanized work.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/fast-motion/famous/00-modern-times-1936.jpg"
+  },
+  {
+   "film": "Mad Max: Fury Road",
+   "year": "2015",
+   "note": "Selected action beats use altered motion cadence and speed.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/fast-motion/famous/01-mad-max-fury-road-2015.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Fast Motion in film?",
+   "a": "Fast motion is undercranked or retimed action that occupies less screen time than it took in the world, so movement looks accelerated."
+  },
+  {
+   "q": "Fast Motion vs Time-Lapse",
+   "a": "Fast motion speeds a continuous take. Time-lapse captures frames at long intervals so processes too slow for real time (light, weather, crowds as flow) play in seconds."
+  },
+  {
+   "q": "When should I use Fast Motion?",
+   "a": "When ordinary movement should feel over-efficient, comic, or relentless, and the action itself is still a continuous performance."
+  },
+  {
+   "q": "How do I prompt Fast Motion for AI image or video?",
+   "a": "Write undercranked or accelerated playback, crowds and weather racing, and coherent contacts. Do not ask for hours of sun travel unless you actually want time-lapse."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/hyperlapse",
+   "title": "Hyperlapse"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fast-motion-078-accelerated-action-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fast-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fast-motion/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/fast-motion/famous/00-modern-times-1936.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/fast-motion/famous/01-mad-max-fury-road-2015.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/hyperlapse-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fast Motion Cinematography: Definition and Examples",
+  "description": "Fast motion cinematography compresses screen duration so action plays faster than it occurred, by undercranking the camera or by retiming a normal-rate take. ",
+  "og_title": "Fast Motion Cinematography: Definition and Examples"
+ }
+}

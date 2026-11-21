@@ -1,0 +1,145 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-in",
+ "path": "/cinematic-techniques/camera-movement/dolly-in",
+ "title": "Dolly In",
+ "aliases": [
+  "truck in",
+  "dolly forward",
+  "Dolly shot",
+  "dolly out",
+  "lateral dolly",
+  "diagonal dolly",
+  "Push-in",
+  "Travelling avant"
+ ],
+ "definition": "A dolly in shot moves the entire camera through space on a wheeled or tracked support, advancing toward the subject at a measured pace. The nodal point walks, so foreground and background shift in parallax as the surroundings are progressively excluded.",
+ "narrative": [
+  "The camera enters a mind, a room, or a threat by occupying new air. Unlike a cut, the audience experiences the change of attention continuously.",
+  "A small travel can make a thought feel consequential because space itself has agreed to close. It is the wrong tool when you want optical compression without new geography, or when the beat is only a sting.",
+  "If the track is longer than the thought, the move tours."
+ ],
+ "how": [
+  "Lay track or roll a wheeled dolly on a known axis. Fix focal length, usually a moderate spherical such as 40mm.",
+  "Keep eye height constant unless the story changes rank. Tie the arrival at close-up to a change in the actor's thought.",
+  "Foreground objects will slide. Prompt a physical dolly in on track, camera body gliding forward, parallax shifting, no optical zoom."
+ ],
+ "when": [
+  "Use it to enter a mind, a room, or a threat, because geography changes when the camera walks. Concrete beat: a medium two-shot that arrives on a lie forming in one face.",
+  "Do not use a digital zoom and call it a dolly."
+ ],
+ "vs_text": [
+  "A Slow Zoom In keeps the station point and only changes focal length, so there is no walking parallax. A Push In is the pressure job that can be a short dolly, slider, or Steadicam; dolly in names the wheeled path and the traction.",
+  "Tracking Shot matches a mover instead of closing on a still thought."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Slow Zoom In or a crop. The tell is missing parallax: walls grow but never slide.",
+  "The fix is a real translation, fixed focal length, constant eye height, and an end frame tied to a thought, not to a clock."
+ ],
+ "prompt_intro": [
+  "Physical dolly in toward [Subject] on track, camera body gliding forward, parallax shifting foreground against background, 40mm spherical, buttery traction. For motion: the camera physically dollies forward toward [Subject] for 6 seconds.",
+  "Foreground parallax, no optical zoom."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In",
+   "blurb": "A thought lands. Do not rush it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  }
+ ],
+ "prompt_example": "An archivist sits at a desk and notices a familiar signature on an old letter. Begin in a medium-wide shot. Over eight seconds dolly slowly forward to a close-up, fixed lens, subtle foreground parallax, no zoom. Her eyes lift only at the end. Restrained daylight, no cut.",
+ "prompt_video_link": "/ai-video-generator?prompt=An+archivist+sits+at+a+desk+and+notices+a+familiar+signature+on+an+old+letter.+Begin+in+a+medium-wide+shot.+Over+eight+seconds+dolly+slowly+forward+to+a+close-up,+fixed+lens,+subtle+foreground+parallax,+no+zoom.+Her+eyes+lift+only+at+the+end.+Restrained+daylight,+no+cut.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* uses measured forward travel through the hotel so rooms become traps. *Goodfellas* often walks the camera as social pressure, distinct from its Copa track.",
+  "*Oldboy*'s corridor work is mostly lateral tracking; use it as a reminder that forward dolly and side track are different axes. Grammar for translation, not a shot to duplicate."
+ ],
+ "scenes": [
+  {
+   "film": "Jaws",
+   "year": "1975",
+   "note": "The gradual approach toward Quint during the Indianapolis monologue; shot boundaries and camera-versus-zoom mechanics require an edition check.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-in/famous/00-jaws-1975.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Dolly In in film?",
+   "a": "It is a physical advance of the camera on wheels or track toward a subject, changing perspective and introducing parallax as the frame tightens."
+  },
+  {
+   "q": "Dolly In vs Slow Zoom In",
+   "a": "Slow zoom in enlarges from a locked position and compresses space. Dolly in walks the camera, so near objects move faster than far ones and the room rearranges."
+  },
+  {
+   "q": "When should I use Dolly In?",
+   "a": "When a thought, a threat, or a room must be entered in continuous space. Do not use it for a one-frame sting or for a lens-only squeeze."
+  },
+  {
+   "q": "How do I prompt Dolly In for AI image or video?",
+   "a": "Say physical dolly in on track, fixed lens, forward body travel, visible foreground parallax, no optical zoom. Name the start size and the arrival size."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-in-002-slow-dolly-in-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-in/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/dolly-in/famous/00-jaws-1975.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/push-in-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly In Shot: Definition and Examples",
+  "description": "A dolly in shot moves the entire camera through space on a wheeled or tracked support, advancing toward the subject at a measured pace. The nodal point walks,",
+  "og_title": "Dolly In Shot: Definition and Examples"
+ }
+}

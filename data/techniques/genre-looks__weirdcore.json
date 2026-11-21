@@ -1,0 +1,128 @@
+{
+ "category": "genre-looks",
+ "slug": "weirdcore",
+ "path": "/cinematic-techniques/genre-looks/weirdcore",
+ "title": "Weirdcore",
+ "aliases": [],
+ "definition": "The weirdcore aesthetic renders the familiar incorrectly: early-web compression, low-res sacred images, off-center crops, and a joke that is also a threat. The file looks like it should not have opened. Light is on-camera flash or a dim analog room, not a designed key.",
+ "narrative": [
+  "A face is cut by the frame edge. A caption sits in a default font.",
+  "JPEG blocks crawl. A toy in the dark is both funny and wrong.",
+  "Resolution is a weapon. The familiar (a bedroom, a mall, a smile) is encoded badly on purpose.",
+  "It is not Dreamcore . Dreamcore is soft, spatial, analog-liminal.",
+  "Weirdcore is digital-degraded, captioned, clipart-adjacent. It is not Altered State smear.",
+  "The warp is compression and crop, not a trip."
+ ],
+ "how": [
+  "Crush the resolution. Allow JPEG artifacts, 240p, chromatic cheapness.",
+  "Crop faces wrong. On-camera flash or underexposed analog dark.",
+  "Optional captions. Palette: Windows-era interiors, flash skin, crushed blacks.",
+  "Prompt early-web dread, low-res sacred, a joke that is also a threat."
+ ],
+ "when": [
+  "Use it when the familiar must look incorrectly encoded. Do not use it for a soft memory hall, for a psychedelic warp, or for polished vaporwave marble."
+ ],
+ "vs_text": [
+  "Weirdcore is low-res, cropped, captioned threat. Dreamcore is a soft empty room.",
+  "Altered State smears perception. Vaporwave is pastel, marble, and tape-nostalgia without the joke-threat.",
+  "Stylistic Suck is amateur video as a film's voice. Weirdcore is specifically early-web incorrectness."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Dreamcore or Vaporwave : a soft hall, or a pink-cyan mall. The tell is continuous high-res pastel.",
+  "Fix: crush the file, crop wrong, add a cheap flash or a caption, and let the joke threaten."
+ ],
+ "prompt_intro": [
+  "Weirdcore image of [Subject], early-web dread, low-res sacred, wrong crop, JPEG artifacts, a joke that is also a threat. Name the caption or the chopped face.",
+  "Do not polish, and do not soften into a liminal pool."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore",
+   "blurb": "Nostalgia with the safety removed."
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State",
+   "blurb": "The mind is the location."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Weirdcore image of [Subject], early-web dread, low-res sacred, a joke that is also a threat.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Weirdcore+image+of+[Subject],+early-web+dread,+low-res+sacred,+a+joke+that+is+also+a+threat.",
+ "in_film_text": [
+  "Skinamarink (dark analog rooms, toys, faces withheld, internet-horror adjacent). Internet horror stills and early-web images supply the native grammar.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Weirdcore in film?",
+   "a": "A look that encodes the familiar badly: low resolution, wrong crops, captions, early-web artifacts, and a joke that is also a threat. The file is the fear."
+  },
+  {
+   "q": "Weirdcore vs Dreamcore",
+   "a": "Dreamcore is analog-soft liminal space, a memory room. Weirdcore is digital-degraded and captioned. One withholds safety with empty architecture. The other withholds it with a bad encode."
+  },
+  {
+   "q": "When should I use Weirdcore?",
+   "a": "When the familiar should look incorrectly rendered, as if an old file opened wrong. Skip it for soft nostalgia halls, for pastel marble, or for perception smear."
+  },
+  {
+   "q": "How do I prompt Weirdcore for AI image or video?",
+   "a": "Write: Weirdcore image of [Subject], early-web dread, low-res sacred, wrong crop, JPEG artifacts, a joke that is also a threat. Do not polish into dreamcore softness."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore"
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/weirdcore.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/weirdcore/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Weirdcore Aesthetic: Definition and Examples",
+  "description": "The weirdcore aesthetic renders the familiar incorrectly: early-web compression, low-res sacred images, off-center crops, and a joke that is also a threat. Th",
+  "og_title": "Weirdcore Aesthetic: Definition and Examples"
+ }
+}

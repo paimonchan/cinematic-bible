@@ -1,0 +1,188 @@
+{
+ "category": "editing",
+ "slug": "split-screen",
+ "path": "/cinematic-techniques/editing/split-screen",
+ "title": "Split Screen",
+ "aliases": [
+  "Rashomon structure",
+  "Replayed encounter"
+ ],
+ "definition": "Split screen shows two or more image fields at once, so separate spaces share a single moment on the same frame. Both sides of the join are visible together; there is no waiting for the next cut.",
+ "narrative": [
+  "A phone call places two apartments in one picture. A party splits into the night you wanted and the night you got.",
+  "Dual identity, dual time, or dual witness: the pane is the grammar. Use it when two rooms must be one moment, or when comparison is the joke.",
+  "It is the wrong tool when the audience should assume contact and then be wrong: that surprise is often better as Cross-Cutting . It is also not a window, doorway, or mirror inside the set.",
+  "That is Frame within Frame , a diegetic frame, not a panel. Replaying an event from another angle does not automatically make the accounts unreliable.",
+  "Split screen can show agreement as easily as a lie."
+ ],
+ "how": [
+  "Shoot or generate each pane with matched eye-lines, horizon, or motion if you want the split to feel like one organism (a Match Split ). Or keep the panes frankly separate for a phone call.",
+  "Decide the boundary: hard vertical, architectural, torn. Keep identity stable unless the point is two versions of one person.",
+  "Prompt: split screen with [Subject] in one pane and another life in the other, simultaneous spaces, phone-call cinema or dual identity."
+ ],
+ "when": [
+  "Use it for simultaneous phone calls, twins, expectation versus reality, four quadrants of one hour. Do not use it as wallpaper on a single conversation that wants ordinary coverage.",
+  "If you need the second room later, cut later."
+ ],
+ "vs_text": [
+  "Cross-Cutting alternates; split screen co-presents. Frame within Frame is a picture found in the world (a window, a phone, a doorway).",
+  "Match Split is a split whose dividing line or contour continues from one world into the other. Montage sequences images; split screen stacks them now."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Frame within Frame (a real window) or Cross-Cutting (sequential). The tell: a doorway in the set, or the model giving you one wide with a scratch down the middle.",
+  "The fix: two fully directed spaces, a graphic divide, simultaneous time."
+ ],
+ "prompt_intro": [
+  "Split screen with [Subject] in one pane and another life in the other, simultaneous spaces, phone-call cinema or dual identity. Name the boundary, whether eyelines match, and what each pane contains.",
+  "For video, two (or more) complete shots composited, not one image torn as a texture."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame",
+   "blurb": "Someone is watched, trapped, or pictured."
+  },
+  {
+   "path": "/cinematic-techniques/editing/cross-cut",
+   "title": "Cross-Cutting",
+   "blurb": "Meanwhile is the engine."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "Show one lost-wallet incident three times: from the owner’s view, a cleaner’s view and a distant passenger’s view. Preserve the same station clock, movements and wallet position, but reveal different occluded actions each time. The third version resolves the apparent theft without inventing a new event.",
+ "prompt_video_link": "/ai-video-generator?prompt=Show+one+lost-wallet+incident+three+times:+from+the+owner%E2%80%99s+view,+a+cleaner%E2%80%99s+view+and+a+distant+passenger%E2%80%99s+view.+Preserve+the+same+station+clock,+movements+and+wallet+position,+but+reveal+different+occluded+actions+each+time.+The+third+version+resolves+the+apparent+theft+without+inventing+a+new+event.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Pillow Talk* and other studio comedies park two ends of a phone call in one frame. *Timecode* runs four continuous views in quadrants.",
+  "*Kill Bill* and *Sisters* use panels as simultaneous action. *(500) Days of Summer* splits expectation and reality at a party.",
+  "Use the pane logic, not a copied poster."
+ ],
+ "scenes": [
+  {
+   "film": "Rashomon",
+   "year": "1950",
+   "note": "Testimonies offer incompatible versions of the central encounter.",
+   "image": ""
+  },
+  {
+   "film": "Elephant",
+   "year": "2003",
+   "note": "Paths and encounters are revisited from different students’ viewpoints.",
+   "image": ""
+  },
+  {
+   "film": "Jackie Brown",
+   "year": "1997",
+   "note": "The money exchange is replayed through different participants’ perspectives.",
+   "image": ""
+  },
+  {
+   "film": "Carrie",
+   "year": "1976",
+   "note": "The prom catastrophe uses simultaneous panels.",
+   "image": ""
+  },
+  {
+   "film": "Sisters",
+   "year": "1972",
+   "note": "Separate fields of action share the screen.",
+   "image": ""
+  },
+  {
+   "film": "Pillow Talk",
+   "year": "1959",
+   "note": "Telephone conversations place separated people together.",
+   "image": ""
+  },
+  {
+   "film": "Timecode",
+   "year": "2000",
+   "note": "Four continuous camera views occupy four screen quadrants.",
+   "image": ""
+  },
+  {
+   "film": "Napoléon",
+   "year": "1927",
+   "note": "The finale expands into a triptych in its Polyvision presentation.",
+   "image": ""
+  },
+  {
+   "film": "(500) Days of Summer",
+   "year": "2009",
+   "note": "The party is divided into expectations and reality.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Split Screen in film?",
+   "a": "Split screen shows multiple image fields at once. Both sides of the join occupy the frame together, so two rooms or two versions share one moment."
+  },
+  {
+   "q": "Split Screen vs Cross-Cutting",
+   "a": "Cross-cutting alternates lines so you see one, then the other. Split screen presents them simultaneously. Alternation creates meanwhile; panels create co-presence."
+  },
+  {
+   "q": "When should I use Split Screen?",
+   "a": "Use it when two spaces must be one moment: a call, twins, expectation versus reality. Do not use it as a substitute for a window in the set or for ordinary coverage."
+  },
+  {
+   "q": "How do I prompt Split Screen for AI image or video?",
+   "a": "Describe each pane and the divide. Example: Split screen with [Subject] in one pane and another life in the other, simultaneous spaces. Specify a hard boundary and two complete scenes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame"
+  },
+  {
+   "path": "/cinematic-techniques/editing/cross-cut",
+   "title": "Cross-Cutting"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/split-screen-120-simultaneous-split-screen-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/split-screen.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/split-screen/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/111-cross-cutting-between-converging-actions-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Split Screen: Definition and Examples",
+  "description": "Split screen shows two or more image fields at once, so separate spaces share a single moment on the same frame. Both sides of the join are visible together; ",
+  "og_title": "Split Screen: Definition and Examples"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "category": "editing",
+ "slug": "iris",
+ "path": "/cinematic-techniques/editing/iris",
+ "title": "Iris",
+ "aliases": [
+  "Iris-in",
+  "Iris-out"
+ ],
+ "definition": "An iris transition reveals or conceals the picture with a moving circular or shaped mask. The mask's center is a pointer: one side of the join is the full world, the other is a hole closing on a face, a detail, or black.",
+ "narrative": [
+  "The hall is there. The circle tightens on a satisfied face, then opens a little to include the yawning cat on the piano, then shuts.",
+  "Silent comedy pointed with the mask itself. The iris is a wink and a chapter ending at once.",
+  "Use it to isolate a comic detail, imitate a viewing device, or close in an openly theatrical way. It is the wrong tool if you only want the image to die evenly: that is a Fade In / Fade Out .",
+  "It is also not a zoom into a dark tunnel. The camera can sit still while the mask moves.",
+  "An iris is a mask over the image, not a Vignette . Vignette is optical falloff on a living frame.",
+  "Iris is a boundary that travels until the picture is gone or born."
+ ],
+ "how": [
+  "Build the mask in post (or in-camera with an iris gimmick). Control center, shape, and timing.",
+  "Decide whether the circle follows a subject or stays fixed while action continues underneath. Iris-in opens from black; iris-out closes to black (or to a tiny remaining image).",
+  "Prompt: iris in or out on [Subject], a circular mask closing on a face or detail, silent-era pointing, or a wink."
+ ],
+ "when": [
+  "Use it to point at a ring, a glance, a gag, or to end a scene as theatre. Do not use it as a substitute for a push-in.",
+  "If the camera must physically approach, move the camera. If the world should fade as a whole, fade."
+ ],
+ "vs_text": [
+  "A Fade In / Fade Out empties the whole field evenly. A Wipe uses a traveling straight or clock edge, not a hole from a center.",
+  "Vignette darkens corners without being a transition. A zoom changes focal length; the iris does not.",
+  "Match Cut joins two full frames; iris withholds the frame on purpose."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a zoom, a Fade In / Fade Out , or a heavy Vignette . The tell: the camera pushes in, or the whole frame dims evenly, or corners are just dark.",
+  "The fix: keep the camera still, animate a circular mask with a chosen center, let the unmasked picture stay at full exposure."
+ ],
+ "prompt_intro": [
+  "Iris in or out on [Subject], a circular mask closing on a face or detail, silent-era pointing, or a wink. Name the center (an eye, a ring, a cat), whether the mask follows, and whether it opens or closes.",
+  "For video, generate the clean scene, then animate a circular mask in post. Do not zoom into darkness and call it an iris."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/vignette",
+   "title": "Vignette",
+   "blurb": "Hold the eye in. Do not crush the sides as a filter."
+  },
+  {
+   "path": "/cinematic-techniques/editing/fade",
+   "title": "Fade In / Fade Out",
+   "blurb": "A scene is a book chapter."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "A violinist finishes a performance in an otherwise empty hall. Close a circular iris around her satisfied face, then let the circle reveal a tiny yawning cat on the piano before closing to black. Generate the clean scene and animate the mask separately.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+violinist+finishes+a+performance+in+an+otherwise+empty+hall.+Close+a+circular+iris+around+her+satisfied+face,+then+let+the+circle+reveal+a+tiny+yawning+cat+on+the+piano+before+closing+to+black.+Generate+the+clean+scene+and+animate+the+mask+separately.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Neighbors* uses a circular reveal to change the apparent scale and circumstances of a wedding. *The Artist* borrows silent-era punctuation, including iris-like framing, as a period grammar.",
+  "Silent comedy at large treated the iris as a pointing finger. Use the mask logic, not a pastiche overlay on every close-up."
+ ],
+ "scenes": [
+  {
+   "film": "Neighbors",
+   "year": "1920",
+   "note": "A circular reveal changes the apparent scale and circumstances of the wedding.",
+   "image": ""
+  },
+  {
+   "film": "The Artist",
+   "year": "2011",
+   "note": "Silent-film-derived visual punctuation includes iris-like framing.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Iris in film?",
+   "a": "An iris is a moving circular or shaped mask that reveals or conceals part of the image. One side of the join is the open picture; the other is a pointing hole, often closing to black."
+  },
+  {
+   "q": "Iris vs Fade In / Fade Out",
+   "a": "A fade takes the entire image to a uniform field. An iris keeps a chosen center visible while the mask closes or opens. Fade is a chapter; iris is a finger."
+  },
+  {
+   "q": "When should I use Iris?",
+   "a": "Use it to point at a detail, end a gag, or quote silent-era punctuation. Do not use it when you mean a zoom or an even fade to black."
+  },
+  {
+   "q": "How do I prompt Iris for AI image or video?",
+   "a": "Name the subject and the mask. Example: Iris in or out on [Subject], a circular mask closing on a face or detail. Specify center and direction (in or out), and say it is a mask, not a zoom."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/vignette",
+   "title": "Vignette"
+  },
+  {
+   "path": "/cinematic-techniques/editing/fade",
+   "title": "Fade In / Fade Out"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/104-iris-opening-or-closing-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/iris-104-iris-opening-or-closing-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/iris.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/iris/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/103-fade-to-a-field-of-black-or-color-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/104-iris-opening-or-closing-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Iris Transition: Definition and Examples",
+  "description": "An iris transition reveals or conceals the picture with a moving circular or shaped mask. The mask's center is a pointer: one side of the join is the full wor",
+  "og_title": "Iris Transition: Definition and Examples"
+ }
+}

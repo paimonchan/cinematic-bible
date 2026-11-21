@@ -1,0 +1,143 @@
+{
+ "category": "lenses",
+ "slug": "anamorphic",
+ "path": "/cinematic-techniques/lenses/anamorphic",
+ "title": "Anamorphic",
+ "aliases": [
+  "Oval bokeh",
+  "Anamorphic lens signature"
+ ],
+ "definition": "Anamorphic cinematography squeezes one image dimension during capture, usually horizontally by 2x, then expands it for presentation. Depending on the lens, that cylindrical squeeze can produce oval bokeh, directional flares, and distinctive edge behavior; a wide aspect ratio alone is not anamorphic photography.",
+ "narrative": [
+  "The frame can hold a face and a landscape in the same breath because the desqueezed field is wide while the taking lens may still be a moderate focal length. Highlights streak sideways.",
+  "Out-of-focus lamps become ovals. The optic announces a movie without needing black bars glued onto a spherical image.",
+  "39:1. Cropping a Spherical 50mm and adding letterbox is an aspect ratio, not this glass.",
+  "It is also the wrong tool if you need clinical edges and round bokeh. Not every anamorphic lens flares the same way; do not treat Anamorphic Flare as automatic."
+ ],
+ "how": [
+  "8x) or recreate specific optical traits with restraint. Keep desqueezed geometry correct: circles in the world must not stay squeezed in the final image.",
+  "Focus breathing and a thinner vertical taking field are common. Oval bokeh comes from the cylindrical elements, not from a filter sticker.",
+  "Prompt: Anamorphic 2x on [Subject], oval bokeh, horizontal flares, widescreen squeeze character."
+ ],
+ "when": [
+  "Use it when the frame should announce itself as widescreen glass: a night interior with oval lamps, a face in a wide city. Do not use it as a synonym for letterbox, and do not sprinkle blue streaks on every spherical shot."
+ ],
+ "vs_text": [
+  "Spherical has round bokeh and rectilinear edges with no squeeze. Anamorphic Flare is one artifact some anamorphic lenses produce, not the whole system.",
+  "Vintage Cine Glass can be spherical or anamorphic; vintage is coatings and contrast, not the squeeze. Black bars on a 16:9 file are not this technique."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Spherical footage with black bars, or a flare overlay without oval highlights. The tell is round lamps, no squeeze character, and a 16:9 image with mats.",
+  "Fix: oval bokeh, horizontal highlight streaks, desqueezed widescreen geometry. A wide aspect ratio alone is not anamorphic."
+ ],
+ "prompt_intro": [
+  "Name the squeeze and the artifacts you actually want. Anamorphic 2x on [Subject], oval bokeh, horizontal flares, widescreen squeeze character.",
+  "39:1 if the delivery is widescreen. Do not write letterbox on a spherical lens, and do not add random blue streaks without oval bokeh and correct geometry."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/spherical",
+   "title": "Spherical",
+   "blurb": "Control and sharpness over romance."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "Night exterior of a woman beneath station lights, widescreen anamorphic-style optics, subtle oval defocused highlights and restrained horizontal flare from one practical light. Natural face width, coherent architecture, no excessive streaks and no letterbox bars baked into the image.",
+ "prompt_video_link": "/ai-video-generator?prompt=Night+exterior+of+a+woman+beneath+station+lights,+widescreen+anamorphic-style+optics,+subtle+oval+defocused+highlights+and+restrained+horizontal+flare+from+one+practical+light.+Natural+face+width,+coherent+architecture,+no+excessive+streaks+and+no+letterbox+bars+baked+into+the+image.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Blade Runner* uses anamorphic night interiors and city imagery as a widescreen optical fact. *Inception*'s live-action photography is largely anamorphic widescreen.",
+  "*La La Land* and *The Batman* lean on oval highlights and directional flares as part of that glass. Borrow the squeeze behavior, not a copyrighted still."
+ ],
+ "scenes": [
+  {
+   "film": "Blade Runner",
+   "year": "1982",
+   "note": "Widescreen night interiors and city imagery.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/anamorphic/famous/00-blade-runner-1982.jpg"
+  },
+  {
+   "film": "Inception",
+   "year": "2010",
+   "note": "Much of the live-action photography uses an anamorphic widescreen approach.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/anamorphic/famous/01-inception-2010.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is anamorphic in film?",
+   "a": "It is a lens system that squeezes one dimension at capture and expands it for viewing. Many such lenses add oval bokeh and directional flares. Widescreen shape by itself is not anamorphic."
+  },
+  {
+   "q": "Anamorphic vs Spherical",
+   "a": "Spherical lenses do not squeeze; bokeh is typically round and edges stay rectilinear. Anamorphic lenses squeeze, then desqueeze, and often ovalize highlights. Letterboxing a spherical image does not convert it."
+  },
+  {
+   "q": "When should I use anamorphic?",
+   "a": "Use it when you want the specific optical behavior of squeeze glass: oval lamps, horizontal flares, a wide field from a moderate taking length. Skip it if you only wanted black bars."
+  },
+  {
+   "q": "How do I prompt anamorphic for AI image or video?",
+   "a": "Write: Anamorphic 2x on [Subject], oval bokeh, horizontal flares, widescreen squeeze character. Demand desqueezed geometry. Forbid round bokeh and simple letterbox."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/spherical",
+   "title": "Spherical"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/anamorphic-057-anamorphic-optical-character-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/anamorphic.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/anamorphic/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/anamorphic/famous/00-blade-runner-1982.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/anamorphic/famous/01-inception-2010.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Anamorphic Cinematography: Definition and Examples",
+  "description": "Anamorphic cinematography squeezes one image dimension during capture, usually horizontally by 2x, then expands it for presentation. Depending on the lens, th",
+  "og_title": "Anamorphic Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "category": "viral-looks",
+ "slug": "multiverse",
+ "path": "/cinematic-techniques/viral-looks/multiverse",
+ "title": "Multiverse",
+ "aliases": [
+  "Dream within a dream",
+  "Layered story worlds"
+ ],
+ "definition": "Multiverse, the multiverse look, puts the same person in parallel rooms, grades, and costumes at once, so one life is not the inventory. Versions must be separable: a double-exposure mush is not the recipe.",
+ "narrative": [
+  "Choice, regret, comic overload: two or three worlds sharing a frame, identity locked so the gag is not strangers. Architecture can repeat with variations.",
+  "Each copy has a world, not just a ghost. A single honest scene does not need copies.",
+  "It is the wrong tool when you cannot name the worlds, or when failure has no stake. Complexity is not a substitute for knowing what a wrong door costs."
+ ],
+ "how": [
+  "Lock a frame that can hold two or three distinct setups: split architecture, layered rooms, or repeating corridors. Same face, different wardrobe and grade, no mixed features.",
+  "Define entry and exit cues. Prompt: Multiverse split of [Subject], many versions, many grades, the same person in parallel rooms."
+ ],
+ "when": [
+  "A choice that forks, a regret that shows the other life, comic overload of selves. Do not use it on a scene that is already one honest room."
+ ],
+ "vs_text": [
+  "Duplication is extra copies without a world each. Split Screen is the cut law that can hold versions apart.",
+  "Multiverse needs distinct grades and rooms, identity locked. If you cannot name the worlds, you shot ghosts."
+ ],
+ "mistakes": [
+  "Double-exposure mush, or copies that look like strangers. The tell is blended faces and unnamed worlds.",
+  "Fix it: separable versions, locked identity, a stake if a door is wrong."
+ ],
+ "prompt_intro": [
+  "Same person, separable worlds. Multiverse split of [Subject], many versions, many grades, the same person in parallel rooms.",
+  "Add two or three wardrobes, two or three grades, architecture repeating with variations, identity locked. No mush."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/duplication",
+   "title": "Duplication",
+   "blurb": "One person is not a single self."
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen",
+   "blurb": "Two rooms, one moment."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Plan three connected worlds: a real hospital room, a dreamed railway station and a deeper childhood kitchen. Give each one distinct sound, light and a recurring object. A falling cup in the hospital creates a distant rumble in the station and a tremor in the kitchen. Generate and edit the levels separately with a consistent causal map.",
+ "prompt_video_link": "/ai-video-generator?prompt=Plan+three+connected+worlds:+a+real+hospital+room,+a+dreamed+railway+station+and+a+deeper+childhood+kitchen.+Give+each+one+distinct+sound,+light+and+a+recurring+object.+A+falling+cup+in+the+hospital+creates+a+distant+rumble+in+the+station+and+a+tremor+in+the+kitchen.+Generate+and+edit+the+levels+separately+with+a+consistent+causal+map.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Everything Everywhere All at Once* inventories lives as costume and grade. *Doctor Strange* builds parallel rooms.",
+  "*Inception*, *eXistenZ*, and *Paprika* nest rules so an exit may be fake. Borrow the parallel law, not a frame."
+ ],
+ "scenes": [
+  {
+   "film": "Inception",
+   "year": "2010",
+   "note": "The heist operates across nested dream levels.",
+   "image": ""
+  },
+  {
+   "film": "eXistenZ",
+   "year": "1999",
+   "note": "Game and reality boundaries become uncertain.",
+   "image": ""
+  },
+  {
+   "film": "Paprika",
+   "year": "2006",
+   "note": "Dream and waking spaces repeatedly cross.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Multiverse in film?",
+   "a": "A parallel-inventory look: the same person in distinct rooms, grades, and costumes at once. Each copy has a world. Mush is failure."
+  },
+  {
+   "q": "Multiverse vs Split Screen",
+   "a": "Split screen is a frame division that can show two actions. Multiverse is the content law: parallel lives, distinct grades, one identity. You can use split screen to hold it, but split screen alone is not the look."
+  },
+  {
+   "q": "When should I use Multiverse?",
+   "a": "Choice, regret, comic overload. Skip a single honest scene, and skip puzzles with no cost of failure."
+  },
+  {
+   "q": "How do I prompt Multiverse for AI image or video?",
+   "a": "Lock identity, then: Multiverse split of [Subject], many versions, many grades, the same person in parallel rooms. Name two or three separable worlds. No blended faces."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/duplication",
+   "title": "Duplication"
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/multiverse-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/multiverse-multiverse-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/multiverse.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/multiverse/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/duplication-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/multiverse-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Multiverse Look: Definition and Examples",
+  "description": "Multiverse, the multiverse look, puts the same person in parallel rooms, grades, and costumes at once, so one life is not the inventory. Versions must be sepa",
+  "og_title": "Multiverse Look: Definition and Examples"
+ }
+}

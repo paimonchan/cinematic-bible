@@ -1,0 +1,120 @@
+{
+ "category": "viral-looks",
+ "slug": "hand-paint",
+ "path": "/cinematic-techniques/viral-looks/hand-paint",
+ "title": "Hand Paint",
+ "aliases": [],
+ "definition": "Hand paint, the hand paint look, is wet strokes laid over a living picture, a painter's wrist still in the shot or at least a stroke that just happened. Canvas is finished oil; this is paint as a verb.",
+ "narrative": [
+  "Making, memory, a portrait being invented: photographic underlayer, color still moving, face kept. A finished gallery still wants canvas.",
+  "A dry painterly grade is a lie about process. It is the wrong tool when the paint is dry and even, and the wrong tool if the face dissolves into abstract.",
+  "Show wetness and the direction of a stroke that just happened."
+ ],
+ "how": [
+  "Portrait distance, 50mm, lock-off. Photographic underlayer, wet strokes with direction, brush or hand optional in frame.",
+  "Color that is still moving. Prompt: Hand-paint over [Subject], wet strokes still moving, a painter's wrist in the picture."
+ ],
+ "when": [
+  "A portrait being made, memory as labor, process. Do not use it as a dry painterly grade, and do not use it when you wanted finished canvas."
+ ],
+ "vs_text": [
+  "Canvas is finished oil, tooth and bristle at rest. Akrill is plastic poster pigment.",
+  "Hand paint shows the act: wet stroke, optional wrist. If the paint has already dried, you wanted canvas."
+ ],
+ "mistakes": [
+  "A dry painterly grade, or a finished Canvas with no wet act. The tell is no wetness and no stroke direction.",
+  "Fix it: wet paint, a stroke that just happened, face held."
+ ],
+ "prompt_intro": [
+  "Wet, directional, face kept. Hand-paint over [Subject], wet strokes still moving, a painter's wrist in the picture.",
+  "Add photographic underlayer, wet edges, optional brush in frame, eyes readable. Not dry varnish."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas",
+   "blurb": "The stock is paint."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/akrill",
+   "title": "Akrill",
+   "blurb": "The pigment should sit on top."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Hand-paint over [Subject], wet strokes still moving, a painter's wrist in the picture.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Hand-paint+over+[Subject],+wet+strokes+still+moving,+a+painter's+wrist+in+the+picture.",
+ "in_film_text": [
+  "*Loving Vincent*'s labor is paint as a verb as much as a finished stock. Painted *title sequences* keep the stroke in motion.",
+  "Process as image. Not a painting to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Hand Paint in film?",
+   "a": "Process as image: wet strokes over a living picture, a painter's wrist implied or shown. Paint as a verb, not a finished canvas."
+  },
+  {
+   "q": "Hand Paint vs Canvas",
+   "a": "Canvas is finished oil. Hand paint is the wet act. If the stroke is still moving, you are here. If the gallery object is done, you wanted canvas."
+  },
+  {
+   "q": "When should I use Hand Paint?",
+   "a": "Making, memory, a portrait being invented. Skip dry grades and finished gallery stills."
+  },
+  {
+   "q": "How do I prompt Hand Paint for AI image or video?",
+   "a": "Photographic underlayer, then: Hand-paint over [Subject], wet strokes still moving, a painter's wrist in the picture. Demand wetness and a readable face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/akrill",
+   "title": "Akrill"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hand-paint.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hand-paint/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Hand Paint Look: Definition and Examples",
+  "description": "Hand paint, the hand paint look, is wet strokes laid over a living picture, a painter's wrist still in the shot or at least a stroke that just happened. Canva",
+  "og_title": "Hand Paint Look: Definition and Examples"
+ }
+}

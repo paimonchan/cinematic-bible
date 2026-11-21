@@ -1,0 +1,125 @@
+{
+ "category": "color",
+ "slug": "warm-amber",
+ "path": "/cinematic-techniques/color/warm-amber",
+ "title": "Warm Amber",
+ "aliases": [],
+ "definition": "A warm amber grade in warm color grade work biases mids and highlights toward tungsten honey, candle, and practical glow. Safety, home, or nostalgia sits in the mids; the world is invited rather than chilled.",
+ "narrative": [
+  "Interiors go honey. Skin picks up lamp color.",
+  "Windows, if they stay, can go relatively cooler, but the room itself is an invitation. Memory dinners, fairy-tale hotels, and domestic hearths live here because the grade says stay.",
+  "It is the wrong tool for a past that should look like a toned print. That is Sepia , brown-gold with chroma mostly gone.",
+  "It is the wrong tool for mixed-source truth where 3200K rooms meet 5600K windows as a relationship: that is Tungsten Balance , a white-balance fact, not only a honey LUT. Golden Hour is actual low sun, a capture window you can grade warm, not a synonym."
+ ],
+ "how": [
+  "Bias the grade toward 2800K to 4000K in the mids. Let practicals and candles carry the key when you can ( Candlelight , Practical Lighting ).",
+  "Keep whites from clipping to paper unless overexposure is the point. Skin should look blooded, not jaundiced; pull green if tungsten goes sick.",
+  "Prompt: Warm amber grade on [Subject], tungsten honey, candle and practical glow, safety or nostalgia in the mids."
+ ],
+ "when": [
+  "Use it for home, memory, or invitation: a kitchen at night, a hotel corridor that wants you. Do not use it as sepia, and do not honey a crime scene that should stay merciless."
+ ],
+ "vs_text": [
+  "Sepia is a brown-gold toned scale, not full color. Golden Hour is a time of day.",
+  "Tungsten Balance is the camera's white balance at about 3200K, which can make windows blue. Teal and Orange warms skin while cooling the world.",
+  "Candlelight is the source; warm-amber is the overall grade."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Sepia or Teal and Orange . The tell is no true hue left, or cyan streets with only the face warm.",
+  "Fix: overall amber bias, lamps as hearths, color still present in costumes and walls."
+ ],
+ "prompt_intro": [
+  "Name honey mids and practical glow. Warm amber grade on [Subject], tungsten honey, candle and practical glow, safety or nostalgia in the mids.",
+  "Keep full color, not sepia. Do not write bleach-bypass, and do not add a teal complementary wall unless you mean that split."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour",
+   "blurb": "You have twenty minutes of truth."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/candlelight",
+   "title": "Candlelight",
+   "blurb": "Period night or ritual."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Warm amber grade on [Subject], tungsten honey, candle and practical glow, safety or nostalgia in the mids.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Warm+amber+grade+on+[Subject],+tungsten+honey,+candle+and+practical+glow,+safety+or+nostalgia+in+the+mids.",
+ "in_film_text": [
+  "*Amélie* keeps interiors in inviting warm practical color so Paris is a hearth. *The Grand Budapest Hotel* paints hotel spaces with designed warm (and pastel) invitation.",
+  "Grammar of hospitality in the mids, not a copied lobby."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is warm amber in film?",
+   "a": "It is an overall warm grade: tungsten honey, candle, and practical glow in the midtones. The world reads as inviting, domestic, or remembered, with hues still present."
+  },
+  {
+   "q": "Warm Amber vs Sepia",
+   "a": "Warm amber is a color image biased toward honey. Sepia is a brown-gold tone replacing the grey scale, with modern chroma mostly gone. One is hospitality. The other is a print of the past."
+  },
+  {
+   "q": "When should I use warm amber?",
+   "a": "Use it for home, memory, or invitation. Skip it for merciless worlds, toned-print flashbacks, and complementary teal-orange nights."
+  },
+  {
+   "q": "How do I prompt warm amber for AI image or video?",
+   "a": "Write: Warm amber grade on [Subject], tungsten honey, candle and practical glow, safety or nostalgia in the mids. Forbid sepia toning and teal complementary walls."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/candlelight",
+   "title": "Candlelight"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/warm-amber.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/warm-amber/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Warm Color Grade: Definition and Examples",
+  "description": "A warm amber grade in warm color grade work biases mids and highlights toward tungsten honey, candle, and practical glow. Safety, home, or nostalgia sits in t",
+  "og_title": "Warm Color Grade: Definition and Examples"
+ }
+}

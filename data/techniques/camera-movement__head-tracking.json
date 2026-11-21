@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "head-tracking",
+ "path": "/cinematic-techniques/camera-movement/head-tracking",
+ "title": "Head Tracking",
+ "aliases": [],
+ "definition": "A head tracking camera glues the lens to the skull so the face stays pinned while the background orbits. The head is the tripod; turns shear the room.",
+ "narrative": [
+  "The face is the only stable point. Disorientation, intimacy, a character who cannot see the room changing: the world slides around a pinned portrait.",
+  "A close-up that pans with them from far away is not glued. Snorricam is chest-mounted and sees the body; head tracking pins the face.",
+  "Turns must sweep the background."
+ ],
+ "how": [
+  "Helmet rig, face mount, or a digital lock to the skull. Face sharp, no extra zoom.",
+  "When they turn, the room orbits. Prompt: Head-tracking camera on [Subject], the lens glued to the skull, background sliding as the face stays pinned."
+ ],
+ "when": [
+  "Use it when the face must stay while the world becomes weather. Do not use a long-lens pan and claim a lock."
+ ],
+ "vs_text": [
+  "SnorriCam rides the chest and often sees torso and world, face at the edge or absent. Locked-On is the general glued-to-subject idea (body, car, object).",
+  "Head tracking is skull-specific."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a close-up panned from a distance. The tell: the face drifts in frame, or the background does not shear on a turn.",
+  "The fix: lock to the skull, pin the face, let the room orbit."
+ ],
+ "prompt_intro": [
+  "Glue to the skull. Still: Head-tracking camera on [Subject], the lens glued to the skull, background sliding as the face stays pinned.",
+  "Video: The camera stays locked to [Subject]'s head as they turn, background orbiting. No extra zoom.",
+  "Face sharp."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/locked-on",
+   "title": "Locked-On",
+   "blurb": "One thing is the only stable point in a moving world."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam",
+   "blurb": "Trap the audience in a body that cannot get out."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera stays locked to [Subject]'s head as they turn, background orbiting.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+stays+locked+to+[Subject]'s+head+as+they+turn,+background+orbiting.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Gravity* pins faces while debris and station geometry shear around the skull. *Enter the Void* uses head-locked subjectivity so the world orbits a consciousness.",
+  "Grammar: the skull is the tripod."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Head Tracking in film?",
+   "a": "Head tracking glues the camera to the skull so the face stays pinned while the background orbits as the person turns."
+  },
+  {
+   "q": "Head Tracking vs SnorriCam",
+   "a": "Snorricam is typically chest-mounted and sees the body in the world. Head tracking pins the face; the skull is the tripod."
+  },
+  {
+   "q": "When should I use Head Tracking?",
+   "a": "Use it for disorientation or intimacy when the face is the only stable point. Do not fake it with a long-lens pan."
+  },
+  {
+   "q": "How do I prompt Head Tracking for AI image or video?",
+   "a": "Write a camera locked to the head, face sharp, world sliding. Example: Head-tracking camera on [Subject], the lens glued to the skull, background sliding as the face stays pinned."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/locked-on",
+   "title": "Locked-On"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/head-tracking-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/head-tracking-head-tracking-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/head-tracking.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/head-tracking/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/018-body-mounted-face-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/020-object-locked-moving-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/head-tracking-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Head Tracking Camera: Definition and Examples",
+  "description": "A head tracking camera glues the lens to the skull so the face stays pinned while the background orbits. The head is the tripod; turns shear the room. The fac",
+  "og_title": "Head Tracking Camera: Definition and Examples"
+ }
+}

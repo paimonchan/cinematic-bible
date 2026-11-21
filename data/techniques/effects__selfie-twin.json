@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "selfie-twin",
+ "path": "/cinematic-techniques/effects/selfie-twin",
+ "title": "Selfie Twin",
+ "aliases": [],
+ "definition": "A selfie twin puts two of the same face in a phone-arm frame, identity as a double take at arm's length. The camera is a compact wide in a hand, not a hidden studio body.",
+ "narrative": [
+  "They posed with themselves. One is slightly closer.",
+  "Both share the same cheap key. Use it for identity jokes, a character who cannot escape their own image, a social double.",
+  "It is the wrong tool for a wide master of twins in a room, and for a look into a production lens with only one person. If two of the same actor share a locked dramatic frame, that is duplication.",
+  "If one person looks into the taking lens, that is the fourth wall."
+ ],
+ "how": [
+  "Write a phone-arm wide: short focal length, arm implied or visible, slight barrel, faces filling the near field. Match the face twice.",
+  "Wardrobe may match or mismatch on purpose. Light both from the same small source (screen, window, on-camera lamp).",
+  "No extra crowd unless they are the joke. Prompt a selfie twin of the subject: two of the same face in a phone-arm frame, identity as a double take."
+ ],
+ "when": [
+  "Use it when the double must look like a pose they took of themselves. Do not use it as a two-shot of similar strangers."
+ ],
+ "vs_text": [
+  "Duplication clones a person in dramatic coverage, often with split mattes and a hidden join. Selfie twin is the phone-arm grammar of that clone.",
+  "Fourth Wall looks into the lens with one body. Here the lens is a phone, and there are two of the same face."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Two-Shot of lookalikes. The tell is different faces, or a long lens with no phone grammar.",
+  "The fix is one identity twice, arm's length, wide and close."
+ ],
+ "prompt_intro": [
+  "Selfie twin of [Subject], two of the same face in a phone-arm frame, identity as a double take. Demand the same person twice, compact-camera distortion, and a phone-arm wide.",
+  "Ban two similar actors and ban a hidden studio two-shot."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/duplication",
+   "title": "Duplication",
+   "blurb": "One person is not a single self."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/fourth-wall",
+   "title": "Fourth Wall",
+   "blurb": "They know we are here."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Selfie twin of [Subject], two of the same face in a phone-arm frame, identity as a double take.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Selfie+twin+of+[Subject],+two+of+the+same+face+in+a+phone-arm+frame,+identity+as+a+double+take.",
+ "in_film_text": [
+  "*The Parent Trap* puts one performer in both roles. *Enemy* makes the double a threat.",
+  "Those are drama cousins. Selfie twin is the casual, arm's-length version of the same identity problem.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is selfie twin in film?",
+   "a": "Selfie twin is two of the same face in a phone-arm frame. Identity is a double take at arm's length, shot like a compact camera, not a hidden studio body."
+  },
+  {
+   "q": "Selfie twin vs duplication",
+   "a": "Duplication is the general clone in a dramatic frame. Selfie twin is that clone inside phone-arm grammar: short lens, two of the same face, a pose they took of themselves."
+  },
+  {
+   "q": "When should I use selfie twin?",
+   "a": "Use it for identity jokes and a character posed with themselves. Skip it for a wide scene of twins, and skip it if the camera is not a phone."
+  },
+  {
+   "q": "How do I prompt selfie twin for AI image or video?",
+   "a": "Write Selfie twin of [Subject], two of the same face in a phone-arm frame. Match the face. Keep compact-camera distortion and arm's-length distance."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/duplication",
+   "title": "Duplication"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/fourth-wall",
+   "title": "Fourth Wall"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/selfie-twin-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/selfie-twin-selfie-twin-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/selfie-twin.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/selfie-twin/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/135-direct-address-and-fourth-wall-break-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/duplication-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/selfie-twin-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Selfie Twin: Definition and Examples",
+  "description": "A selfie twin puts two of the same face in a phone-arm frame, identity as a double take at arm's length. The camera is a compact wide in a hand, not a hidden ",
+  "og_title": "Selfie Twin: Definition and Examples"
+ }
+}

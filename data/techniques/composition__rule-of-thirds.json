@@ -1,0 +1,125 @@
+{
+ "category": "composition",
+ "slug": "rule-of-thirds",
+ "path": "/cinematic-techniques/composition/rule-of-thirds",
+ "title": "Rule of Thirds",
+ "aliases": [],
+ "definition": "The rule of thirds in rule of thirds cinematography divides the frame into nine equal cells and parks important masses on those lines or at their four intersections. The horizon usually sits on an upper or lower third so land and sky are not equal partners, and the subject usually sits off-center with look-space in the larger remaining field.",
+ "narrative": [
+  "Treat the frame as a diagram of who owns space. Thirds is a default, not a law.",
+  "A face on a power intersection hands the bigger rectangle to the look, the weather, or the threat. The strip behind the head is leftover, not decoration.",
+  "It is the wrong tool when the beat needs a formal altar, a trap, or a joke about order. Dead-center ritual, short-sided panic, and poster symmetry all break the grid on purpose.",
+  "If you apply thirds to every close-up, the diagram stops meaning anything. A model that hears only balanced composition will center the face and split the sky in half.",
+  "Name which intersection holds the eyes and which third holds the horizon."
+ ],
+ "how": [
+  "Turn on the 3x3 overlay on the monitor. Place eyes, a head, or a landmark on an intersection, not in the dead middle of a cell.",
+  "Keep the camera level unless a roll is the point. A 35mm to 50mm keeps the grid honest.",
+  "Ultra-wide glass stretches the outer thirds into cartoon corners. Telephoto compresses them into stacked bands.",
+  "Prompt: Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction."
+ ],
+ "when": [
+  "Use it on a landscape walk, a single looking off, or an establishing wide that must feel occupied without becoming an altar. Do not treat it as a religion on every close-up, title card, or ritual tableau."
+ ],
+ "vs_text": [
+  "618 instead of one-third. Lead Room is the horizontal air that thirds usually create for a look or a walk.",
+  "Centered Composition refuses the offset and puts the subject on the axis. Short Siding is the opposite diagram: the look is crushed against the edge it faces."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is dead-center portrait posing as thirds. The tell is a face on the optical axis with equal sky and equal leftover on both ears.",
+  "The fix is to slide the eyes to an intersection and give the look the larger field, or admit you wanted Central Framing and shoot that instead."
+ ],
+ "prompt_intro": [
+  "Write the grid, not a mood. Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction.",
+  "Name which third holds the horizon and whether the figure sits left or right. Do not write balanced or well composed."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio",
+   "blurb": "A more secret order than thirds."
+  },
+  {
+   "path": "/cinematic-techniques/composition/lead-room",
+   "title": "Lead Room",
+   "blurb": "They are going somewhere, even if standing."
+  },
+  {
+   "path": "/cinematic-techniques/composition/central-framing",
+   "title": "Central Framing",
+   "blurb": "Put them on the crosshairs."
+  }
+ ],
+ "prompt_example": "Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Rule-of-thirds+placement+of+[Subject]+on+a+power+intersection,+horizon+on+a+third,+breathing+room+in+the+look+direction.",
+ "in_film_text": [
+  "Classical coverage treats thirds as the default diagram for singles and landscapes. *Lawrence of Arabia* parks horizons on a third so desert owns the rest of the frame.",
+  "*Days of Heaven* does the same with prairie and sky. *There Will Be Blood* often offsets a figure so land outweighs the person.",
+  "These are grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is rule of thirds in film?",
+   "a": "It is a 3x3 grid overlaid on the frame. Important masses sit on the lines or at the four intersections so the picture is offset by default. The larger remaining field usually belongs to the look, the land, or the threat."
+  },
+  {
+   "q": "Rule of Thirds vs Golden Ratio",
+   "a": "Thirds splits at 33 percent. A golden-ratio or phi grid splits nearer 38 and 62 percent, a slightly tighter offset, sometimes described as a spiral. Both refuse dead center. Thirds is the faster default on a set. Phi is a quieter proportional claim."
+  },
+  {
+   "q": "When should I use rule of thirds?",
+   "a": "Use it when a figure or horizon should share the frame with a larger field they do not occupy. A walk, a look off, a landscape single. Skip it when the scene is a ritual, a trap, or a poster that needs the axis."
+  },
+  {
+   "q": "How do I prompt rule of thirds for AI image or video?",
+   "a": "Name the intersection and the horizon line. Example: Rule-of-thirds placement of [Subject] on a power intersection, horizon on a third, breathing room in the look direction. Say left or right. If you only write balanced, the model will center the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio"
+  },
+  {
+   "path": "/cinematic-techniques/composition/lead-room",
+   "title": "Lead Room"
+  },
+  {
+   "path": "/cinematic-techniques/composition/central-framing",
+   "title": "Central Framing"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rule-of-thirds.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rule-of-thirds/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Rule Of Thirds Cinematography: Definition and Examples",
+  "description": "The rule of thirds in rule of thirds cinematography divides the frame into nine equal cells and parks important masses on those lines or at their four interse",
+  "og_title": "Rule Of Thirds Cinematography: Definition and Examples"
+ }
+}

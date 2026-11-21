@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "hard-light",
+ "path": "/cinematic-techniques/lighting/hard-light",
+ "title": "Hard Light",
+ "aliases": [],
+ "definition": "Hard light in hard light cinematography comes from a small apparent source and produces crisp shadow edges and specular definition on skin, metal, and walls. Texture is amplified; falloff can still be steep or long depending on distance.",
+ "narrative": [
+  "Noon sun, a bare bulb, an interrogation lamp: pores, sweat, and brick become graphic. Noir and westerns use it so a hat brim cuts a clean triangle on the face and a body throws a readable double on the wall.",
+  "It is the wrong tool for kindness, memory, or a beauty close-up that should wrap. Hard is not the same as bright, and not the same as low-key .",
+  "You can have a dim hard source in a black room, or a blazing hard sun in a high-key desert."
+ ],
+ "how": [
+  "Use a small source relative to the subject: distant sun, bare tungsten, a focused Fresnel, a snooted LED. Distance makes it harder (smaller apparent size).",
+  "Color is often white daylight or tungsten; gels stay saturated because the source is specular. Pair with flags for gobo patterns.",
+  "Prompt: Hard light on [Subject] from a small distant source, razor shadow edges, texture amplified, noir graphic."
+ ],
+ "when": [
+  "Use it for grit, noon sun, or interrogation, a street at midday, a bulb over a table. Do not use it as default beauty on a romantic close-up."
+ ],
+ "vs_text": [
+  "Soft light is the opposite quality: large source, gradual edges. Gobo lighting needs hard light to throw a sharp pattern.",
+  "Low-key lighting often uses hard sources but is a ratio. Split lighting often wants a hard 90-degree key.",
+  "Bounce is how you destroy hardness."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is soft light with high contrast. The tell is fuzzy shadow edges on the nose and table.",
+  "Fix it by shrinking the apparent source (remove diffusion, move it farther, or switch to sun and a clear sky)."
+ ],
+ "prompt_intro": [
+  "Name a small distant source and razor edges. Use: \"Hard light on [Subject] from a small distant source, razor shadow edges, texture amplified, noir graphic.\" Forbid silks, wrap, and cloudy softness unless weather is the point."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting",
+   "blurb": "The room writes on the person."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Hard light on [Subject] from a small distant source, razor shadow edges, texture amplified, noir graphic.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Hard+light+on+[Subject]+from+a+small+distant+source,+razor+shadow+edges,+texture+amplified,+noir+graphic.",
+ "in_film_text": [
+  "*The Big Combo* and *Se7en* cut faces and rooms with small, hard sources. *Once Upon a Time in the West* lets hard sun define hats, dust, and wood.",
+  "The edge of the shadow is the grammar."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is hard light in film?",
+   "a": "Light from a small apparent source that makes crisp shadows and specular texture. Noon sun and a bare bulb are typical."
+  },
+  {
+   "q": "Hard light vs soft light",
+   "a": "Hard: small source, sharp shadow edge, more texture. Soft: large source, gradual shadow edge, more wrap."
+  },
+  {
+   "q": "When should I use hard light?",
+   "a": "Use it for grit, noon, interrogation, or graphic noir. Skip it when the face should be treated kindly."
+  },
+  {
+   "q": "How do I prompt hard light for AI image or video?",
+   "a": "Specify a small distant source, razor shadow edges, amplified texture. No silk, no wrap, no cloudy softness."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hard-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hard-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Hard Light Cinematography: Definition and Examples",
+  "description": "Hard light in hard light cinematography comes from a small apparent source and produces crisp shadow edges and specular definition on skin, metal, and walls. ",
+  "og_title": "Hard Light Cinematography: Definition and Examples"
+ }
+}

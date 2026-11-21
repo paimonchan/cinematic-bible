@@ -1,0 +1,121 @@
+{
+ "category": "lenses",
+ "slug": "50mm-normal",
+ "path": "/cinematic-techniques/lenses/50mm-normal",
+ "title": "50mm Normal",
+ "aliases": [],
+ "definition": "A 50mm normal in 50mm cinematography is the conventional normal prime: from a typical stand it neither stretches near space nor stacks distant planes. The glass refuses to editorialize perspective; camera position still does all of that work.",
+ "narrative": [
+  "A 50mm is the length you pick when the sentence should sound like looking, not like a lens. Faces keep proportion.",
+  "Rooms neither rush forward nor crowd in. Conversations, over-the-shoulders, and plain singles live here because the audience is not asked to notice the optic.",
+  "It is the wrong tool when space itself must argue. A 24mm will make the room a partner.",
+  "An 85mm will make the person a landscape. From the same tripod, switching to 50mm only crops; if you wanted compression you still have to walk back, then use longer glass."
+ ],
+ "how": [
+  "Stand first at a human talking distance. On a roughly 35mm-wide sensor, 50mm is a mild tele-normal; on full frame it is the classic still-camera normal.",
+  "Either way, keep the nodal point where a person would stand, and let the field fall out. Depth of field at 50mm is moderate unless you open very wide or get close.",
+  "Prompt: 50mm normal lens on [Subject], human-scale perspective, neither compressed nor stretched, conversational truth."
+ ],
+ "when": [
+  "Use it when you do not want the glass to editorialize: a talk across a table, a single that should feel observed rather than styled. Do not use it to fake telephoto isolation or wide environmental stretch from a fixed stand."
+ ],
+ "vs_text": [
+  "35mm Moderate Wide shows a little more world from the same stand. 85mm Portrait requires a farther stand and starts to compress the background.",
+  "Spherical is the lens construction; a 50mm is usually spherical, but spherical is not a focal length. 24mm Wide from close is a different sentence about space."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 35mm Moderate Wide labeled as normal, or 85mm Portrait because generators treat every face as a portrait length. The tell is extra room (35) or a washed, stacked background (85).",
+  "Fix: talking-distance stand, full-face proportion, background present but not crowding."
+ ],
+ "prompt_intro": [
+  "Name the refusal to stretch or stack. 50mm normal lens on [Subject], human-scale perspective, neither compressed nor stretched, conversational truth.",
+  "State camera distance (across a table, a few paces). Do not add oval bokeh, barrel distortion, or heat-haze compression."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide",
+   "blurb": "Most narrative coverage. Human but not telephoto."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/85mm-portrait",
+   "title": "85mm Portrait",
+   "blurb": "A person is the landscape."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "50mm normal lens on [Subject], human-eye perspective, neither compressed nor stretched, conversational truth.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=50mm+normal+lens+on+[Subject],+human-eye+perspective,+neither+compressed+nor+stretched,+conversational+truth.",
+ "in_film_text": [
+  "Classical coverage often parks the 50mm on singles and over-the-shoulders so the optic disappears and performance plus blocking carry the scene. Use that as grammar: conversational distance, honest proportion, no stacked city and no looming furniture."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 50mm normal in film?",
+   "a": "It is the conventional normal focal length: a field that neither stretches near objects nor compresses distant planes from a typical stand. Perspective still comes from where you put the camera."
+  },
+  {
+   "q": "50mm Normal vs 85mm Portrait",
+   "a": "50mm at talking distance keeps the room honest and the face unstacked. 85mm from farther back enlarges the background, thins depth of field, and isolates. 50mm is conversation. 85mm is the face as landscape."
+  },
+  {
+   "q": "When should I use 50mm normal?",
+   "a": "Use it when the optic should disappear: talk, witness, plain coverage. Skip it when space must stretch, stack, or isolate."
+  },
+  {
+   "q": "How do I prompt 50mm normal for AI image or video?",
+   "a": "Write: 50mm normal lens on [Subject], human-scale perspective, neither compressed nor stretched, conversational truth. Name a talking distance. Forbid ultra-wide stretch and telephoto stack."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/85mm-portrait",
+   "title": "85mm Portrait"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/50mm-normal.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/50mm-normal/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "50mm Cinematography: Definition and Examples",
+  "description": "A 50mm normal in 50mm cinematography is the conventional normal prime: from a typical stand it neither stretches near space nor stacks distant planes. The gla",
+  "og_title": "50mm Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "category": "composition",
+ "slug": "reflections",
+ "path": "/cinematic-techniques/composition/reflections",
+ "title": "Reflections",
+ "aliases": [
+  "Mirror dialogue",
+  "One-way-glass staging"
+ ],
+ "definition": "Reflections in reflection cinematography put observer and observed in one plane by using glass, water, chrome, or a mirror. Mirror dialogue and one-way-glass staging let two spaces occupy a single composition, because optics, not a filter, do the doubling.",
+ "narrative": [
+  "Show looking and the looked-at together and you skip a cut. A man and a woman speak through a booth.",
+  "A face and a street stack in a shop window. Identity splits without a dissolve.",
+  "It is the wrong tool when the reflection is an unreadable smear, or when it cheats physics (a mirror that does not answer a head turn). If you cannot map the sightline, the audience will feel the fake even if they cannot name it.",
+  "Reflections can dirty a frame or frame-in-frame a second world. Decide which space is brighter.",
+  "The brighter side writes itself onto the darker glass."
+ ],
+ "how": [
+  "Map optics before you light. Control which side is hotter: the reflection needs a brighter source to read on glass.",
+  "Hide the camera, or let it appear if that is the joke. Keep gaze and reflection geometrically honest.",
+  "Polarizers kill or manage bounce. Water needs an angle and a still or living surface.",
+  "Prompt: Reflections of [Subject] in glass, water, or chrome, observer and observed in one plane."
+ ],
+ "when": [
+  "Use it for split identity, conversations that cannot be face to face, cities on windows, a child seeing a parent in a cabinet. Do not add a random mirror because the set has one."
+ ],
+ "vs_text": [
+  "Frame within Frame uses a hard inner rectangle. A reflection may be a smear, a stack, or a perfect copy.",
+  "Silhouette can appear in glass as outline. Screen in Screen is an electronic or projected picture, not a bounce.",
+  "Dirty Frame often uses glass as an edge chew. Here the glass is the sentence.",
+  "Windows may include reflections, but windows as a technique are stacked apertures of lives."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a pasted-on double, or a mirror that ignores head movement. The tell is a reflection that does not match angle, brightness, or motion.",
+  "The fix is to build a real optic: brighter observed side, correct eyeline, and a surface that could actually see both."
+ ],
+ "prompt_intro": [
+  "Name the surface and both occupants. Reflections of [Subject] in glass, water, or chrome, observer and observed in one plane.",
+  "Say shop window, one-way glass, puddle, or chrome. State who is real in front of the surface and who appears in it.",
+  "Add camera hidden if the camera must not appear."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame",
+   "blurb": "Someone is watched, trapped, or pictured."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette",
+   "blurb": "Identity is less important than shape."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "A man and woman speak across a one-way-glass booth. Her illuminated face is visible while his dim reflection gradually overlays the glass as the light balance changes. Keep their positions consistent and the reflection optically plausible. Slow, restrained performance; no supernatural double.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+man+and+woman+speak+across+a+one-way-glass+booth.+Her+illuminated+face+is+visible+while+his+dim+reflection+gradually+overlays+the+glass+as+the+light+balance+changes.+Keep+their+positions+consistent+and+the+reflection+optically+plausible.+Slow,+restrained+performance;+no+supernatural+double.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Lady from Shanghai* multiplies positions in a mirror maze until aiming becomes impossible. *Paris, Texas* stages Travis and Jane across a one-way-glass booth so seeing is not symmetrical.",
+  "*In the Mood for Love* catches bodies in glass and rain. *Contact* uses a cabinet mirror in a child's race down a hall: reflection as geography."
+ ],
+ "scenes": [
+  {
+   "film": "Paris, Texas",
+   "year": "1984",
+   "note": "Travis and Jane speak across the one-way-glass booth.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/reflections/famous/00-paris-texas-1984.jpg"
+  },
+  {
+   "film": "The Lady from Shanghai",
+   "year": "1947",
+   "note": "The mirror-maze climax multiplies possible positions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/reflections/famous/01-the-lady-from-shanghai-1947.jpg"
+  },
+  {
+   "film": "Contact",
+   "year": "1997",
+   "note": "Young Ellie races for the bathroom medicine cabinet after discovering her father collapsed.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/reflections/famous/00-contact-1997.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is reflections in film?",
+   "a": "Glass, water, chrome, or a mirror puts two spaces into one picture. Observer and observed can share a plane. The bounce must obey optics: angle, brightness, and motion."
+  },
+  {
+   "q": "Reflections vs Frame within Frame",
+   "a": "A frame within a frame is a second rectangle, often a door or window opening. A reflection is an optical copy or overlay on a surface. A window can do both: it can be an aperture and a mirror at once if you light both sides."
+  },
+  {
+   "q": "When should I use reflections?",
+   "a": "Use them to show looking and the looked-at together, to split a self, or to have a conversation that cannot be face to face. Do not insert a mirror as furniture with no optical job."
+  },
+  {
+   "q": "How do I prompt reflections for AI image or video?",
+   "a": "Name the surface and both parties. Example: Reflections of [Subject] in glass, water, or chrome, observer and observed in one plane. Specify one-way glass, shop window, or water. For video, demand the reflection match head movement."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/reflections.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/reflections/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/reflections/famous/00-paris-texas-1984.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/reflections/famous/01-the-lady-from-shanghai-1947.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/reflections/famous/00-contact-1997.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Reflection Cinematography: Definition and Examples",
+  "description": "Reflections in reflection cinematography put observer and observed in one plane by using glass, water, chrome, or a mirror. Mirror dialogue and one-way-glass ",
+  "og_title": "Reflection Cinematography: Definition and Examples"
+ }
+}

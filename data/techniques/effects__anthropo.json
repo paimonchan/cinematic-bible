@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "anthropo",
+ "path": "/cinematic-techniques/effects/anthropo",
+ "title": "Anthropo",
+ "aliases": [],
+ "definition": "Anthropomorphic cinematography stages an object or animal as a performer: human scale in the frame, a gesture, an eyeline, reaction shots, as if the inanimate had a will. The camera does not need a face so much as an actor's grammar.",
+ "narrative": [
+  "A red balloon waits, follows, sulks. A robot tilts its head at a trash cube.",
+  "The object is not a prop in a still life. It is covered like a person: singles, looks, pauses.",
+  "Will is implied by blocking and eyeline, not by a drawn smile unless the story needs one. Use it to give a thing agency: a balloon, a machine, a relic, an animal shot as a colleague.",
+  "The rest of the scene should treat it as a presence. It is the wrong tool when you simply shoot an object from its own optical position (that is object POV) or when a tableau arranges bodies as a picture.",
+  "Anthropo is performance coverage of a nonhuman. Object POV is a camera mount."
+ ],
+ "how": [
+  "Assign an eyeline height. Cover the object with the same sizes you would give an actor: wide for entrance, medium for dialogue, close for reaction.",
+  "Let humans look at it as a partner. Puppet, wire, or animation can supply gesture.",
+  "Prompt: an object or animal given human scale, gesture, or eyeline, the inanimate performing, not a POV from inside the object."
+ ],
+ "when": [
+  "A balloon at head height, held in a single, a child looking to it as if it might answer. Do not bolt the camera to the balloon and call that anthropo.",
+  "That is object POV."
+ ],
+ "vs_text": [
+  "Object POV puts the camera in the object's position. Anthropo looks at the object as an actor.",
+  "Tableau freezes people into a composed picture. Anthropo keeps a will in motion.",
+  "Macro can isolate an object as texture without giving it an eyeline."
+ ],
+ "mistakes": [
+  "Wrong cousin: object POV, a cute sticker face, or a still-life insert. Tell: the camera is mounted in the object, or the object sits as a prop with no eyeline.",
+  "Fix: assign a look, a height, and reaction coverage. Let others treat it as a partner."
+ ],
+ "prompt_intro": [
+  "Cover the thing like a person. Example: Anthropomorphic frame of [Subject], an object or animal given human scale, gesture, or eyeline, singles and looks as if it had a will, not a camera inside the object."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/object-pov",
+   "title": "Object POV",
+   "blurb": "The prop has eyes."
+  },
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau",
+   "blurb": "Hold the arrangement."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Anthropomorphic frame of [Subject], an object or animal given human scale, gesture, or eyeline, the inanimate performing.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Anthropomorphic+frame+of+[Subject],+an+object+or+animal+given+human+scale,+gesture,+or+eyeline,+the+inanimate+performing.",
+ "in_film_text": [
+  "*The Red Balloon* covers a balloon as a companion, with waits and follows that belong to a performer. WALL-E plays a machine with human gesture and eyeline without needing a human face.",
+  "Those are coverage choices, not mascots to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is anthropo in film?",
+   "a": "Staging and covering an object or animal as if it were a performer: scale, gesture, eyeline, reactions. Agency is in the blocking, not necessarily in a painted face."
+  },
+  {
+   "q": "Anthropo vs object POV",
+   "a": "Object POV is the camera from the thing's position. Anthropo is the camera looking at the thing as an actor. One is a mount. The other is a performance."
+  },
+  {
+   "q": "When should I use anthropo?",
+   "a": "When a nonhuman should have a will in the scene. Do not use it for a mere product insert or for a true POV from inside the object."
+  },
+  {
+   "q": "How do I prompt anthropo for AI image or video?",
+   "a": "Specify human scale, a clear eyeline, gesture, and coverage as if the object were a player. Forbid interior POV unless you want that cousin."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/object-pov",
+   "title": "Object POV"
+  },
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/anthropo-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/anthropo-anthropo-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/anthropo.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/anthropo/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/anthropo-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/object-pov-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Anthropomorphic Cinematography: Definition and Examples",
+  "description": "Anthropomorphic cinematography stages an object or animal as a performer: human scale in the frame, a gesture, an eyeline, reaction shots, as if the inanimate",
+  "og_title": "Anthropomorphic Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "category": "time-and-motion",
+ "slug": "stop-motion",
+ "path": "/cinematic-techniques/time-and-motion/stop-motion",
+ "title": "Stop Motion",
+ "aliases": [
+  "Frame-by-frame object animation",
+  "Replacement animation"
+ ],
+ "definition": "Stop motion cinematography photographs physical objects incrementally, adjusting them between exposures so successive poses create apparent movement. The cadence is pose to pose and slightly staccato, with tactile materials in the light.",
+ "narrative": [
+  "Use it when motion should feel made: puppets, replacement faces, dinosaurs that are sculptures, a fox whose fur is fabric. Weight, texture, and small irregularities are the performance.",
+  "Live-action smoothness would be the wrong world. It is the wrong tool for a choppy filter on a real actor, or for step-printed streets.",
+  "If the fox's fur flows like photographed animal hair, you left the craft. A generated 'stop-motion look' is an aesthetic.",
+  "Frame-by-frame production is a method. Say which one you want."
+ ],
+ "how": [
+  "Lock the camera. Repeat the lighting.",
+  "Plan pose spacing. Secure the model so it does not drift.",
+  "Replacement animation swaps parts (mouths, lids) between frames. For generated approximations, specify consistent materials, visible joints, and deliberate increments.",
+  "Prompt: Stop-motion of [Subject], stepped poses, tactile increment, time built by hand."
+ ],
+ "when": [
+  "Use it when a puppet or object should perform as a photographed sculpture, such as a fox folding paper on a miniature desk. Do not use it as a jitter preset on live action."
+ ],
+ "vs_text": [
+  "Stop motion is not Step Printing of live footage. It is a branch of Animation , specifically frame-by-frame object animation, including replacement animation.",
+  "Stutter / Stop-Stutter skip-frames living time. Low Shutter makes live action staccato without posing a model."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a live-action jitter or Step Printing . The tell is morphing materials, melting paper, or continuously flowing hair.",
+  "Fix: consistent model, deliberate pose changes, locked camera, repeatable light."
+ ],
+ "prompt_intro": [
+  "Write materials and increments, not a filter. Still: a puppet or object mid-pose, visible construction, coherent joints.",
+  "Video: Stop-motion cadence of [Subject], pose to pose, slightly staccato. Stable lights and set, readable hand-object contact, no fluid live-action fur."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing",
+   "blurb": "Longing that cannot move at normal speed."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation",
+   "blurb": "The world is constructed, not captured."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "An articulated paper-and-wire fox carefully folds a paper boat on a miniature desk. Tactile materials, consistent joint construction, deliberate frame-by-frame posing and small controlled increments. Stable lighting and set, readable hand-object contact, no fluid live-action fur or continuously melting paper.",
+ "prompt_video_link": "/ai-video-generator?prompt=An+articulated+paper-and-wire+fox+carefully+folds+a+paper+boat+on+a+miniature+desk.+Tactile+materials,+consistent+joint+construction,+deliberate+frame-by-frame+posing+and+small+controlled+increments.+Stable+lighting+and+set,+readable+hand-object+contact,+no+fluid+live-action+fur+or+continuously+melting+paper.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*King Kong* (1933) animates Kong and prehistoric creatures as physical models. *Jason and the Argonauts* combines Harryhausen figures with live action in the skeleton fight.",
+  "*The Nightmare Before Christmas* and *Coraline* perform with puppets and miniatures. Fantastic Mr.",
+  "Fox keeps tactile fur and handmade increment as the world's law."
+ ],
+ "scenes": [
+  {
+   "film": "King Kong",
+   "year": "1933",
+   "note": "Kong and prehistoric creatures are animated as physical models.",
+   "image": ""
+  },
+  {
+   "film": "Jason and the Argonauts",
+   "year": "1963",
+   "note": "The skeleton fight combines animated figures and live action.",
+   "image": ""
+  },
+  {
+   "film": "Coraline",
+   "year": "2009",
+   "note": "Puppet performances and miniature environments.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Stop Motion in film?",
+   "a": "Stop motion is frame-by-frame photography of adjusted objects or puppets, so their successive poses create movement."
+  },
+  {
+   "q": "Stop Motion vs Step Printing",
+   "a": "Step printing reprints live-action frames into a smear-and-step cadence. Stop motion builds each frame by moving a physical (or consistent digital) model."
+  },
+  {
+   "q": "When should I use Stop Motion?",
+   "a": "When the world should feel handmade: puppets, miniatures, objects that perform. Not when you only want live action to hitch."
+  },
+  {
+   "q": "How do I prompt Stop Motion for AI image or video?",
+   "a": "Write stepped poses, tactile materials, pose-to-pose cadence, and a stable camera. Forbid fluid live-action motion and choppy-filter shortcuts."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/150-stop-motion-animation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/stop-motion-150-stop-motion-animation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/stop-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/stop-motion/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/150-stop-motion-animation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Stop Motion Cinematography: Definition and Examples",
+  "description": "Stop motion cinematography photographs physical objects incrementally, adjusting them between exposures so successive poses create apparent movement. The cade",
+  "og_title": "Stop Motion Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "hyperlapse",
+ "path": "/cinematic-techniques/camera-movement/hyperlapse",
+ "title": "Hyperlapse",
+ "aliases": [],
+ "definition": "A hyperlapse combines time-lapse with significant camera movement through space. Time is compressed while the camera advances in steps that assemble into a glide, so crowds and weather race along a real path.",
+ "narrative": [
+  "Duration becomes velocity. A walk that would take an afternoon becomes a few seconds, but unlike a locked time-lapse the station point travels: streets are traversed, not merely watched from one roof.",
+  "It is the wrong tool for real-time tracking, and the wrong tool for a tripod time-lapse of clouds over a still city. If the camera did not move between frames, it is not a hyperlapse."
+ ],
+ "how": [
+  "Shoot discrete frames along a surveyed path (or simulate that in 3D), then play them at time-lapse rates. Align each frame so the move reads as a glide.",
+  "Crowds, traffic, and shadows should race. Prompt a hyperlapse toward or around the subject, time compressed, crowds and weather racing, camera advancing in steps that become a glide."
+ ],
+ "when": [
+  "Use it to show duration as velocity along a path. Concrete beat: approaching a monument while hours of foot traffic smear.",
+  "Do not hyperlapse a 6-second real-time conversation."
+ ],
+ "vs_text": [
+  "Time-Lapse is often a locked or slowly panned interval. Tracking Shot is real-time travel.",
+  "Hyperlapse is both: interval shooting plus significant displacement. A Slider Shot interval on 100 centimeters is a tiny cousin, not a city traverse."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a locked Time-Lapse or a real-time Tracking Shot shot with a speed ramp. The tell is a still station point, or real-time gait.",
+  "The fix: camera position changes between frames, time compressed, path readable as a glide."
+ ],
+ "prompt_intro": [
+  "Hyperlapse toward or around [Subject], time compressed, crowds and weather racing, camera advancing in steps that become a glide. For motion: hyperlapse: the camera advances through the space around [Subject] while time is compressed, clouds and traffic racing."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Hyperlapse: the camera advances through the space around [Subject] while time is compressed, clouds and traffic racing.",
+ "prompt_video_link": "/ai-video-generator?prompt=Hyperlapse:+the+camera+advances+through+the+space+around+[Subject]+while+time+is+compressed,+clouds+and+traffic+racing.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Koyaanisqatsi* compresses traffic and weather into velocity, sometimes from moving viewpoints. *Baraka* and related city-interval work sit in the same family.",
+  "Music-video hyperlapse made the stepped camera path a popular grammar. Use time plus travel, not a particular skyline."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Hyperlapse in film?",
+   "a": "It is time-lapse shot while the camera moves a significant distance, so both time and viewpoint are compressed into one glide."
+  },
+  {
+   "q": "Hyperlapse vs Time-Lapse",
+   "a": "A classic time-lapse often sits on a locked tripod. Hyperlapse relocates the camera between frames, traversing space as hours pass."
+  },
+  {
+   "q": "When should I use Hyperlapse?",
+   "a": "When a long approach or a city's duration should play as speed. Do not use it for real-time dialogue."
+  },
+  {
+   "q": "How do I prompt Hyperlapse for AI image or video?",
+   "a": "Write hyperlapse, camera advancing through space, time compressed, crowds and clouds racing. Ban a locked tripod time-lapse and ban real-time tracking."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/hyperlapse-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hyperlapse-hyperlapse-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/hyperlapse.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hyperlapse/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/hyperlapse-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Hyperlapse: Definition and Examples",
+  "description": "A hyperlapse combines time-lapse with significant camera movement through space. Time is compressed while the camera advances in steps that assemble into a gl",
+  "og_title": "Hyperlapse: Definition and Examples"
+ }
+}

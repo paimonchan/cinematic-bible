@@ -1,0 +1,123 @@
+{
+ "category": "effects",
+ "slug": "x-ray",
+ "path": "/cinematic-techniques/effects/x-ray",
+ "title": "X-Ray",
+ "aliases": [],
+ "definition": "X-ray cinematography images through a surface as if denser structure were visible: bones, wiring, a body as diagram. Transmission, not reflectance, is the physics.",
+ "narrative": [
+  "Skin becomes a veil. The interior is the subject.",
+  "Use it when the story needs to see through: a medical look, a machine's vision, a suitcase, a chest. It is the wrong tool for heat, and for foliage that glows in near-infrared.",
+  "If warmth is false color, you want thermal. If leaves go pale and skies go dark, you want infrared."
+ ],
+ "how": [
+  "Render or photograph as transmission: denser parts (bone, metal) hold more of the beam and read as structure. Invert or not, but keep a graphic interior with little surface makeup.",
+  "A hard, even backlight through the subject helps. Keep one body readable as a diagram, not a smear of glow.",
+  "Prompt an x-ray view of the subject: interior structure, bones or wiring, a body as diagram."
+ ],
+ "when": [
+  "Use it for the beat of seeing through a person, a wall, or a device. Do not use it as a teal grade on ordinary skin."
+ ],
+ "vs_text": [
+  "Thermal maps heat as false color. Infrared is near-IR reflectance, often odd foliage and skin, not a skeleton.",
+  "X-ray is transmission through the object, structure as diagram."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are Thermal and a ghostly double exposure. The tell is heat colors, or a transparent person with a normal room and no structure.",
+  "The fix is bones or wiring as the picture, graphic, transmitted."
+ ],
+ "prompt_intro": [
+  "X-ray view of [Subject], interior structure, bones or wiring, a body as diagram. Demand transmission, a readable skeleton or circuit, and no thermal palette.",
+  "Ban glowing skin that is only a grade."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/thermal",
+   "title": "Thermal",
+   "blurb": "See temperature, not light."
+  },
+  {
+   "path": "/cinematic-techniques/effects/infrared",
+   "title": "Infrared",
+   "blurb": "The world should look like another planet that is still Earth."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "X-ray view of [Subject], interior structure, bones or wiring, a body as diagram.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=X-ray+view+of+[Subject],+interior+structure,+bones+or+wiring,+a+body+as+diagram.",
+ "in_film_text": [
+  "*The Abyss HUD* and *science films* treat seeing-through as a device overlay or a laboratory plate. Superhero x-ray vision is the pop grammar of the same diagram.",
+  "Uses of interior structure, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is x-ray in film?",
+   "a": "An x-ray look images through surfaces so interior structure, bones, or wiring become the picture. It is a diagram of density, not a photograph of skin."
+  },
+  {
+   "q": "X-ray vs thermal",
+   "a": "Thermal shows heat. X-ray shows transmission through matter. One is temperature as color. The other is structure as a plate."
+  },
+  {
+   "q": "When should I use x-ray?",
+   "a": "Use it when the story must see through a body, a wall, or a machine. Skip it for night hunts (thermal) or for IR foliage looks."
+  },
+  {
+   "q": "How do I prompt x-ray for AI image or video?",
+   "a": "Write X-ray view of [Subject], interior structure, bones or wiring, a body as diagram. Specify transmission and a readable interior. Do not ask for heat colors."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/thermal",
+   "title": "Thermal"
+  },
+  {
+   "path": "/cinematic-techniques/effects/infrared",
+   "title": "Infrared"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/x-ray.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/x-ray/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "X-ray Cinematography: Definition and Examples",
+  "description": "X-ray cinematography images through a surface as if denser structure were visible: bones, wiring, a body as diagram. Transmission, not reflectance, is the phy",
+  "og_title": "X-ray Cinematography: Definition and Examples"
+ }
+}

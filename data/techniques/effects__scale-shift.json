@@ -1,0 +1,141 @@
+{
+ "category": "effects",
+ "slug": "scale-shift",
+ "path": "/cinematic-techniques/effects/scale-shift",
+ "title": "Scale Shift",
+ "aliases": [
+  "Dunkirk temporal convergence"
+ ],
+ "definition": "Scale shift cinematography changes a body's size against the same room so the figure is suddenly giant or tiny: Alice physics as an optical event. Furniture, shadows, and contact have to match the new ratio.",
+ "narrative": [
+  "A person stands in a kitchen and the table is a landscape. Or a hand is a building.",
+  "The geography did not cut. The scale did.",
+  "Use it when relative size is the plot of the shot. The same name is sometimes used for unequal story-time strands, as in *Dunkirk*'s land, sea, and air clocks.",
+  "That is editorial scale, not optical size. Do not mix the two tools in one prompt."
+ ],
+ "how": [
+  "Lock the room plate. Resize the figure with oversized furniture, miniatures, split-scale composites, or a cut that reprints the body at a new height in the same architecture.",
+  "Shadows and contact must match the new size: a giant throws a larger shadow from the same key. Forced perspective can help as a static alignment of two real sizes.",
+  "Prompt a scale shift of the subject: the body suddenly giant or tiny against the same room."
+ ],
+ "when": [
+  "Use it for the beat when a person becomes a toy in their own hallway, or a monster in a dollhouse. Do not use it as a simple close-up that only magnifies a detail without changing the body-to-room ratio."
+ ],
+ "vs_text": [
+  "Forced Perspective aligns two real sizes on one focal plane so they look like one scale. Scale shift is the change of that relationship.",
+  "Magnification goes closer than a close-up, a world inside a centimeter. It does not make the whole body tiny in the room."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are a Close-Up and a zoom. The tell is a big face with a normal room, or a lens punch with no furniture scale change.",
+  "The fix is the same architecture, a new body-to-room ratio, and contact that fits."
+ ],
+ "prompt_intro": [
+  "Scale shift of [Subject], the body suddenly giant or tiny against the same room, Alice physics. Name the room, the new size, and matching shadows.",
+  "Ban a mere close-up and ban stretching the architecture."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/forced-perspective",
+   "title": "Forced Perspective",
+   "blurb": "Change size without VFX."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/magnification",
+   "title": "Magnification",
+   "blurb": "Go closer than a close-up."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Design an intercut rescue story: a mountain team’s six-hour ascent, a driver’s thirty-minute approach and a climber’s final two-minute wait. Build a timeline showing exactly where they converge. Generate separate location strands and edit them toward one shared radio call, not as falsely equal real-time durations.",
+ "prompt_video_link": "/ai-video-generator?prompt=Design+an+intercut+rescue+story:+a+mountain+team%E2%80%99s+six-hour+ascent,+a+driver%E2%80%99s+thirty-minute+approach+and+a+climber%E2%80%99s+final+two-minute+wait.+Build+a+timeline+showing+exactly+where+they+converge.+Generate+separate+location+strands+and+edit+them+toward+one+shared+radio+call,+not+as+falsely+equal+real-time+durations.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Honey, I Shrunk the Kids* and *Ant-Man* stage bodies against furniture and grass at the wrong size. *Dunkirk* and *Inception* appear in the catalog as temporal-scale cousins: unequal clocks, not Alice rooms.",
+  "Use the first pair for optical size. Keep the second pair for editorial time."
+ ],
+ "scenes": [
+  {
+   "film": "Dunkirk",
+   "year": "2017",
+   "note": "Land, sea and air strands span different durations before converging.",
+   "image": ""
+  },
+  {
+   "film": "Inception",
+   "year": "2010",
+   "note": "Different dream levels unfold at different apparent rates.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is scale shift in film?",
+   "a": "A scale shift makes a body giant or tiny against the same room. Relative size changes as an optical event. A separate editorial meaning uses unequal story-time strands."
+  },
+  {
+   "q": "Scale shift vs forced perspective",
+   "a": "Forced perspective is a static alignment of two real sizes so they read as one scale. Scale shift is the change: the body becomes the wrong size in a room we already know."
+  },
+  {
+   "q": "When should I use scale shift?",
+   "a": "Use it when size is the joke or the threat inside a known space. Skip it when you only need a closer lens, and do not confuse it with intercutting unequal clocks."
+  },
+  {
+   "q": "How do I prompt scale shift for AI image or video?",
+   "a": "Write Scale shift of [Subject], the body suddenly giant or tiny against the same room. Keep the architecture, match the shadows, and name the new size."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/forced-perspective",
+   "title": "Forced Perspective"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/magnification",
+   "title": "Magnification"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/scale-shift-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/scale-shift-scale-shift-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/scale-shift.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/scale-shift/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/143-forced-perspective-and-scale-illusion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/scale-shift-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Scale Shift Cinematography: Definition and Examples",
+  "description": "Scale shift cinematography changes a body's size against the same room so the figure is suddenly giant or tiny: Alice physics as an optical event. Furniture, ",
+  "og_title": "Scale Shift Cinematography: Definition and Examples"
+ }
+}

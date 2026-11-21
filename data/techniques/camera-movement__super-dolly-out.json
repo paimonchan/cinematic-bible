@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "super-dolly-out",
+ "path": "/cinematic-techniques/camera-movement/super-dolly-out",
+ "title": "Super Dolly Out",
+ "aliases": [],
+ "definition": "A super dolly out is a long retreat that dumps the person into geography, the room exploding open. The environment takes the frame; the figure is left inside a system they no longer fill.",
+ "narrative": [
+  "Leave them in the system. A constructed world revealed, a street that was a room, a face that becomes a statistic of space.",
+  "The retreat is long enough that the map wins. An aerial pullback continues until land is everything.",
+  "Super-dolly-out stays on a human axis, wheels or vest, but the path is long and the dump is fast. A short pull-out only gives headroom."
+ ],
+ "how": [
+  "Long reverse track on the lens axis, often starting close. Speed is high; end wide.",
+  "Parallax opens the room rather than eating it. Prompt: Super dolly out from [Subject], a long retreat that dumps the person into geography, the room exploding open."
+ ],
+ "when": [
+  "Use it to dump a person into a larger system in one retreat. Do not use a short pull for headroom and call it super."
+ ],
+ "vs_text": [
+  "Dolly Out is the polite reverse. Aerial Pullback leaves the human axis and wins as a map from the air.",
+  "Super-dolly-out stays grounded but goes far and fast."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a zoom out or a short pull. The tell: the face shrinks with no shear, or the path is only a step.",
+  "The fix: long physical reverse, room exploding open, environment owning the frame."
+ ],
+ "prompt_intro": [
+  "Long reverse, geography wins. Still: Super dolly out from [Subject], a long retreat that dumps the person into geography, the room exploding open.",
+  "Video: A long, fast dolly out from [Subject] until the environment owns the frame. Forbid a zoom out from sticks."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out",
+   "blurb": "Leave someone behind, or show how small they are in the system."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A long, fast dolly out from [Subject] until the environment owns the frame.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+long,+fast+dolly+out+from+[Subject]+until+the+environment+owns+the+frame.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Truman Show* retreats until a constructed world owns the person. A reverse of the Copacabana energy (leaving the club instead of entering) is the grammar of dumping a figure back into a system.",
+  "Use them as long retreats, not as frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Super Dolly Out in film?",
+   "a": "A super dolly out is a long, fast physical retreat that dumps a person into geography until the environment owns the frame."
+  },
+  {
+   "q": "Super Dolly Out vs Aerial Pullback",
+   "a": "An aerial pullback leaves by air until land is the subject. Super dolly out stays on a grounded axis but the reverse is long and the dump is fast."
+  },
+  {
+   "q": "When should I use Super Dolly Out?",
+   "a": "Use it to leave someone inside a system that suddenly looks huge. Do not use a short pull for headroom."
+  },
+  {
+   "q": "How do I prompt Super Dolly Out for AI image or video?",
+   "a": "Write a long reverse until the environment owns the frame. Example: Super dolly out from [Subject], a long retreat that dumps the person into geography."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/super-dolly-out-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/super-dolly-out-super-dolly-out-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/super-dolly-out.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/super-dolly-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/super-dolly-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Super Dolly Out: Definition and Examples",
+  "description": "A super dolly out is a long retreat that dumps the person into geography, the room exploding open. The environment takes the frame; the figure is left inside ",
+  "og_title": "Super Dolly Out: Definition and Examples"
+ }
+}

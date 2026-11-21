@@ -1,0 +1,126 @@
+{
+ "category": "composition",
+ "slug": "golden-ratio",
+ "path": "/cinematic-techniques/composition/golden-ratio",
+ "title": "Golden Ratio",
+ "aliases": [],
+ "definition": "Golden ratio composition organizes the frame with proportional relationships near phi, about eight to five, as a phi grid or a logarithmic spiral rather than a 3x3. The main mass sits closer to center than a third, and the eye is asked to travel a curve through secondary masses instead of jumping cell to cell.",
+ "narrative": [
+  "Phi is a more secret order than thirds. The diagram still asks who owns space, but the large field is not a blunt two-thirds slab.",
+  "A spiral from a corner through a face, then through a doorway, then into empty weather, can feel inevitable without announcing a grid. It is the wrong tool when the audience needs the diagram in one glance.",
+  "Action geography, comedy blocking, and most coverage live on simpler axes. If you cannot point to a curve the eye actually rides, you are decorating with math.",
+  "Painters used these proportions because canvases hold still. In a moving shot the spiral has to survive a pan, a walk, and a focus change.",
+  "Design the still first, then see if the move keeps the curve."
+ ],
+ "how": [
+  "A phi grid places lines at about 38 percent and 62 percent, inward of a thirds overlay. A golden spiral is a path, not a stamp: start at a quiet corner and coil toward the face or the object of the look.",
+  "Keep the camera level. Moderate glass (40mm to 65mm) preserves the proportions.",
+  "Ultra-wide will fake a spiral by bending the room. Prompt: Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid."
+ ],
+ "when": [
+  "Use it on a painterly hold: a portrait in a designed room, a landscape where a path, a tree, and a figure actually coil. Do not overlay a spiral on a shot whose masses do not sit on that curve."
+ ],
+ "vs_text": [
+  "Rule of Thirds is the coarser default, lines at one-third, faster to set. Centered Composition plants the subject on the axis and ignores the spiral.",
+  "Leading Lines can trace the same curve if the architecture supplies it, but leading lines do not require phi. If the picture is a bullseye, you wanted Central Framing ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is thirds with a spiral graphic imagined on top. The tell is a face on a 33 percent line and a prompt that only says golden.",
+  "The fix is to move the mass inward toward 62 percent, or to build an actual path of secondary objects the eye can ride."
+ ],
+ "prompt_intro": [
+  "Name the curve and the destination. Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid.",
+  "Say where the coil starts (corner, doorway, shoreline) and where it lands (eyes, hands, a window). Do not write Fibonacci as a sticker."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition",
+   "blurb": "Control, ritual, comedy, or fate."
+  },
+  {
+   "path": "/cinematic-techniques/composition/central-framing",
+   "title": "Central Framing",
+   "blurb": "Put them on the crosshairs."
+  }
+ ],
+ "prompt_example": "Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Golden-ratio+spiral+composition+around+[Subject],+the+eye+traveling+a+harmonic+curve+rather+than+a+grid.",
+ "in_film_text": [
+  "Painterly cinema often organizes near these proportions without announcing them. *Barry Lyndon* holds figures and furniture in quiet harmonic rooms.",
+  "*The Tree of Life* lets landscape, light, and a small body share a coil rather than a grid. *Portrait of a Lady on Fire* stages faces and firelight as a slow curve of attention.",
+  "Grammar, not overlays to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is golden ratio in film?",
+   "a": "It is composition that uses proportions near 1.618, as a phi grid or as a spiral path through the masses. The subject is offset, but not as bluntly as on a thirds line. The eye is meant to travel, not to park on a cell."
+  },
+  {
+   "q": "Golden Ratio vs Rule of Thirds",
+   "a": "Thirds splits the frame at 33 percent. Phi splits nearer 38 and 62 percent. Thirds is a default grid on a monitor. Golden-ratio composition is a tighter proportional claim, sometimes a curve. Both beat accidental centering. Neither is a law."
+  },
+  {
+   "q": "When should I use golden ratio?",
+   "a": "Use it when a still or a slow hold has a real path of masses, and you want order that does not look like a student overlay. Skip it for fast geography, jokes, and any shot where the spiral would be a lie."
+  },
+  {
+   "q": "How do I prompt golden ratio for AI image or video?",
+   "a": "Ask for a spiral or phi placement and name the path. Example: Golden-ratio spiral composition around [Subject], the eye traveling a harmonic curve rather than a grid. State the start of the coil and the landing point. Avoid mystic math talk."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition"
+  },
+  {
+   "path": "/cinematic-techniques/composition/central-framing",
+   "title": "Central Framing"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/golden-ratio.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/golden-ratio/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Golden Ratio Composition: Definition and Examples",
+  "description": "Golden ratio composition organizes the frame with proportional relationships near phi, about eight to five, as a phi grid or a logarithmic spiral rather than ",
+  "og_title": "Golden Ratio Composition: Definition and Examples"
+ }
+}

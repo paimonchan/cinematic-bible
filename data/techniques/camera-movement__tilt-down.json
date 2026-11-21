@@ -1,0 +1,128 @@
+{
+ "category": "camera-movement",
+ "slug": "tilt-down",
+ "path": "/cinematic-techniques/camera-movement/tilt-down",
+ "title": "Tilt Down",
+ "aliases": [
+  "Tilt shot",
+  "tilt up",
+  "reveal tilt"
+ ],
+ "definition": "A tilt-down rotates the camera vertically from a fixed position, starting higher and ending lower. It can drop from sky or architecture onto a person or object without moving the tripod.",
+ "narrative": [
+  "The new fact is below: a body, a key, a grave, a child. Establishing scale above, then landing, keeps rank in the pitch of the head rather than in a descending crane.",
+  "It is the wrong tool when you must arrive from a map into a street with true height change. A tilt cannot lower the lens into a crowd; it can only look down at one."
+ ],
+ "how": [
+  "Compose the high start and the low end. Control exposure as you leave the sky.",
+  "Keep the support still so the move stays pitch, not boom. Prompt a slow tilt down onto the subject, starting in sky or ceiling and descending to the figure, a measured vertical scan."
+ ],
+ "when": [
+  "Use it to land on a person or object after establishing scale above. Concrete beat: a ceiling fan, then the sleeper.",
+  "Do not use it when the camera itself must come down to eye height."
+ ],
+ "vs_text": [
+  "A Tilt Up is the opposite pitch. A Crane Down translates through height and can keep walking after the descent.",
+  "A Pedestal Down lowers the whole camera with tilt unchanged. Tilt down looks down; it does not sit down."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Crane Down . The tell is the camera's eyeline dropping through floors, with parallax as objects rise in frame.",
+  "The fix: keep the sticks planted, pitch down, end on the lower fact."
+ ],
+ "prompt_intro": [
+  "Slow tilt down onto [Subject], starting in sky or ceiling and descending to the figure, a measured vertical scan. For motion: the camera tilts down from above onto [Subject], revealing the figure from head to environment."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up",
+   "blurb": "Reveal height, awe, or a face last."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down",
+   "blurb": "Arrive from god-view into a person."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera tilts down from above onto [Subject], revealing the figure from head to environment.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+tilts+down+from+above+onto+[Subject],+revealing+the+figure+from+head+to+environment.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* uses vertical looking so ceilings and power share a sentence. *The Godfather* lands from rooms onto faces and objects as rank.",
+  "These are pitch grammar, distinct from crane descents that change station."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Tilt Down in film?",
+   "a": "It is a downward pitch of a camera that stays in one position, scanning from a higher composition to a lower one."
+  },
+  {
+   "q": "Tilt Down vs Crane Down",
+   "a": "Crane down physically lowers (and often advances) the camera. Tilt down only rotates, so height of the lens stays put while the look drops."
+  },
+  {
+   "q": "When should I use Tilt Down?",
+   "a": "When the story fact is below the current look and you do not need a new station. Do not use it to enter a street from the sky."
+  },
+  {
+   "q": "How do I prompt Tilt Down for AI image or video?",
+   "a": "Write fixed camera, tilt down from sky or ceiling onto [Subject], no crane, no pedestal. Name the landing object."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/tilt-down-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tilt-down-tilt-down-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/tilt-down.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tilt-down/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/tilt-down-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tilt Down Shot: Definition and Examples",
+  "description": "A tilt-down rotates the camera vertically from a fixed position, starting higher and ending lower. It can drop from sky or architecture onto a person or objec",
+  "og_title": "Tilt Down Shot: Definition and Examples"
+ }
+}

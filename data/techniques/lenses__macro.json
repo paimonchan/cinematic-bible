@@ -1,0 +1,145 @@
+{
+ "category": "lenses",
+ "slug": "macro",
+ "path": "/cinematic-techniques/lenses/macro",
+ "title": "Macro",
+ "aliases": [
+  "Extreme-detail photography",
+  "Plan macro"
+ ],
+ "definition": "Macro cinematography is close-focusing optics that let a small object or surface occupy the image at high reproduction scale, often near 1:1. An unusually close view turns texture, insects, eyes, or mechanisms into the entire shot.",
+ "narrative": [
+  "The plot becomes a centimeter. A pill, a watch gear, a drop, a pupil: the object is no longer an insert in a room, it is the room.",
+  "Depth of field collapses to a millimeter, so a breath or a rack is a traverse across a landscape of pores. It is the wrong tool when you only wanted a tight face.",
+  "An Extreme Close-Up of an eye can be a long lens from a foot away; that is a crop, not macro scale. A normal close-up enlarged in post does not automatically have convincing macro texture or depth of field.",
+  "If you need to travel through a glass or a machine, that is a Probe Lens ."
+ ],
+ "how": [
+  "Use a macro lens or close-focus setup, stabilize the object, and light for surface texture (small hard sources show relief; wrap shows translucency). Anticipate shallow depth of field and tiny focus changes.",
+  "Working distance is short; watch your own shadow. Magnification is image size over object size, not the shot-size name.",
+  "Prompt: Macro lens on a detail of [Subject], insects of texture, an eye, a watch, a drop of rain, a world in a centimeter."
+ ],
+ "when": [
+  "Use it when the plot is microscopic: a ritual of pills, a bug, a lock mechanism. Do not use it as a synonym for close-up, and do not blow up a normal portrait and call it macro."
+ ],
+ "vs_text": [
+  "Extreme Close-Up is a framing size; it may or may not use macro optics. Insert Shot is a story object in the cut, any size.",
+  "Probe Lens is a long barrel that can enter tiny spaces with a wide-ish view. Magnification is the scale number; macro is one optical way to get it."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Extreme Close-Up made with a portrait lens, or a zoomed crop. The tell is normal skin-pore size with deep-ish focus, or a whole face labeled macro.",
+  "Fix: small object filling the sensor, true close-focus falloff, texture lit as terrain."
+ ],
+ "prompt_intro": [
+  "Name the optic and the centimeter. Macro lens on a detail of [Subject], insects of texture, an eye, a watch, a drop of rain, a world in a centimeter.",
+  "State 1:1 or similar scale, razor-thin focus, real surface texture. Do not write close-up of a face unless the face feature is truly macro-scaled."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot",
+   "blurb": "Point at the thing that will matter later."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "Extreme macro shot of a watchmaker lowering one tiny screw into an old brass mechanism. The screw head and adjacent gear teeth are crisp; focus falls away rapidly. One slow precise movement, realistic metal scale, no oversized fingers or morphing gears.",
+ "prompt_video_link": "/ai-video-generator?prompt=Extreme+macro+shot+of+a+watchmaker+lowering+one+tiny+screw+into+an+old+brass+mechanism.+The+screw+head+and+adjacent+gear+teeth+are+crisp;+focus+falls+away+rapidly.+One+slow+precise+movement,+realistic+metal+scale,+no+oversized+fingers+or+morphing+gears.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Requiem for a Dream* repeats extreme-detail images so rituals compress into sensory fragments. *Amélie* turns ordinary objects into tactile small pleasures.",
+  "*Microcosmos* treats insects as full-scale drama. Grammar of close-focus scale, not a copied frame of a pupil."
+ ],
+ "scenes": [
+  {
+   "film": "Requiem for a Dream",
+   "year": "2000",
+   "note": "Repeated extreme-detail images compress rituals into sensory fragments.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/macro/famous/00-requiem-for-a-dream-2000.jpg"
+  },
+  {
+   "film": "Amélie",
+   "year": "2001",
+   "note": "Tactile details turn ordinary objects and actions into small pleasures.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/macro/famous/01-amelie-2001.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is macro in film?",
+   "a": "It is close-focusing photography that reproduces a small object at high scale, often around life-size on the sensor. Texture and tiny depth of field become the image."
+  },
+  {
+   "q": "Macro vs Extreme Close-Up",
+   "a": "An extreme close-up is a crop of a feature, possible with a long lens from a foot away. Macro is an optical scale: a small object occupies the frame at high magnification with true close-focus depth of field."
+  },
+  {
+   "q": "When should I use macro?",
+   "a": "Use it when a tiny object or surface is the scene. Skip it for ordinary portraits and for inserts that are merely tight, not close-focus."
+  },
+  {
+   "q": "How do I prompt macro for AI image or video?",
+   "a": "Write: Macro lens on a detail of [Subject], a world in a centimeter, razor-thin focus, surface texture. Name the object. Forbid ordinary close-up and probe-through-a-tunnel unless you want those."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/macro-058-macro-insert-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/macro.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/macro/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/macro/famous/00-requiem-for-a-dream-2000.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/macro/famous/01-amelie-2001.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Macro Cinematography: Definition and Examples",
+  "description": "Macro cinematography is close-focusing optics that let a small object or surface occupy the image at high reproduction scale, often near 1:1. An unusually clo",
+  "og_title": "Macro Cinematography: Definition and Examples"
+ }
+}

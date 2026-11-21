@@ -1,0 +1,152 @@
+{
+ "category": "effects",
+ "slug": "rack-focus",
+ "path": "/cinematic-techniques/effects/rack-focus",
+ "title": "Rack Focus",
+ "aliases": [
+  "focus pull",
+  "slow rack",
+  "snap rack",
+  "multiple rack",
+  "Bascule de point"
+ ],
+ "definition": "A rack focus moves the sharp plane from one subject or distance to another during a continuous shot, while the composition stays largely the same. Attention changes because the helical turns, not because the camera cuts or dollies.",
+ "narrative": [
+  "A brass key is sharp on a desk. The woman in the doorway is soft.",
+  "Over about two seconds the key goes, her face arrives. Nobody moved.",
+  "The audience felt a handoff inside one space. Use it to change who owns the shot without cutting: pursuer and pursued, a clue and a face, a listener and the person who just entered.",
+  "A slow rack is a sentence. A snap rack is a jab.",
+  "It is the wrong tool when both planes must stay sharp (that is deep focus or a split diopter) or when the camera should physically travel. If details morph instead of going in and out of focus, the model invented a dissolve."
+ ],
+ "how": [
+  "Mark two distances. Rehearse timing with the first AC.",
+  "Keep the head still for a clean demonstration, or coordinate the pull with a small move. Wide-open glass makes the rack readable.",
+  "Lens breathing may change field of view slightly. Decide if that is wanted.",
+  "Prompt: locked camera, named near and far subjects, a two-second pull, shallow depth of field, no zoom."
+ ],
+ "when": [
+  "Focus holds on a foreground key, then pulls to the figure in the doorway over about two seconds. Do not rack when the scene needs both faces sharp at once, or when a cut would be cleaner."
+ ],
+ "vs_text": [
+  "Shallow Focus is a static thin plane. A rack is that plane moving.",
+  "Split Diopter keeps two distances sharp at once with a seam. Deep Focus keeps a continuous range sharp so no pull is required.",
+  "Push In travels the camera. The rack does not change the map, only the focus mark."
+ ],
+ "mistakes": [
+  "Wrong cousin: a cut, a morph, or both planes staying sharp. Tell: no defocus, details melting, or a zoom pretending to be a pull.",
+  "Fix: hold framing, send one plane soft while the other comes true, and keep identities stable."
+ ],
+ "prompt_intro": [
+  "Name both planes and the duration. Still: Rack focus between planes around [Subject], a two-second pull from foreground to the figure or the reverse.",
+  "Video: Focus racks from a named foreground element onto [Subject] over about two seconds, shallow depth of field, locked camera, no zoom."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/split-diopter",
+   "title": "Split Diopter",
+   "blurb": "Two distances must both be true at once."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Locked composition: a brass key in sharp foreground on a desk, a woman blurred in the doorway behind it. Hold the key, then slowly rack focus to her expression as the key becomes soft. No camera move, no zoom, neither object changes position.",
+ "prompt_video_link": "/ai-video-generator?prompt=Locked+composition:+a+brass+key+in+sharp+foreground+on+a+desk,+a+woman+blurred+in+the+doorway+behind+it.+Hold+the+key,+then+slowly+rack+focus+to+her+expression+as+the+key+becomes+soft.+No+camera+move,+no+zoom,+neither+object+changes+position.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Peking Opera Blues* shifts focus from the pursued figure to the pursuing policeman inside one composition. *The Graduate* uses selective focus to organize Benjamin against the people around him.",
+  "*The Player* treats the pull as a long sentence of attention."
+ ],
+ "scenes": [
+  {
+   "film": "Peking Opera Blues",
+   "year": "1986",
+   "note": "Focus shifts from the pursued figure to the pursuing policeman.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/rack-focus/famous/00-peking-opera-blues-1986.jpg"
+  },
+  {
+   "film": "The Graduate",
+   "year": "1967",
+   "note": "Selective focus organizes attention between Benjamin and surrounding figures.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/rack-focus/famous/01-the-graduate-1967.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is rack focus in film?",
+   "a": "A focus pull from one distance plane to another during the shot. The frame stays, attention moves. Also called a focus pull, slow rack, or snap rack."
+  },
+  {
+   "q": "Rack focus vs shallow focus",
+   "a": "Shallow focus is the state of a thin sharp plane. Rack focus is the act of moving that plane from one subject to another."
+  },
+  {
+   "q": "When should I use rack focus?",
+   "a": "When you need a reveal or a handoff of attention without cutting. Do not use it if both planes must remain sharp."
+  },
+  {
+   "q": "How do I prompt rack focus for AI image or video?",
+   "a": "For video, lock the camera, name the near and far subjects, and give a duration (about two seconds). For stills, describe the pull as a pair of planes, one arriving, one leaving."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/split-diopter",
+   "title": "Split Diopter"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/053-rack-focus-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rack-focus-053-rack-focus-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/rack-focus.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rack-focus/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/rack-focus/famous/00-peking-opera-blues-1986.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/rack-focus/famous/01-the-graduate-1967.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/053-rack-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/054-split-diopter-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Rack Focus: Definition and Examples",
+  "description": "A rack focus moves the sharp plane from one subject or distance to another during a continuous shot, while the composition stays largely the same. Attention c",
+  "og_title": "Rack Focus: Definition and Examples"
+ }
+}

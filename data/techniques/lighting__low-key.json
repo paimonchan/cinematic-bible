@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "low-key",
+ "path": "/cinematic-techniques/lighting/low-key",
+ "title": "Low-Key Lighting",
+ "aliases": [],
+ "definition": "Low-key lighting, or low key lighting, uses high contrast, selective illumination, and substantial shadow so most of the frame can sit near black. One pool of light is often enough; the dark is designed, not an accident of underexposure.",
+ "narrative": [
+  "Mystery, crime, and moral night live here because the audience cannot see the whole room. A face, a gun, a doorway gets the pool; the rest is withheld.",
+  "The ratio is the story: who is visible, who is not. It is the wrong tool for comedy timing that needs both eyes, or for a location you must geography-read.",
+  "Diming a fully lit office until it is muddy is not low-key. That is just a dark even room."
+ ],
+ "how": [
+  "Place a motivated key, kill bounce with flags and black wrap, and keep fill several stops down (often 8:1 or more). Hardness is frequently hard so shadow edges stay graphic, but soft low-key exists if the source is large and still isolated.",
+  "Color is often tungsten in a black room, or a single cool slash. Prompt: Low-key lighting on [Subject], most of the frame in deep shadow, one pool of light, 8:1 contrast, darkness as a designed space."
+ ],
+ "when": [
+  "Use it for a crime close-up, a night office, a corridor with one practical. Do not underexpose an evenly lit room and call it low-key."
+ ],
+ "vs_text": [
+  "Chiaroscuro is low-key used to model volume with a painter's moral contrast; not every low-key frame is chiaroscuro. Hard light often serves low-key but is a quality, not the ratio.",
+  "High-key lighting is the opposite. Cameo lighting erases the environment entirely; low-key can still imply a room in the dark."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a dark high-key (everything dimmed equally) or crushed blacks with no face. The tell is no key direction.",
+  "Fix it by placing one source and flagging spill, then exposing for that pool."
+ ],
+ "prompt_intro": [
+  "Name the pool and the black. \" Name the single source and forbid extra fill.",
+  "Do not write moody if you have not placed the lamp."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/chiaroscuro",
+   "title": "Chiaroscuro",
+   "blurb": "Light is moral. Darkness hides or judges."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Low-key lighting on [Subject], most of the frame in deep shadow, one pool of light, 8:1 contrast, noir darkness as a character.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Low-key+lighting+on+[Subject],+most+of+the+frame+in+deep+shadow,+one+pool+of+light,+8:1+contrast,+noir+darkness+as+a+character.",
+ "in_film_text": [
+  "*The Godfather* keeps offices in selective pools against the bright wedding outside. *The Big Combo* and *Se7en* use high-contrast night as a working space, not a grade slapped on a bright master.",
+  "Borrow the pool and the flags, not a grain preset."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is low-key lighting in film?",
+   "a": "A high-contrast setup with selective illumination and substantial shadow. Darkness is shaped, not merely underexposed."
+  },
+  {
+   "q": "Low-key lighting vs chiaroscuro",
+   "a": "Low-key is the contrast strategy. Chiaroscuro uses that contrast to model volume and often a moral split between light and dark."
+  },
+  {
+   "q": "When should I use low-key lighting?",
+   "a": "Use it for mystery, crime, or any night that should withhold space. Do not use it when the geography of the room is the joke or the plot."
+  },
+  {
+   "q": "How do I prompt low-key lighting for AI image or video?",
+   "a": "Put most of the frame in deep shadow, name one pool of light, and state a high ratio such as 8:1. Name the single source."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/chiaroscuro",
+   "title": "Chiaroscuro"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/low-key.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/low-key/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Low Key Lighting: Definition and Examples",
+  "description": "Low-key lighting, or low key lighting, uses high contrast, selective illumination, and substantial shadow so most of the frame can sit near black. One pool of",
+  "og_title": "Low Key Lighting: Definition and Examples"
+ }
+}

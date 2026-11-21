@@ -1,0 +1,124 @@
+{
+ "category": "color",
+ "slug": "hyper-saturation",
+ "path": "/cinematic-techniques/color/hyper-saturation",
+ "title": "Hyper-Saturation",
+ "aliases": [],
+ "definition": "Hyper-saturation in saturated cinematography raises color intensity past ordinary record, so hues read as lacquer, fever, or dream. Feeling is louder than fact; the palette is not documentary.",
+ "narrative": [
+  "Reds become wet enamel. Greens look poisonous or operatic.",
+  "A dance academy, a wuxia desert, a Hong Kong corridor: the world is painted, and the paint is the emotion. Accents do not hide; they shout.",
+  "It is the wrong tool when the location's real color science should be believed. That is Natural Grade .",
+  "It is the wrong tool for a complementary studio split that still wants plausible skin ( Teal and Orange ), and it is not a chemical accident ( Cross Process ), which skews primaries off their true identities. Giallo often uses this lever, but giallo is a genre system, not the saturation knob."
+ ],
+ "how": [
+  "Push chroma, especially in chosen primaries, while watching skin. You may isolate skin to protect it or let it go with the fever.",
+  "Contrast can be high or candy-flat; saturation is independent. Production design should already supply the hues you will amplify, or the grade will invent plastic color.",
+  "Prompt: Hyper-saturated color on [Subject], Velvia intensity, reds like lacquer, a dream or a fever, not documentary."
+ ],
+ "when": [
+  "Use it when feeling is louder than fact: a nightmare corridor, a told-and-retold battle, a romance that is all dye. Do not use it on a documentary claim, and do not confuse it with teal-orange punch."
+ ],
+ "vs_text": [
+  "Teal and Orange is a complementary split, often at moderate-to-high but controlled chroma. Cross Process misplaces hues (cyan shadows, magenta skin).",
+  "Giallo is a genre package that frequently includes this intensity. Desaturation is the opposite lever."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Teal and Orange (controlled complementary) or Cross Process (wrong primaries). The tell is cyan shadows with peach skin, or hues that have slipped to the wrong neighbors.",
+  "Fix: true hues, louder than life, design that already holds those colors."
+ ],
+ "prompt_intro": [
+  "Name intensity, not a mood word. Hyper-saturated color on [Subject], Velvia intensity, reds like lacquer, a dream or a fever, not documentary.",
+  "List the loud hues. Do not write teal-orange split, and do not ask for naturalistic skin if the fever should include the face."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/giallo-look",
+   "title": "Giallo",
+   "blurb": "Horror that is also fashion."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  }
+ ],
+ "prompt_example": "Hyper-saturated color on [Subject], Velvia intensity, reds like lacquer, a dream or a fever, not documentary.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Hyper-saturated+color+on+[Subject],+Velvia+intensity,+reds+like+lacquer,+a+dream+or+a+fever,+not+documentary.",
+ "in_film_text": [
+  "*Suspiria* (1977) treats color as a physical force, reds and blues at full scream. Hero organizes versions of a story as saturated fields of cloth and desert.",
+  "*In the Mood for Love* lets corridor and cheongsam dyes run hotter than life. Grammar of intensity, not a still of a lamp."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is hyper-saturation in film?",
+   "a": "It is color intensity pushed past ordinary record so hues look like lacquer or fever. The image is not claiming documentary fact."
+  },
+  {
+   "q": "Hyper-Saturation vs Teal and Orange",
+   "a": "Teal-orange is a complementary pairing with protected warm skin. Hyper-saturation is a volume knob on chroma, any hues. You can have quiet teal-orange or loud red-and-green opera."
+  },
+  {
+   "q": "When should I use hyper-saturation?",
+   "a": "Use it when emotion should outrun realism: dream, fever, operatic genre. Skip it when the location must be believed as itself."
+  },
+  {
+   "q": "How do I prompt hyper-saturation for AI image or video?",
+   "a": "Write: Hyper-saturated color on [Subject], Velvia intensity, reds like lacquer, a dream or a fever, not documentary. Name the loud hues. Forbid naturalistic documentary color and teal-orange as a substitute."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/giallo-look",
+   "title": "Giallo"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hyper-saturation.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hyper-saturation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Saturated Cinematography: Definition and Examples",
+  "description": "Hyper-saturation in saturated cinematography raises color intensity past ordinary record, so hues read as lacquer, fever, or dream. Feeling is louder than fac",
+  "og_title": "Saturated Cinematography: Definition and Examples"
+ }
+}

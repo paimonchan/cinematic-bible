@@ -1,0 +1,161 @@
+{
+ "category": "effects",
+ "slug": "typography",
+ "path": "/cinematic-techniques/effects/typography",
+ "title": "Typography",
+ "aliases": [
+  "Narrative main titles",
+  "Graphic opening sequence"
+ ],
+ "definition": "Kinetic typography puts words in the world of the shot as objects: titles that occupy space, letters with scale, parallax, and a surface. The sentence is in the picture, not parked as a caption.",
+ "narrative": [
+  "A name walks the street. A credit is scratched into a notebook.",
+  "Type pursues a figure. Use it when the film should teach its pattern before or during the action, and when letters are part of the blocking.",
+  "It is the wrong tool for a lower-third, and a single handsome card is not yet a title sequence. If live action, drawing, and stock collide as equal media, you are in mixed media.",
+  "If paper layers tear without readable words as objects, you are in collage."
+ ],
+ "how": [
+  "Choose one visual rule: ink that becomes a map, letters that stand in the set, type that tracks a body. Light in-world letters as surfaces (a key, an edge).",
+  "Reserve space for exact spelling. Animate progression before dropping credits.",
+  "The camera can dolly so type parallax against walls. Prompt typography in the world of the subject: words as objects, titles that occupy space, kinetic type."
+ ],
+ "when": [
+  "Use it for the beat when a word must share space with a person, or when an opening must tell a miniature story in letters. Do not use it as unreadable scribble over a portrait."
+ ],
+ "vs_text": [
+  "Mixed Media collides several capture modes. Typography can live inside a single photographed world.",
+  "Collage layers images. Type may appear there, but collage does not require words as blocking."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a title card or a caption. The tell is unreadable AI lettering, or type glued to the frame with no space in the set.",
+  "The fix is exact words, a surface, and a rule that progresses."
+ ],
+ "prompt_intro": [
+  "Typography in the world of [Subject], words as objects, titles that occupy space, kinetic type. Name the words, the surface they sit on, and the light.",
+  "Ban decorative gibberish and ban a floating caption with no place in the room."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media",
+   "blurb": "No single medium owns the truth."
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Design a forty-second title sequence for a film about a missing cartographer. A single ink line becomes a street, a fingerprint ridge and a coastline before vanishing at the edge of a map. Generate visual elements separately; animate the transformations and add exact credits in a motion-graphics timeline. No arbitrary stock-footage montage.",
+ "prompt_video_link": "/ai-video-generator?prompt=Design+a+forty-second+title+sequence+for+a+film+about+a+missing+cartographer.+A+single+ink+line+becomes+a+street,+a+fingerprint+ridge+and+a+coastline+before+vanishing+at+the+edge+of+a+map.+Generate+visual+elements+separately;+animate+the+transformations+and+add+exact+credits+in+a+motion-graphics+timeline.+No+arbitrary+stock-footage+montage.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Vertigo*'s spiral opening sets a pattern of obsession in letter and shape. *Se7en* builds credits from hands, notebooks, and material type.",
+  "*Catch Me If You Can* condenses pursuit into animated letterforms. *Annie Hall* and *Scott Pilgrim* vs.",
+  "the World put sentences into the scene. Grammar, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Vertigo",
+   "year": "1958",
+   "note": "The spiral-based opening establishes a pattern of obsession and instability.",
+   "image": ""
+  },
+  {
+   "film": "Se7en",
+   "year": "1995",
+   "note": "Hands, notebooks and material fragments construct a disturbing preparatory ritual.",
+   "image": ""
+  },
+  {
+   "film": "Catch Me If You Can",
+   "year": "2002",
+   "note": "Animated pursuit imagery condenses the film’s identity game.",
+   "image": ""
+  },
+  {
+   "film": "Annie Hall",
+   "year": "1977",
+   "note": "Subtitles expose thoughts that differ from the spoken rooftop conversation.",
+   "image": ""
+  },
+  {
+   "film": "Scott Pilgrim vs. the World",
+   "year": "2010",
+   "note": "Words and graphic marks become part of the film’s expressive action.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is typography in film?",
+   "a": "Typography here is kinetic type in the world of the shot: words as objects, titles that occupy space. A sentence lives in the picture rather than as a caption."
+  },
+  {
+   "q": "Typography vs mixed media",
+   "a": "Mixed media collides live action, drawing, type, and stock. Typography can be letters inside one photographed space. The letters are the event, not one of several crashing media."
+  },
+  {
+   "q": "When should I use typography?",
+   "a": "Use it when words must occupy the scene or when an opening needs a miniature story in letters. Skip it for a simple name card or unreadable overlay."
+  },
+  {
+   "q": "How do I prompt typography for AI image or video?",
+   "a": "Write Typography in the world of [Subject], words as objects, kinetic type. Specify the exact words, the surface, and the light. Do not ask for decorative lettering you cannot read."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media"
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/typography-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/typography-typography-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/typography.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/typography/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/typography-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Kinetic Typography: Definition and Examples",
+  "description": "Kinetic typography puts words in the world of the shot as objects: titles that occupy space, letters with scale, parallax, and a surface. The sentence is in t",
+  "og_title": "Kinetic Typography: Definition and Examples"
+ }
+}

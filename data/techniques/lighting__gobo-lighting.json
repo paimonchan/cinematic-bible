@@ -1,0 +1,124 @@
+{
+ "category": "lighting",
+ "slug": "gobo-lighting",
+ "path": "/cinematic-techniques/lighting/gobo-lighting",
+ "title": "Gobo Lighting",
+ "aliases": [
+  "cucoloris"
+ ],
+ "definition": "Gobo lighting places a pattern or object in a light beam (a gobo or cucoloris) so the source throws graphic shadows across face, body, and wall. The room writes on the person.",
+ "narrative": [
+  "Venetian blinds, bars, branches cut as a design, a fan, a grille: the character wears the architecture. Noir and political interiors use it so a man is already in a cage before anyone speaks.",
+  "It is the wrong tool for invisible naturalism, or for random leaf scatter you do not want to look designed. If the pattern is irregular canopy, prefer dappled light .",
+  "Gobos need a hard enough source to stay readable."
+ ],
+ "how": [
+  "Put a hard, small source through slats, a cut cucoloris, or a metal gobo in a fixture. Distance from pattern to subject sets how sharp the shadows are.",
+  "Key side is wherever that lamp sits, often high and off axis. Color is often white moonlight gel or hard tungsten.",
+  "Flag spill so the pattern is not washed out. Prompt: Gobo-patterned light on [Subject], venetian blinds, bars, or branches throwing graphic shadows across face and wall."
+ ],
+ "when": [
+  "Use it when the room should write on the person, blinds on a liar, bars on a prisoner. Do not use it as default texture on every close-up."
+ ],
+ "vs_text": [
+  "Dappled light is irregular and natural. Hard light is the quality a gobo needs.",
+  "Window light through blinds is a motivated gobo. Split lighting is a half-face cut without a pattern.",
+  "Film noir is a genre look that often employs this tool."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is dappled leaf scatter or soft wrap that eats the slats. The tell is fuzzy blobs, or no pattern at all.",
+  "Fix it by hardening the source and putting a real slat or cucoloris in the beam."
+ ],
+ "prompt_intro": [
+  "Name the object in the beam. \" Specify a hard source.",
+  "Keep the pattern sharp enough to read."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/dappled-light",
+   "title": "Dappled Light",
+   "blurb": "Nature or blinds as gobo."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Gobo-patterned light on [Subject], venetian blinds, bars, or branches throwing graphic shadows across face and wall.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Gobo-patterned+light+on+[Subject],+venetian+blinds,+bars,+or+branches+throwing+graphic+shadows+across+face+and+wall.",
+ "in_film_text": [
+  "*The Conformist* (Storaro) throws architectural slats and graphic shadows across faces and walls. Classic *film noir* uses blinds and bars as cages.",
+  "The pattern is placed, not accidental leaf scatter."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is gobo lighting in film?",
+   "a": "A pattern or object placed in a light beam so graphic shadows fall on the subject and the set. Venetian blinds and bars are common."
+  },
+  {
+   "q": "Gobo lighting vs dappled light",
+   "a": "A gobo is a designed obstruction (cucoloris, blinds, bars). Dappled light is irregular, usually from foliage or water."
+  },
+  {
+   "q": "When should I use gobo lighting?",
+   "a": "Use it when architecture should brand the face: blinds, bars, grilles. Skip it for unstyled naturalism."
+  },
+  {
+   "q": "How do I prompt gobo lighting for AI image or video?",
+   "a": "Name blinds, bars, or a cucoloris in a hard beam, graphic shadows on face and wall. Keep the source hard enough for a sharp pattern."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/dappled-light",
+   "title": "Dappled Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/gobo-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/gobo-lighting/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Gobo Lighting: Definition and Examples",
+  "description": "Gobo lighting places a pattern or object in a light beam (a gobo or cucoloris) so the source throws graphic shadows across face, body, and wall. The room writ",
+  "og_title": "Gobo Lighting: Definition and Examples"
+ }
+}

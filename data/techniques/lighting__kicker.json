@@ -1,0 +1,125 @@
+{
+ "category": "lighting",
+ "slug": "kicker",
+ "path": "/cinematic-techniques/lighting/kicker",
+ "title": "Kicker",
+ "aliases": [
+  "Kicker light"
+ ],
+ "definition": "A kicker light is a relatively hard side-back accent on cheek, jaw, shoulder, or an object edge, placed behind and to one side of the subject. It is a slice, not a full wrap and not a hair-only rim.",
+ "narrative": [
+  "The far plane of the face suddenly has a strip of glamour or menace. In noir it can be a streetlight kissing the jaw of someone who is otherwise in the key's shadow.",
+  "In a *commercial portrait* it is the same physics with a kinder color: a small lamp that says the cheek has a plane. It is the wrong tool if you need an even beauty wrap, or if the accent becomes a beam shooting out of the neck.",
+  "One kicker. If you add its twin on the other side you are in cross lighting ."
+ ],
+ "how": [
+  "Park a small hard source behind the subject, 30 to 60 degrees off the back axis, at about cheek height or a little above. Flag it off the camera and off the nose.",
+  "Hardness should be harder than the key so the accent is a clean line. Color is often a step warmer (tungsten, amber practical) against a cooler key, or white against tungsten.",
+  "Prompt: A small warm lamp behind and to the side of [Subject], a thin highlight on the far jaw and coat shoulder only. No beam shooting out of the body."
+ ],
+ "when": [
+  "Use it to add a slice of glamour or menace on the far side of a keyed face, for example a jawline in a night interior. Do not fire kickers from both sides unless you want a concert edge."
+ ],
+ "vs_text": [
+  "Rim light traces the whole outline and leaves the cheek darker. Backlight sits more directly behind.",
+  "Hair light aims up at the hair, not the jaw. Side lighting keys the face from 90 degrees; a kicker does not become the key."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a rim or a light saber from the neck. The tell is a closed outline, or a shaft growing out of the shoulder.",
+  "Fix it by shrinking the source, flagging it, and stopping the highlight on jaw and cloth."
+ ],
+ "prompt_intro": [
+  "Localize the highlight. Use: \"A small warm lamp behind and to the side of [Subject], a thin highlight on the far jaw and coat shoulder only.",
+  "\" Name left or right. Keep the key on the other side."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light",
+   "blurb": "Graphic silhouette with just enough flesh."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A small warm lamp behind and to the side of [Subject], a thin highlight on the far jaw and coat shoulder only. No beam shooting out of the body.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=A+small+warm+lamp+behind+and+to+the+side+of+[Subject],+a+thin+highlight+on+the+far+jaw+and+coat+shoulder+only.+No+beam+shooting+out+of+the+body.",
+ "in_film_text": [
+  "Film noir portraits, including work in the neighborhood of *Double Indemnity* and *The Big Combo*, use a hard far-side kicker on jaw and shoulder. Commercial portraiture borrowed the same accent with softer keys.",
+  "Treat those as a placement, not a costume."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a kicker in film?",
+   "a": "A relatively hard side-back accent on cheek, jaw, shoulder, or object edge. It sits behind and to the side, and it is not the key."
+  },
+  {
+   "q": "Kicker vs rim light",
+   "a": "A kicker is a localized slash of flesh and cloth. A rim is a thinner outline highlight that does not open the far cheek as much."
+  },
+  {
+   "q": "When should I use a kicker?",
+   "a": "Use it when the far jaw or shoulder needs a hard accent of glamour or threat while the key still owns the face."
+  },
+  {
+   "q": "How do I prompt a kicker for AI image or video?",
+   "a": "Place a small warm lamp behind and to one side. Limit the highlight to far jaw and shoulder. Forbid beams coming out of the body."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/kicker.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/kicker/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Kicker Light: Definition and Examples",
+  "description": "A kicker light is a relatively hard side-back accent on cheek, jaw, shoulder, or an object edge, placed behind and to one side of the subject. It is a slice, ",
+  "og_title": "Kicker Light: Definition and Examples"
+ }
+}

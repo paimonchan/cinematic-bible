@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "pull-out",
+ "path": "/cinematic-techniques/camera-movement/pull-out",
+ "title": "Pull Out",
+ "aliases": [
+  "pull-out"
+ ],
+ "definition": "A pull out shot moves physically or virtually away from the subject so more environment enters around a person or detail. Intimacy widens into context without changing lenses.",
+ "narrative": [
+  "Show the container around a feeling. The person remains while the world claims them.",
+  "Unlike a zoom out, furniture and doorways can pass the lens because the camera is retreating. It is the wrong tool when you needed a high aerial to let land win, and the wrong tool when a locked optical widen would be more detached.",
+  "Define whose viewpoint the retreat represents."
+ ],
+ "how": [
+  "Translate backward on dolly, Steadicam, or virtual camera. Fix focal length.",
+  "Compose the wide end so the new walls mean something. Prompt a slow pull out, intimacy widening into environment, the person remaining while the world claims them."
+ ],
+ "when": [
+  "Use it to show the container around a feeling. Concrete beat: a crying close coverage that retreats until the empty apartment is the sentence.",
+  "Do not pull out into a blank sky with no new fact."
+ ],
+ "vs_text": [
+  "A Dolly Out is this job on wheels at human height. An Aerial Pullback leaves the ground.",
+  "A Slow Zoom Out discloses context without walking. Pull out is the generic physical or virtual retreat: the container appears because we backed up."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Slow Zoom Out . The tell is no parallax as the room grows.",
+  "The fix: move the camera away, fixed lens, new architecture passing the edges."
+ ],
+ "prompt_intro": [
+  "Slow pull out from [Subject], intimacy widening into environment, the person remaining while the world claims them. For motion: slow pull out from [Subject], the frame widening to reveal the environment."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out",
+   "blurb": "Leave someone behind, or show how small they are in the system."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Slow pull out from [Subject], the frame widening to reveal the environment.",
+ "prompt_video_link": "/ai-video-generator?prompt=Slow+pull+out+from+[Subject],+the+frame+widening+to+reveal+the+environment.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Truman Show* discloses the constructed world by leaving the intimate frame. *The Player* uses retreat as part of longer moving sentences that reveal the lot as a system.",
+  "Treat them as container grammar, not as setups to duplicate."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pull Out in film?",
+   "a": "It is a camera retreat that opens space around a subject because the station point moves away, not because the lens widens alone."
+  },
+  {
+   "q": "Pull Out vs Dolly Out",
+   "a": "Dolly out names the wheeled path. Pull out is the broader retreat job and may be Steadicam, virtual, or track. Both should show parallax; a zoom out will not."
+  },
+  {
+   "q": "When should I use Pull Out?",
+   "a": "When the room, street, or system around a feeling is the next sentence. Do not use it as an aerial chapter-close."
+  },
+  {
+   "q": "How do I prompt Pull Out for AI image or video?",
+   "a": "Write slow pull out, camera moving away, environment entering, no optical zoom. Name the container that must appear."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pull-out-pull-out-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pull-out.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pull-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pull Out Shot: Definition and Examples",
+  "description": "A pull out shot moves physically or virtually away from the subject so more environment enters around a person or detail. Intimacy widens into context without",
+  "og_title": "Pull Out Shot: Definition and Examples"
+ }
+}

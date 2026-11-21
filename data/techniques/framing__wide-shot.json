@@ -1,0 +1,130 @@
+{
+ "category": "framing",
+ "slug": "wide-shot",
+ "path": "/cinematic-techniques/framing/wide-shot",
+ "title": "Wide Shot (WS)",
+ "aliases": [
+  "wide",
+  "WS",
+  "long shot",
+  "LS"
+ ],
+ "definition": "A wide shot shows the subject in full environment, with bodies small enough that place still speaks. It is environment-forward coverage: do not isolate yet.",
+ "narrative": [
+  "Size is a sentence. A wide shot maps who can reach the door, where the street goes, what weather is doing.",
+  "People are in the picture so we know the scale of the place, but the place is still talking. If you isolate too early, the scene loses its map.",
+  "It is the wrong tool when the beat is a face, a holster, or a head-to-toe costume portrait. It is also the wrong tool if the human has become an unreadable speck (extreme long shot) or if you only needed to declare the building before the scene (establishing as a job).",
+  "Use wide to keep geography in play, then change size when a new fact requires a tighter sentence."
+ ],
+ "how": [
+  "Keep enough architecture, street, or weather that doors, paths, and weather remain readable. Bodies should not fill the height the way they do in a full-body portrait.",
+  "A 24mm in a room or a longer lens across a square can both be wide; the crop is whether place still speaks. Prompt: Wide shot of [Subject] in full environment, bodies small enough that place still speaks."
+ ],
+ "when": [
+  "Use it when you must not isolate yet: who can reach the door, how far the platform runs, whether two groups can see each other. Do not crop into a full-body fashion frame and call it wide, and do not use it as a blank postcard with no relation to the scene's paths."
+ ],
+ "vs_text": [
+  "A Full Body makes the complete figure the subject, head to toe, place as a border. A Long Shot is the person-in-world size: full figure plus geography, still a locatable human.",
+  "An Extreme Long Shot is speck-scale land. An Establishing Shot is a where-and-when job that often uses a wide.",
+  "A Master Shot is the action skeleton, which may be wide if blocking needs it. Wide is the environment-forward coverage attitude, not a synonym for those four."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Full Body (person fills the height) or a Long Shot labeled wide with no coverage job. The tell is a costume portrait, or a speck landscape with no scene paths.",
+  "Fix: place still speaks, bodies small enough to keep the map, geography that the next cut can use."
+ ],
+ "prompt_intro": [
+  "Say full environment and small bodies. Example: Wide shot of [Subject] in full environment, bodies small enough that place still speaks.",
+  "Name the door, the street, the weather. Do not write head to toe hero, mid-thigh cowboy, or speck.",
+  "For video, hold the geography; a tiny figure motion is enough."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/long-shot",
+   "title": "Long Shot",
+   "blurb": "Place a human in a world that could ignore them."
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot",
+   "blurb": "Open a scene. Tell us where and when."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot",
+   "blurb": "Scale is the emotion."
+  }
+ ],
+ "prompt_example": "Wide shot of [Subject] in full environment, bodies small enough that place still speaks.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Wide+shot+of+[Subject]+in+full+environment,+bodies+small+enough+that+place+still+speaks.",
+ "in_film_text": [
+  "*Once Upon a Time in the West* lets station and desert speak while bodies remain small enough that place is the sentence. *Lawrence of Arabia* can sit in this band when geography is still coverage, not yet a speck-scale subject.",
+  "Grammar: keep the map; do not portrait."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Wide Shot in film?",
+   "a": "A wide shot shows the subject in a full environment, with bodies small enough that place still speaks. It is environment-forward coverage, not a synonym for full body, long shot, or establishing shot."
+  },
+  {
+   "q": "Wide Shot vs Full Body",
+   "a": "Full body is a complete figure as the subject, head to toe, with environment as a readable border. A wide shot keeps place in charge: doors, streets, and weather remain the sentence, and people are small enough not to isolate yet. If the person fills the frame height, you are in full body, not wide."
+  },
+  {
+   "q": "When should I use Wide Shot?",
+   "a": "Use it when geography must stay in play and you should not isolate yet. Do not use it as a head-to-toe portrait, and do not use it when scale should go to a speck."
+  },
+  {
+   "q": "How do I prompt Wide Shot for AI image or video?",
+   "a": "Write Wide shot of [Subject] in full environment, bodies small enough that place still speaks. Name architecture and weather. Keep people from filling the height of the frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/long-shot",
+   "title": "Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/wide-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/wide-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Wide Shot: Definition and Examples",
+  "description": "A wide shot shows the subject in full environment, with bodies small enough that place still speaks. It is environment-forward coverage: do not isolate yet. D",
+  "og_title": "Wide Shot: Definition and Examples"
+ }
+}

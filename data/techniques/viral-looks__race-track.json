@@ -1,0 +1,125 @@
+{
+ "category": "viral-looks",
+ "slug": "race-track",
+ "path": "/cinematic-techniques/viral-looks/race-track",
+ "title": "Race Track",
+ "aliases": [],
+ "definition": "Race track, the race track look, pins a body or a machine to circuit geometry: oval, painted curbs, catch fencing, grandstands, speed as a closed loop. The oval is the set, and a car on a generic highway is not the recipe.",
+ "narrative": [
+  "Sport, pursuit, a character who only feels alive on a lap: the camera is wide enough or high enough to read the loop, or telephoto-compressed on the back straight with the paint still proving it is a circuit. Road-rush is tarmac POV.",
+  "This is the stadium of speed. It is the wrong tool on an open road with no barriers, and the wrong tool if sponsor type becomes readable.",
+  "Letters garble. Show the paint that only a track has."
+ ],
+ "how": [
+  "High enough or wide enough to read the oval, 24mm from the infield, or 135mm compressed on the straight. Painted curbs, catch fence, grandstand.",
+  "Heat haze or motion on the cars. No readable sponsor type.",
+  "Prompt: Race-track world of [Subject], oval geometry, painted curbs, grandstands, speed as a closed loop."
+ ],
+ "when": [
+  "A lap, a pursuit that is also sport, a character stranded in the infield. Do not use it on a generic highway."
+ ],
+ "vs_text": [
+  "Road Rush is the rushing tarmac POV. Car Chasing is pursuit coverage.",
+  "Race track is the closed loop as production design: oval, paint, stands. If you cannot see the circuit, you are on a road, not a track."
+ ],
+ "mistakes": [
+  "A car on a generic highway, or readable logos. The tell is no oval and no paint.",
+  "Fix it: curbs, fencing, grandstands, closed loop."
+ ],
+ "prompt_intro": [
+  "Show the oval, then the person or car. Race-track world of [Subject], oval geometry, painted curbs, grandstands, speed as a closed loop.",
+  "Add curbs, catch fence, stands, heat haze, no sponsor letters. Highway is illegal."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/road-rush",
+   "title": "Road Rush",
+   "blurb": "The road is the subject."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/car-chasing",
+   "title": "Car Chasing",
+   "blurb": "Two machines, one argument."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Race-track world of [Subject], oval geometry, painted curbs, grandstands, speed as a closed loop.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Race-track+world+of+[Subject],+oval+geometry,+painted+curbs,+grandstands,+speed+as+a+closed+loop.",
+ "in_film_text": [
+  "*Grand Prix* (1966) treats the circuit as architecture. *Ford v Ferrari* puts bodies and machines inside that paint and those stands.",
+  "A closed loop of speed. Grammar, not a copied corner."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Race Track in film?",
+   "a": "A location look: circuit geometry, painted curbs, grandstands, speed as a closed loop. The oval is the set, not a highway."
+  },
+  {
+   "q": "Race Track vs Road Rush",
+   "a": "Road rush is POV speed on tarmac. Race track is the stadium of that speed: oval, paint, stands. If you cannot read the loop, you wanted road rush or a chase."
+  },
+  {
+   "q": "When should I use Race Track?",
+   "a": "Sport, pursuit, a lap that is the world. Skip generic highways."
+  },
+  {
+   "q": "How do I prompt Race Track for AI image or video?",
+   "a": "Name oval, curbs, stands, then: Race-track world of [Subject], oval geometry, painted curbs, grandstands, speed as a closed loop. Forbid sponsor type."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/road-rush",
+   "title": "Road Rush"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/car-chasing",
+   "title": "Car Chasing"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/race-track-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/race-track-race-track-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/race-track.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/race-track/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/car-chasing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/race-track-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/road-rush-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Race Track Look: Definition and Examples",
+  "description": "Race track, the race track look, pins a body or a machine to circuit geometry: oval, painted curbs, catch fencing, grandstands, speed as a closed loop. The ov",
+  "og_title": "Race Track Look: Definition and Examples"
+ }
+}

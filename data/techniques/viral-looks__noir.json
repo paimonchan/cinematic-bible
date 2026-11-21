@@ -1,0 +1,121 @@
+{
+ "category": "viral-looks",
+ "slug": "noir",
+ "path": "/cinematic-techniques/viral-looks/noir",
+ "title": "Noir",
+ "aliases": [],
+ "definition": "Noir, the noir preset look, is wet streets, venetian gobos, and a crime already in the lighting: a motivated hard key, black pools, a face half-deleted. Night is moral, and a dark photo with teal is not this.",
+ "narrative": [
+  "Crime, conscience, a city that judges: one practical in the deep, smoke optional, contrast as law. The viral-named version of film-noir grammar.",
+  "It can stay silver, or go wet neon if you say so. A sitcom kitchen does not want venetian blinds unless the joke is noir.",
+  "It is the wrong tool when the key is soft and the blacks are mush. That is moody, not noir.",
+  "If you wanted color-era melancholy, say neo-noir."
+ ],
+ "how": [
+  "Eye height or slightly low, 35mm, lock-off. Motivated hard key, Gobo Lighting slashes, Wet-Down asphalt, face half in black.",
+  "One practical in the deep. Prompt: Noir look on [Subject], wet streets, venetian gobos, a crime already in the lighting."
+ ],
+ "when": [
+  "A crime beat, a conscience still, a city that judges. Do not use it as a soft dark grade, and do not use it in a sitcom kitchen unless the joke is the blinds."
+ ],
+ "vs_text": [
+  "Film Noir is the 1940s crime language this preset compresses. Neo-Noir adds color-era neon and later tech.",
+  "Noir as a named recipe is the wet street, the gobo, the hard key. If the blacks are mush, you shot moody, not this."
+ ],
+ "mistakes": [
+  "A dark teal photo, or a soft key. The tell is mushy blacks.",
+  "Fix it: hard motivated key, gobo slashes, wet street, a face half gone."
+ ],
+ "prompt_intro": [
+  "Hard key, gobo, wet ground. Noir look on [Subject], wet streets, venetian gobos, a crime already in the lighting.",
+  "Add 35mm lock-off, motivated hard key, slashes, face half-deleted, one deep practical. No teal mush."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/neo-noir",
+   "title": "Neo-Noir",
+   "blurb": "Noir after color was invented."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Noir look on [Subject], wet streets, venetian gobos, a crime already in the lighting.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Noir+look+on+[Subject],+wet+streets,+venetian+gobos,+a+crime+already+in+the+lighting.",
+ "in_film_text": [
+  "*The Third Man* is hard night, wet stone, moral shadow. *Drive* is the color-era cousin you may borrow if you specify neon.",
+  "Shadow is the sentence. Not a still to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Noir in film?",
+   "a": "A named night recipe: wet streets, venetian gobos, hard motivated key, crime already in the lighting. It is contrast law, not a dark LUT."
+  },
+  {
+   "q": "Noir vs Neo-Noir",
+   "a": "Film noir and this preset can stay silver. Neo-noir retools the same guilt in color and later tech. If you want neon melancholy, say neo-noir. If you want gobos and wet black, this is the recipe."
+  },
+  {
+   "q": "When should I use Noir?",
+   "a": "Crime, conscience, a judging city. Skip sitcom kitchens and soft dark grades."
+  },
+  {
+   "q": "How do I prompt Noir for AI image or video?",
+   "a": "Hard key, wet street, then: Noir look on [Subject], wet streets, venetian gobos, a crime already in the lighting. Keep contrast as law. Do not add teal mush."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/neo-noir",
+   "title": "Neo-Noir"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/noir.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/noir/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Noir Preset Look: Definition and Examples",
+  "description": "Noir, the noir preset look, is wet streets, venetian gobos, and a crime already in the lighting: a motivated hard key, black pools, a face half-deleted. Night",
+  "og_title": "Noir Preset Look: Definition and Examples"
+ }
+}

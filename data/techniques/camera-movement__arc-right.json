@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "arc-right",
+ "path": "/cinematic-techniques/camera-movement/arc-right",
+ "title": "Arc Right",
+ "aliases": [],
+ "definition": "An arc right is a partial orbit to the right, usually about a quarter turn, with the lens remaining on the subject. Background slides while eyeline and distance stay roughly constant.",
+ "narrative": [
+  "Same law as arc left, other side. The rightward curve can hide or reveal a gun, a window, a third person.",
+  "Choose the direction that produces the new fact, then stop. It is the wrong tool if a linear truck would keep a moving walker framed, or if you meant to inspect every side of a product."
+ ],
+ "how": [
+  "Curved travel, constant radius, always facing the figure. Do not let the path straighten into a dolly-right.",
+  "Prompt a 90-degree arc right around the subject, curved travel, continuous eyeline on the figure."
+ ],
+ "when": [
+  "Use it as arc left, other side. Concrete beat: arcing right off a speaker until the listener's face takes the key from a new window.",
+  "Do not keep circling."
+ ],
+ "vs_text": [
+  "Arc Left is the mirrored curve. 360-Degree Orbit is the full inspection.",
+  "Dolly Right is a straight X translate. Arc right is a short azimuth change that keeps the person as center."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Right or 360-Degree Orbit . The tell is a straight slide that changes distance, or a spin past the new fact.",
+  "The fix: curve, constant radius, stop at the new axis."
+ ],
+ "prompt_intro": [
+  "90-degree arc right around [Subject], curved travel, continuous eyeline on the figure. For motion: the camera arcs right about 90 degrees around [Subject], always facing them."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/arc-left",
+   "title": "Arc Left",
+   "blurb": "Change the axis of a conversation or reveal the other half of a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera arcs right about 90 degrees around [Subject], always facing them.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+arcs+right+about+90+degrees+around+[Subject],+always+facing+them.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Children of Men* relocates around bodies and vehicles so danger can enter from a new compass point without a cut. Pair it with the left-arc grammar in *Goodfellas* and *Atonement*: pick a side, change the wall, stop.",
+  "Mechanism, not a car to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Arc Right in film?",
+   "a": "It is a partial rightward orbit around a subject, camera still facing them, used to change background and face angle without a cut."
+  },
+  {
+   "q": "Arc Right vs Dolly Right",
+   "a": "Dolly right is a straight lateral truck. Arc right travels a curve so the camera's compass heading around the person changes while distance holds."
+  },
+  {
+   "q": "When should I use Arc Right?",
+   "a": "When the new wall, window, or listener is to the right around the subject. Do not complete a circle unless you wanted an orbit."
+  },
+  {
+   "q": "How do I prompt Arc Right for AI image or video?",
+   "a": "Write 90-degree arc right around [Subject], always facing them, constant radius. Name the new background that must appear."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/arc-left",
+   "title": "Arc Left"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/arc-right-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/arc-right-arc-right-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/arc-right.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/arc-right/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/arc-left-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/arc-right-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Arc Right Shot: Definition and Examples",
+  "description": "An arc right is a partial orbit to the right, usually about a quarter turn, with the lens remaining on the subject. Background slides while eyeline and distan",
+  "og_title": "Arc Right Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "category": "color",
+ "slug": "color-shift",
+ "path": "/cinematic-techniques/color/color-shift",
+ "title": "Color Shift",
+ "aliases": [
+  "Color threshold",
+  "B&W/color transition"
+ ],
+ "definition": "A color shift effect is a change of color state that the audience is meant to notice: monochrome to hue, one world to another, or a slide of temperature during the shot. Color is the event, not a hidden LUT.",
+ "narrative": [
+  "Dorothy opens a door and the world gains hue. A zone, a lie, a memory: the threshold can be a cut, a doorway, or a grade that travels inside the take.",
+  "The audience crosses with the character. A global saturation ramp is different from a color world revealed through a door.",
+  "It is the wrong tool when the film simply has more than one static Palette across chapters. Palettes can sit still; a shift is a change you watch.",
+  "It is also the wrong tool for Cross Process or Split Toning that never move. If the beat is one loud world from the first frame, you wanted Hyper-Saturation or a locked palette, not a shift."
+ ],
+ "how": [
+  "Choose whether the change occurs across a cut, through an opening, or gradually inside the image. Match production design and exposure so the arrival of color (or of a new temperature) feels intended.",
+  "If you go from grey to hue, expose the grey chapter so the later color has somewhere to live. Prompt: Color shift across [Subject], hues sliding mid-shot or mid-grade, a world that changes temperature in front of us.",
+  "For video: The grade around [Subject] shifts hue during the shot, warmth turning cold or the reverse."
+ ],
+ "when": [
+  "Use it when color is the event: a door onto a new world, a lie that changes temperature, a zone. Do not use it as a random hue drift, and do not call two static chapter palettes a shift unless we watch the change."
+ ],
+ "vs_text": [
+  "Palette assigns stable hue systems to strands or places. Split Toning is a static two-hue curve.",
+  "Cross Process is a skewed primary look. Monochrome is a state you might leave.",
+  "Color-shift is the transition."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a static Palette or a Split Toning that never moves. The tell is two looks in two scenes with no threshold, or a random hue drift.",
+  "Fix: a defined before-state, a defined after-state, and a visible crossing (door, cut, or traveling grade)."
+ ],
+ "prompt_intro": [
+  "Name the before and after. Color shift across [Subject], hues sliding mid-shot or mid-grade, a world that changes temperature in front of us.",
+  "For motion, say when it happens (through a door, during the take). Do not write a static LUT, and do not confuse it with split-tone."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/split-tone",
+   "title": "Split Toning",
+   "blurb": "Shadows and lights belong to different gods."
+  },
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process",
+   "blurb": "Wrong chemistry on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Inside a muted sepia workshop, a child opens a large door onto a richly colored greenhouse. Keep the interior sepia while the exterior already exists in color beyond the threshold. As the camera crosses the doorway, enter the full-color world. No dissolve or global color wash.",
+ "prompt_video_link": "/ai-video-generator?prompt=Inside+a+muted+sepia+workshop,+a+child+opens+a+large+door+onto+a+richly+colored+greenhouse.+Keep+the+interior+sepia+while+the+exterior+already+exists+in+color+beyond+the+threshold.+As+the+camera+crosses+the+doorway,+enter+the+full-color+world.+No+dissolve+or+global+color+wash.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Wizard of Oz* makes the farmhouse door a threshold into hue. *Stalker* changes visual treatment between the outside world and the Zone.",
+  "Hero retells events in different dominant colors; some transitions are chapter cuts, which is palette as much as shift. *Suspiria* (2018) lets color states mutate with the story.",
+  "Grammar of a threshold, not a still of a ruby shoe."
+ ],
+ "scenes": [
+  {
+   "film": "The Wizard of Oz",
+   "year": "1939",
+   "note": "Dorothy opens the farmhouse door onto the colorful world of Oz.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/color-shift/famous/00-the-wizard-of-oz-1939.jpg"
+  },
+  {
+   "film": "Stalker",
+   "year": "1979",
+   "note": "The visual treatment changes between the outside world and the Zone.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/color-shift/famous/01-stalker-1979.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a color shift in film?",
+   "a": "It is a noticeable change of color state: grey to hue, warm to cold, or one world-color to another. The change is the event, whether across a door, a cut, or a traveling grade."
+  },
+  {
+   "q": "Color Shift vs Split Toning",
+   "a": "Split toning is a stable pair of highlight and shadow hues. A color shift is a transition the audience watches. If the pair never moves, it is not a shift."
+  },
+  {
+   "q": "When should I use a color shift?",
+   "a": "Use it when crossing a world, a lie, or a memory should be visible as color. Skip it when each chapter simply has its own still palette."
+  },
+  {
+   "q": "How do I prompt a color shift for AI image or video?",
+   "a": "Name the before and after and the threshold. For video: the grade around [Subject] shifts hue during the shot, warmth turning cold or the reverse. For a still, show the crossing (a door, a wipe of hue). Forbid a static LUT."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/split-tone",
+   "title": "Split Toning"
+  },
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/075-monochrome-to-color-revelation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/color-shift-075-monochrome-to-color-revelation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/color-shift.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/color-shift/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/color-shift/famous/00-the-wizard-of-oz-1939.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/color-shift/famous/01-stalker-1979.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/075-monochrome-to-color-revelation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Color Shift Effect: Definition and Examples",
+  "description": "A color shift effect is a change of color state that the audience is meant to notice: monochrome to hue, one world to another, or a slide of temperature durin",
+  "og_title": "Color Shift Effect: Definition and Examples"
+ }
+}

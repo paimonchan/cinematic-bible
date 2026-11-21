@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "blue-hour",
+ "path": "/cinematic-techniques/lighting/blue-hour",
+ "title": "Blue Hour",
+ "aliases": [],
+ "definition": "Blue hour in blue hour cinematography is cool ambient twilight before sunrise or after sunset, when the sun is below the horizon but the sky still glows. There is no hard sunlight; the sky is a large cool source, and warm practicals often kick in.",
+ "narrative": [
+  "Day is gone but the sky still works as a wrap. Cities mix cobalt air with sodium, tungsten, and neon.",
+  "Crime and melancholy exteriors use this mix because faces can be cool while windows go warm. It is the wrong tool if you still want a sun disk raking the ground.",
+  "That is golden hour or late sun. A blue grade on night black is not blue hour.",
+  "You need residual sky luminance."
+ ],
+ "how": [
+  "Expose for the glowing sky as a large, soft, overhead-to-side source, Kelvin high and cool. Add warm practicals (streetlights, windows, signs) as small hard or semi-hard accents.",
+  "Hardness of the wrap is soft; hardness of the lamps is whatever they are. Color contrast is the point: cool ambient versus warm fixtures.",
+  "Prompt: Blue hour wrap on [Subject], deep cobalt sky still glowing, warm practicals kicking in."
+ ],
+ "when": [
+  "Use it when the sun is down but the sky still holds, a city street, a platform, a rooftop. Do not use it for a hard sunset backlight."
+ ],
+ "vs_text": [
+  "Golden hour still has directional warm sun. Neon practicals often appear inside blue hour as the warm or magenta notes.",
+  "Available light at this time is exactly this mix if you add nothing. Cool blue is a grade; blue hour is a real sky condition.",
+  "Motivated lighting can fake it with large cool overheads plus warm lamps."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is golden hour or night-for-night black. The tell is long warm sun shadows, or a sky with no glow.",
+  "Fix it by killing the sun, cooling the wrap, and turning practicals on against a still-bright sky."
+ ],
+ "prompt_intro": [
+  "Keep the sky luminous and cool. Use: \"Blue hour wrap on [Subject], deep cobalt sky still glowing, warm practicals kicking in.\" Forbid a visible sun disk and a black night sky with no residual light."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour",
+   "blurb": "You have twenty minutes of truth."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals",
+   "blurb": "The city is the lighting department."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Blue hour wrap on [Subject], deep cobalt sky still glowing, warm practicals kicking in, Mann twilight melancholy.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Blue+hour+wrap+on+[Subject],+deep+cobalt+sky+still+glowing,+warm+practicals+kicking+in,+Mann+twilight+melancholy.",
+ "in_film_text": [
+  "*Heat* and *Collateral* are built on Los Angeles twilight, digital-friendly cobalt air with sodium and tungsten. *Drive* uses the same urban mix of residual sky and signs.",
+  "The sky has to still be there."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is blue hour in film?",
+   "a": "Cool twilight before sunrise or after sunset, with the sun down and the sky still glowing. Warm practicals often contrast with that cool wrap."
+  },
+  {
+   "q": "Blue hour vs golden hour",
+   "a": "Blue hour has no hard sun and a cool sky. Golden hour has the sun just above the horizon as a warm directional source with long shadows."
+  },
+  {
+   "q": "When should I use blue hour?",
+   "a": "Use it for urban or exterior twilight when the sky still works and lamps are coming on. Skip it if you need raking sun."
+  },
+  {
+   "q": "How do I prompt blue hour for AI image or video?",
+   "a": "Specify a deep cobalt sky still glowing, no sun disk, warm practicals kicking in. Soft cool wrap plus small warm fixtures."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/blue-hour.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/blue-hour/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Blue Hour Cinematography: Definition and Examples",
+  "description": "Blue hour in blue hour cinematography is cool ambient twilight before sunrise or after sunset, when the sun is below the horizon but the sky still glows. Ther",
+  "og_title": "Blue Hour Cinematography: Definition and Examples"
+ }
+}

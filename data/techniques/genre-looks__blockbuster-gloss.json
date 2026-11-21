@@ -1,0 +1,125 @@
+{
+ "category": "genre-looks",
+ "slug": "blockbuster-gloss",
+ "path": "/cinematic-techniques/genre-looks/blockbuster-gloss",
+ "title": "Blockbuster Gloss",
+ "aliases": [],
+ "definition": "Blockbuster cinematography is high-contrast, billboard-readable coverage: clean skies or designed weather, a heroic rim on hair and shoulder, volumetric shafts, and a grade that often splits teal shadow from warm skin. The shot must still parse at poster size.",
+ "narrative": [
+  "Adventure as a still that could sell the film. Faces are shaped.",
+  "Horizons are clean. Dust and haze exist to carry god-rays, not to hide information.",
+  "39 anamorphic, but the finish is expensive contrast, not empty duration. It is the wrong tool when thought needs space or when cheapness is the truth.",
+  "Arthouse leaves headroom and waits. Stylistic Suck would be dishonest here in reverse: polish is the contract.",
+  "Teal and Orange is a grade you can apply to anything. Gloss is the whole package: rim, scale, cleanliness."
+ ],
+ "how": [
+  "Key plus a strong backlight rim. Add haze for Volumetric Light shafts.",
+  "Keep skies clean or dramatically designed, not stained by accident. 24mm to 40mm for scale, longer glass for faces if the format is large.",
+  "Grade: expensive contrast, often teal-orange, highlights rolled but still bright. Prompt expensive contrast, clean skies, heroic rim, IMAX-scale finish, adventure poster in motion."
+ ],
+ "when": [
+  "Use it when the shot must play on a billboard and the world should look funded. Do not use it for a quiet empty interior, a vérité interview, or a decaying porch."
+ ],
+ "vs_text": [
+  "Blockbuster Gloss is rim, scale, and clean contrast. Teal and Orange is only the grade.",
+  "Volumetric Light is only the shaft. Arthouse is the opposite contract: patience and empty frame.",
+  "Maximalism packs pattern. Gloss can be relatively simple, just expensive.",
+  "Dystopian dirties the civic future. Gloss polishes the adventure."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Arthouse emptiness or a Teal and Orange grade on a poorly lit face. The tell is no rim, stained accidental skies, and a frame that would not read as a poster.",
+  "Fix: add a backlight rim, clean the sky, and raise the contrast until the silhouette holds at small size."
+ ],
+ "prompt_intro": [
+  "Blockbuster gloss on [Subject], expensive contrast, clean skies, heroic rim, volumetric haze, IMAX-scale finish, adventure poster in motion. Name the rim and the horizon.",
+  "Do not prompt odd headroom or mixed unstyled color."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light",
+   "blurb": "Air has to be photographed, not just the subject."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Blockbuster gloss on [Subject], expensive contrast, clean skies, heroic rim, IMAX-scale finish, adventure poster in motion.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Blockbuster+gloss+on+[Subject],+expensive+contrast,+clean+skies,+heroic+rim,+IMAX-scale+finish,+adventure+poster+in+motion.",
+ "in_film_text": [
+  "*Mad Max: Fury Road* (hard sun, rims, desert contrast built for large screens). *Dune* (2021) (volumetric shafts, monumental wides, controlled haze).",
+  "*Skyfall* (poster-clear action geography, expensive night and landscape). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Blockbuster Gloss in film?",
+   "a": "A large-scale adventure finish: high contrast, clean or designed weather, a heroic rim, volumetric shafts, and billboard-readable geography. The image is built to sell and to parse far from the screen."
+  },
+  {
+   "q": "Blockbuster Gloss vs Arthouse",
+   "a": "Gloss fills and shapes: rim, contrast, poster horizon. Arthouse leaves space, odd headroom, and duration. One is afraid of emptiness. The other uses emptiness as the point."
+  },
+  {
+   "q": "When should I use Blockbuster Gloss?",
+   "a": "When the beat must read as a funded adventure still. Skip it for vérité, for decaying humidity, for empty arthouse holds, or for a teal-orange grade with no rim and no geography."
+  },
+  {
+   "q": "How do I prompt Blockbuster Gloss for AI image or video?",
+   "a": "Write: Blockbuster gloss on [Subject], expensive contrast, clean skies, heroic rim, volumetric haze, IMAX-scale finish. Name the horizon. Do not ask for odd headroom or unstyled mixed color."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/blockbuster-gloss.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/blockbuster-gloss/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Blockbuster Cinematography: Definition and Examples",
+  "description": "Blockbuster cinematography is high-contrast, billboard-readable coverage: clean skies or designed weather, a heroic rim on hair and shoulder, volumetric shaft",
+  "og_title": "Blockbuster Cinematography: Definition and Examples"
+ }
+}

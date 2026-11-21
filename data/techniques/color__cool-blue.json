@@ -1,0 +1,125 @@
+{
+ "category": "color",
+ "slug": "cool-blue",
+ "path": "/cinematic-techniques/color/cool-blue",
+ "title": "Cool Blue",
+ "aliases": [],
+ "definition": "A cool blue grade in cool color grade work shifts the image toward steel, cyan, or moonlight blues across shadows and often midtones. Warmth, if it survives, is reserved for a practical or a face that the story wants to save.",
+ "narrative": [
+  "Cold institutions, night, or alienation live in this family. A hospital, a CIA office, a pre-dawn street: the air has no honey.",
+  "Skin goes toward porcelain or grey-pink. One tungsten desk lamp, if you allow it, becomes the only hearth.",
+  "It is the wrong tool when you are faking night with underexposed sun. That is Day for Night , a capture trick, not only a blue LUT.",
+  "It is the wrong tool for sculpted moon as a key on a dark set: Moonlight Gel is a lighting decision. It is also the wrong tool if the complementary split of Teal and Orange is what you actually wanted (warm skin, teal air, not an overall steel wash)."
+ ],
+ "how": [
+  "Bias white balance or the grade toward high Kelvin in the mids and shadows. Hold or isolate a warm practical if the scene needs one hearth.",
+  "Keep skin just readable; full cyan faces look sick unless that is the line. Night windows and fluorescent rooms already help.",
+  "Prompt: Cool blue grade on [Subject], steel shadows, hospital or moonlight, warmth reserved for one practical if any."
+ ],
+ "when": [
+  "Use it for cold institutions, night, or alienation: a lawyer in a glass tower at 5 a.m., a clinic corridor. Do not use it as a synonym for day-for-night, and do not steel every romance interior."
+ ],
+ "vs_text": [
+  "Blue Hour is actual dusk light, a capture window. Day for Night turns daylight into a night reading.",
+  "Moonlight Gel is a cool key on set. Warm Amber is the opposing overall grade.",
+  "Teal and Orange keeps skin warm on purpose."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Teal and Orange (skin stays warm) or Day for Night (hard shadows from a high sun). The tell is peach faces against cyan, or daytime sky structure.",
+  "Fix: overall cool bias, maybe one warm practical, no high-sun day cues."
+ ],
+ "prompt_intro": [
+  "Name the steel and the reserved hearth. Cool blue grade on [Subject], steel shadows, hospital or moonlight, warmth reserved for one practical if any.",
+  "Specify whether skin goes cool or stays slightly protected. Do not write day-for-night sun, and do not add orange complementary punch unless you mean teal-orange."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/blue-hour",
+   "title": "Blue Hour",
+   "blurb": "Day is gone but the sky still works."
+  },
+  {
+   "path": "/cinematic-techniques/color/day-for-night",
+   "title": "Day for Night",
+   "blurb": "You cannot wait for night, or night must still show terrain."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Cool blue grade on [Subject], steel shadows, hospital or moonlight, warmth reserved for one practical if any.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cool+blue+grade+on+[Subject],+steel+shadows,+hospital+or+moonlight,+warmth+reserved+for+one+practical+if+any.",
+ "in_film_text": [
+  "*The Bourne Ultimatum* runs steel-green-blue through offices, streets, and stations so the institution never thaws. *Michael Clayton* uses cold corporate and night hues against the few warmer domestic scraps.",
+  "Grammar of withheld warmth, not a copied still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is cool blue in film?",
+   "a": "It is an overall cool color grade: steel, cyan, or moonlight blues in shadows and mids. Warmth is scarce and usually limited to a chosen practical."
+  },
+  {
+   "q": "Cool Blue vs Teal and Orange",
+   "a": "Teal-orange protects warm skin and splits the rest toward cyan. Cool blue chills the whole world, faces included unless you reserve one lamp. One is a complementary split. The other is a cold wash."
+  },
+  {
+   "q": "When should I use cool blue?",
+   "a": "Use it for institutions, night, or alienation. Skip it when you needed complementary punch, sculpted moon lighting, or a day-for-night capture."
+  },
+  {
+   "q": "How do I prompt cool blue for AI image or video?",
+   "a": "Write: Cool blue grade on [Subject], steel shadows, hospital or moonlight, warmth reserved for one practical if any. Forbid peach-and-teal complementary splits and obvious daytime sun."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/blue-hour",
+   "title": "Blue Hour"
+  },
+  {
+   "path": "/cinematic-techniques/color/day-for-night",
+   "title": "Day for Night"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/071-day-for-night-landscape-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cool-blue.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cool-blue/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/071-day-for-night-landscape-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cool Color Grade: Definition and Examples",
+  "description": "A cool blue grade in cool color grade work shifts the image toward steel, cyan, or moonlight blues across shadows and often midtones. Warmth, if it survives, ",
+  "og_title": "Cool Color Grade: Definition and Examples"
+ }
+}

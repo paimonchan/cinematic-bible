@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "pearl-earring",
+ "path": "/cinematic-techniques/viral-looks/pearl-earring",
+ "title": "Pearl Earring",
+ "aliases": [],
+ "definition": "Pearl earring, the pearl earring look, is a Dutch interior as grade: one north window, dark earth ground, skin like painted light, a small specular on a jewel. One window, one jewel, one look, and it is not a replica of a copyrighted painting.",
+ "narrative": [
+  "Portraits, hush, a character who should feel studied. The head turns.",
+  "Eyes go to camera or just off. The wrap is cloth, not a costume joke.",
+  "The pearl is a catchlight with a job. Action ruins it.",
+  "A second practical competing with the window ruins it. It is the wrong tool in a night club, a chase, or a beauty-dish studio.",
+  "If the room is not the lamp, you missed Vermeer. Do not copy the original painting's exact pose and turban as a replica."
+ ],
+ "how": [
+  "50mm to 85mm, eye height, lock-off. Single window camera-left, cool daylight, no beauty dish, no other practicals.",
+  "Dark earth walls. Small specular on an earring or equivalent jewel.",
+  "Head turned. Prompt: Pearl-earring portrait of [Subject], Vermeer window, turban implied, a quiet Dutch interior as grade."
+ ],
+ "when": [
+  "A quiet portrait, a study, a face that should feel painted by daylight. Do not use it for action, and do not replica the famous painting's exact pose."
+ ],
+ "vs_text": [
+  "Window Light is the source without the Dutch pigment law. Rembrandt Lighting is the triangle of cheek light from a higher, more sculpted key.",
+  "Pearl earring is cooler, quieter, jewel as a point, interior as grade."
+ ],
+ "mistakes": [
+  "A girl with a big earring in studio light, or a replica of the painting. The tell is a beauty dish and a costume turban as a joke.",
+  "Fix it: room as lamp, cool window, jewel as catchlight, new face."
+ ],
+ "prompt_intro": [
+  "One window, then the face. Pearl-earring portrait of [Subject], Vermeer window, turban implied, a quiet Dutch interior as grade.",
+  "Add 85mm lock-off, cool daylight camera-left, dark earth ground, small specular on the jewel, no beauty dish. New person, not a replica pose."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/window-light",
+   "title": "Window Light",
+   "blurb": "Day interiors without looking lit."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rembrandt",
+   "title": "Rembrandt Lighting",
+   "blurb": "Classic dramatic portrait."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Pearl-earring portrait of [Subject], Vermeer window, turban implied, a quiet Dutch interior as grade.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Pearl-earring+portrait+of+[Subject],+Vermeer+window,+turban+implied,+a+quiet+Dutch+interior+as+grade.",
+ "in_film_text": [
+  "*Girl with a Pearl Earring* (2003) restages the window-and-jewel grammar on a new performance. Use window, pigment, jewel on a new person.",
+  "Do not copy the painting as a fake."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pearl Earring in film?",
+   "a": "A portrait recipe from Dutch interior grammar: one window, dark ground, painted skin, a jewel as a small specular. It is lighting and color, not a copy of a painting."
+  },
+  {
+   "q": "Pearl Earring vs Rembrandt Lighting",
+   "a": "Rembrandt is a sculpted key that leaves a triangle on the shadow cheek. Pearl earring is cooler north-window light, quieter pigment, jewel as a point. Related lamps, different rooms."
+  },
+  {
+   "q": "When should I use Pearl Earring?",
+   "a": "Hush portraits and studied faces. Skip action, clubs, and any replica of the famous pose."
+  },
+  {
+   "q": "How do I prompt Pearl Earring for AI image or video?",
+   "a": "Single window camera-left, 85mm, then: Pearl-earring portrait of [Subject], Vermeer window, turban implied, a quiet Dutch interior as grade. Forbid extra practicals and replica posing."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/window-light",
+   "title": "Window Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rembrandt",
+   "title": "Rembrandt Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pearl-earring.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pearl-earring/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Pearl Earring Look: Definition and Examples",
+  "description": "Pearl earring, the pearl earring look, is a Dutch interior as grade: one north window, dark earth ground, skin like painted light, a small specular on a jewel",
+  "og_title": "Pearl Earring Look: Definition and Examples"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "category": "genre-looks",
+ "slug": "animation",
+ "path": "/cinematic-techniques/genre-looks/animation",
+ "title": "Animation",
+ "aliases": [],
+ "definition": "Animation cinematography constructs light and motion instead of capturing them: graphic volume, designed keys, and movement as drawing, paint, or stepped CG, not as a photographed exposure. The world is built. Lens physics appear only if you choose them.",
+ "narrative": [
+  "A drawing can hold a smear. A painted film can ignore a 180-degree shutter.",
+  "*Spider-Verse* can step the action and print halftone. Kaguya can let charcoal dissolve.",
+  "The 'camera' is a viewpoint in a constructed space. It is not Pixel Art (discrete sampling and a locked palette) and not Stop Motion (physical puppets moved a frame at a time).",
+  "Those are specific construction methods. Animation as a look means designed light and graphic motion, in 2D, 3D, or hybrid."
+ ],
+ "how": [
+  "Decide the construction: 2D volumes, CG with graphic shaders, or mixed. Light is keyed in the design, not motivated only by a set practical unless you invent one.",
+  "Motion: smears, holds, stepped frame rates, or full 24fps. Do not default to photoreal ray-traced blur unless that is the film.",
+  "Prompt graphic volume, designed light, motion as drawing rather than photography."
+ ],
+ "when": [
+  "Use it when the world must be constructed, not captured. Do not use it as a filter on live action that still wants real lens physics, and do not collapse it into pixel tiles or puppet stop-motion unless that is the method."
+ ],
+ "vs_text": [
+  "Animation is constructed motion and light. Pixel Art is tiled, paletted sampling.",
+  "Stop Motion is physical increment. Video Game is playable camera logic (follow cam, HUD, collision), which may be animated or live-action dressed as a game.",
+  "A photoreal CG shot that imitates a 50mm still is animation as production, not this graphic look."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is photoreal live action, Pixel Art , or Stop Motion . The tell is a 50mm bokeh plate, chunky sprites, or puppet seams you did not want.",
+  "Fix: specify the graphic medium, design the key as paint or shader, and choose smear or stepped motion."
+ ],
+ "prompt_intro": [
+  "Animated treatment of [Subject], graphic volume, designed light, motion as drawing rather than photography. Name the medium (halftone, charcoal, cel, graphic CG).",
+  "Do not ask for photoreal lens bokeh unless that is the construction."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/pixel-art",
+   "title": "Pixel Art",
+   "blurb": "The world is tiles."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/stop-motion",
+   "title": "Stop Motion",
+   "blurb": "Motion should feel made."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Animated cinematic treatment of [Subject], graphic volume, designed light, motion as drawing rather than photography.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Animated+cinematic+treatment+of+[Subject],+graphic+volume,+designed+light,+motion+as+drawing+rather+than+photography.",
+ "in_film_text": [
+  "Spider-Man: Into the *Spider-Verse* (stepped motion, graphic halftone, designed light). *The Tale of the Princess Kaguya* (charcoal and watercolor as cinematography).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Animation in film?",
+   "a": "A constructed look: light and motion are designed (drawn, painted, or shaded), not captured through a lens, unless you deliberately simulate a lens. Graphic volume replaces photographic exposure."
+  },
+  {
+   "q": "Animation vs Pixel Art",
+   "a": "Pixel art locks sampling and palette into visible tiles. Animation may be fluid charcoal, cel, or graphic 3D. Both are constructed. Only pixel art makes the pixel the unit of the world."
+  },
+  {
+   "q": "When should I use Animation?",
+   "a": "When the world cannot or should not be a photographed place. Skip it if you want a real lens, if you want visible tiles, or if you want puppet stop-motion specifically."
+  },
+  {
+   "q": "How do I prompt Animation for AI image or video?",
+   "a": "Write: Animated treatment of [Subject], graphic volume, designed light, motion as drawing rather than photography. Name charcoal, cel, or halftone. Do not request photoreal bokeh by default."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/pixel-art",
+   "title": "Pixel Art"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/stop-motion",
+   "title": "Stop Motion"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/150-stop-motion-animation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/animation.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/animation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/150-stop-motion-animation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Animation Cinematography: Definition and Examples",
+  "description": "Animation cinematography constructs light and motion instead of capturing them: graphic volume, designed keys, and movement as drawing, paint, or stepped CG, ",
+  "og_title": "Animation Cinematography: Definition and Examples"
+ }
+}

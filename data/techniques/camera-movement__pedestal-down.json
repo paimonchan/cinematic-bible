@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "pedestal-down",
+ "path": "/cinematic-techniques/camera-movement/pedestal-down",
+ "title": "Pedestal Down",
+ "aliases": [
+  "pedestal up"
+ ],
+ "definition": "A pedestal down lowers the entire camera vertically without changing its tilt. The descent stays on one axis: a calm drop through the same look, not a nod and not a crane swoop.",
+ "narrative": [
+  "Return to human height after a high formal view, or sit the camera down to a child, a table, a wound. Because tilt is constant, the world does not bow; we simply stand lower in it.",
+  "It is the wrong tool when you must look down as you drop, or when the arm should swing over a railing. If pitch changes, you left the pedestal."
+ ],
+ "how": [
+  "Translate on Y only. Keep tilt, and usually keep yaw.",
+  "Vertical parallax reverses the up-move: architecture climbs the frame. Prompt a pedestal down, camera lowering vertically, no tilt, a calm descent through the same axis."
+ ],
+ "when": [
+  "Use it to return to human height after a high formal view. Concrete beat: from a chandelier's height down to the couple, still looking along the ballroom, not down at the floor.",
+  "Do not tilt to keep them in frame; change height instead."
+ ],
+ "vs_text": [
+  "A Crane Down can arc, advance, and even hand off to a walk. A Tilt Down pitches from a fixed height.",
+  "Pedestal Up is the opposite column. Pedestal down sits the camera down while it keeps looking the same way."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Tilt Down or Crane Down . The tell is a nodding horizon or a curved path over furniture.",
+  "The fix: straight drop, tilt frozen, end at the new eyeline."
+ ],
+ "prompt_intro": [
+  "Pedestal down on [Subject], camera lowering vertically, no tilt, a calm descent through the same axis. For motion: the camera lowers straight down on a pedestal, keeping tilt constant, settling onto [Subject]."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down",
+   "blurb": "Arrive from god-view into a person."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-up",
+   "title": "Pedestal Up",
+   "blurb": "Change height without the drama of a crane arc."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera lowers straight down on a pedestal, keeping tilt constant, settling onto [Subject].",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+lowers+straight+down+on+a+pedestal,+keeping+tilt+constant,+settling+onto+[Subject].",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Barry Lyndon* favors formal, measured height and locked geometry over swooping arms. *2001: A Space Odyssey* again treats vertical station as a physical fact of the set.",
+  "Use them as tilt-locked descent grammar."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pedestal Down in film?",
+   "a": "It is a straight vertical lowering of the camera with tilt unchanged, so the lens occupies a lower station without nodding."
+  },
+  {
+   "q": "Pedestal Down vs Crane Down",
+   "a": "Crane down travels on an arm and often changes angle as it arrives. Pedestal down is a column drop: same pitch, new height."
+  },
+  {
+   "q": "When should I use Pedestal Down?",
+   "a": "When rank or scale should change by sitting the camera down, not by looking down. Do not use it to dive at a face from a rooftop."
+  },
+  {
+   "q": "How do I prompt Pedestal Down for AI image or video?",
+   "a": "Write camera lowers straight down on a pedestal, tilt constant, no arc. Name the start height and the settle."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-up",
+   "title": "Pedestal Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pedestal-down-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pedestal-down-pedestal-down-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pedestal-down.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pedestal-down/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-pedestal-up-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pedestal-down-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pedestal Down: Definition and Examples",
+  "description": "A pedestal down lowers the entire camera vertically without changing its tilt. The descent stays on one axis: a calm drop through the same look, not a nod and",
+  "og_title": "Pedestal Down: Definition and Examples"
+ }
+}

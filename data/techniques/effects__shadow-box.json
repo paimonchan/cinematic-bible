@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "shadow-box",
+ "path": "/cinematic-techniques/effects/shadow-box",
+ "title": "Shadow Box",
+ "aliases": [],
+ "definition": "Shadow-box cinematography tells the story in layered cut-outs, depth as stacked silhouettes, a diorama of darkness. Figures are unfilled, and distance is paper stacked in front of a hard backlight.",
+ "narrative": [
+  "A procession of blacks: a rider, a tree, a palace, each on its own plane. Use it when the scene should be read as theatre cut from card, not as a modeled room with fill.",
+  "It is the wrong tool for a single backlit person in a real location, and for a miniature that still has painted faces. If there is only one plane of black, you shot a silhouette.",
+  "If the model is fully dressed and scaled, you shot a diorama."
+ ],
+ "how": [
+  "Cut figures and architecture as separate layers. Space them in depth in front of a hard source.",
+  "No fill on the faces. Edges stay graphic.",
+  "Parallax between layers if the camera creeps. The source is behind.",
+  "The camera is in front. Color, if any, is in the backlight or in a few tinted planes, not in modeled skin.",
+  "Prompt a shadow-box of the subject: layered cut-outs, depth as stacked silhouettes, a diorama of darkness."
+ ],
+ "when": [
+  "Use it for the beat that should feel like a night play made of paper. Do not use it when the face must carry skin and eye light."
+ ],
+ "vs_text": [
+  "Silhouette is one backlit figure, usually in real space. A shadow box stacks many cut-outs.",
+  "Diorama is a miniature world with modeled volume. A shadow box is layers of black, not a tiny set with fill."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are a lone Silhouette and a lit Diorama . The tell is skin texture, or only one black plane.",
+  "The fix is stacked cut-outs, hard source behind, unfilled figures."
+ ],
+ "prompt_intro": [
+  "Shadow-box of [Subject], layered cut-outs, depth as stacked silhouettes, a diorama of darkness. Name several planes, a hard backlight, and no fill on the figures.",
+  "Ban painted faces and ban a single silhouette in a real street."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette",
+   "blurb": "Identity is less important than shape."
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama",
+   "blurb": "Shrink the epic until it fits a shelf."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Shadow-box of [Subject], layered cut-outs, depth as stacked silhouettes, a diorama of darkness.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Shadow-box+of+[Subject],+layered+cut-outs,+depth+as+stacked+silhouettes,+a+diorama+of+darkness.",
+ "in_film_text": [
+  "*The Adventures of Prince Achmed* is silhouette animation as stacked theatre. Kara Walker's language of cut-out processions is the still and installation cousin.",
+  "Grammar of layered black, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a shadow box in film?",
+   "a": "A shadow box tells the story in layered cut-outs. Depth is stacked silhouettes, like a diorama of darkness, not a filled naturalistic space."
+  },
+  {
+   "q": "Shadow box vs silhouette",
+   "a": "A silhouette is usually one backlit body. A shadow box is many cut-out planes stacked in depth. One is a figure. The other is paper theatre."
+  },
+  {
+   "q": "When should I use a shadow box?",
+   "a": "Use it when the scene should be read as stacked blacks: a procession, a fable, a night cut from card. Skip it when the face needs skin and a key."
+  },
+  {
+   "q": "How do I prompt a shadow box for AI image or video?",
+   "a": "Write Shadow-box of [Subject], layered cut-outs, depth as stacked silhouettes. Demand several planes, a hard backlight, and unfilled figures."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette"
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/shadow-box-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/shadow-box-shadow-box-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/shadow-box.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/shadow-box/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/shadow-box-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Shadow Box Cinematography: Definition and Examples",
+  "description": "Shadow-box cinematography tells the story in layered cut-outs, depth as stacked silhouettes, a diorama of darkness. Figures are unfilled, and distance is pape",
+  "og_title": "Shadow Box Cinematography: Definition and Examples"
+ }
+}

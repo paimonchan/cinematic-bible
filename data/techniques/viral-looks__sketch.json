@@ -1,0 +1,120 @@
+{
+ "category": "viral-looks",
+ "slug": "sketch",
+ "path": "/cinematic-techniques/viral-looks/sketch",
+ "title": "Sketch",
+ "aliases": [],
+ "definition": "Sketch, in sketch cinematography, is line on paper before paint: searching contours, hatching in the shadows, reserved paper in the lights, a drawing that still looks. Unfinished is the look, and a clean vector portrait is not.",
+ "narrative": [
+  "Process, memory, a story being invented: hands and eyes can be tighter than the room. Photographic structure sits underneath so it remains a shot of a person.",
+  "Canvas is paint. Sketch is the step before.",
+  "It is the wrong tool when you need finished oil, luxury-ad polish, or full animation. If there are no searching lines, it is an illustration, not a sketch."
+ ],
+ "how": [
+  "Portrait distance, 50mm to 85mm, lock-off. Paper-white as the highlight, graphite or ink line, hatching in shadow.",
+  "Do not finish into a clean illustration. Prompt: Sketch treatment of [Subject], line, paper tooth, unfinished hatching, a drawing that still looks."
+ ],
+ "when": [
+  "A process still, a memory being drawn, a story that is not finished. Do not use it as a clean vector cover."
+ ],
+ "vs_text": [
+  "Canvas is oil with bristle and tooth. Animation may be drawn throughout as motion.",
+  "Sketch is unfinished line on paper, photographic structure underneath. Hand Paint is wet color in the act."
+ ],
+ "mistakes": [
+  "A clean vector portrait, or a finished Canvas . The tell is no searching line.",
+  "Fix it: hatching, reserved paper, unfinished contours, a face that still looks."
+ ],
+ "prompt_intro": [
+  "Stop before the paint. Sketch treatment of [Subject], line, paper tooth, unfinished hatching, a drawing that still looks.",
+  "Add paper white in the lights, hatching in shadow, searching lines, eyes tighter than the room. No clean vector."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas",
+   "blurb": "The stock is paint."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation",
+   "blurb": "The world is constructed, not captured."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Sketch treatment of [Subject], line, paper tooth, unfinished hatching, a drawing that still looks.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Sketch+treatment+of+[Subject],+line,+paper+tooth,+unfinished+hatching,+a+drawing+that+still+looks.",
+ "in_film_text": [
+  "*Waltz with Bashir* uses drawn line as living coverage. *Loving Vincent*'s studies show the step before oil.",
+  "Unfinished is the point. Grammar, not a page to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Sketch in film?",
+   "a": "A pre-paint recipe: line, paper tooth, unfinished hatching, a drawing that still reads as a person. Unfinished is required."
+  },
+  {
+   "q": "Sketch vs Canvas",
+   "a": "Canvas is finished oil. Sketch stops at line and hatching. If you see bristle and wet lights, you wanted canvas."
+  },
+  {
+   "q": "When should I use Sketch?",
+   "a": "Process, memory, invention. Skip luxury covers and finished gallery stills."
+  },
+  {
+   "q": "How do I prompt Sketch for AI image or video?",
+   "a": "Portrait lock-off, then: Sketch treatment of [Subject], line, paper tooth, unfinished hatching, a drawing that still looks. Demand searching lines and reserved paper."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/sketch.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/sketch/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Sketch Cinematography: Definition and Examples",
+  "description": "Sketch, in sketch cinematography, is line on paper before paint: searching contours, hatching in the shadows, reserved paper in the lights, a drawing that sti",
+  "og_title": "Sketch Cinematography: Definition and Examples"
+ }
+}

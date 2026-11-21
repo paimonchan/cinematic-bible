@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "altered-state",
+ "path": "/cinematic-techniques/effects/altered-state",
+ "title": "Altered State",
+ "aliases": [],
+ "definition": "Altered state cinematography makes the mind the location: smear, afterimage, wrong color, unstable time, optics and cutting that no sober observer would report. It is a bundle of techniques motivated by consciousness, not a single filter name.",
+ "narrative": [
+  "Edges trail. Hue unhooks from the room.",
+  "A face leaves a stain. Focus and speed refuse to sit still.",
+  "The set may be an apartment. The picture is a nervous system.",
+  "Use it when perception is the plot: drugs, vertigo, dying, revelation. Pick a few physical tells and repeat them so the state has rules.",
+  "A smear plus a color unhook is a language. Everything at once is noise.",
+  "It is the wrong tool for a single clean optic (one fisheye, one flare) that the character would still recognize as the room. If the codec collapses, that is datamosh.",
+  "If two times overlay as density, that is double exposure. Altered state may borrow those, but it has to be motivated as seeing."
+ ],
+ "how": [
+  "Combine a short list: long shutter smear, step-printed time, wrong white balance, afterimages, a diopter or a distorting optic, occasional overlay. Keep the body of the subject readable enough to stay in the scene.",
+  "Prompt: perception bent, edges trailing, color unhooked from the room, as if consciousness is slipping, not a random glitch pack."
+ ],
+ "when": [
+  "A close interior where the frame warps as a character slips, trailing edges, hue wrong, time sticky. Do not apply it to a wide establishing shot that still has to map the street."
+ ],
+ "vs_text": [
+  "Dreamcore is a genre look of liminal rooms and childhood lighting gone wrong. Altered state is the perceptual event, often in an ordinary set.",
+  "Datamosh is codec collapse. Double Exposure is a stacked record.",
+  "Distortions are geometric lies in the glass. Altered state may include distortion, plus time and color that will not sit."
+ ],
+ "mistakes": [
+  "Wrong cousin: a single fisheye, a datamosh, or a dreamcore bedroom with no perceptual event. Tell: a clean room with one sticker effect, or total illegibility.",
+  "Fix: motivate two or three repeating tells, keep the subject locatable, let the room remain a room that is failing."
+ ],
+ "prompt_intro": [
+  "List the perceptual tells. Still: Altered-state image of [Subject], smear, afterimage, wrong color, time that will not sit still.",
+  "Video: The frame around [Subject] warps as if consciousness is slipping, edges trailing, color unhooked from the room."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore",
+   "blurb": "Nostalgia with the safety removed."
+  },
+  {
+   "path": "/cinematic-techniques/effects/datamosh",
+   "title": "Datamosh",
+   "blurb": "Break the file on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  }
+ ],
+ "prompt_example": "The frame around [Subject] warps as if consciousness is slipping, edges trailing, color unhooked from the room.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+frame+around+[Subject]+warps+as+if+consciousness+is+slipping,+edges+trailing,+color+unhooked+from+the+room.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Enter the Void* binds camera, smear, and color to a consciousness that will not stay in a body. *Requiem for a Dream* uses speed, close optics, and cutting as intoxication and crash.",
+  "*Fear and Loathing in Las Vegas* is the wide-angle, wrong-color cousin."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is altered state in film?",
+   "a": "Subjective photography in which smear, afterimage, color, and time report a mind rather than a sober room. It is a motivated bundle, not one optic."
+  },
+  {
+   "q": "Altered state vs distortions",
+   "a": "Distortions are geometric warps from glass or air. Altered state may use those, plus color and time errors, as consciousness. Distortion can be sober (a peephole). Altered state is not."
+  },
+  {
+   "q": "When should I use altered state?",
+   "a": "When the mind is the location. Do not use it as decoration on coverage that still has to be geographically clear."
+  },
+  {
+   "q": "How do I prompt altered state for AI image or video?",
+   "a": "Name two or three tells (trail, afterimage, wrong hue, sticky time) and say consciousness is slipping. Forbid a generic glitch overlay and keep the subject readable."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore"
+  },
+  {
+   "path": "/cinematic-techniques/effects/datamosh",
+   "title": "Datamosh"
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/altered-state-altered-state-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/altered-state.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/altered-state/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/datamosh-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Altered State Cinematography: Definition and Examples",
+  "description": "Altered state cinematography makes the mind the location: smear, afterimage, wrong color, unstable time, optics and cutting that no sober observer would repor",
+  "og_title": "Altered State Cinematography: Definition and Examples"
+ }
+}

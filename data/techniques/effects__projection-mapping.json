@@ -1,0 +1,146 @@
+{
+ "category": "effects",
+ "slug": "projection-mapping",
+ "path": "/cinematic-techniques/effects/projection-mapping",
+ "title": "Projections",
+ "aliases": [
+  "Reflective-screen projection"
+ ],
+ "definition": "Projections in projection mapping film put a pictured image onto a surface that the taking camera then photographs: front projection onto a retroreflective screen, rear projection behind a window or windshield, or video mapped onto architecture. The projector is a light source, and the set is also a screen.",
+ "narrative": [
+  "Actors stand on a rocky foreground. Behind them a desert plate is thrown, coaxial with the lens, onto Scotchlite.",
+  "Or a car process shot: performers in a cockpit, a plate on a screen beyond the glass. Or a city that wears moving faces.",
+  "Media is the set. Use it when a large environment must coexist with live foreground, or when architecture itself is the display.",
+  "Front projection and rear projection are in-camera composites. Mapping is the same family with a three-dimensional screen.",
+  "It is the wrong tool when you mean a double exposure (two records in the emulsion, no projector) or a digital backdrop that never hits a surface. A generated image can imitate the look.",
+  "It cannot prove a projector was used."
+ ],
+ "how": [
+  "Front projection: camera and projector aligned through a beam splitter, retroreflective screen, foreground lit so it does not wash the plate. Rear projection: a translucent screen behind the action, plate brightness matched to the foreground key.",
+  "Mapping: projectors registered to architecture, then recaptured. Prompt: projected imagery on walls or a screen behind [Subject], shared viewpoint, foreground lit to match, not a ghost overlay."
+ ],
+ "when": [
+  "A rocky foreground merging into a still desert panorama, performers lit to the horizon plate, locked wide. Do not drift the mountain independently of the camera, and do not stack a translucent face over the room unless you mean double exposure."
+ ],
+ "vs_text": [
+  "Double Exposure combines two photographic records without a projector writing on a set. Practical Lighting is lamps in the scene.",
+  "A projector can be a practical, but projection is imagery, not just illumination. Rear-projection driving in Hitchcock is the same family as *2001*'s Dawn of Man front projection: a plate on a surface, recaptured."
+ ],
+ "mistakes": [
+  "Wrong cousin: double exposure, or a floating hologram with no surface. Tell: a translucent overlay that ignores walls, mismatched vanishing points, or a background that parallax-slides against the foreground.",
+  "Fix: shared viewpoint, projection on a named surface, matched key, restrained plate motion."
+ ],
+ "prompt_intro": [
+  "Put the image on a surface. Example: Projected imagery crawling over [Subject] and architecture, a plate on a screen or faces on walls, foreground lit to match the projection, in-camera process not a double-exposure ghost."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting",
+   "blurb": "Let the set light the face."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A small practical-looking rocky foreground merges into an immense still desert panorama. Locked wide camera, performers lit to match the horizon photograph, subtle boundary between physical foreground and distant projected landscape. No drifting mountain geometry or independently moving horizon.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+small+practical-looking+rocky+foreground+merges+into+an+immense+still+desert+panorama.+Locked+wide+camera,+performers+lit+to+match+the+horizon+photograph,+subtle+boundary+between+physical+foreground+and+distant+projected+landscape.+No+drifting+mountain+geometry+or+independently+moving+horizon.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*2001: A Space Odyssey* uses front projection for Dawn of Man landscapes. *To Catch a Thief* and *Vertigo* use process projection for driving conversations.",
+  "*Blade Runner 2049* and *Ghost in the Shell* treat building-scale imagery as architecture."
+ ],
+ "scenes": [
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Dawn of Man environments combine foreground staging with projected landscape imagery.",
+   "image": ""
+  },
+  {
+   "film": "To Catch a Thief",
+   "year": "1955",
+   "note": "Driving conversations combine foreground performers with moving scenery.",
+   "image": ""
+  },
+  {
+   "film": "Vertigo",
+   "year": "1958",
+   "note": "Driving scenes use a controlled foreground against photographed surroundings.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is projection mapping in film?",
+   "a": "Throwing a pictured image onto a screen or onto architecture, then photographing the result. Front projection, rear projection, and mapped video all belong to this family."
+  },
+  {
+   "q": "Projections vs double exposure",
+   "a": "Double exposure stacks two records in the image. Projection writes one record onto a physical surface in the set. One is an overlay. The other is a lamp that is a picture."
+  },
+  {
+   "q": "When should I use projections?",
+   "a": "When the environment is a plate or the building is a display, and foreground performers must share that light. Do not use it as a synonym for any composite."
+  },
+  {
+   "q": "How do I prompt projections for AI image or video?",
+   "a": "Name the surface (screen, wall, windshield), keep a common viewpoint, match foreground light to the plate, and forbid a ghost overlay or drifting horizon."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/projection-mapping.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/projection-mapping/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Projection Mapping Film: Definition and Examples",
+  "description": "Projections in projection mapping film put a pictured image onto a surface that the taking camera then photographs: front projection onto a retroreflective sc",
+  "og_title": "Projection Mapping Film: Definition and Examples"
+ }
+}

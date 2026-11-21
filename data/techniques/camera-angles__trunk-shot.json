@@ -1,0 +1,141 @@
+{
+ "category": "camera-angles",
+ "slug": "trunk-shot",
+ "path": "/cinematic-techniques/camera-angles/trunk-shot",
+ "title": "Trunk Shot",
+ "aliases": [
+  "View from inside a container"
+ ],
+ "definition": "A trunk shot places the camera inside a car trunk or similar confined pit, looking up at the people who open it, with the lid and rim framing their downward looks. It is a located low viewpoint, not a generic look-up in a parking lot.",
+ "narrative": [
+  "The audience is the object or the concealed body. Two faces appear over a bright lid; they look down at us; the dark rim eats the edges.",
+  "Power and curiosity swap: the standing people have the height, the camera has the secret. Tarantino's crime grammar made the car trunk a signature, but any container (a crate, an instrument case) can host the same physics.",
+  "A Low Angle on a street has no lid. A Worm's-Eye View on a tower has no one looking into the lens.",
+  "If you cannot see the opening, you do not have the shot."
+ ],
+ "how": [
+  "Put a low camera in a trunk, a box, or an open-bottom set piece. Keep the container edge in frame on several sides.",
+  "Stage the lid's movement and aim the actors' eyelines at the same interior point. Daylight or a parking-lamp key from above is motivated by the open lid; the interior stays in shadow.",
+  "Prompt: trunk shot looking up from inside a car trunk or confined pit, rim framing the faces."
+ ],
+ "when": [
+  "Use it when someone is in the trunk, or when the reveal should come from inside a container. Concrete beat: two people pop a lid and lean in, looking down at the lens, dark rim against a bright sky.",
+  "Do not use it as a decorative low-angle on standing gangsters with no car."
+ ],
+ "vs_text": [
+  "Low Angle looks up without a container. Worm's-Eye View looks up at architecture from the dirt.",
+  "Object POV can live inside a thing, but usually as the thing moving through the world, not as people opening it. Point of View of a bound captive can coincide with a trunk shot when the occupant is a character we have already met."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic Low Angle in a driveway. Tell: full standing bodies, no lid, no rim, horizon of a parking lot.",
+  "Fix: inside the trunk, rim in frame, faces leaning over an opening, downward eyelines. If the camera floats up and reveals the observer, you left the container."
+ ],
+ "prompt_intro": [
+  "The rim is mandatory. Quote: Trunk shot looking up at [Subject] from inside a car trunk or similar confined pit, playful low-angle signature.",
+  "Add: dark container edge framing the frame, lid or sky above, actors looking down into the lens, camera not rising out of the box."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View",
+   "blurb": "The subject is a tower. You are dust."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "From inside an old wooden instrument case, look upward as two conservators open the lid and lean over it. The dark case rim frames their faces against a bright workshop ceiling. Clear lid movement, coherent downward eyelines, no camera rise or reveal of the observer.",
+ "prompt_video_link": "/ai-video-generator?prompt=From+inside+an+old+wooden+instrument+case,+look+upward+as+two+conservators+open+the+lid+and+lean+over+it.+The+dark+case+rim+frames+their+faces+against+a+bright+workshop+ceiling.+Clear+lid+movement,+coherent+downward+eyelines,+no+camera+rise+or+reveal+of+the+observer.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Pulp Fiction* views Jules and Vincent from inside the car trunk as they look down. *Reservoir Dogs* stages the same downward look into an open trunk.",
+  "*Kill Bill* and *From Dusk Till Dawn* reuse the pit-and-lid grammar. Borrow the rim, the lid, and the eyelines into the box."
+ ],
+ "scenes": [
+  {
+   "film": "Reservoir Dogs",
+   "year": "1992",
+   "note": "Characters are seen looking down into the open trunk.",
+   "image": ""
+  },
+  {
+   "film": "Pulp Fiction",
+   "year": "1994",
+   "note": "Jules and Vincent are viewed from inside the car trunk.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a trunk shot in film?",
+   "a": "A trunk shot looks up from inside a car trunk or similar pit. The lid and rim frame people looking down, so the camera sits where an object or captive would sit."
+  },
+  {
+   "q": "Trunk shot vs low angle",
+   "a": "A low angle looks up from below eye level anywhere. A trunk shot is specifically inside a container; without the opening and the rim, it is just a low angle."
+  },
+  {
+   "q": "When should I use a trunk shot?",
+   "a": "Use it when the viewpoint belongs in a trunk, a crate, or a case, and the standing people are looking in. Do not use it as a style sticker on any crime scene."
+  },
+  {
+   "q": "How do I prompt a trunk shot for AI image or video?",
+   "a": "Write: Trunk shot looking up at [Subject] from inside a car trunk, dark rim framing the faces, lid open, actors looking down into the lens. Say the camera stays in the pit."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/162-trunk-point-of-view-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/trunk-shot-162-trunk-point-of-view-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/trunk-shot.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/trunk-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/162-trunk-point-of-view-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Trunk Shot: Definition and Examples",
+  "description": "A trunk shot places the camera inside a car trunk or similar confined pit, looking up at the people who open it, with the lid and rim framing their downward l",
+  "og_title": "Trunk Shot: Definition and Examples"
+ }
+}

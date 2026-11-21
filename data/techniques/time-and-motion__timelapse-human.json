@@ -1,0 +1,127 @@
+{
+ "category": "time-and-motion",
+ "slug": "timelapse-human",
+ "path": "/cinematic-techniques/time-and-motion/timelapse-human",
+ "title": "Timelapse Human",
+ "aliases": [],
+ "definition": "Timelapse human holds one person in living time while the crowd is interval-sampled into smoke, so one still will stands in a rushing system. It is the opposite clock of a frozen world with a moving hero.",
+ "narrative": [
+  "Use it when isolation is a rate difference: the subject decides, waits, or grieves at 24 fps while the city is hours. Commuters become flow.",
+  "The camera is usually locked so the contrast stays readable. A tiny sway in the hero is allowed.",
+  "Walking at full speed through a lapse crowd breaks the contract. It is the wrong tool when the world should freeze and the hero should walk (frozen in motion), or when weather is the subject (timelapse landscape).",
+  "*The Matrix lobby* is often misfiled here. That lobby is bullet time: an orbit around a crushed instant, not interval crowds around a statue."
+ ],
+ "how": [
+  "Lock the hero's mark and the camera. Sample passersby at long intervals, or composite a held performance over a crowd lapse.",
+  "Shadows on the hero should not travel like a full day unless that is the story. Prompt: Timelapse human of [Subject] frozen in a rushing crowd, people as smoke, one still will."
+ ],
+ "when": [
+  "Use it when one person should hold a station or a square while the crowd becomes smoke. Do not use it when that person must walk through a stopped city."
+ ],
+ "vs_text": [
+  "This is Time-Lapse applied to extras around a held lead. Frozen in Motion freezes the crowd and lets the lead (or camera) move.",
+  "Bullet Time orbits a near-frozen event. Timelapse Landscape races weather, not pedestrians.",
+  "Fast Motion would accelerate the hero too."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Frozen in Motion or Bullet Time . The tell is stopped extras and a walking hero, or a camera orbit around hanging brass.",
+  "Fix: subject holds, crowd races, camera locked, people as smoke."
+ ],
+ "prompt_intro": [
+  "Hold the person, lapse the crowd. Still: one sharp figure, pedestrians as flow, stable sun unless you want a day.",
+  "Video: Crowds time-lapse around a still [Subject], the city racing, the person holding. No frozen pigeons, no orbit, no hero sprinting through stopped extras."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/frozen-in-motion",
+   "title": "Frozen in Motion",
+   "blurb": "Stop the world, keep the pose."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Crowds time-lapse around a still [Subject], the city racing, the person holding.",
+ "prompt_video_link": "/ai-video-generator?prompt=Crowds+time-lapse+around+a+still+[Subject],+the+city+racing,+the+person+holding.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Koyaanisqatsi* turns crowds into systems. The still-person-in-racing-crowd recipe is a commercial and music-video cousin of that grammar.",
+  "*The Matrix lobby stills* are a frequent false reference. They belong with bullet time."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Timelapse Human in film?",
+   "a": "Timelapse human keeps one person nearly still while interval-sampled crowds race around them, so isolation reads as a difference in clocks."
+  },
+  {
+   "q": "Timelapse Human vs Frozen in Motion",
+   "a": "Timelapse human races the world around a held person. Frozen in motion stops the world so a chosen person or the camera can still move."
+  },
+  {
+   "q": "When should I use Timelapse Human?",
+   "a": "When one will should stand while a station, lobby, or street becomes flow. The hero is the still axis."
+  },
+  {
+   "q": "How do I prompt Timelapse Human for AI image or video?",
+   "a": "Write crowds time-lapsing around a still [Subject], people as smoke, camera locked. Forbid a walking hero in a frozen crowd and bullet-time orbits."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/frozen-in-motion",
+   "title": "Frozen in Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/05-timelapse-human-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/timelapse-human-05-timelapse-human-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/timelapse-human.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/timelapse-human/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/05-timelapse-human-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/081-frozen-world-with-a-moving-viewpoint-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Timelapse Human: Definition and Examples",
+  "description": "Timelapse human holds one person in living time while the crowd is interval-sampled into smoke, so one still will stands in a rushing system. It is the opposi",
+  "og_title": "Timelapse Human: Definition and Examples"
+ }
+}

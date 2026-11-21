@@ -1,0 +1,123 @@
+{
+ "category": "composition",
+ "slug": "visual-weight",
+ "path": "/cinematic-techniques/composition/visual-weight",
+ "title": "Visual Weight",
+ "aliases": [],
+ "definition": "Visual weight in visual weight composition is the attention an element attracts through size, contrast, color, position, focus, faces, or motion. A small bright thing can equal a large dark mass, because scale of attention is not scale of object.",
+ "narrative": [
+  "The diagram is a set of weights, not a ruler. A cigarette in a pool of light can outweigh a sofa.",
+  "A face, even tiny, will beat a mountain unless you starve the face of contrast. Who owns space is who wins the glance in the first half second, then the second glance you designed.",
+  "It is the wrong tool as a slogan. Saying visual weight without choosing a winner is a wish.",
+  "If two masses fight to a draw, the beat is confused unless the fight is the point. Motion and faces cheat.",
+  "A still landscape that was balanced becomes a different picture when a figure turns. Recheck weight when action starts."
+ ],
+ "how": [
+  "List the masses and their currencies: size, tone, chroma, sharpness, position (center and upper field weigh more), faces, movement. Dim or desaturate the losers, or throw them out of focus.",
+  "A hard key on a small object is a common way to mint weight. Prompt: Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention."
+ ],
+ "when": [
+  "Use it whenever more than one mass could steal the shot: a deal on a table, a child in a window, a red coat in a grey street. Do not light every surface equally and hope the script will point."
+ ],
+ "vs_text": [
+  "Asymmetry is often how unequal weights still hold as a picture. Tonal Contrast is specifically tonal punch, lightest versus darkest.",
+  "Visual weight includes color, faces, and motion. Figure-Ground is the first-read separation of person from field.",
+  "Triangular Composition assigns rank by geometry. Weight can override the apex if you light the wrong vertex."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is even, polite illumination. The tell is every object at the same brightness and sharpness, a catalogue page.",
+  "The fix is to pick a winner and tax the rest: darker, softer, smaller, or less chromatic."
+ ],
+ "prompt_intro": [
+  "Name the winner and the equalizer. Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention.",
+  "Say what is small and bright, what is large and dark, and where the eye should land first. Forbid equal lighting on all masses."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/asymmetry",
+   "title": "Asymmetry",
+   "blurb": "Life is not a diagram."
+  },
+  {
+   "path": "/cinematic-techniques/composition/contrast-composition",
+   "title": "Tonal Contrast",
+   "blurb": "Make a poster out of a frame."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Composition+balancing+visual+weight+around+[Subject],+a+bright+small+thing+equal+to+a+large+dark+mass,+scale+of+attention.",
+ "in_film_text": [
+  "Painterly cinema is a school of weight: a lit hand, a dark coat, a window. *Barry Lyndon* and other candlelit pictures let a small warm mass equal a room.",
+  "Westerns and desert films let a tiny rider equal a butte by placing them on a line and isolating tone. Grammar of attention, not a painting to duplicate."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is visual weight in film?",
+   "a": "It is how strongly an element pulls the eye: size, contrast, color, position, focus, faces, motion. A small bright face can outweigh a large dark wall. The first glance should match the story."
+  },
+  {
+   "q": "Visual Weight vs Tonal Contrast",
+   "a": "Tonal contrast is a graphic fight of light against dark. Visual weight is the broader ledger. Color, faces, and motion count. A mid-grey moving face can outweigh a static white wall."
+  },
+  {
+   "q": "When should I use visual weight?",
+   "a": "On every frame that contains more than one claim. Consciously, when a small object or distant person must beat a large set. Do not light the room like a showroom unless the showroom is the joke."
+  },
+  {
+   "q": "How do I prompt visual weight for AI image or video?",
+   "a": "Declare the winner. Example: Composition balancing visual weight around [Subject], a bright small thing equal to a large dark mass, scale of attention. Name both masses. Say the eye lands on the subject first."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/asymmetry",
+   "title": "Asymmetry"
+  },
+  {
+   "path": "/cinematic-techniques/composition/contrast-composition",
+   "title": "Tonal Contrast"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/visual-weight.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/visual-weight/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Visual Weight Composition: Definition and Examples",
+  "description": "Visual weight in visual weight composition is the attention an element attracts through size, contrast, color, position, focus, faces, or motion. A small brig",
+  "og_title": "Visual Weight Composition: Definition and Examples"
+ }
+}

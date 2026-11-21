@@ -1,0 +1,151 @@
+{
+ "category": "editing",
+ "slug": "wipe",
+ "path": "/cinematic-techniques/editing/wipe",
+ "title": "Wipe",
+ "aliases": [
+  "horizontal wipe",
+  "vertical wipe",
+  "diagonal wipe",
+  "clock wipe",
+  "radial wipe",
+  "barn-door wipe",
+  "shape wipe",
+  "Directional replacement"
+ ],
+ "definition": "A wipe replaces one image with another through a moving boundary that travels across the frame. One side of the join is still A; the other side is already B; the edge between them is the edit, and it is meant to be seen.",
+ "narrative": [
+  "A vertical line walks left to right and a village becomes a mountain pass. Geography has changed as a page turn, not as an invisible cut.",
+  "Adventure, serials, and playful maps like that honesty. Use it when the change of scene should feel brisk, storybook, or openly constructed.",
+  "It is the wrong tool when you need the audience not to feel an edit: that is Invisible Cut or Match on Action . A wipe is not a person walking in front of the lens (occlusion).",
+  "Occlusion can hide a cut; a wipe displays one. Direction and speed should agree with the next action.",
+  "A wipe against the traveler's walk fights the grammar."
+ ],
+ "how": [
+  "Choose a boundary: vertical, horizontal, diagonal, clock hand, barn-door, shape. Animate it across a clean pair of shots.",
+  "Soft-edged or hard-edged is a taste choice; the edge must remain a graphic, not a morph of the scenery. A motivated object edge (a passing wall, a cloak) can justify a wipe, but then you are close to an invisible occlusion cut.",
+  "Prompt: wipe replacing [Subject] with the next image, a line traveling across the frame, a clock hand or a hard vertical."
+ ],
+ "when": [
+  "Use it to leap from planet to planet, village to road, chapter to chapter in a serial cadence. Do not use it to hide a continuity error.",
+  "If the join should vanish, do not wipe."
+ ],
+ "vs_text": [
+  "An Iris is a radial mask from a center, not a traveling edge. A Match Cut rhymes two full frames with a hard cut and no boundary.",
+  "A Dissolve mixes opacities. An Invisible Cut uses a real object or blur to conceal the splice; the wipe's graphic boundary is intentional and visible."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Invisible Cut (hidden occlusion) or a Dissolve . The tell: the edge is gooey, or a passing extra is doing the work while you call it a wipe.",
+  "The fix: a clean traveling mask, two intact pictures, direction matched to the story's travel."
+ ],
+ "prompt_intro": [
+  "Wipe replacing [Subject] with the next image, a line traveling across the frame, *Star Wars* grammar or a clock hand. Name direction, edge hardness, and both scenes.",
+  "For video, generate A and B as full frames, then composite a moving mask. No blending scenery, no morph."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris",
+   "blurb": "Point with the mask itself."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match",
+   "blurb": "Form carries you across time."
+  }
+ ],
+ "prompt_example": "Generate A: a traveler leaves a dusty village at dawn. Generate B: the traveler approaches a distant mountain pass later that day. Replace A with B using a clean left-to-right vertical wipe. Consistent travel direction, no blending or morphing scenery.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+A:+a+traveler+leaves+a+dusty+village+at+dawn.+Generate+B:+the+traveler+approaches+a+distant+mountain+pass+later+that+day.+Replace+A+with+B+using+a+clean+left-to-right+vertical+wipe.+Consistent+travel+direction,+no+blending+or+morphing+scenery.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Star Wars* uses directional wipes as adventure punctuation between locations. *Seven Samurai* uses wipes to mark narrative progression with a visible page-turn.",
+  "Those are grammar samples for an honest scene change, not compositions to clone."
+ ],
+ "scenes": [
+  {
+   "film": "Star Wars",
+   "year": "1977",
+   "note": "Directional wipes connect adventure scenes and locations.",
+   "image": ""
+  },
+  {
+   "film": "Seven Samurai",
+   "year": "1954",
+   "note": "Wipes punctuate narrative progression.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Wipe in film?",
+   "a": "A wipe replaces one shot with another through a moving boundary across the screen. Both sides of the join are full pictures; the traveling edge is the edit, and it is meant to be seen."
+  },
+  {
+   "q": "Wipe vs Iris",
+   "a": "A wipe's edge travels (left to right, clock, barn-door). An iris is a circular or shaped mask that opens or closes around a center. One is a page turn; the other is a pointing hole."
+  },
+  {
+   "q": "When should I use Wipe?",
+   "a": "Use it for adventure, serial geography, or a playful scene change that should not pretend to be invisible. Do not use it to hide a splice the audience must not feel."
+  },
+  {
+   "q": "How do I prompt Wipe for AI image or video?",
+   "a": "Name both images and the traveling edge. Example: Wipe replacing [Subject] with the next image, a line traveling across the frame. Specify direction and a clean mask, not a morph."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/105-wipe-transition-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/wipe-105-wipe-transition-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/wipe.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/wipe/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/099-graphic-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/104-iris-opening-or-closing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/105-wipe-transition-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Wipe Transition: Definition and Examples",
+  "description": "A wipe replaces one image with another through a moving boundary that travels across the frame. One side of the join is still A; the other side is already B; ",
+  "og_title": "Wipe Transition: Definition and Examples"
+ }
+}

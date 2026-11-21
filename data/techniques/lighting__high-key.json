@@ -1,0 +1,141 @@
+{
+ "category": "lighting",
+ "slug": "high-key",
+ "path": "/cinematic-techniques/lighting/high-key",
+ "title": "High-Key Lighting",
+ "aliases": [
+  "Low-contrast luminous lighting"
+ ],
+ "definition": "High-key lighting, or high key lighting, uses relatively low contrast, bright exposure, and limited deep shadow so the frame stays open and readable. It is a contrast ratio, not a command to overexpose.",
+ "narrative": [
+  "Comedy, heaven, hospital, and candy shops live here because the world looks safe, clean, or artificially perfect. Strong colors can still sit in a high-key frame; the shadows simply do not go to black.",
+  "A sour performance inside that brightness can also prove the promise is false. It is the wrong tool for crime, night, or any beat that needs a hiding place.",
+  "Bright is not the same as blown. If every surface is the same white, you lost material and face."
+ ],
+ "how": [
+  "Use large sources, plenty of fill, and often bounce from walls and ceiling so the ratio sits near 2:1 or lower. Key can still have a side; it is just not a cliff.",
+  "Protect highlight detail on skin, icing, walls. Color is often daylight-balanced or pastel-friendly, sometimes slightly cool for sterile spaces, sometimes candy-warm.",
+  "Prompt: High-key lighting on [Subject], bright even illumination, minimal shadows, airy overexposure by a third, optimism or sterile future."
+ ],
+ "when": [
+  "Use it for a comic interior, a showroom, a hospital, or a toy world that should feel open. Do not use it as a synonym for overexposure, and do not use it on a murder scene unless you want irony."
+ ],
+ "vs_text": [
+  "Low-key lighting is the opposite ratio: selective light and substantial shadow. Soft light is hardness; you can have soft low-key.",
+  "Glam sells a face with a large key but can still sit in a contrasty room. Cameo lighting isolates a figure in black, the reverse of an open high-key world."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is overexposure or soft light in a dark room. The tell is clipped walls, or a bright face in a black void ( cameo ).",
+  "Fix it by lowering contrast across the whole set and holding highlight detail."
+ ],
+ "prompt_intro": [
+  "Ask for low contrast and protected whites, not a flash. \" Add large sources and say highlights hold texture.",
+  "Avoid calling it low-key just because the genre is serious."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A meticulously cheerful pastry shop at midday, soft broad light, luminous pastel walls and gentle shadows. The owner stands motionless while everyone else smiles. High-key image with preserved white icing texture, no blown highlights or glossy skin.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+meticulously+cheerful+pastry+shop+at+midday,+soft+broad+light,+luminous+pastel+walls+and+gentle+shadows.+The+owner+stands+motionless+while+everyone+else+smiles.+High-key+image+with+preserved+white+icing+texture,+no+blown+highlights+or+glossy+skin.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Umbrellas of Cherbourg* keeps brightly colored interiors openly lit so romance is artificial and clear. *Barbie* builds Barbieland as a carefully controlled bright world with preserved highlight detail.",
+  "*2001: A Space Odyssey* uses high-key Discovery spaces that stay clean rather than crushed. *Marie Antoinette* often lives in luminous rooms."
+ ],
+ "scenes": [
+  {
+   "film": "The Umbrellas of Cherbourg",
+   "year": "1964",
+   "note": "Brightly colored interiors sustain an openly artificial romantic world.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/high-key/famous/00-the-umbrellas-of-cherbourg-1964.jpg"
+  },
+  {
+   "film": "Barbie",
+   "year": "2023",
+   "note": "The bright, carefully controlled world of Barbieland.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/high-key/famous/01-barbie-2023.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is high-key lighting in film?",
+   "a": "A low-contrast, bright setup with limited deep shadow. The scene can still have color and some modeling; it is not automatically overexposed."
+  },
+  {
+   "q": "High-key lighting vs low-key lighting",
+   "a": "High-key keeps the frame open and the ratio low. Low-key uses high contrast and lets most of the frame fall into shadow."
+  },
+  {
+   "q": "When should I use high-key lighting?",
+   "a": "Use it for comedy, sterile spaces, showrooms, or candy-bright worlds. Do not use it when darkness must hide information."
+  },
+  {
+   "q": "How do I prompt high-key lighting for AI image or video?",
+   "a": "Specify bright even illumination, minimal shadows, large sources, and highlight texture preserved. Say overexposure by no more than a third."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/high-key-064-high-key-brightness-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/high-key.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/high-key/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/high-key/famous/00-the-umbrellas-of-cherbourg-1964.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/high-key/famous/01-barbie-2023.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "High Key Lighting: Definition and Examples",
+  "description": "High-key lighting, or high key lighting, uses relatively low contrast, bright exposure, and limited deep shadow so the frame stays open and readable. It is a ",
+  "og_title": "High Key Lighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "magazine",
+ "path": "/cinematic-techniques/viral-looks/magazine",
+ "title": "Magazine",
+ "aliases": [],
+ "definition": "Magazine, in magazine cover cinematography, is a designed portrait with air for a masthead you will not render: fashion lighting, thumbnail-readable wardrobe, a page that knows it will be sold. Layout first, person second, and fake headlines will garble.",
+ "narrative": [
+  "Arrivals, identity as product, fashion: beauty key, clean edges, negative space at top or side. Superstar is the fame.",
+  "Magazine is the geometry of the cover. A war still does not want this unless the joke is a cover.",
+  "It is the wrong tool when the frame is dirty, flash-stolen, or packed to the edges. If it cannot survive a masthead, it is a pretty portrait, not this look.",
+  "Do not draw type."
+ ],
+ "how": [
+  "Eye height, 85mm, lock-off. Beauty key, clean background, designed negative space.",
+  "Wardrobe that reads at thumbnail size. Leave air.",
+  "No paparazzi flash unless the magazine is slumming. Prompt: Magazine cover of [Subject], masthead space, fashion lighting, a page that knows it will be sold."
+ ],
+ "when": [
+  "A cover still, identity as product, fashion arrival. Do not use it on a war beat, and do not render fake headlines."
+ ],
+ "vs_text": [
+  "Glam is the lamp. Superstar is the social fact of being watched.",
+  "Magazine is layout: masthead space, thumbnail law, a page. 2000s Paparazzi is the opposite, stolen and ugly."
+ ],
+ "mistakes": [
+  "A pretty portrait with no space, or fake headlines, or a slide into Superstar without layout. The tell is a packed frame.",
+  "Fix it: masthead air, clean key, no type."
+ ],
+ "prompt_intro": [
+  "Design the air, then the face. Magazine cover of [Subject], masthead space, fashion lighting, a page that knows it will be sold.",
+  "Add 85mm, beauty key, negative space at top or side, thumbnail wardrobe, no letters, no sidewalk flash."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam",
+   "blurb": "Sell the face."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/superstar",
+   "title": "Superstar",
+   "blurb": "They are already famous in the frame."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Magazine cover of [Subject], masthead space, fashion lighting, a page that knows it will be sold.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Magazine+cover+of+[Subject],+masthead+space,+fashion+lighting,+a+page+that+knows+it+will+be+sold.",
+ "in_film_text": [
+  "*The Devil Wears Prada* treats covers as labor and geometry. Fashion films hold the same clean key and empty air.",
+  "The still is the cover without type. Grammar, not a masthead to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Magazine in film?",
+   "a": "A cover recipe: fashion lighting, designed negative space, wardrobe that reads small. You do not render the masthead. The page is the shot."
+  },
+  {
+   "q": "Magazine vs Superstar",
+   "a": "Superstar is fame in the light. Magazine is fame as layout. If there is no air for a title, you wanted superstar, or you failed the cover."
+  },
+  {
+   "q": "When should I use Magazine?",
+   "a": "Fashion, identity as product, arrivals. Skip war stills and any frame that cannot spare a masthead."
+  },
+  {
+   "q": "How do I prompt Magazine for AI image or video?",
+   "a": "85mm, beauty key, empty air, then: Magazine cover of [Subject], masthead space, fashion lighting, a page that knows it will be sold. Forbid letters."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/superstar",
+   "title": "Superstar"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/superstar-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/magazine.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/magazine/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/superstar-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Magazine Cover Cinematography: Definition and Examples",
+  "description": "Magazine, in magazine cover cinematography, is a designed portrait with air for a masthead you will not render: fashion lighting, thumbnail-readable wardrobe,",
+  "og_title": "Magazine Cover Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "category": "effects",
+ "slug": "transformation",
+ "path": "/cinematic-techniques/effects/transformation",
+ "title": "Transformation",
+ "aliases": [
+  "Psychological background transformation",
+  "Subject-stable world change"
+ ],
+ "definition": "Transformation cinematography makes a body, room, or object become something else in continuous view. The camera keeps watching while the state changes, with a stable anchor so the becoming can be read.",
+ "narrative": [
+  "A kiss turns the restaurant into a memory. A man becomes an animal in stages.",
+  "A liquid takes a face. Use it when the audience should not be allowed a cut to skip the becoming.",
+  "It is the wrong tool when you only need a landmark warp of one contour into another, or when a new scene should simply start. If the job is matched geometry between two portraits, morphing is cleaner.",
+  "If both body and world melt at random, the anchor is gone."
+ ],
+ "how": [
+  "Decide what stays. A subject-stable world change matches pose, contact, and key while the background is exchanged by a move, an occlusion, a projection, a set change, or a tracked composite.",
+  "A body transformation stages makeup, puppet, or digital change in order, with weight and effort. Light the new state with a source that still makes sense on the skin.",
+  "Prompt a transformation of the subject: a body, room, or object becoming something else in continuous view."
+ ],
+ "when": [
+  "Use it for the beat when becoming is the action: a memory room, a creature, a substance taking form. Do not use it as a morph between two unmatched stills."
+ ],
+ "vs_text": [
+  "Morphing interpolates landmarks from one contour to another. Transformation can be practical, architectural, or a world swap around a stable person.",
+  "Morph uses the warp as an edit join. Creature stages (werewolf cinema) are performance and makeup, not only a warp."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic morph of everything. The tell is melting faces and melting walls at once, no anchor.",
+  "The fix is a stable perceptual center and a designed change of state."
+ ],
+ "prompt_intro": [
+  "Transformation of [Subject], a body, room, or object becoming something else in continuous view. Video: [Subject] transforms across the shot, a visible change of state.",
+  "Name what stays (pose, face, contact) and what changes (room, species, substance)."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/morphing",
+   "title": "Morphing",
+   "blurb": "Becoming is visible."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  }
+ ],
+ "prompt_example": "Orbit slowly around two fictional former friends embracing in a modern station. Keep their bodies and contact continuous while the architecture behind them gradually becomes the childhood railway platform they remember. Change only the surrounding world, with coherent light and perspective. Plan matched environment plates and composite the transition; no melting faces.",
+ "prompt_video_link": "/ai-video-generator?prompt=Orbit+slowly+around+two+fictional+former+friends+embracing+in+a+modern+station.+Keep+their+bodies+and+contact+continuous+while+the+architecture+behind+them+gradually+becomes+the+childhood+railway+platform+they+remember.+Change+only+the+surrounding+world,+with+coherent+light+and+perspective.+Plan+matched+environment+plates+and+composite+the+transition;+no+melting+faces.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Vertigo*'s revolving kiss shifts the surrounding setting toward memory. *Eternal Sunshine of the Spotless Mind* lets memory spaces change around the couple.",
+  "*An American Werewolf in London* and *The Fly* stage the body as a visible change of state. *Terminator 2* and *The Abyss* sit nearby as shape that reforms.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Vertigo",
+   "year": "1958",
+   "note": "The revolving kiss shifts the surrounding setting toward Scottie’s memory.",
+   "image": ""
+  },
+  {
+   "film": "Eternal Sunshine of the Spotless Mind",
+   "year": "2004",
+   "note": "Memory spaces change or lose continuity around the characters.",
+   "image": ""
+  },
+  {
+   "film": "Terminator 2: Judgment Day",
+   "year": "1991",
+   "note": "The T-1000 changes shape and reforms within scenes.",
+   "image": ""
+  },
+  {
+   "film": "The Abyss",
+   "year": "1989",
+   "note": "The water pseudopod takes on a face.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is transformation in film?",
+   "a": "Transformation makes a body, room, or object become something else in continuous view. The change is the scene, not a cut to a new state."
+  },
+  {
+   "q": "Transformation vs morphing",
+   "a": "Morphing is geometric interpolation between matched forms. Transformation is a change of state that can be makeup, a walking set, or a world exchanged around a stable subject. One is landmarks. The other is becoming."
+  },
+  {
+   "q": "When should I use transformation?",
+   "a": "Use it when the audience must watch the becoming: memory rooms, creature stages, a substance taking a face. Skip it for a simple fade or an unmatched morph."
+  },
+  {
+   "q": "How do I prompt transformation for AI image or video?",
+   "a": "Write Transformation of [Subject], a body, room, or object becoming something else in continuous view. Name the anchor and the new state. For video, transform across the shot."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/morphing",
+   "title": "Morphing"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/147-continuous-material-transformation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/transformation-147-continuous-material-transformation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/transformation.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/transformation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/147-continuous-material-transformation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/morphing-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Transformation Cinematography: Definition and Examples",
+  "description": "Transformation cinematography makes a body, room, or object become something else in continuous view. The camera keeps watching while the state changes, with ",
+  "og_title": "Transformation Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "category": "camera-movement",
+ "slug": "trucking",
+ "path": "/cinematic-techniques/camera-movement/trucking",
+ "title": "Trucking",
+ "aliases": [
+  "truck"
+ ],
+ "definition": "A trucking shot is a lateral dolly: the camera slides sideways with a walker, a sidewalk or corridor peeling by. Subject size holds; the world streams along the street axis.",
+ "narrative": [
+  "Stay beside a walker. Talk, walk, and the city or the hallway becomes a moving set.",
+  "The camera is a polite companion, not a hunter in front and not a conveyor belt. If you lead from the front, you are tracking or following.",
+  "If the world is a factory that does not care, you are on a conveyor. Trucking is the side-on companion."
+ ],
+ "how": [
+  "Track parallel to the walk, camera at eye or chest, often 35 to 50mm. Match speed to the stride.",
+  "Foreground (posts, extras, doorways) should shear; the far wall crawls. Prompt: Trucking with [Subject], lateral dolly, the camera sliding sideways, a sidewalk or corridor peeling by."
+ ],
+ "when": [
+  "Use it to stay beside a walker through a street or hall. Do not truck on a static portrait; then you only have a slider fidget."
+ ],
+ "vs_text": [
+  "Dolly Left names a lateral direction on wheels. Tracking Shot is the broader follow along a path, including front and behind.",
+  "Conveyor is constant industrial speed with the person as cargo. A Pan from sticks will lose the walker or smear them."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a pan with a walking person. The tell: the subject changes size and the background only swings.",
+  "The fix: translate sideways, match stride, keep size, let the sidewalk peel."
+ ],
+ "prompt_intro": [
+  "Name the side-on travel. Still: Trucking with [Subject], lateral dolly, the camera sliding sideways, a sidewalk or corridor peeling by.",
+  "Video: The camera trucks sideways with [Subject], lateral parallax. Match walking speed.",
+  "Forbid a frontal follow unless you mean tracking."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-left",
+   "title": "Dolly Left",
+   "blurb": "Survey a space or stay with a walker without turning the camera."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera trucks sideways with [Subject], lateral parallax.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+trucks+sideways+with+[Subject],+lateral+parallax.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "The *Goodfellas* Copacabana take includes lateral travel through service spaces as a companion. *Touch of Evil* moves with people through a town so the street peels.",
+  "Grammar: beside, matching speed, lateral parallax."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Trucking in film?",
+   "a": "Trucking is a lateral dolly beside a walker. The camera slides sideways so the sidewalk or corridor peels by and the subject stays a constant size."
+  },
+  {
+   "q": "Trucking vs Tracking",
+   "a": "Tracking is the general follow along a path, including front and behind. Trucking is specifically the side-on, lateral companion."
+  },
+  {
+   "q": "When should I use Trucking?",
+   "a": "Use it to stay beside a person walking and talking. Do not use it on a locked portrait."
+  },
+  {
+   "q": "How do I prompt Trucking for AI image or video?",
+   "a": "Write a lateral dolly matching walk speed. Example: Trucking with [Subject], lateral dolly, the camera sliding sideways, a sidewalk or corridor peeling by."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-left",
+   "title": "Dolly Left"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/trucking-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/trucking-trucking-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/trucking.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/trucking/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/05-dolly-left-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/trucking-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Trucking Shot: Definition and Examples",
+  "description": "A trucking shot is a lateral dolly: the camera slides sideways with a walker, a sidewalk or corridor peeling by. Subject size holds; the world streams along t",
+  "og_title": "Trucking Shot: Definition and Examples"
+ }
+}

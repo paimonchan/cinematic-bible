@@ -1,0 +1,146 @@
+{
+ "category": "framing",
+ "slug": "extreme-long-shot",
+ "path": "/cinematic-techniques/framing/extreme-long-shot",
+ "title": "Extreme Long Shot (ELS)",
+ "aliases": [
+  "ELS",
+  "extreme wide",
+  "EWS",
+  "Extreme-wide scale contrast"
+ ],
+ "definition": "An extreme long shot makes environment, scale, geography, or isolation dominant over individual detail. A person, if present, is a speck: a scale mark, not a portrait.",
+ "narrative": [
+  "An ELS turns size into the emotion: awe, insignificance, loneliness, ambition. The small anchor lets the audience measure a space that would otherwise be abstract.",
+  "The land, the station, the spillway, or the void is the subject. It is the wrong tool when you still need a face, a costume, or even a clearly posed full figure.",
+  "It is also the wrong tool without a readable reference: huge architecture with no human, vehicle, or known object can look like a miniature. Use it when scale is the point, then come in when a person must act."
+ ],
+ "how": [
+  "Keep the scale reference detectable through contrast, motion, or placement. Deep focus so terrain layers read; without depth cues the space flattens into a model.",
+  "An Aerial Pullback can arrive here by moving; the size itself can be a lock-off from a ridge or a high vantage. Prompt: Extreme long shot of [Subject] as a speck against vast terrain, landscape as the true subject."
+ ],
+ "when": [
+  "Use it when scale is the emotion: a yellow coat at the base of a spillway, a rider swallowed by desert, a craft against a planet. Do not omit a readable reference object, and do not use it to cover dialogue."
+ ],
+ "vs_text": [
+  "A Long Shot still presents a locatable full figure in large geography. A Wide Shot lets place speak inside coverage; bodies are small but not necessarily specks.",
+  "An Establishing Shot is a function that often uses this size but can also be a sign or a building. ELS is speck-scale.",
+  "Aerial Pullback is a move that can end on this size."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Long Shot (person still a clear figure) or an Establishing Shot that is really a building postcard with no scale. The tell is a readable full-body pose, or a vast space that looks like a tabletop.",
+  "Fix: shrink the human to a mark, keep them findable, add depth cues."
+ ],
+ "prompt_intro": [
+  "Say speck and name the terrain. Example: Extreme long shot of [Subject] as a speck against vast terrain, infinite depth of field, landscape as the true subject.",
+  "Demand a detectable human-scale reference. For video, a tiny walk or a dust veil helps the figure read; a locked empty canyon with no marker will look like a maquette."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot",
+   "blurb": "Open a scene. Tell us where and when."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Extreme-wide static shot of a lone surveyor in a yellow coat at the base of an enormous concrete spillway. The figure is tiny but unmistakable; immense walls recede naturally. Slow drifting mist, no camera move, no giant-person scale errors.",
+ "prompt_video_link": "/ai-video-generator?prompt=Extreme-wide+static+shot+of+a+lone+surveyor+in+a+yellow+coat+at+the+base+of+an+enormous+concrete+spillway.+The+figure+is+tiny+but+unmistakable;+immense+walls+recede+naturally.+Slow+drifting+mist,+no+camera+move,+no+giant-person+scale+errors.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Lawrence of Arabia* lets figures and riders occupy vast desert until they are marks in sand. *2001: A Space Odyssey* sets small human or spacecraft elements against immense environments.",
+  "*Nomadland* uses wide country the same way: the van and the body as scale, the land as subject. Grammar: measure the world, do not portrait the person."
+ ],
+ "scenes": [
+  {
+   "film": "Lawrence of Arabia",
+   "year": "1962",
+   "note": "Figures and riders occupy vast expanses of desert.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/extreme-long-shot/famous/00-lawrence-of-arabia-1962.jpg"
+  },
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Small human or spacecraft elements are set against immense environments.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/extreme-long-shot/famous/01-2001-a-space-odyssey-1968.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Extreme Long Shot in film?",
+   "a": "An extreme long shot makes environment and scale the subject, with any person reduced to a small reference in a much larger landscape or structure. Individual facial detail is gone on purpose."
+  },
+  {
+   "q": "Extreme Long Shot vs Long Shot",
+   "a": "A long shot still shows a full, locatable figure in large geography. An extreme long shot makes that figure a speck and hands the frame to terrain, architecture, or sky. If you can costume-read the person, you are probably still in long shot."
+  },
+  {
+   "q": "When should I use Extreme Long Shot?",
+   "a": "Use it when scale is the emotion and you have a readable human or object as a measuring stick. Do not use it for talk, and do not shoot empty vastness with no reference."
+  },
+  {
+   "q": "How do I prompt Extreme Long Shot for AI image or video?",
+   "a": "Write Extreme long shot of [Subject] as a speck against vast terrain, landscape as the true subject. Keep the scale reference detectable. Ask for deep focus and environmental depth cues so it does not look like a miniature."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/extreme-long-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/extreme-long-shot/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/extreme-long-shot/famous/00-lawrence-of-arabia-1962.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/extreme-long-shot/famous/01-2001-a-space-odyssey-1968.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Extreme Long Shot: Definition and Examples",
+  "description": "An extreme long shot makes environment, scale, geography, or isolation dominant over individual detail. A person, if present, is a speck: a scale mark, not a ",
+  "og_title": "Extreme Long Shot: Definition and Examples"
+ }
+}

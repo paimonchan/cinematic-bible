@@ -1,0 +1,144 @@
+{
+ "category": "editing",
+ "slug": "quick-cuts",
+ "path": "/cinematic-techniques/editing/quick-cuts",
+ "title": "Quick Cuts",
+ "aliases": [
+  "Accelerating cut pattern",
+  "Metric tension"
+ ],
+ "definition": "Quick cuts editing strings shots shorter than a breath, so duration itself becomes rhythm, pressure, or music. Each side of a join is a full view from a changing setup; the meaning is the rate, not a skip inside one frame.",
+ "narrative": [
+  "Eyes, hands, a kit, a face, the room, the stick, faster. You feel a release coming before the last hit lands.",
+  "Pace is the meaning. A sudden hold in that pattern can be the climax.",
+  "Use it when acceleration or a metric pulse should do narrative work: a showdown tightening from bodies to eyes, a raid, a practice that becomes punishment. It is the wrong tool when the similar frame is losing time: that is a Jump Cut .",
+  "It is the wrong tool when you are withholding the complete event in shards: that is Fragments . Faster is not always more tense.",
+  "Contrast between acceleration and a held pause often carries the payoff."
+ ],
+ "how": [
+  "Design a duration curve and a progression of shot sizes. Alternate angles enough that each cut is a new view, not a hole in one view.",
+  "Use musical or physical accents selectively; not every splice must land on a beat. Prompt: quick cuts around [Subject], shots shorter than a breath, rhythm as violence or music."
+ ],
+ "when": [
+  "Use it to tighten a duel, a performance, a chase through hands and gauges. Do not use it on a conversation that needs air.",
+  "If the pattern never rests, the last hit has nowhere to land."
+ ],
+ "vs_text": [
+  "A Jump Cut is a skip inside a similar setup. A Crash Cut is one brutal join.",
+  "Montage may use short shots, but montage's job is collision of meaning or collapsed months; quick cuts' job is rate. Fragments hide the whole action; quick cuts often show the action in many complete, brief views."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Jump Cut (same frame, missing time) or chaos with no curve. The tell: every shot is the same length and size, or the camera never changes axis.",
+  "The fix: new views, shortening (or a designed break), a last image that can resolve the pulse."
+ ],
+ "prompt_intro": [
+  "Quick cuts around [Subject], shots shorter than a breath, rhythm as violence or music. List a progression of sizes (wide to eyes, or hands to kit) and a duration curve.",
+  "For video, many distinct angles, short holds, no morph, and one planned pause if you need a landing."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut",
+   "blurb": "Do not soothe. Show the skip."
+  },
+  {
+   "path": "/cinematic-techniques/editing/crash-cut",
+   "title": "Crash Cut",
+   "blurb": "The next image must hurt."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "Create a tense three-person card-game ending. Begin with wide spatial views, then progressively shorter shots of faces, hands and one face-down card. Accelerate the cutting while preserving who sits where, then hold a long silent close-up before the card turns. Assemble rhythm in the edit.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+a+tense+three-person+card-game+ending.+Begin+with+wide+spatial+views,+then+progressively+shorter+shots+of+faces,+hands+and+one+face-down+card.+Accelerate+the+cutting+while+preserving+who+sits+where,+then+hold+a+long+silent+close-up+before+the+card+turns.+Assemble+rhythm+in+the+edit.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Good, the Bad and the Ugly* tightens the three-way showdown from bodies and positions toward faces and eyes. *Whiplash* binds image duration to pressure and rhythm.",
+  "*Mad Max: Fury Road* and *Requiem for a Dream* use short shots as pulse. Steal the curve, not the coverage plan."
+ ],
+ "scenes": [
+  {
+   "film": "The Good, the Bad and the Ugly",
+   "year": "1966",
+   "note": "The three-way showdown tightens from bodies and positions toward faces and eyes.",
+   "image": ""
+  },
+  {
+   "film": "Whiplash",
+   "year": "2014",
+   "note": "Performance passages bind image duration to pressure and rhythm.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Quick Cuts in film?",
+   "a": "Quick cuts are a run of very short shots from changing setups, so duration becomes rhythm. Each side of a join is a new view; the rate is the meaning."
+  },
+  {
+   "q": "Quick Cuts vs Jump Cut",
+   "a": "A jump cut skips time inside a similar framing. Quick cuts change angle, size, or subject every breath. One is a hole in a setup; the other is a metric pattern."
+  },
+  {
+   "q": "When should I use Quick Cuts?",
+   "a": "Use it when pace should tighten a duel, a performance, or a chase. Do not use it as default coverage, and do not confuse it with a jump inside one frame."
+  },
+  {
+   "q": "How do I prompt Quick Cuts for AI image or video?",
+   "a": "Ask for many short, distinct shots and a duration curve. Example: Quick cuts around [Subject], shots shorter than a breath, rhythm as violence or music. Name the progression of sizes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/crash-cut",
+   "title": "Crash Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/06-quick-cuts-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/quick-cuts-06-quick-cuts-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/quick-cuts.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/quick-cuts/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-crash-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-quick-cuts-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/119-jump-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Quick Cuts Editing: Definition and Examples",
+  "description": "Quick cuts editing strings shots shorter than a breath, so duration itself becomes rhythm, pressure, or music. Each side of a join is a full view from a chang",
+  "og_title": "Quick Cuts Editing: Definition and Examples"
+ }
+}

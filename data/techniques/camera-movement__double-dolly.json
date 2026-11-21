@@ -1,0 +1,152 @@
+{
+ "category": "camera-movement",
+ "slug": "double-dolly",
+ "path": "/cinematic-techniques/camera-movement/double-dolly",
+ "title": "Double Dolly",
+ "aliases": [
+  "Spike Lee float",
+  "Double travelling"
+ ],
+ "definition": "A double dolly shot moves performer and camera together on one rolling platform so their relative arrangement stays fixed. The actor appears to glide rather than walk: feet skating, weight transfer absent.",
+ "narrative": [
+  "An interior state made external. Fate, dread, or transcendence carries the person through a hallway while the world slides.",
+  "It differs from a stabilized walk because normal stepping is missing on purpose. It is the wrong tool if the performer walks normally, and the wrong tool if only the camera dollies toward a planted actor.",
+  "Both must share the ride."
+ ],
+ "how": [
+  "Conceal a platform (or a virtual equivalent) that carries actor and camera. Coordinate speed so background parallax is the only travel.",
+  "For generation, keep the feet still and the body upright while the environment passes. Prompt a double dolly: subject and camera share one rolling platform, figure gliding, feet skating."
+ ],
+ "when": [
+  "Use it when an interior state should be made external: the person is carried by an idea. Concrete beat: an armed figure glides down a hallway, feet not walking.",
+  "Do not use it as a fancy walk-and-talk."
+ ],
+ "vs_text": [
+  "A Dolly In moves only the camera. Steadicam lets both walk, with normal gait.",
+  "Double dolly freezes the relationship and removes the walk. If the feet cycle, the float is gone."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Steadicam walk or a solo Dolly In . The tell is a normal gait, or a planted actor growing in frame.",
+  "The fix: shared platform, feet not stepping, environment streaming, body upright."
+ ],
+ "prompt_intro": [
+  "Double dolly on [Subject]: subject and camera share one rolling platform so the figure appears to glide, feet skating, Spike Lee floating grammar. For motion: [Subject] and the camera move together on the same dolly, creating a floating glide through the space."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In",
+   "blurb": "Enter a mind, a room, or a threat. Geography changes because the camera walks."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A detective stands completely still, feet planted, while she and the camera glide forward together down a long corridor. Her face stays the same size and position. Background moves smoothly backward. No walking cycle, no bobbing, no flying pose, solemn inevitability.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+detective+stands+completely+still,+feet+planted,+while+she+and+the+camera+glide+forward+together+down+a+long+corridor.+Her+face+stays+the+same+size+and+position.+Background+moves+smoothly+backward.+No+walking+cycle,+no+bobbing,+no+flying+pose,+solemn+inevitability.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Do the Right Thing* is the float's home grammar. *Malcolm X* stylizes approach toward the assassination sequence.",
+  "*BlacKkKlansman* ends on an armed glide through a hallway. *Inside Man* uses a floating reaction after the apparent hostage killing.",
+  "Feet still, world passing: that is the tell."
+ ],
+ "scenes": [
+  {
+   "film": "BlacKkKlansman",
+   "year": "2018",
+   "note": "The final armed glide through the hallway.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/00-blackkklansman-2018.jpg"
+  },
+  {
+   "film": "Malcolm X",
+   "year": "1992",
+   "note": "Malcolm’s stylized approach toward the assassination sequence.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/01-malcolm-x-1992.jpg"
+  },
+  {
+   "film": "Inside Man",
+   "year": "2006",
+   "note": "Frazier’s floating reaction after the apparent hostage killing.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/02-inside-man-2006.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Double Dolly in film?",
+   "a": "It is a shot where actor and camera ride the same moving platform, so the person glides and the world slides while their size in frame stays oddly constant."
+  },
+  {
+   "q": "Double Dolly vs Steadicam",
+   "a": "Steadicam follows a walking person. Double dolly carries both, suppressing the walk so the figure floats."
+  },
+  {
+   "q": "When should I use Double Dolly?",
+   "a": "When a mental state should carry a body through space. Do not use it for ordinary corridor dialogue."
+  },
+  {
+   "q": "How do I prompt Double Dolly for AI image or video?",
+   "a": "Write subject and camera on the same dolly, figure gliding, feet still, environment passing. Ban a normal walk."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/019-double-dolly-floating-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/double-dolly-019-double-dolly-floating-shot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/double-dolly.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/double-dolly/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/00-blackkklansman-2018.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/01-malcolm-x-1992.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/double-dolly/famous/02-inside-man-2006.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/019-double-dolly-floating-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Double Dolly Shot: Definition and Examples",
+  "description": "A double dolly shot moves performer and camera together on one rolling platform so their relative arrangement stays fixed. The actor appears to glide rather t",
+  "og_title": "Double Dolly Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "category": "camera-movement",
+ "slug": "static",
+ "path": "/cinematic-techniques/camera-movement/static",
+ "title": "Static Locked-Off",
+ "aliases": [
+  "locked off",
+  "tripod shot",
+  "Silence as tension",
+  "Sparse sound field"
+ ],
+ "definition": "A static locked-off shot plants the camera on a heavy tripod with zero camera movement. Composition, blocking, and duration do the work; the frame is a living picture that does not tour.",
+ "narrative": [
+  "Trust blocking and duration. Movement would be noise.",
+  "Comedy, ritual, and dread all live here because the audience cannot be rescued by a pan when something enters, or fails to enter, the rectangle. It is the wrong tool when geography must be discovered in motion, and the wrong tool if you add a slider 'for life' and destroy the contract.",
+  "*Silence* of the head is a relationship to the action, not a frozen audio file."
+ ],
+ "how": [
+  "Heavy sticks, locked head, level bubble, no touch after slate. Actors and air may move; the camera may not.",
+  "Prompt a perfectly static locked-off shot, heavy tripod, zero camera movement, composition doing all the work."
+ ],
+ "when": [
+  "Use it when blocking and duration should carry the beat and movement would be noise. Concrete beat: a domestic task held in a fixed composition until the task changes meaning.",
+  "Do not drift."
+ ],
+ "vs_text": [
+  "A Tableau is a related still, often more presentational. A Long Take may be static or moving; length is not the lock-off.",
+  "Any dolly, pan, or zoom leaves this family. Static is zero camera path."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a tiny Slider Shot or a breathing Handheld . The tell is any parallax or micro-pan.",
+  "The fix: locked head, no virtual drift, action inside a still frame."
+ ],
+ "prompt_intro": [
+  "Perfectly static locked-off shot of [Subject], heavy tripod, zero camera movement, composition doing all the work, living-picture stillness. For motion: completely locked-off camera.",
+  "[Subject] may breathe or the air may move, but the frame does not."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau",
+   "blurb": "Hold the arrangement."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/long-take",
+   "title": "Long Take",
+   "blurb": "Do not let the audience leave the room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "In a dark archive, a librarian listens for someone outside. Remove music entirely and retain only quiet ventilation, cloth movement and her restrained breathing. Let the ventilation stop, leaving a single distant latch click clearly exposed. No sudden monster reveal or oversized bass hit.",
+ "prompt_video_link": "/ai-video-generator?prompt=In+a+dark+archive,+a+librarian+listens+for+someone+outside.+Remove+music+entirely+and+retain+only+quiet+ventilation,+cloth+movement+and+her+restrained+breathing.+Let+the+ventilation+stop,+leaving+a+single+distant+latch+click+clearly+exposed.+No+sudden+monster+reveal+or+oversized+bass+hit.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Jeanne Dielman* holds domestic tasks in fixed compositions. *Tokyo Story* lets rooms and sitting do the motion.",
+  "*The Grand Budapest Hotel* uses lock-offs as diagram. *2001: A Space Odyssey* plants some spacecraft views as still geometry.",
+  "Grammar of the rectangle, not a kitchen to copy."
+ ],
+ "scenes": [
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Space passages distinguish external emptiness from sounds heard through equipment and human perspective.",
+   "image": ""
+  },
+  {
+   "film": "A Quiet Place",
+   "year": "2018",
+   "note": "Silence, small noises and subjective hearing become structural sources of tension.",
+   "image": ""
+  },
+  {
+   "film": "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+   "year": "1975",
+   "note": "Domestic tasks unfold in fixed compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/static/famous/00-jeanne-dielman-23-quai-du-commerce-1080-bruxelles-1975.jpg"
+  },
+  {
+   "film": "Caché",
+   "year": "2005",
+   "note": "The opening surveillance-like view of the house.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/static/famous/01-cache-2005.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Static Locked-Off in film?",
+   "a": "It is a shot with no camera movement: the support is locked and only the world or the actors may move inside the composition."
+  },
+  {
+   "q": "Static Locked-Off vs Long Take",
+   "a": "A long take is about duration and may travel. A static lock-off is about a frozen camera, whether the shot is 3 seconds or 3 minutes."
+  },
+  {
+   "q": "When should I use Static Locked-Off?",
+   "a": "When blocking, comedy, or dread should happen inside a decided rectangle. Do not slide 'to add life' if the contract is stillness."
+  },
+  {
+   "q": "How do I prompt Static Locked-Off for AI image or video?",
+   "a": "Write completely locked-off camera, heavy tripod, zero camera movement. Subject may breathe. Ban pan, dolly, zoom, and drift."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/long-take",
+   "title": "Long Take"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/022-locked-off-duration-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/static-022-locked-off-duration-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/static.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/static/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/static/famous/00-jeanne-dielman-23-quai-du-commerce-1080-bruxelles-1975.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/static/famous/01-cache-2005.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/022-locked-off-duration-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/031-genuine-feature-length-continuous-take-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Static Shot Cinematography: Definition and Examples",
+  "description": "A static locked-off shot plants the camera on a heavy tripod with zero camera movement. Composition, blocking, and duration do the work; the frame is a living",
+  "og_title": "Static Shot Cinematography: Definition and Examples"
+ }
+}

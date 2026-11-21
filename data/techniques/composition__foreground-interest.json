@@ -1,0 +1,150 @@
+{
+ "category": "composition",
+ "slug": "foreground-interest",
+ "path": "/cinematic-techniques/composition/foreground-interest",
+ "title": "Foreground Interest",
+ "aliases": [
+  "foreground anchor",
+  "foreground element",
+  "Dirty frame",
+  "Occluded observation"
+ ],
+ "definition": "Foreground interest (a foreground anchor or occluded observation) puts a salient near object between the lens and the subject: flowers, a fence, glass, a table, or a body. The near layer creates depth, scale, a visual entry, or partial concealment, so air and obstacle sit between us and them.",
+ "narrative": [
+  "The diagram now has a landlord in front of the camera. A bedpost, a shoulder, a glass of whisky can own the near third while the scene happens beyond.",
+  "We feel physically situated. Sometimes we feel we should not be there.",
+  "It is the wrong tool when the near object covers the decisive face or when it is random clutter. A plant in focus in front of an important mouth is not depth.",
+  "It is a mistake. Foreground interest can be sharp (a gun on a table, Kane's objects) or soft (flowers as a veil).",
+  "Sharp near matter stages power. Soft near matter stages eavesdropping."
+ ],
+ "how": [
+  "Place a real object close to the lens, on a plane that reads as obstacle. Coordinate its edge with eyes and hands so it conceals by design.",
+  "A wide or moderate wide (24mm to 40mm) exaggerates the near mass. Open the aperture if the layer should melt.",
+  "Stop down if the near object is information. Prompt: Strong foreground object between lens and [Subject], dirty aperture of flowers, fence, or glass, layered depth."
+ ],
+ "when": [
+  "Use it to put the camera in a room that already has stuff, to spy, or to show a power object in front of a distant person. Do not let the foreground eat the expression you came for."
+ ],
+ "vs_text": [
+  "Dirty Frame specifically chews the outer edges, often all around, as voyeur layers. Foreground interest can be a designed object in the lower frame without dirty corners.",
+  "Layered Depth asks midground and background to carry action too, not just a pretty veil. Frame within Frame uses a hard inner rectangle rather than an object.",
+  "Voyeur is the concealment ethic that often uses this layer."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is accidental clutter. The tell is a menu board or a head slicing a mouth with no relationship to the beat.",
+  "The fix is to choose the object, place its edge, and pick focus on purpose. Random foreground is not occluded observation."
+ ],
+ "prompt_intro": [
+  "Name the near object and whether it is sharp. Strong foreground object between lens and [Subject], dirty aperture of flowers, fence, or glass, layered depth.",
+  "Say between lens and subject, and what the object is. If it should stay readable, say foreground sharp.",
+  "If it is a veil, say out of focus foreground."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame",
+   "blurb": "We are not supposed to have this view."
+  },
+  {
+   "path": "/cinematic-techniques/composition/layered-depth",
+   "title": "Layered Depth",
+   "blurb": "A shot should be walkable."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Observe two neighbors speaking softly in a stairwell through a narrow gap between a door and its frame. A dark blurred door edge occupies one third of the image. The camera remains hidden and still; both faces remain readable when they lean toward the light.",
+ "prompt_video_link": "/ai-video-generator?prompt=Observe+two+neighbors+speaking+softly+in+a+stairwell+through+a+narrow+gap+between+a+door+and+its+frame.+A+dark+blurred+door+edge+occupies+one+third+of+the+image.+The+camera+remains+hidden+and+still;+both+faces+remain+readable+when+they+lean+toward+the+light.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* loads tables and objects in the near plane while deals happen beyond. *The Graduate* frames Benjamin through Mrs.",
+  "Robinson's bent leg, a joke of obstruction and power. *In the Mood for Love* watches through walls and gaps.",
+  "*The Revenant* uses brush, breath, and near nature as obstacles, not stickers."
+ ],
+ "scenes": [
+  {
+   "film": "In the Mood for Love",
+   "year": "2000",
+   "note": "Characters are seen through doorways, walls and narrow architectural gaps.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/foreground-interest/famous/00-in-the-mood-for-love-2000.jpg"
+  },
+  {
+   "film": "The Graduate",
+   "year": "1967",
+   "note": "Benjamin is framed through Mrs. Robinson’s bent leg.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/foreground-interest/famous/01-the-graduate-1967.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is foreground interest in film?",
+   "a": "A near object sits between lens and subject and does a job: depth, scale, entry, or concealment. Flowers, fence, glass, a table, a body. The camera is in a place, not on a seamless studio axis."
+  },
+  {
+   "q": "Foreground Interest vs Dirty Frame",
+   "a": "Foreground interest is a salient near layer, which may sit in one region of the picture. A dirty frame occupies the edges, often around the whole aperture, with out-of-focus matter. A whisky glass on a table can be foreground interest in a otherwise clean frame."
+  },
+  {
+   "q": "When should I use foreground interest?",
+   "a": "Use it when we should feel situated, blocked, or complicit: eavesdropping, a power object in front of a deal, nature in front of a figure. Do not cover the decisive expression by accident."
+  },
+  {
+   "q": "How do I prompt foreground interest for AI image or video?",
+   "a": "Name the object and the focus. Example: Strong foreground object between lens and [Subject], dirty aperture of flowers, fence, or glass, layered depth. Replace the object with the actual thing. State whether that layer is sharp or soft."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame"
+  },
+  {
+   "path": "/cinematic-techniques/composition/layered-depth",
+   "title": "Layered Depth"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/040-foreground-obstruction-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/foreground-interest.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/foreground-interest/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/foreground-interest/famous/00-in-the-mood-for-love-2000.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/foreground-interest/famous/01-the-graduate-1967.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/039-deep-space-staging-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/040-foreground-obstruction-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Foreground Interest: Definition and Examples",
+  "description": "Foreground interest (a foreground anchor or occluded observation) puts a salient near object between the lens and the subject: flowers, a fence, glass, a tabl",
+  "og_title": "Foreground Interest: Definition and Examples"
+ }
+}

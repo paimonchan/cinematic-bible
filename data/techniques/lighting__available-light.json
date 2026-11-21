@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "available-light",
+ "path": "/cinematic-techniques/lighting/available-light",
+ "title": "Available Light",
+ "aliases": [],
+ "definition": "Available light in available light cinematography is the illumination already at the location before the crew adds or changes units: sun, sky, or existing interior fixtures. You commit to the hour and the existing contrast.",
+ "narrative": [
+  "The day is the gaffer. , a kitchen with one overhead, a station with sodium: you expose for what is there and block actors into it.",
+  "Documentary and certain features treat that limitation as the look. It is the wrong tool when you need night-for-night control, a cheek triangle that the sun will not hold, or matching a scene across three hours.",
+  "If you add a bounce board you have already left pure available and entered a small bounce or naturalistic cheat."
+ ],
+ "how": [
+  "Do not add lights. Choose sun angle, weather, and existing fixtures.",
+  "Hardness is the sun's (hard when clear, soft when overcast). Color is the real Kelvin of that hour: high sun near 5600K, late sun warmer, interiors whatever the building installed.",
+  "Expose for faces or for sky, not both if the ratio is huge. Prompt: Available light only on [Subject], sun, sky, or existing interior fixtures, documentary humility, no added units."
+ ],
+ "when": [
+  "Use it when you will commit to the hour you have, a ridge, a real kitchen, a street at the time the story needs. Do not use it if you plan to sneak in an HMI and still call it available."
+ ],
+ "vs_text": [
+  "Motivated lighting adds hidden units that imitate the world. Naturalistic ambient is crafted to look unstyled and may include lights.",
+  "Golden hour and blue hour are specific available conditions. Practical lighting can be available if the fixtures already exist and you do not enhance them."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is motivated lighting sold as available. The tell is a perfect fill on the shadow cheek at noon in open sun.",
+  "Fix it by removing extra units, or by renaming the setup motivated."
+ ],
+ "prompt_intro": [
+  "Forbid added units. \" Name the hour and the existing source.",
+  "Do not list movie lamps."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/naturalistic-ambient",
+   "title": "Naturalistic Ambient",
+   "blurb": "Invisible craft."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/motivated-lighting",
+   "title": "Motivated Lighting",
+   "blurb": "Realism with control. Light like a world, not a studio."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Available light only on [Subject], sun, sky, or existing interior fixtures, documentary humility, no added units.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Available+light+only+on+[Subject],+sun,+sky,+or+existing+interior+fixtures,+documentary+humility,+no+added+units.",
+ "in_film_text": [
+  "*Days of Heaven* waited on natural edges of the day. *The Revenant* committed to location sun, overcast, and fire already in the space.",
+  "The grammar is patience and geography, not a gel called natural."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is available light in film?",
+   "a": "Existing illumination at a location before the crew adds or changes anything: sun, sky, or fixtures already there."
+  },
+  {
+   "q": "Available light vs naturalistic ambient",
+   "a": "Available light means no added units. Naturalistic ambient is a crafted wrap that looks like room or sky, and it may use hidden lights."
+  },
+  {
+   "q": "When should I use available light?",
+   "a": "Use it when the real hour and place are the point, and you can schedule for them. Skip it when continuity or a specific portrait pattern must be locked."
+  },
+  {
+   "q": "How do I prompt available light for AI image or video?",
+   "a": "State sun, sky, or existing fixtures only, no added units. Name the time of day and the real source direction."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/naturalistic-ambient",
+   "title": "Naturalistic Ambient"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/motivated-lighting",
+   "title": "Motivated Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/available-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/available-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Available Light Cinematography: Definition and Examples",
+  "description": "Available light in available light cinematography is the illumination already at the location before the crew adds or changes units: sun, sky, or existing int",
+  "og_title": "Available Light Cinematography: Definition and Examples"
+ }
+}

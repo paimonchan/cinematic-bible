@@ -1,0 +1,127 @@
+{
+ "category": "framing",
+ "slug": "cut-ins",
+ "path": "/cinematic-techniques/framing/cut-ins",
+ "title": "Cut-ins",
+ "aliases": [
+  "cut in"
+ ],
+ "definition": "A cut-in, or cut in shot, moves from a wider view to a closer detail of something already present in that space, usually along the same axis. It proves a fact the wide cannot prove: the hands, the phone, the wound.",
+ "narrative": [
+  "The master already showed the table. The cut-in shows the text on the phone, the blood at the cuff, the grip on the glass.",
+  "Because the object was in the wider shot, the audience does not feel teleported. They feel informed.",
+  "It is the wrong tool when the detail was never in the geography (a sudden letter from nowhere) or when you leave the action for a clock on another wall. Those are insert-as-new-object and cutaway.",
+  "A cut-in is tighter, same world, same beat, often the same lens axis."
+ ],
+ "how": [
+  "From the Master Shot or a wider size, punch in on a detail that was already visible, keeping screen direction and roughly the same camera axis. An Axial Cut is the hard version of this: a jump along the lens axis.",
+  "Match key side. Prompt: Cut-in on a detail of [Subject] already in the master, tighter, the same axis, a fact the wide cannot prove."
+ ],
+ "when": [
+  "Use it to show the hands, the phone, the wound that the wide already contained but could not prove. Do not change axis so violently that it reads as a new setup, and do not cut in on an object that was not there."
+ ],
+ "vs_text": [
+  "An Insert Shot may introduce a plot object in close view; a cut-in tightens on what the wide already had. A Cutaway leaves the primary action.",
+  "An Axial Cut is the editorial jump along the axis; cut-ins are the tighter shots you land on. An Extreme Close-Up may be the size of the cut-in, but ECU is the crop, not the coverage move."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Cutaway (you left) or an Insert Shot of a new object. The tell is a different wall, a new prop, or a reverse angle pretending to be a punch-in.",
+  "Fix: same space, same axis, tighter on a fact that was already there."
+ ],
+ "prompt_intro": [
+  "Say already in the master and same axis. Example: Cut-in on a detail of [Subject] already in the master, tighter, the same axis, a fact the wide cannot prove.",
+  "Name the detail (hands, phone, wound). For video, do not relocate the camera around the table; you are closer on the same line."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot",
+   "blurb": "Point at the thing that will matter later."
+  },
+  {
+   "path": "/cinematic-techniques/editing/axial-cut",
+   "title": "Axial Cut",
+   "blurb": "Change shot size without changing angle."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Cut-in on a detail of [Subject] already in the master, tighter, the same axis, a fact the wide cannot prove.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cut-in+on+a+detail+of+[Subject]+already+in+the+master,+tighter,+the+same+axis,+a+fact+the+wide+cannot+prove.",
+ "in_film_text": [
+  "Classical coverage is built on this grammar: master, then cut in to the business that the master only implied. You see it whenever a wide conversation yields a closer pair of hands without leaving the table.",
+  "Use that as the rule, not as a specific poster frame."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Cut-ins in film?",
+   "a": "A cut-in is a closer shot of a detail that already exists in a wider view of the same space, often on the same axis. It shows the hands, the phone, or the wound the wide could not prove."
+  },
+  {
+   "q": "Cut-ins vs Insert Shot",
+   "a": "An insert is a designed close view of a story detail, which may or may not have been readable in the master. A cut-in specifically tightens on something already in that wider shot. If the object appears from nowhere, you are inserting, not cutting in."
+  },
+  {
+   "q": "When should I use Cut-ins?",
+   "a": "Use it when the wide has the geography and you need the small fact. Do not use it to leave the scene, and do not use it to introduce a prop that was not there."
+  },
+  {
+   "q": "How do I prompt Cut-ins for AI image or video?",
+   "a": "Write Cut-in on a detail of [Subject] already in the master, tighter, the same axis, and name the fact. Keep the same key and geography as the wide."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot"
+  },
+  {
+   "path": "/cinematic-techniques/editing/axial-cut",
+   "title": "Axial Cut"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cut-ins.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cut-ins/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/177-axial-cut-and-punch-in-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cut In Shot: Definition and Examples",
+  "description": "A cut-in, or cut in shot, moves from a wider view to a closer detail of something already present in that space, usually along the same axis. It proves a fact",
+  "og_title": "Cut In Shot: Definition and Examples"
+ }
+}

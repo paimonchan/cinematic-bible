@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "acid",
+ "path": "/cinematic-techniques/viral-looks/acid",
+ "title": "Acid",
+ "aliases": [],
+ "definition": "Acid, the acid visual look, is a ruined print: burned chroma, melting edges, silver that shifted, dyes left in the sun too long. The dyes should misbehave, and a festive rainbow LUT is not damage.",
+ "narrative": [
+  "Nights that went wrong, posters, a memory that chemically failed: a face still held, edges melting, magentas and yellows overcooked. LSD is wet perception.",
+  "Acid is the print after the sun. Cross-process is a cousin in the soup.",
+  "It is the wrong tool for grocery-store realism, and the wrong tool if you add trails. Trails belong to LSD.",
+  "If it looks festive rather than damaged, you shot a party filter."
+ ],
+ "how": [
+  "Lock off, 35mm to 50mm, eye height. Keep a readable face.",
+  "Prompt melted edges, overcooked magentas and yellows, shifted silver. Do not add trails unless you want LSD as well.",
+  "Pick one. Prompt: Acid look on [Subject], burned chroma, melting edges, a print left in the sun too long."
+ ],
+ "when": [
+  "A night that chemically failed, a poster, a damaged memory. Do not use it as a rainbow party grade, and do not mix trails unless you mean LSD."
+ ],
+ "vs_text": [
+  "LSD is wet trails and breathing walls. Acid is print damage.",
+  "Cross Process is a specific soup mistake that shifts hues. Acid is the named ruin: melt, burn, sun-sick dyes.",
+  "Not a festive LUT."
+ ],
+ "mistakes": [
+  "A rainbow LUT, or trails from LSD stacked on melt. The tell is festive rather than ruined.",
+  "Fix it: show the melt, burn the dyes, hold the face."
+ ],
+ "prompt_intro": [
+  "Damage, not a party. Acid look on [Subject], burned chroma, melting edges, a print left in the sun too long.",
+  "Add lock-off, held face, melted edges, overcooked magenta and yellow, no trails. Pick acid or LSD, not both."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/lsd",
+   "title": "LSD",
+   "blurb": "Perception is the set."
+  },
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process",
+   "blurb": "Wrong chemistry on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Acid look on [Subject], burned chroma, melting edges, a print left in the sun too long.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Acid+look+on+[Subject],+burned+chroma,+melting+edges,+a+print+left+in+the+sun+too+long.",
+ "in_film_text": [
+  "*Enter the Void* can overlap with LSD, but its dye is usable as burned chroma. *Spring Breakers* cooks color until it hurts.",
+  "Chemistry, not a party filter. Grammar, not a frame to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Acid in film?",
+   "a": "A ruined-print look: burned chroma, melting edges, dyes that sat in the sun. It is chemical damage, not a rainbow grade."
+  },
+  {
+   "q": "Acid vs LSD",
+   "a": "LSD is wet perception: trails, breathing walls. Acid is a print that failed: melt and burn. Trails belong to LSD. Damage belongs to acid."
+  },
+  {
+   "q": "When should I use Acid?",
+   "a": "Failed nights, posters, chemically sick memory. Skip grocery realism and party rainbows."
+  },
+  {
+   "q": "How do I prompt Acid for AI image or video?",
+   "a": "Hold the face, then: Acid look on [Subject], burned chroma, melting edges, a print left in the sun too long. Forbid trails unless you mean LSD instead."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/lsd",
+   "title": "LSD"
+  },
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/acid-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/acid-acid-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/acid.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/acid/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/acid-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/lsd-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Acid Visual Look: Definition and Examples",
+  "description": "Acid, the acid visual look, is a ruined print: burned chroma, melting edges, silver that shifted, dyes left in the sun too long. The dyes should misbehave, an",
+  "og_title": "Acid Visual Look: Definition and Examples"
+ }
+}

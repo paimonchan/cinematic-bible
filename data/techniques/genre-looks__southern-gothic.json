@@ -1,0 +1,128 @@
+{
+ "category": "genre-looks",
+ "slug": "southern-gothic",
+ "path": "/cinematic-techniques/genre-looks/southern-gothic",
+ "title": "Southern Gothic",
+ "aliases": [
+  "Southern Gothic cinema"
+ ],
+ "definition": "Southern gothic cinematography uses the American South as a humid optical problem: late-afternoon gold gone sickly, Spanish-moss Dappled Light , porch tungsten, and Atmospheric Haze that keeps heat in the air. Decay is on the walls. The threat is family, history, and something under the porch, not a city streetlamp.",
+ "narrative": [
+  "Beauty is rotting. A house peels.",
+  "Sweat holds on skin. Sun through moss becomes a moving gobo.",
+  "The palette is gold-green and tobacco, not cyan neon. Blocking is slow: a porch, a church, a river, a dinner table that will not end.",
+  "It is the wrong tool for urban night crime or for cosmic scale. Film Noir is a wet city.",
+  "Cosmic horror makes the human irrelevant against illegal geometry. Southern gothic keeps the human too close: kin, pulpit, swamp."
+ ],
+ "how": [
+  "Late sun as key, often raking, through trees or moss so the pattern crawls. Add atmospheric haze or real humidity so blacks go milky.",
+  "Porch bulbs and interior practicals go warm and a little dirty. 35mm or 50mm spherical, sometimes 24mm for a house against sky.",
+  "Avoid clean rims. Let paint peel in the highlight.",
+  "Prompt humid decay, moss, late-afternoon gold gone sickly, beauty rotting as production design, not as a slogan."
+ ],
+ "when": [
+  "Use it when heat, family, and decay have to be visible in the air. Do not use it as generic gothic fog on a Victorian stone castle, or as noir in a Southern town with the humidity removed."
+ ],
+ "vs_text": [
+  "Southern Gothic is humid gold-green decay. Dappled Light is the moss gobo only.",
+  "Atmospheric Haze is the air only. Cosmic Horror is scale and illegal geometry.",
+  "Film Noir is urban night silver. A British gothic look is stone, grey, and cold.",
+  "Keep the heat."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Film Noir or generic gothic fog: wet city silver, or a cold castle. The tell is no humidity, no moss pattern, and a teal night grade.",
+  "Fix: add late sickly sun, haze, peeling surfaces, and slow porch blocking."
+ ],
+ "prompt_intro": [
+  "Southern gothic air around [Subject], humid decay, Spanish moss dappled sun, late-afternoon gold gone sickly, porch tungsten, peeling paint. Name the heat and the house.",
+  "Do not prompt a dry noir alley or a cosmic void."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/dappled-light",
+   "title": "Dappled Light",
+   "blurb": "Nature or blinds as gobo."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Southern gothic air around [Subject], humid decay, moss, late-afternoon gold gone sickly, beauty rotting.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Southern+gothic+air+around+[Subject],+humid+decay,+moss,+late-afternoon+gold+gone+sickly,+beauty+rotting.",
+ "in_film_text": [
+  "*The Night of the Hunter* (river, moonlight, and a Southern fable's hard shadows). *Beasts of the Southern Wild* (humid daylight, water, a community at the edge of weather).",
+  "*True Detective S1* (sickly gold, industrial coast, family rot). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Southern Gothic in film?",
+   "a": "A look that makes the American South's heat, decay, and haunted social history optical: sickly gold, moss dapples, humidity, porch practicals, and slow blocking around family and land."
+  },
+  {
+   "q": "Southern Gothic vs Cosmic Horror",
+   "a": "Southern gothic keeps human kin too close: a porch, a pulpit, a swamp. Cosmic horror shrinks the human against wrong scale and geometry. One is family rot. The other is the universe refusing you."
+  },
+  {
+   "q": "When should I use Southern Gothic?",
+   "a": "When heat, family, and something under the porch must be visible. Skip it for urban noir, for future rain, or for a cold stone gothic with no humidity."
+  },
+  {
+   "q": "How do I prompt Southern Gothic for AI image or video?",
+   "a": "Write: Southern gothic air around [Subject], humid decay, moss, late-afternoon gold gone sickly, porch tungsten, peeling paint. Name the house and the heat. Do not ask for a wet city or a cosmic void."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/dappled-light",
+   "title": "Dappled Light"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/southern-gothic.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/southern-gothic/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Southern Gothic Cinematography: Definition and Examples",
+  "description": "Southern gothic cinematography uses the American South as a humid optical problem: late-afternoon gold gone sickly, Spanish-moss [[dappled-light]], porch tung",
+  "og_title": "Southern Gothic Cinematography: Definition and Examples"
+ }
+}

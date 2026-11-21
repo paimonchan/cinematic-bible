@@ -1,0 +1,131 @@
+{
+ "category": "camera-movement",
+ "slug": "tilt",
+ "path": "/cinematic-techniques/camera-movement/tilt",
+ "title": "Tilt",
+ "aliases": [
+  "Tilt shot",
+  "tilt up",
+  "tilt down",
+  "reveal tilt"
+ ],
+ "definition": "A tilt shot rotates the camera vertically around a fixed position, pitch on the horizontal axis, tripod planted. Height is revealed or hidden by angle, not by lifting the support.",
+ "narrative": [
+  "Reveal height without traveling. A body from shoes to face, a building from door to roof, a dinosaur from ankle to skull: the facts are stacked on one vertical.",
+  "The feet do not move. A crane or a jib is the wrong tool only if you wanted parallax of a rising support.",
+  "If the foreground must slide as you climb, boom. If you only need to look up, tilt."
+ ],
+ "how": [
+  "Tripod, fluid head, horizontal axis. Start and end on composed frames; do not overshoot into ceiling unless that is the gag.",
+  "A wide lens exaggerates vertical stretch; a longer lens keeps the stack calmer. Prompt: Tilt on [Subject], camera rotating on its horizontal axis, climbing or descending the world from a fixed point."
+ ],
+ "when": [
+  "Use it to reveal height from one stance: a statue, a tower, a person from ground to face. Do not tilt as a fake crane-up."
+ ],
+ "vs_text": [
+  "Tilt Up and Tilt Down name direction. A Crane Up physically lifts the camera, so rooftops and streets change in parallax.",
+  "A Pedestal Up raises the support on a column without pitching. A Pan is the horizontal cousin."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a crane-up. The tell: foreground sliding, the support rising, the person shrinking in a map.",
+  "The fix: lock the position, pitch only, and let height arrive as angle."
+ ],
+ "prompt_intro": [
+  "Plant the tripod. Still: Tilt on [Subject], camera rotating on its horizontal axis, climbing or descending the world from a fixed point.",
+  "Video: The camera tilts vertically across [Subject], tripod planted. Name start (shoes, door) and end (face, roof).",
+  "Forbid a crane."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up",
+   "blurb": "Reveal height, awe, or a face last."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down",
+   "blurb": "Land on a person or object after establishing scale above."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera tilts vertically across [Subject], tripod planted.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+tilts+vertically+across+[Subject],+tripod+planted.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Jurassic Park* tilts up bodies and gates to stack scale from a planted stance. *Citizen Kane* uses vertical swings and stacked compositions to turn height into power.",
+  "Grammar: rotation, not travel."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Tilt in film?",
+   "a": "A tilt rotates the camera vertically from a fixed position. The tripod stays put; the frame climbs or drops to reveal height."
+  },
+  {
+   "q": "Tilt vs Crane Up",
+   "a": "A tilt only changes angle. A crane physically moves the camera through space, so parallax appears and the map can change."
+  },
+  {
+   "q": "When should I use Tilt?",
+   "a": "Use it to reveal height without traveling. Do not use it when you need the camera to climb and ease back over a city."
+  },
+  {
+   "q": "How do I prompt Tilt for AI image or video?",
+   "a": "Write a planted tripod and a vertical rotation. Example: Tilt on [Subject], camera rotating on its horizontal axis, climbing or descending the world from a fixed point."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/tilt-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tilt-tilt-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/tilt.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tilt/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/tilt-down-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/tilt-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tilt Shot: Definition and Examples",
+  "description": "A tilt shot rotates the camera vertically around a fixed position, pitch on the horizontal axis, tripod planted. Height is revealed or hidden by angle, not by",
+  "og_title": "Tilt Shot: Definition and Examples"
+ }
+}

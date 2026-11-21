@@ -1,0 +1,148 @@
+{
+ "category": "time-and-motion",
+ "slug": "low-shutter",
+ "path": "/cinematic-techniques/time-and-motion/low-shutter",
+ "title": "Low Shutter",
+ "aliases": [
+  "Crisp motion cadence",
+  "Reduced motion blur"
+ ],
+ "definition": "Low shutter cinematography uses a short shutter angle or short exposure so moving edges stay sharp inside each frame. Normal-rate action then feels abrupt and staccato because this is reduced motion blur, not a long-exposure smear.",
+ "narrative": [
+  "Use it when impact and sensory stress should feel exposed: rain as beads, limbs as chopped positions, a landing that does not silk over. You are not speeding the scene.",
+  "You are removing the blur that usually glues fragments together. Combat and panic live here.",
+  "It is the wrong tool for night-traffic ribbons, lyric smear, or silk slow motion. Photography says 'low shutter speed' for long exposure.",
+  "Film says low shutter angle for the opposite. If every lamp paints a ribbon, you shot motion blur.",
+  "Do not skip frames and call that short shutter."
+ ],
+ "how": [
+  "At 24 fps, a 180-degree shutter is about 1/48 s. A 45-degree shutter is about 1/192 s: less blur, more light required.",
+  "Compensate exposure. In generated footage, request low motion blur and crisp droplets, not missing frames.",
+  "Prompt: Low-shutter (short shutter angle) of [Subject], reduced motion blur, crisp rain and limb edges, staccato cadence."
+ ],
+ "when": [
+  "Use it on a landing, a rescue run, or a fight that should feel like discrete fragments, such as Omaha-style rain and bodies. Do not use it when lamps should drag as ribbons."
+ ],
+ "vs_text": [
+  "Low shutter here is the inverse of Motion Blur . A Whip Pan smears by rotating fast, usually with a normal or long shutter.",
+  "Slow Motion can look sharp because high fps shortens each exposure, but the clock is stretched. Stutter / Stop-Stutter drops frames.",
+  "Short shutter, low frame rate, skipped frames, and speed changes are separate controls."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Motion Blur (and the phrase 'low shutter speed'). The tell is ribbons of light and unreadable rain.",
+  "Fix: specify short shutter angle or 1/200 s class exposure, reduced motion blur, staccato edges. If you wanted paint, go to motion blur."
+ ],
+ "prompt_intro": [
+  "Adapt the catalog line toward the physics: short shutter, not long smear. Still: crisp droplets and defined moving limbs in a tense handheld frame.",
+  "Video: Handheld close action of [Subject], normal playback speed, short-exposure droplets, sharply segmented body movement, no smooth slow motion, no artificial frame skipping."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/motion-blur",
+   "title": "Motion Blur",
+   "blurb": "Speed or trauma. Clarity would be false."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Handheld close action of a rescue crew running through heavy rain, normal playback speed but crisp short-exposure droplets and sharply segmented body movement. Readable geography, restrained shake, no smooth slow motion, no artificial frame skipping.",
+ "prompt_video_link": "/ai-video-generator?prompt=Handheld+close+action+of+a+rescue+crew+running+through+heavy+rain,+normal+playback+speed+but+crisp+short-exposure+droplets+and+sharply+segmented+body+movement.+Readable+geography,+restrained+shake,+no+smooth+slow+motion,+no+artificial+frame+skipping.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Saving Private Ryan*'s Omaha Beach landing is the grammar: sharp, harshly segmented movement. *Gladiator* uses aggressive, discontinuous-looking motion on selected battle images.",
+  "*Cloverfield* is listed nearby for chaos, but much of that chaos is handheld smear, the cousin."
+ ],
+ "scenes": [
+  {
+   "film": "Saving Private Ryan",
+   "year": "1998",
+   "note": "The Omaha Beach landing has sharp, harshly segmented movement.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-shutter/famous/00-saving-private-ryan-1998.jpg"
+  },
+  {
+   "film": "Gladiator",
+   "year": "2000",
+   "note": "Selected battle imagery uses aggressive, discontinuous-looking motion treatment.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-shutter/famous/01-gladiator-2000.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Low Shutter in film?",
+   "a": "Low shutter here means a short shutter angle: each frame is exposed briefly, so motion stays crisp and staccato instead of smeared."
+  },
+  {
+   "q": "Low Shutter vs Motion Blur",
+   "a": "Motion blur streaks because the shutter stays open during movement. Low shutter angle cuts that blur so fragments of action stay sharp."
+  },
+  {
+   "q": "When should I use Low Shutter?",
+   "a": "When a hit, a run, or a landing should feel like exposed fragments at normal speed, not like silk and not like night-traffic ribbons."
+  },
+  {
+   "q": "How do I prompt Low Shutter for AI image or video?",
+   "a": "Write short shutter angle, reduced motion blur, and crisp rain or limbs at normal playback. Do not ask for long-exposure streaks."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/motion-blur",
+   "title": "Motion Blur"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/03-low-shutter-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/low-shutter-03-low-shutter-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/low-shutter.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/low-shutter/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/low-shutter/famous/00-saving-private-ryan-1998.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/low-shutter/famous/01-gladiator-2000.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-motion-blur-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/03-low-shutter-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Low Shutter Cinematography: Definition and Examples",
+  "description": "Low shutter cinematography uses a short shutter angle or short exposure so moving edges stay sharp inside each frame. Normal-rate action then feels abrupt and",
+  "og_title": "Low Shutter Cinematography: Definition and Examples"
+ }
+}

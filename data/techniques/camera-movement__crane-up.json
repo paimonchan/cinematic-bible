@@ -1,0 +1,151 @@
+{
+ "category": "camera-movement",
+ "slug": "crane-up",
+ "path": "/cinematic-techniques/camera-movement/crane-up",
+ "title": "Crane Up",
+ "aliases": [
+  "jib up",
+  "boom up reveal",
+  "Rise and reveal",
+  "Grue ascendante"
+ ],
+ "definition": "A crane shot lifts the camera on a jib or Technocrane, often easing backward at the same time, so the frame climbs from a human scale into a wider view of the location. Height change is the point, and a little boom-out keeps the subject from sliding off the bottom of the frame.",
+ "narrative": [
+  "A crane-up starts at human height and leaves it. The person stays in frame, then the rooftops, then the city.",
+  "By the end, the figure is one dark coat in a much larger night. Use it when the scene needs to end, or when a private moment has to admit the world that contains it.",
+  "A tilt up only changes the angle. A crane changes the map.",
+  "Do not use it as decoration on every wide. If nothing new appears as the camera climbs, the move is empty."
+ ],
+ "how": [
+  "The operator rides or remote-heads a crane. The arm can be a few feet (a jib) or tens of feet (a Technocrane).",
+  "Keep a foreground anchor visible during the rise so the newly revealed scale has a reference. Prompt crane up and slightly back, name the start (shoulder height, waist, close-up), and name the reveal (rooftops, canyon, overpass).",
+  "If you only write camera goes up, you often get a tilt or a cheap zoom."
+ ],
+ "when": [
+  "Use it to end a scene, reveal a city, or turn a person into landscape. Concrete beat: a woman on a wet roof, then the square below takes the frame.",
+  "Do not crane up if the last frame shows nothing the first frame did not already imply."
+ ],
+ "vs_text": [
+  "A Tilt Up rotates on a fixed tripod. A Jib Shot is the short-arm version of this family.",
+  "An Aerial Pullback continues until geography wins completely from helicopter or high-drone height. A Pull Out stays at eye height and only retreats.",
+  "Crane Down arrives at a face instead of leaving one."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Tilt Up or a cut from close-up to aerial. The tell is no parallax, or a jump in scale with no continuous ascent.",
+  "The fix: physical rise plus a little boom-out, a visible foreground anchor, continuity of the figure all the way up."
+ ],
+ "prompt_intro": [
+  "Majestic crane up from [Subject], camera rising and easing backward on a Technocrane, the individual becoming one figure inside a vast environment, golden or blue-hour air, 35mm Signature Prime. For motion: the camera cranes smoothly upward and slightly backward from shoulder height, rising above [Subject] to reveal the true surrounding scale.",
+  "Slow 6-second crane up."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down",
+   "blurb": "Arrive from god-view into a person."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  }
+ ],
+ "prompt_example": "Begin at eye level beside one volunteer carrying water. Crane upward and backward to reveal hundreds of orderly relief tents across a dry valley. One continuous shot; the volunteer becomes small but remains trackable. Realistic scale and coherent tent spacing, no sudden aerial cut.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+at+eye+level+beside+one+volunteer+carrying+water.+Crane+upward+and+backward+to+reveal+hundreds+of+orderly+relief+tents+across+a+dry+valley.+One+continuous+shot;+the+volunteer+becomes+small+but+remains+trackable.+Realistic+scale+and+coherent+tent+spacing,+no+sudden+aerial+cut.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "The opening of *Touch of Evil* treats the crane as a long sentence through a border town. The wounded-field pullaway in *Gone with the Wind* turns a person into a statistic of war.",
+  "*La La Land* lets hillside and dock cranes sit romance in a real city. *The Player* opens on studio-lot crane choreography.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Gone with the Wind",
+   "year": "1939",
+   "note": "Scarlett crosses the Atlanta station area as the view rises over wounded soldiers.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-up/famous/00-gone-with-the-wind-1939.jpg"
+  },
+  {
+   "film": "The Player",
+   "year": "1992",
+   "note": "The opening studio-lot camera choreography.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crane-up/famous/01-the-player-1992.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Crane Up in film?",
+   "a": "It is a physical lift of the camera on a jib or crane, often easing back, so a human-scale frame becomes a wider view of the place."
+  },
+  {
+   "q": "Crane Up vs Tilt Up",
+   "a": "A tilt rotates the camera on a fixed tripod. A crane physically moves the camera through space, so foreground, mid-ground, and background change in parallax."
+  },
+  {
+   "q": "When should I use Crane Up?",
+   "a": "When a scene should close, or a private beat must admit the city, crowd, or land that contains it. Do not use it if the climb reveals nothing new."
+  },
+  {
+   "q": "How do I prompt Crane Up for AI image or video?",
+   "a": "Name starting height, crane up and slightly back, and what is revealed. Example: camera cranes up and slightly back from shoulder height, revealing rooftops and the city beyond."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crane-up-010-crane-up-scale-reveal-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crane-up.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crane-up/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/crane-up/famous/00-gone-with-the-wind-1939.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/crane-up/famous/01-the-player-1992.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crane Shot: Definition and Examples",
+  "description": "A crane shot lifts the camera on a jib or Technocrane, often easing backward at the same time, so the frame climbs from a human scale into a wider view of the",
+  "og_title": "Crane Shot: Definition and Examples"
+ }
+}

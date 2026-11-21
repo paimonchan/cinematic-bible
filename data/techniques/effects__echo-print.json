@@ -1,0 +1,127 @@
+{
+ "category": "effects",
+ "slug": "echo-print",
+ "path": "/cinematic-techniques/effects/echo-print",
+ "title": "Echo Print",
+ "aliases": [],
+ "definition": "An echo print is an echo print effect that leaves a ghosted afterimage offset in time or register, so the last pose is still printed on this frame. The ghost is a stain of a previous exposure, not a second complete picture sharing the same plane.",
+ "narrative": [
+  "Use it when a gesture has already happened and the present cannot shake it. A head turns and the old profile hangs a few pixels away.",
+  "A step leaves a faint body where the foot was. Time reads as a registration error.",
+  "It is the wrong tool for a clean double of two living people in conversation. If both images are fully exposed and equally sharp, you shot a superimposition, not a stain."
+ ],
+ "how": [
+  "Keep the camera locked or on a short path. Copy the previous frame, offset it along the motion vector by a few pixels or a few milliseconds, and print it at lower opacity.",
+  "Optical printers did this with a slight mis-register. Video echo does it with delay.",
+  "One key still lights the live body. The ghost has no second key.",
+  "Prompt an afterimage offset in time or register, and say that the last frame is still printed on this one."
+ ],
+ "when": [
+  "Use it for the beat after a look, a blow, or a departure, when the last pose should remain as a stain. Do not use it to introduce a twin who must occupy the room as a solid person."
+ ],
+ "vs_text": [
+  "Double Exposure combines two complete pictures. An echo print is a faded offset of the same action.",
+  "Step Printing repeats discrete frames to slow or stutter a take. The echo is a smear of register, not a held frame."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Double Exposure . The tell is two equally solid bodies, both keyed, both sharp.",
+  "The fix is one live subject and a fainter, offset copy of the same pose, no second lamp."
+ ],
+ "prompt_intro": [
+  "Write the still as a photochemical hold, then name the ghost. Quote: Echo print of [Subject], a ghosted afterimage offset in time or register, the last frame still printed on this one.",
+  "For video: Afterimages of [Subject] trail the present, an echo print of the previous moment. Name the offset direction.",
+  "Ban a second full scene."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing",
+   "blurb": "Longing that cannot move at normal speed."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Afterimages of [Subject] trail the present, an echo print of the previous moment.",
+ "prompt_video_link": "/ai-video-generator?prompt=Afterimages+of+[Subject]+trail+the+present,+an+echo+print+of+the+previous+moment.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Experimental optical printing and title-design ghosts are the grammar: a credit or a figure that leaves a trail of itself. Video-echo *music videos* do the same with delay.",
+  "These are uses of the stain, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is echo print in film?",
+   "a": "Echo print leaves a ghosted afterimage offset in time or register, as if the last frame were still printed on this one. The past of the gesture remains visible as a stain."
+  },
+  {
+   "q": "Echo print vs double exposure",
+   "a": "Double exposure combines two complete images. Echo print reprints a delayed or mis-registered copy of the same action at lower strength. One is two pictures. The other is a trail."
+  },
+  {
+   "q": "When should I use echo print?",
+   "a": "Use it when a movement should leave a mark: a turn, a blow, a person already gone. Skip it when you need two solid people sharing a scene."
+  },
+  {
+   "q": "How do I prompt echo print for AI image or video?",
+   "a": "Name the subject, then demand a ghosted afterimage offset in time or register. Keep one key. Say the last frame is still printed on this one. For video, afterimages should trail the present pose."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/echo-print-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/echo-print-echo-print-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/echo-print.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/echo-print/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/echo-print-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Echo Print Effect: Definition and Examples",
+  "description": "An echo print is an echo print effect that leaves a ghosted afterimage offset in time or register, so the last pose is still printed on this frame. The ghost ",
+  "og_title": "Echo Print Effect: Definition and Examples"
+ }
+}

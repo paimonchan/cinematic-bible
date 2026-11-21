@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "jib",
+ "path": "/cinematic-techniques/camera-movement/jib",
+ "title": "Jib Shot",
+ "aliases": [],
+ "definition": "A jib shot uses a short pivoting arm to raise, lower, or sweep the camera a few feet. It is a compact crane: small height change, often over a table, a walk, or a two-shot.",
+ "narrative": [
+  "A few feet is enough. Music-video and *dialogue coverage* live here because the accent is intimate: over a drum kit, up from a plate, a gentle lift off a two-shot.",
+  "You are not turning a person into a city. It is the wrong tool for a skyline chapter-close, and the wrong tool if you needed a straight column with no arc.",
+  "If the arm is tens of feet, you are in Technocrane country."
+ ],
+ "how": [
+  "Pivot a short arm from a base, remote or fluid head compensating so the subject stays composed. Typical travel is human-scale: table to standing, seated to slightly above.",
+  "Parallax is real but modest. Prompt a short jib move, compact crane arm lifting or sweeping a few feet, more intimate than a full Technocrane."
+ ],
+ "when": [
+  "Use it when a small height change is enough, especially music-video and *dialogue coverage*. Concrete beat: lift off a two-shot at a restaurant table so the room returns.",
+  "Do not jib if the story needed a city."
+ ],
+ "vs_text": [
+  "A Crane Up is the large version that can make geography the subject. A Pedestal Up rises on a column with no arc.",
+  "A jib always draws a small radius. If you only nod, you wanted a Tilt Up ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a full Crane Up or a Pedestal Up . The tell is a skyline, or a perfectly vertical column with no arc.",
+  "The fix: name a short arm, a few feet of travel, and an intimate end frame."
+ ],
+ "prompt_intro": [
+  "Short jib move on [Subject], a compact crane arm lifting or sweeping a few feet, more intimate than a full Technocrane, elegant vertical accent. For motion: a compact jib arm lifts a few feet above [Subject] with a gentle sweep."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-up",
+   "title": "Pedestal Up",
+   "blurb": "Change height without the drama of a crane arc."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A compact jib arm lifts a few feet above [Subject] with a gentle sweep.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+compact+jib+arm+lifts+a+few+feet+above+[Subject]+with+a+gentle+sweep.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*La La Land* uses small lifts as well as larger cranes; keep the jib examples at human height, over docks and rooms. *Whiplash* works close to the kit, where a short arm is an accent around sweat and sticks.",
+  "Grammar for a few feet of pivot."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Jib Shot in film?",
+   "a": "It is a camera move on a short pivoting arm that raises, lowers, or sweeps a few feet, a compact member of the crane family."
+  },
+  {
+   "q": "Jib Shot vs Crane Up",
+   "a": "Crane up can run tens of feet and turn a person into landscape. A jib is the small radius: table, kit, two-shot, a short lift."
+  },
+  {
+   "q": "When should I use Jib Shot?",
+   "a": "When a small height or sweep accent is enough. Do not use it to close a film on a city."
+  },
+  {
+   "q": "How do I prompt Jib Shot for AI image or video?",
+   "a": "Write compact jib arm, a few feet of lift or sweep, intimate scale, no Technocrane skyline. Name start and end height."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-up",
+   "title": "Pedestal Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/crane-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/jib-crane-up-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/jib.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/jib/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-pedestal-up-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/crane-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Jib Shot: Definition and Examples",
+  "description": "A jib shot uses a short pivoting arm to raise, lower, or sweep the camera a few feet. It is a compact crane: small height change, often over a table, a walk, ",
+  "og_title": "Jib Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "24mm-wide",
+ "path": "/cinematic-techniques/lenses/24mm-wide",
+ "title": "24mm Wide",
+ "aliases": [],
+ "definition": "A 24mm wide in 24mm lens cinematography is a moderately wide prime that holds a person and a usable amount of place without extreme stretch. Body and architecture share the rectangle; neither fully wins.",
+ "narrative": [
+  "This is the environmental portrait length. You can see the hands, the floor, and the doorway, and the face still belongs to a human rather than a mural.",
+  "Reportage interiors, street coverage, and walking masters live here because the room is a partner, not a special effect. It is the wrong tool when the space should attack the face, or when the face should erase the space.",
+  "A closer 14mm will balloon the near ground. An 85mm Portrait will melt the room into stacked color.",
+  "If the beat is most narrative talk with a little extra world, 35mm Moderate Wide is the quieter default."
+ ],
+ "how": [
+  "Stand first: usually a few feet back, not on the nose. 24mm then includes a generous field with only moderate perspective stretch on a full-frame or Super 35 sensor.",
+  "Keep the camera closer to eye height unless rank is the point; a low 24mm will still heroic the figure because of the field, not because of a power slogan. Hands and foreground furniture will read large, so place them on purpose.",
+  "Prompt: 24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage coverage."
+ ],
+ "when": [
+  "Use it when a person plus their place must share the frame, neither winning: a soldier in a kitchen, a walker in a street. Do not use it to fake 14mm intrusion or 85mm isolation."
+ ],
+ "vs_text": [
+  "14mm Ultra-Wide from close exaggerates near-to-far size until the room attacks. 35mm Moderate Wide shows less world and less stretch, the usual storyteller step inward.",
+  "50mm Normal from the same stand crops the environment. Anamorphic is a squeeze system, not a wider 24mm."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 14mm Ultra-Wide or 35mm Moderate Wide . The 14mm tell is a looming foreground and cartoon edges.",
+  "The 35mm tell is a tighter room with the environment demoted. Fix: stand a few feet back, hold full body or three-quarter plus readable architecture, keep stretch moderate."
+ ],
+ "prompt_intro": [
+  "Lead with body in space, not with a mood. 24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage coverage.",
+  "Name what architecture must remain (door, street, kitchen). Do not ask for extreme distortion, oval bokeh, or a melted background."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide",
+   "blurb": "Most narrative coverage. Human but not telephoto."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal",
+   "blurb": "You do not want the glass to editorialize."
+  }
+ ],
+ "prompt_example": "24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage cinema.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=24mm+wide+on+[Subject],+environmental+portrait,+body+in+space,+moderate+stretch,+reportage+cinema.",
+ "in_film_text": [
+  "*Children of Men* often covers bodies in threatened rooms at a wide-normal that still lets geography read. *The Hurt Locker* does similar work in streets and interiors: person plus place, neither a poster.",
+  "Use that grammar of shared space, not a matching still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 24mm wide in film?",
+   "a": "It is a moderately wide lens that holds a person and a usable amount of their environment without extreme near-to-far exaggeration. Body and place share the frame."
+  },
+  {
+   "q": "24mm Wide vs 35mm Moderate Wide",
+   "a": "24mm includes more architecture and a little more stretch. 35mm is the common narrative step tighter: still human, less room. 24mm is reportage space. 35mm is default coverage."
+  },
+  {
+   "q": "When should I use 24mm wide?",
+   "a": "Use it when the beat is person plus place, neither winning. Skip it for close portraits and for ultra-wide intrusion."
+  },
+  {
+   "q": "How do I prompt 24mm wide for AI image or video?",
+   "a": "Write: 24mm wide on [Subject], environmental portrait, body in space, moderate stretch, reportage coverage. Name the room. Forbid fisheye bowing and telephoto falloff."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/24mm-wide-055-close-wide-angle-distortion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/24mm-wide.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/24mm-wide/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "24mm Lens Cinematography: Definition and Examples",
+  "description": "A 24mm wide in 24mm lens cinematography is a moderately wide prime that holds a person and a usable amount of place without extreme stretch. Body and architec",
+  "og_title": "24mm Lens Cinematography: Definition and Examples"
+ }
+}

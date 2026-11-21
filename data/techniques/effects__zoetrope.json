@@ -1,0 +1,127 @@
+{
+ "category": "effects",
+ "slug": "zoetrope",
+ "path": "/cinematic-techniques/effects/zoetrope",
+ "title": "Zoetrope",
+ "aliases": [],
+ "definition": "Zoetrope cinematography shows the frames inside a movement: stroboscopic slices of a spinning action, motion as a drum of poses. You see the sampling, not a smooth blur.",
+ "narrative": [
+  "A horse's legs become a ring of stills. A spinning body is a drum of slices.",
+  "Use it when the point is that motion is made of frames, a toy of persistence of vision on screen. It is the wrong tool for ordinary slow motion, and for stop-motion of a puppet that never spins.",
+  "If you repeat frames of a continuous take to stutter time, that is step-printing. If an object is posed per frame on a table, that is stop-motion."
+ ],
+ "how": [
+  "Strobe the action, or present discrete poses around a rotation, like slits in a drum. Each slice is sharp.",
+  "The gaps are the point. A hard, brief source (strobe, shuttered light) freezes each pose.",
+  "The camera can be locked on the drum or on a repeating run. Prompt a zoetrope of the subject: stroboscopic slices of a spinning action, motion as a drum of frames.",
+  "For video, stroboscopic zoetrope slices in repeating action."
+ ],
+ "when": [
+  "Use it for the beat that should look like a Victorian motion toy, or a spin sampled into poses. Do not use it as a generic choppy grade on a walk that is not a drum of frames."
+ ],
+ "vs_text": [
+  "Stop Motion poses an object once per frame. A zoetrope samples a spin or a repeating action as a ring of slices.",
+  "Step Printing repeats frames of a photographed take to slow or stutter it. The zoetrope shows the drum."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are Slow Motion and Stutter / Stop-Stutter . The tell is a fluid overcrank, or a walk that hitch-steps without a drum of slices.",
+  "The fix is strobe-sharp poses around a repeating spin."
+ ],
+ "prompt_intro": [
+  "Zoetrope of [Subject], stroboscopic slices of a spinning action, motion as a drum of frames. Video: Stroboscopic zoetrope slices of [Subject] in repeating action.",
+  "Demand discrete sharp poses, a spin or cycle, and visible sampling. Ban smooth blur."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/stop-motion",
+   "title": "Stop Motion",
+   "blurb": "Motion should feel made."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing",
+   "blurb": "Longing that cannot move at normal speed."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Stroboscopic zoetrope slices of [Subject] in repeating action.",
+ "prompt_video_link": "/ai-video-generator?prompt=Stroboscopic+zoetrope+slices+of+[Subject]+in+repeating+action.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Horse in Motion* is the scientific ancestor: sampled gait as a sequence of stills. Batman Begins uses zoetrope imagery as a motion toy inside the story.",
+  "Grammar of sampled spin, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is zoetrope in film?",
+   "a": "A zoetrope treatment shows the frames inside a movement, like stroboscopic slices of a spinning action. Motion reads as a drum of poses."
+  },
+  {
+   "q": "Zoetrope vs stop motion",
+   "a": "Stop-motion animates an object pose by pose. A zoetrope samples a spinning or repeating action as slits of frames. One is a puppet on a table. The other is a drum of slices."
+  },
+  {
+   "q": "When should I use zoetrope?",
+   "a": "Use it when you want the audience to see sampling: a spin, a gait, a Victorian motion toy. Skip it as a random choppy look on ordinary coverage."
+  },
+  {
+   "q": "How do I prompt zoetrope for AI image or video?",
+   "a": "Write Zoetrope of [Subject], stroboscopic slices of a spinning action, motion as a drum of frames. For video, repeating strobe slices. Keep each pose sharp."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/stop-motion",
+   "title": "Stop Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/zoetrope-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/zoetrope-zoetrope-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/zoetrope.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/zoetrope/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/150-stop-motion-animation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/zoetrope-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Zoetrope Cinematography: Definition and Examples",
+  "description": "Zoetrope cinematography shows the frames inside a movement: stroboscopic slices of a spinning action, motion as a drum of poses. You see the sampling, not a s",
+  "og_title": "Zoetrope Cinematography: Definition and Examples"
+ }
+}

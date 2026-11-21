@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "crane-over-the-head",
+ "path": "/cinematic-techniques/camera-movement/crane-over-the-head",
+ "title": "Crane Over The Head",
+ "aliases": [],
+ "definition": "A crane over the head rises on the arm until the camera looks nearly straight down, a person becoming a map. The end state is overhead, not a high three-quarter.",
+ "narrative": [
+  "Finish by looking down. A body on a floor, a crime, a dance, a figure lost in pattern: the arm climbs and continues until the lens is almost nadir.",
+  "A crane-up that eases back into a skyline is a different end: the person becomes geography from an oblique height. Overhead and bird's-eye can be locked.",
+  "This shot is the travel that arrives there."
+ ],
+ "how": [
+  "Jib or Technocrane, start at human height or a three-quarter, boom up and over until tilt is nearly 90 degrees down. A little boom-out keeps the subject from sliding off.",
+  "Prompt: Crane over the head of [Subject], the arm rising until the camera looks nearly straight down, a person becoming a map."
+ ],
+ "when": [
+  "Use it to end on a downward map of a person. Do not stop at a high three-quarter and call it over the head."
+ ],
+ "vs_text": [
+  "Crane Over travels the arm over an obstacle or crowd without requiring nadir. Overhead Top-Down is the locked top-down frame.",
+  "Bird's-Eye View is the high downward view as a size. Crane-over-the-head is the boom that becomes those views."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a crane-up that stays oblique, or a locked overhead with no travel. The tell: we never look down, or we were already down.",
+  "The fix: boom up and over until the lens is nearly straight down."
+ ],
+ "prompt_intro": [
+  "End almost overhead. Still: Crane over the head of [Subject], the arm rising until the camera looks nearly straight down, a person becoming a map.",
+  "Video: The camera cranes up and over [Subject] until the view is almost overhead. Do not stop at a high three-quarter."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-over",
+   "title": "Crane Over",
+   "blurb": "Turn a scene into a map without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down",
+   "blurb": "Table, crime scene, or dance formation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  }
+ ],
+ "prompt_example": "The camera cranes up and over [Subject] until the view is almost overhead.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+cranes+up+and+over+[Subject]+until+the+view+is+almost+overhead.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Untouchables* uses high downward cranes (the station, the pram, the floor as a map). *Birdman* booms over theater space until people become pattern.",
+  "Grammar: rise until you look down."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Crane Over The Head in film?",
+   "a": "A crane over the head booms up and over a person until the camera looks nearly straight down. The person becomes a map."
+  },
+  {
+   "q": "Crane Over The Head vs Overhead Top-Down",
+   "a": "Overhead is the locked top-down frame. Crane over the head is the travel that arrives there from a human starting height."
+  },
+  {
+   "q": "When should I use Crane Over The Head?",
+   "a": "Use it to finish by looking down on a person. Do not stop at a high three-quarter."
+  },
+  {
+   "q": "How do I prompt Crane Over The Head for AI image or video?",
+   "a": "Write a boom that ends almost straight down. Example: Crane over the head of [Subject], the arm rising until the camera looks nearly straight down, a person becoming a map."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-over",
+   "title": "Crane Over"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/crane-over-the-head-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crane-over-the-head-crane-over-the-head-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crane-over-the-head.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crane-over-the-head/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/crane-over-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/crane-over-the-head-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/overhead-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crane Over The Head: Definition and Examples",
+  "description": "A crane over the head rises on the arm until the camera looks nearly straight down, a person becoming a map. The end state is overhead, not a high three-quart",
+  "og_title": "Crane Over The Head: Definition and Examples"
+ }
+}

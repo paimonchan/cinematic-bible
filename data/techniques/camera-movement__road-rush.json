@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "road-rush",
+ "path": "/cinematic-techniques/camera-movement/road-rush",
+ "title": "Road Rush",
+ "aliases": [],
+ "definition": "A road rush camera sits low to the asphalt, speed as smear, headlights and lane lines as weapons. The road is the subject; a vehicle is optional.",
+ "narrative": [
+  "Intros to chases, night highways, a nightmare of driving: get down and let tarmac fill the frame. Lane dashes streak; light becomes paint.",
+  "A standing-height car commercial is not this shot. FPV is flight; this is tarmac.",
+  "Do not rise to a pretty three-quarter beauty pass unless you end there on purpose."
+ ],
+ "how": [
+  "Low mount, bumper height or below, wide, shutter that allows streak. Lane lines, cat's eyes, wet asphalt.",
+  "Motion blur as paint. Prompt: Road-rush of [Subject], low to the asphalt, speed as smear, headlights and lane lines as weapons."
+ ],
+ "when": [
+  "Use it when the road is the event. Do not use it as a default car portrait from chest height."
+ ],
+ "vs_text": [
+  "Car Chasing keeps two machines in a hunt. FPV Drone leaves the ground.",
+  "Motion Blur is a shutter fact that road-rush uses as grammar. Road-rush can exist with no car in frame at all."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a car commercial from standing height. The tell: you can read the whole vehicle cleanly and the asphalt is a thin strip.",
+  "The fix: drop to the tarmac, streak the lanes, let the road own the frame."
+ ],
+ "prompt_intro": [
+  "Get down. Still: Road-rush of [Subject], low to the asphalt, speed as smear, headlights and lane lines as weapons.",
+  "Video: Low camera rushing along the road with [Subject], speed blur, lane lines streaking. Fill the frame with road.",
+  "Forbid a standing-height beauty pass."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/car-chasing",
+   "title": "Car Chasing",
+   "blurb": "Two machines, one argument."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone",
+   "blurb": "Impossible proximity and speed. Not a cinematic crane; a missile with a lens."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/motion-blur",
+   "title": "Motion Blur",
+   "blurb": "Speed or trauma. Clarity would be false."
+  }
+ ],
+ "prompt_example": "Low camera rushing along the road with [Subject], speed blur, lane lines streaking.",
+ "prompt_video_link": "/ai-video-generator?prompt=Low+camera+rushing+along+the+road+with+[Subject],+speed+blur,+lane+lines+streaking.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Tron Legacy's highway treats lanes as weapons of light. *Death Proof* keeps the camera down on asphalt as a threat.",
+  "Grammar: low, fast, tarmac as the subject."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Road Rush in film?",
+   "a": "Road rush is a low camera on asphalt at speed, with lane lines and headlights streaking. The road is the subject."
+  },
+  {
+   "q": "Road Rush vs Car Chasing",
+   "a": "Car chasing covers pursuit from a second vehicle. Road rush can ignore the hunter and treat tarmac, lanes, and smear as the event."
+  },
+  {
+   "q": "When should I use Road Rush?",
+   "a": "Use it for night highways, chase intros, and driving as threat. Do not use it as a standing-height product pass."
+  },
+  {
+   "q": "How do I prompt Road Rush for AI image or video?",
+   "a": "Write a low rush along asphalt with streaking lanes. Example: Road-rush of [Subject], low to the asphalt, speed as smear, headlights and lane lines as weapons."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/car-chasing",
+   "title": "Car Chasing"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/motion-blur",
+   "title": "Motion Blur"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/road-rush-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/road-rush-road-rush-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/road-rush.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/road-rush/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-motion-blur-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/car-chasing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/road-rush-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Road Rush Camera: Definition and Examples",
+  "description": "A road rush camera sits low to the asphalt, speed as smear, headlights and lane lines as weapons. The road is the subject; a vehicle is optional. The road is ",
+  "og_title": "Road Rush Camera: Definition and Examples"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "choreo",
+ "path": "/cinematic-techniques/camera-movement/choreo",
+ "title": "Choreo",
+ "aliases": [],
+ "definition": "A choreographed camera times bodies and lens as one phrase of movement. The blocking is scored: steps, turns, and the support share a count, then the phrase ends.",
+ "narrative": [
+  "The blocking is the music. Dance floors, musicals, and some fight halls need the camera to partner, not to report.",
+  "One phrase: a lift, a turn, a stop. Extra flourishes after the count read as a different shot.",
+  "It is the wrong tool for coverage. If you need an over-the-shoulder for a line, shoot the line.",
+  "Choreo that wanders off the dancers is a tour, not a duet."
+ ],
+ "how": [
+  "Rehearse actors and camera as one system: steadicam, dolly, or jib, marks on the floor, a shared tempo. Height usually stays human.",
+  "Parallax of partners and set pieces should land on the beat. Prompt: Choreographed camera with [Subject], bodies and lens timed together, one phrase of movement, dance-floor blocking."
+ ],
+ "when": [
+  "Use it when a dance, a fight, or a walk is written as a single musical sentence. Do not use it to pretty-up a scene with no shared rhythm."
+ ],
+ "vs_text": [
+  "Steadicam is the vest that can carry the phrase; it is a platform, not the idea. A Oner is about duration, a long take that may or may not be danced.",
+  "Choreo can be short if the count is short."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a wandering steadicam. The tell: the camera keeps going after the bodies have finished the phrase.",
+  "The fix: one count, a shared stop, no extra travel."
+ ],
+ "prompt_intro": [
+  "Name the shared phrase and stop there. Still: Choreographed camera with [Subject], bodies and lens timed together, one phrase of movement, dance-floor blocking.",
+  "Video: Camera and [Subject] move as one choreography, a single phrase, no extra flourishes. Forbid a second unmotivated orbit after the stop."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner",
+   "blurb": "The scene is a ride."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Camera and [Subject] move as one choreography, a single phrase, no extra flourishes.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+and+[Subject]+move+as+one+choreography,+a+single+phrase,+no+extra+flourishes.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*La La Land* stages camera and dancers on one count. *The Umbrellas of Cherbourg* treats color, step, and lens as a shared phrase.",
+  "Use them as grammar for timed blocking."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Choreo in film?",
+   "a": "Choreo is a camera that shares a count with the bodies: one phrase of movement, then a stop, as if the lens were a dance partner."
+  },
+  {
+   "q": "Choreo vs Steadicam",
+   "a": "Steadicam is a stabilizer. Choreo is the idea that blocking and lens are timed together; it can ride a vest, a dolly, or a jib."
+  },
+  {
+   "q": "When should I use Choreo?",
+   "a": "Use it for a dance, a fight, or a walk written as one musical sentence. Do not use it as default coverage."
+  },
+  {
+   "q": "How do I prompt Choreo for AI image or video?",
+   "a": "Write bodies and lens on one phrase, then stop. Example: Choreographed camera with [Subject], bodies and lens timed together, one phrase of movement, dance-floor blocking."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/choreo-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/choreo-choreo-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/choreo.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/choreo/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/026-social-access-tracking-oner-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/choreo-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Choreographed Camera: Definition and Examples",
+  "description": "A choreographed camera times bodies and lens as one phrase of movement. The blocking is scored: steps, turns, and the support share a count, then the phrase e",
+  "og_title": "Choreographed Camera: Definition and Examples"
+ }
+}

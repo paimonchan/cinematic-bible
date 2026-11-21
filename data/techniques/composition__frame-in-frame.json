@@ -1,0 +1,147 @@
+{
+ "category": "composition",
+ "slug": "frame-in-frame",
+ "path": "/cinematic-techniques/composition/frame-in-frame",
+ "title": "Frame within Frame",
+ "aliases": [
+  "Doorway framing",
+  "Surcadrage"
+ ],
+ "definition": "A frame within a frame (doorway framing, surcadrage) puts a second rectangle inside the screen, a door, window, arch, mirror, or gap that encloses the subject. The inner aperture is a second boundary, and crossing it is a beat, not a decoration.",
+ "narrative": [
+  "Someone is watched, trapped, or pictured. The inner frame decides who is allowed in the picture of the picture.",
+  "A man in a doorway is either coming home or locked out, depending on which side of the jamb we stand. It is the wrong tool when the second rectangle is only a pretty arch behind a centered face.",
+  "If nobody could enter or leave that aperture, you added a sticker. Dirty edges chew.",
+  "A frame-in-frame cuts a clean inner border. You can have both: a dirty outer view through a clean door.",
+  "Decide which border owns the subject."
+ ],
+ "how": [
+  "Compose two rectangles. Place the camera so the inner opening has readable sides, top, and (often) threshold.",
+  "Control exposure between the two spaces: interior warm, exterior cold, or the reverse. A moderate wide (32mm to 40mm) shows both borders.",
+  "If the inner frame swallows the outer, you have simply recropped. Prompt: Frame-within-frame around [Subject], doorway, window, mirror, or arch as a second rectangle, nested attention."
+ ],
+ "when": [
+  "Use it for arrivals, farewells, affairs in corridors, and anyone pictured by a house. Do not drop a random arch behind a portrait and call it nested attention."
+ ],
+ "vs_text": [
+  "Dirty Frame occupies the outer edges with out-of-focus matter. Frame-in-frame is a graphic inner border, often sharp.",
+  "Windows stacks many apertures until the building is a grid of shots. Screen in Screen is a picture that is itself a display.",
+  "Negative Space can surround a small inner frame with emptiness. Voyeur is the ethical position of watching through that aperture from concealment."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a decorative arch. The tell is an ornamental curve that nobody could walk through, with the subject already filling the screen.",
+  "The fix is to show the inner border on at least three sides and to give the threshold a job."
+ ],
+ "prompt_intro": [
+  "Name both rectangles. Frame-within-frame around [Subject], doorway, window, mirror, or arch as a second rectangle, nested attention.",
+  "Describe the jamb, the threshold, and which space is brighter. Say whether we are inside looking out or outside looking in."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame",
+   "blurb": "We are not supposed to have this view."
+  },
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space",
+   "blurb": "Loneliness needs room."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "From inside a dim farmhouse, hold on a bright rectangular doorway framing a lone traveler outside. The family passes into the room while the traveler remains beyond the threshold. Locked wide shot, no push-in, natural exposure contrast.",
+ "prompt_video_link": "/ai-video-generator?prompt=From+inside+a+dim+farmhouse,+hold+on+a+bright+rectangular+doorway+framing+a+lone+traveler+outside.+The+family+passes+into+the+room+while+the+traveler+remains+beyond+the+threshold.+Locked+wide+shot,+no+push-in,+natural+exposure+contrast.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Searchers* opens and closes on doorway compositions: desert and home as two countries split by a jamb. *In the Mood for Love* uses doorframes and corridor gaps to contain encounters that cannot be public.",
+  "Entering or leaving the inner rectangle is the cut you do not have to make."
+ ],
+ "scenes": [
+  {
+   "film": "The Searchers",
+   "year": "1956",
+   "note": "The opening and closing doorway compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/frame-in-frame/famous/00-the-searchers-1956.jpg"
+  },
+  {
+   "film": "In the Mood for Love",
+   "year": "2000",
+   "note": "Doorframes and corridors contain the encounters.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/frame-in-frame/famous/01-in-the-mood-for-love-2000.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is frame within frame in film?",
+   "a": "An architectural or graphic border inside the screen encloses the subject: door, window, arch, mirror, gap. There are two rectangles. The inner one decides belonging, exclusion, or being pictured."
+  },
+  {
+   "q": "Frame within Frame vs Dirty Frame",
+   "a": "A dirty frame chews the outer edges with shoulders, glass, foliage, or crowd, often soft. A frame within a frame is a second hard rectangle around the action. One is occupancy of the edge. The other is a nested border. They can combine."
+  },
+  {
+   "q": "When should I use frame within frame?",
+   "a": "Use it when someone is watched, trapped, welcomed, or pictured by a building. A crossing of the threshold should be able to matter. Do not use it as a pretty inner crop on a portrait."
+  },
+  {
+   "q": "How do I prompt frame within frame for AI image or video?",
+   "a": "Ask for a second rectangle and name it. Example: Frame-within-frame around [Subject], doorway, window, mirror, or arch as a second rectangle, nested attention. State which side of the threshold we occupy and the exposure split."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame"
+  },
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/frame-in-frame-041-frame-within-the-frame-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/frame-in-frame.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/frame-in-frame/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/frame-in-frame/famous/00-the-searchers-1956.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/frame-in-frame/famous/01-in-the-mood-for-love-2000.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/040-foreground-obstruction-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Frame Within A Frame: Definition and Examples",
+  "description": "A frame within a frame (doorway framing, surcadrage) puts a second rectangle inside the screen, a door, window, arch, mirror, or gap that encloses the subject",
+  "og_title": "Frame Within A Frame: Definition and Examples"
+ }
+}

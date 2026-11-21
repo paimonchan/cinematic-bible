@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "masking",
+ "path": "/cinematic-techniques/effects/masking",
+ "title": "Masking",
+ "aliases": [],
+ "definition": "Masking cinematography uses a matte, a viewfinder object, or a graphic window so looking is visible as a shape cutting the picture. We see through binoculars, a keyhole, or a hard-edged hole.",
+ "narrative": [
+  "The audience is made to look as a character looks. A circle of night, a door slot, a camera's own frame-lines.",
+  "The surround is black or graphic. The photograph lives only in the hole.",
+  "It is the wrong tool when you merely want a tighter shot, or when the container itself should widen. If the outer bounds of the movie change ratio, that is a ratio switch.",
+  "If a doorway is simply in the set, that is a frame within a frame."
+ ],
+ "how": [
+  "Put a physical mask in front of the lens (binoculars, a cutout, an iris board) or add a hard matte in optical printing. The interior of the hole is the exposure.",
+  "The surround stays opaque. Keep the subject composed for that shape, not for the full sensor.",
+  "Light the interior as a real scene. The mask does not need its own key.",
+  "Prompt a masked frame around the subject: a shape cutting the picture, binoculars, a keyhole, a graphic window."
+ ],
+ "when": [
+  "Use it for the beat of spying, peeping, or a title that looks through an object. Do not use it as a fancy crop on a scene that is not about looking."
+ ],
+ "vs_text": [
+  "Frame within Frame uses architecture already in the room: a window, a door, a mirror. Masking cuts the picture with a shape that is the act of looking.",
+  "Iris opens or closes a circle as a transition. A masked binocular hole can sit for the whole shot."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are a Wide Shot with a vignette, or a Ratio Switch . The tell is a soft dark edge, or the whole frame widening.",
+  "The fix is a hard shape, a hole, and a scene composed for that hole."
+ ],
+ "prompt_intro": [
+  "Masked frame around [Subject], a shape cutting the picture, binoculars, a keyhole, a graphic window. Name the shape, keep the interior photographed, and keep the surround opaque.",
+  "Do not stretch the image to fill the hole."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame",
+   "blurb": "Someone is watched, trapped, or pictured."
+  },
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris",
+   "blurb": "Point with the mask itself."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Masked frame around [Subject], a shape cutting the picture, binoculars, a keyhole, a graphic window.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Masked+frame+around+[Subject],+a+shape+cutting+the+picture,+binoculars,+a+keyhole,+a+graphic+window.",
+ "in_film_text": [
+  "*Kill Bill* looks through coffin slots and tight graphic holes. *The Grand Budapest Hotel* boxes looking as a designed window.",
+  "Grammar for seeing-as-object, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is masking in film?",
+   "a": "Masking cuts the picture with a shape so looking is visible as an object: binoculars, a keyhole, a graphic window. The photograph lives inside the hole."
+  },
+  {
+   "q": "Masking vs iris",
+   "a": "An iris is usually a circular transition that opens or closes. Masking is a persistent shape through which we look. One is a join. The other is a viewfinder."
+  },
+  {
+   "q": "When should I use masking?",
+   "a": "Use it when the act of looking should be an object in the shot. Skip it when you only need a closer framing or a change of aspect ratio."
+  },
+  {
+   "q": "How do I prompt masking for AI image or video?",
+   "a": "Write Masked frame around [Subject], a shape cutting the picture. Name binoculars, a keyhole, or a graphic window. Keep the surround opaque and the interior a real photograph."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame"
+  },
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/masking-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/masking-masking-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/masking.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/masking/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/104-iris-opening-or-closing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/masking-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Masking Cinematography: Definition and Examples",
+  "description": "Masking cinematography uses a matte, a viewfinder object, or a graphic window so looking is visible as a shape cutting the picture. We see through binoculars,",
+  "og_title": "Masking Cinematography: Definition and Examples"
+ }
+}

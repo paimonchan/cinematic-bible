@@ -1,0 +1,146 @@
+{
+ "category": "camera-movement",
+ "slug": "tilt-up",
+ "path": "/cinematic-techniques/camera-movement/tilt-up",
+ "title": "Tilt Up",
+ "aliases": [
+  "Tilt shot",
+  "tilt down",
+  "reveal tilt",
+  "Panoramique vertical"
+ ],
+ "definition": "A tilt up shot rotates the camera vertically around a fixed position, climbing from a lower composition to a higher one. The tripod does not rise; only pitch changes, so the viewpoint height stays the same.",
+ "narrative": [
+  "Height, awe, or a face can be delayed until the last part of the image is shown. Ground evidence connects to its source.",
+  "Scale becomes a relationship because we are forced to look up from where we already stand. It is the wrong tool when the camera must actually climb: a tilt cannot gain a rooftop's true station.",
+  "If architecture must slide down the frame with parallax, you wanted a pedestal or a crane."
+ ],
+ "how": [
+  "Set a stable pivot and compose the lower and upper frames. Manage exposure if the move includes a bright sky.",
+  "Distinguish a tilt from physically lifting the camera. Prompt a slow tilt up, rotation on the horizontal axis, from ground detail to face or from face to towering architecture."
+ ],
+ "when": [
+  "Use it to reveal height, awe, or a face last. Concrete beat: boots, then the rifle, then the face.",
+  "Do not use it as a fake crane that never leaves the sticks."
+ ],
+ "vs_text": [
+  "A Crane Up and a Pedestal Up translate the camera through height, so parallax appears. A Tilt Down is the same pitch axis the other way.",
+  "A Low Angle may be a still end frame; tilt up is the motion that can arrive there."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Crane Up or Pedestal Up . The tell is a changing eyeline height and sliding parallax of near objects.",
+  "The fix: freeze the tripod height, pitch up only, and let the top of the frame be the new fact."
+ ],
+ "prompt_intro": [
+  "Slow tilt up from [Subject], camera rotating on its horizontal axis, climbing from ground detail to face or from face to towering architecture. For motion: the camera tilts up from a fixed position, starting low on [Subject] and climbing vertically."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down",
+   "blurb": "Land on a person or object after establishing scale above."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  }
+ ],
+ "prompt_example": "Begin on a small muddy shoe at the foot of a massive stone monument. Slowly tilt upward from the same fixed position, revealing a child standing on a ledge high above. Maintain believable vertical lines, no crane rise, no zoom.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+on+a+small+muddy+shoe+at+the+foot+of+a+massive+stone+monument.+Slowly+tilt+upward+from+the+same+fixed+position,+revealing+a+child+standing+on+a+ledge+high+above.+Maintain+believable+vertical+lines,+no+crane+rise,+no+zoom.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Psycho associates the motel with the house above it through vertical looking. *Besieged* connects a house's levels with vertical camera rotation.",
+  "*Jurassic Park* uses upward tilts so scale arrives as recognition. Confirm whether a given dinosaur reveal also dollies; the tilt is the pitch, not the track."
+ ],
+ "scenes": [
+  {
+   "film": "Besieged",
+   "year": "1998",
+   "note": "Vertical camera movement connects the house’s different levels.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tilt-up/famous/00-besieged-1998.jpg"
+  },
+  {
+   "film": "Psycho",
+   "year": "1960",
+   "note": "Views associating the motel with the house above it.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tilt-up/famous/01-psycho-1960.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Tilt Up in film?",
+   "a": "It is a vertical rotation of a locked-off camera that pitches the lens upward, revealing higher parts of the same scene without lifting the support."
+  },
+  {
+   "q": "Tilt Up vs Crane Up",
+   "a": "Crane up moves the camera through space, often backing away as it rises. Tilt up only turns on the head, so you look up from the same spot."
+  },
+  {
+   "q": "When should I use Tilt Up?",
+   "a": "When height or a delayed face is the information and you are willing to stay at one station. Do not use it to fake a lift onto a roof."
+  },
+  {
+   "q": "How do I prompt Tilt Up for AI image or video?",
+   "a": "Say fixed position, tilt up, horizontal-axis rotation, no crane, no pedestal. Name the start (ground, hem, desk) and the end (face, tower, sky)."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-down",
+   "title": "Tilt Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tilt-up-009-tilt-reveal-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/tilt-up.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tilt-up/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/tilt-up/famous/00-besieged-1998.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tilt-up/famous/01-psycho-1960.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/tilt-down-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tilt Up Shot: Definition and Examples",
+  "description": "A tilt up shot rotates the camera vertically around a fixed position, climbing from a lower composition to a higher one. The tripod does not rise; only pitch ",
+  "og_title": "Tilt Up Shot: Definition and Examples"
+ }
+}

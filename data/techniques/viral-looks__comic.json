@@ -1,0 +1,127 @@
+{
+ "category": "viral-looks",
+ "slug": "comic",
+ "path": "/cinematic-techniques/viral-looks/comic",
+ "title": "Comic",
+ "aliases": [],
+ "definition": "Comic, in comic book cinematography, inks a live-action frame: hard edges, halftone in the shadows, limited spots of color, a page that still has a photographed body in it. The camera still has a lens and one sun, and it is not a screenshot of a book.",
+ "narrative": [
+  "Origin stories, punchlines, a city that should look published: the person still occupies space, but print law sits on top of the photograph. One lighting direction so the ink has a sun.",
+  "No speech balloons. Models ruin letters.",
+  "Dialogue can survive if the ink is gentle and the faces stay human. It is the wrong tool when you need documentary pores and no line, or when you actually wanted full Animation .",
+  "If there is no grain or halation of a camera, you left live action and drew a still."
+ ],
+ "how": [
+  "Lock a 35mm or 50mm at eye height. One hard or hard-soft key so edges have a side.",
+  "Ask for inked contours, halftone in shadows, a face that is still a photograph. Limited color spots.",
+  "No balloons. Prompt: Comic-book treatment of [Subject], inked edges, halftone, panel energy, a page that moves.",
+  "For video, the print holds while the body makes one small action."
+ ],
+ "when": [
+  "A punchline, an origin beat, a city that should look printed. Do not use it as a cartoon filter on a whispering drama, and do not add balloons."
+ ],
+ "vs_text": [
+  "Animation is drawn throughout. Comic is live action wearing print.",
+  "Typography makes letters the subject. Flash Comic adds a strobe bang on top of the same ink.",
+  "Two Color is a stricter ink budget."
+ ],
+ "mistakes": [
+  "Over-processing into a cartoon with no lens, or stacking this with Ink Riot and oil. The tell is no camera grain and no sun.",
+  "Fix it: one light direction, halftone in shadows, face still a photograph."
+ ],
+ "prompt_intro": [
+  "Keep the lens and the sun, then the print. Comic-book treatment of [Subject], inked edges, halftone, panel energy, a page that moves.",
+  "Add one key direction, photographic face, no balloons, no extra media. Motion: one action, print holding."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation",
+   "blurb": "The world is constructed, not captured."
+  },
+  {
+   "path": "/cinematic-techniques/effects/typography",
+   "title": "Typography",
+   "blurb": "The sentence is in the shot."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Comic-book treatment of [Subject], inked edges, halftone, panel energy, a page that moves.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Comic-book+treatment+of+[Subject],+inked+edges,+halftone,+panel+energy,+a+page+that+moves.",
+ "in_film_text": [
+  "*Dick Tracy* uses spot color and hard makeup as print law on photographed faces. Spider-Man: Into the *Spider-Verse* is animation you may borrow as a grade language, not as a frame to copy.",
+  "The still should look printable."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Comic in film?",
+   "a": "Live-action coverage wearing print law: inked edges, halftone, limited color, a photographed body. The camera still has a lens. It is not a scan of a comic page."
+  },
+  {
+   "q": "Comic vs Animation",
+   "a": "Animation is drawn as the whole image. Comic keeps photographic structure and adds ink and halftone. If there is no lens, you left this look."
+  },
+  {
+   "q": "When should I use Comic?",
+   "a": "Origin beats, punchlines, a published city. Skip it when you need plain documentary skin, and skip balloons."
+  },
+  {
+   "q": "How do I prompt Comic for AI image or video?",
+   "a": "Name subject, lens, and one key, then: Comic-book treatment of [Subject], inked edges, halftone, panel energy, a page that moves. Forbid speech balloons. Keep the face photographic."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/animation",
+   "title": "Animation"
+  },
+  {
+   "path": "/cinematic-techniques/effects/typography",
+   "title": "Typography"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/comic-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/comic-comic-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/comic.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/comic/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/comic-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/typography-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Comic Book Cinematography: Definition and Examples",
+  "description": "Comic, in comic book cinematography, inks a live-action frame: hard edges, halftone in the shadows, limited spots of color, a page that still has a photograph",
+  "og_title": "Comic Book Cinematography: Definition and Examples"
+ }
+}

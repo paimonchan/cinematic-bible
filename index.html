@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinematic Bible — Cinematography, Lighting, and Prompts</title>
+<meta name="description" content="A working reference for camera movement, framing, lighting, composition, colour, editing and look presets — each entry names the narrative job, the physics, common mistakes, and a ready prompt.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Cinematic Bible — Cinematography, Lighting, and Prompts">
+<meta property="og:description" content="424 filmmaking techniques with motion demos, film references and ready prompts.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cfa25f'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%2317130b'%3EC%3C/text%3E%3C/svg%3E">
+</head>
+<body style="visibility:hidden">
+<div class="shell">
+  <aside class="sidebar" aria-label="Categories">
+    <a class="brand" href="#/">
+      <span class="brand__mark" aria-hidden="true">C</span>
+      <span class="brand__name">Cinematic Bible<span class="brand__sub">Reference &amp; prompts</span></span>
+    </a>
+    <div class="search" role="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr-only" for="sidebar-search">Search techniques</label>
+      <input id="sidebar-search" type="search" placeholder="Search techniques…" data-open-search readonly>
+      <kbd>/</kbd>
+    </div>
+    <nav class="nav" id="nav" aria-label="Technique categories"></nav>
+    <div class="sidebar__foot">
+      Text &amp; media from <a href="https://melies.co/cinematic-techniques" target="_blank" rel="noopener">melies.co</a>, © YUKI CAPITAL — hot-linked, not redistributed. Independent study, not affiliated with Melies.
+    </div>
+  </aside>
+
+  <main class="content" id="view" aria-live="polite"></main>
+</div>
+
+<!-- search overlay -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Search techniques">
+  <div class="overlay__panel">
+    <div class="overlay__input-wrap">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr-only" for="search-input">Search techniques</label>
+      <input id="search-input" type="search" placeholder="Search 424 techniques — name, alias, definition…" autocomplete="off">
+      <kbd>esc</kbd>
+    </div>
+    <div class="results" id="results" role="listbox" aria-label="Results"></div>
+  </div>
+</div>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media preview">
+  <button class="icon-btn lightbox__close">Close ✕</button>
+  <div>
+    <div class="lightbox__stage" id="lightbox-stage"></div>
+    <p class="lightbox__cap" id="lightbox-cap"></p>
+  </div>
+</div>
+
+<script src="./assets/js/app.js"></script>
+</body>
+</html>

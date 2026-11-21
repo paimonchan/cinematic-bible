@@ -1,0 +1,133 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly",
+ "path": "/cinematic-techniques/camera-movement/dolly",
+ "title": "Dolly",
+ "aliases": [
+  "dolly shot",
+  "doorway dolly",
+  "Fisher dolly",
+  "Chapman dolly"
+ ],
+ "definition": "A dolly shot places the camera on a wheeled platform so the body translates through space: doorway dolly, Fisher, Chapman. Because the nodal point moves, foreground, mid-ground, and background change in parallax, which a zoom cannot do.",
+ "narrative": [
+  "Walk the camera. Change geography.",
+  "In, out, or beside: the point is that the support rolls, so space is proven by relative motion. A face can grow because you approached, not because the glass got longer.",
+  "A zoom is the wrong cousin when you need the room to be real. If you only need a tighter crop from sticks, zoom.",
+  "If the floor cannot take track, say so and use a vest or a crane instead of faking wheels."
+ ],
+ "how": [
+  "Lay level track or dance the wheels on a floor. Height is set by the column (often eye or chest).",
+  "In and out ride the lens axis; a lateral truck is still a dolly. Keep the horizon honest.",
+  "Prompt: Dolly toward or beside [Subject], camera body traveling on a smooth path, true parallax, not a zoom."
+ ],
+ "when": [
+  "Use it when the camera must walk: approach a face, leave a room, slide a corridor. Do not call a zoom a dolly."
+ ],
+ "vs_text": [
+  "Dolly In and Dolly Out name the axis along the lens. Tracking Shot follows a moving subject.",
+  "A Zoom changes focal length with the body still, so there is no parallax. A Push In is often a vest or a looser approach; a dolly is wheels and a path."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a zoom. The tell: near and far enlarge together, no shear of a lamp or a door frame.",
+  "The fix: write physical travel and true parallax, and name the path."
+ ],
+ "prompt_intro": [
+  "Say the body travels. Still: Dolly toward or beside [Subject], camera body traveling on a smooth path, true parallax, not a zoom.",
+  "Video: The camera dollies, physically traveling, parallax shifting around [Subject]. Name in, out, or beside.",
+  "Ban the word zoom unless you mean a compound."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In",
+   "blurb": "Enter a mind, a room, or a threat. Geography changes because the camera walks."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out",
+   "blurb": "Leave someone behind, or show how small they are in the system."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  }
+ ],
+ "prompt_example": "The camera dollies, physically traveling, parallax shifting around [Subject].",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+dollies,+physically+traveling,+parallax+shifting+around+[Subject].",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* rolls the camera through hotel geometry until space feels like a trap. *Goodfellas* uses wheeled and vest travel as continuous geography.",
+  "Grammar: the body moves, the room shears."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolly in film?",
+   "a": "A dolly shot is a camera on a wheeled platform that translates through space, producing parallax. It is a physical path, not a zoom."
+  },
+  {
+   "q": "Dolly vs Zoom",
+   "a": "A zoom changes focal length from a locked body, so space flattens or opens without parallax. A dolly moves the camera, so near objects shear against far ones."
+  },
+  {
+   "q": "When should I use Dolly?",
+   "a": "Use it when geography must change by walking the camera. Do not use the word dolly for a zoom from sticks."
+  },
+  {
+   "q": "How do I prompt Dolly for AI image or video?",
+   "a": "Write a traveling camera body and true parallax. Example: Dolly toward or beside [Subject], camera body traveling on a smooth path, true parallax, not a zoom."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/dolly-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-dolly-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dolly-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Shot: Definition and Examples",
+  "description": "A dolly shot places the camera on a wheeled platform so the body translates through space: doorway dolly, Fisher, Chapman. Because the nodal point moves, fore",
+  "og_title": "Dolly Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "category": "effects",
+ "slug": "datamosh",
+ "path": "/cinematic-techniques/effects/datamosh",
+ "title": "Datamosh",
+ "aliases": [],
+ "definition": "Datamosh is intentional codec failure: inter-frame prediction continues after keyframes are removed or broken, so motion vectors smear the previous picture into the next GOP and faces bleed into the following shot. The image is file wreckage, not a lens error.",
+ "narrative": [
+  "The I-frame never arrives. P-frames keep describing motion that no longer has a valid picture.",
+  "A mouth stretches into a wall. A cut happens in time but not in pixels.",
+  "Digital ruin is the style. Use it when the file should break on purpose: a music video, a corrupted memory, a broadcast that fails.",
+  "The smear should follow motion vectors, not a random RGB offset. It is the wrong tool for a stutter of whole frames (that is stop-stutter), for chromatic fringing, or for an altered-state smear from a long shutter.",
+  "If the image trails because the shutter was open, that is photography. If it trails because the codec predicted the wrong future, that is datamosh."
+ ],
+ "how": [
+  "Encode with inter-frame compression, drop or repeat I-frames, let P-frames or B-frames run. The artifact is temporal and blocky, often with residual macroblocks.",
+  "Prompt: inter-frame collapse, faces smearing into the next GOP, codec wreckage, not RGB split, not film smear."
+ ],
+ "when": [
+  "A cut from a face to a city in which the face's pixels are dragged across the skyline by leftover motion vectors. Do not step-print the same clip or add red-cyan edge fringe and call it datamosh."
+ ],
+ "vs_text": [
+  "Stutter / Stop-Stutter repeats or steps whole frames as a temporal rhythm. Datamosh destroys the picture between frames.",
+  "Altered State is perceptual and photographic. Chromatic Aberration is optical color fringing.",
+  "Datamosh is codec wreckage, not a general noise overlay."
+ ],
+ "mistakes": [
+  "Wrong cousin: stutter, long-shutter smear, or RGB split. Tell: clean frame repeats, photochemical motion blur, or three colored copies of the subject.",
+  "Fix: blocky temporal bleed across a cut, leftover pixels from the previous picture, no new I-frame."
+ ],
+ "prompt_intro": [
+  "Break prediction, not the lens. Still: Datamosh of [Subject], inter-frame collapse, faces smearing into the next GOP, digital ruin as style.",
+  "Video: Datamosh corruption around [Subject], frames bleeding into the next, codec wreckage as image, not a shutter smear."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/stutter",
+   "title": "Stutter / Stop-Stutter",
+   "blurb": "The mind skips."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  }
+ ],
+ "prompt_example": "Datamosh corruption around [Subject], frames bleeding into the next, codec wreckage as image.",
+ "prompt_video_link": "/ai-video-generator?prompt=Datamosh+corruption+around+[Subject],+frames+bleeding+into+the+next,+codec+wreckage+as+image.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Chairlift's Evident Utensil is a well-known datamosh music video: GOP collapse as the picture. Other *music videos* adopted the same inter-frame smear.",
+  "Features rarely hold it long because it destroys coverage."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is datamosh in film?",
+   "a": "Deliberate video-codec collapse. Without a fresh keyframe, motion vectors smear the last valid picture into the next, producing inter-frame wreckage."
+  },
+  {
+   "q": "Datamosh vs stutter",
+   "a": "Stutter repeats or steps complete frames. Datamosh lets predicted frames destroy the image. One is a rhythm of whole pictures. The other is a melt between them."
+  },
+  {
+   "q": "When should I use datamosh?",
+   "a": "When the file should fail as the point: music video, corrupted feed, a digital breakdown. Do not use it as a substitute for optical smear or a simple jump cut."
+  },
+  {
+   "q": "How do I prompt datamosh for AI image or video?",
+   "a": "Ask for inter-frame collapse, GOP smear, codec wreckage across a cut. Forbid shutter blur, RGB channel split, and freeze-frame stutter unless those are extra."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/stutter",
+   "title": "Stutter / Stop-Stutter"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/datamosh-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/datamosh-datamosh-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/datamosh.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/datamosh/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/086-short-shutter-staccato-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/datamosh-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Datamosh: Definition and Examples",
+  "description": "Datamosh is intentional codec failure: inter-frame prediction continues after keyframes are removed or broken, so motion vectors smear the previous picture in",
+  "og_title": "Datamosh: Definition and Examples"
+ }
+}

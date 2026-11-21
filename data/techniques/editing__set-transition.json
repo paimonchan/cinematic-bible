@@ -1,0 +1,129 @@
+{
+ "category": "editing",
+ "slug": "set-transition",
+ "path": "/cinematic-techniques/editing/set-transition",
+ "title": "Set Transition",
+ "aliases": [],
+ "definition": "A set transition lets the location change in camera: walls walk, architecture rewrites, one space becomes another without a hard cut. Both sides of the join are geographies that share a continuous camera path; the set itself is the editor.",
+ "narrative": [
+  "A dressing room wall slides and you are in a nightclub. A theatre door is a street.",
+  "Geography itself edits. The subject may not have cut; the world did.",
+  "Use it when the story's spaces are porous: backstage as mind, city as stage, a lobby that rewrites under fire. It is the wrong tool when you only need to hide a splice in a whip: that is an Invisible Cut .",
+  "It is the wrong tool when A melts into B as a picture: that is Morphing . If the camera passes through a wall into another place as a portal gag, you are next to Pass Through .",
+  "Set transition is the room changing around the body."
+ ],
+ "how": [
+  "Build two (or more) complete spaces that can physically or digitally replace each other on a continuous move: sliding flats, revolving walls, a stitch on a doorway, a digital set extension that rewrites. Keep lighting motivated as the space changes, or let the lights change as part of the trick.",
+  "Prompt: set transition around [Subject], the location transforming in camera, walls walking, one space becoming another. Motion brief: the set around [Subject] transforms into a new location without a hard cut."
+ ],
+ "when": [
+  "Use it to walk from rehearsal into performance, from memory into a street, from one building into another without admitting an edit. Do not use it if a hard cut or a wipe would tell the truth faster.",
+  "Virtuosity with nothing new in the second space is empty."
+ ],
+ "vs_text": [
+  "An Invisible Cut conceals a splice; the set may stay the same. A Pass Through drives the camera through a surface into another space.",
+  "Morphing interpolates the image. A set transition rewrites architecture along a continuous path, theatrical or digital.",
+  "Match Motion can change worlds on a body vector without the walls walking."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Morphing the actor, or a visible cut in a doorway. The tell: the person melts, or there is a pop at the threshold.",
+  "The fix: keep the body continuous, let walls or set extension rewrite, hide or omit the splice, match lighting across the change."
+ ],
+ "prompt_intro": [
+  "Set transition around [Subject], the location transforming in camera, walls walking, one space becoming another. Name the starting architecture, the ending architecture, and that the camera does not hard-cut.",
+  "For video: the set around [Subject] transforms into a new location without a hard cut. No morphing faces; the room is what changes."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pass-through",
+   "title": "Pass Through",
+   "blurb": "Cut the building, not the film."
+  },
+  {
+   "path": "/cinematic-techniques/effects/morphing",
+   "title": "Morphing",
+   "blurb": "Becoming is visible."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "The set around [Subject] transforms into a new location without a hard cut.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+set+around+[Subject]+transforms+into+a+new+location+without+a+hard+cut.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Birdman* lets theatre and city feel like one porous set. *1917* hides joins so trenches, ruins, and fields play as continuous geography.",
+  "*The Matrix lobby* rewrites a space through action and spatial continuity. Use the porous building, not a copied tracking path."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Set Transition in film?",
+   "a": "A set transition changes location in camera as architecture rewrites around the subject. Both sides of the join are places on one continuous path, not two shots with a hard cut."
+  },
+  {
+   "q": "Set Transition vs Invisible Cut",
+   "a": "An invisible cut hides an edit; the set might not change. A set transition makes geography the edit: walls walk, rooms become other rooms. One conceals a splice; the other rewrites space."
+  },
+  {
+   "q": "When should I use Set Transition?",
+   "a": "Use it when spaces should feel porous and the camera should not admit a cut. Do not use it as a flex when a straight scene change would be clearer."
+  },
+  {
+   "q": "How do I prompt Set Transition for AI image or video?",
+   "a": "Name both locations and a continuous camera. Example: Set transition around [Subject], walls walking, one space becoming another. Video: the set transforms without a hard cut. Keep the body stable."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pass-through",
+   "title": "Pass Through"
+  },
+  {
+   "path": "/cinematic-techniques/effects/morphing",
+   "title": "Morphing"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/07-set-transition-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/set-transition-07-set-transition-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/set-transition.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/set-transition/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/07-set-transition-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/morphing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pass-through-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Set Transition: Definition and Examples",
+  "description": "A set transition lets the location change in camera: walls walk, architecture rewrites, one space becomes another without a hard cut. Both sides of the join a",
+  "og_title": "Set Transition: Definition and Examples"
+ }
+}

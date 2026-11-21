@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "floating-ui",
+ "path": "/cinematic-techniques/effects/floating-ui",
+ "title": "Floating UI",
+ "aliases": [],
+ "definition": "Floating UI, or HUD overlay cinematography, places readable interface, callouts, and data planes in the air of the scene so information lives in space, not only on a physical screen. The cockpit is the room.",
+ "narrative": [
+  "A hand reaches into a diagram. Callouts hang beside a face.",
+  "The camera can dolly and the panels should parallax against the walls. Use it when the character is working with data as if it were furniture.",
+  "It is the wrong tool when type is glued to the frame like a broadcast bug. If the graphics do not occupy 3D space, you made a lower-third, not a HUD in the air."
+ ],
+ "how": [
+  "Photograph the subject with a real key in the room. Composite interface planes with their own vanishing points, a few centimeters to a few meters in front of the face.",
+  "If the camera moves, the panels must parallax. Type stays sharp enough to read.",
+  "A faint self-illumination on the planes is allowed. It should not replace the key on the skin.",
+  "Prompt floating UI over the subject: HUD, callouts, and interface planes in 3D space, the screen as a cockpit."
+ ],
+ "when": [
+  "Use it for the beat when a pilot, surgeon, or detective is reading the air. Do not use it as decorative chrome on a portrait that has no data to parse."
+ ],
+ "vs_text": [
+  "Projections throw pictures onto walls and bodies. Floating UI hangs panels in space.",
+  "Video Game borrows playable camera grammar and HUD as game UI. Floating UI can live in live-action space without becoming a navigable engine."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a 2D overlay or projections on a wall. The tell is type stuck to the frame edge, or light crawling on brick with no hanging planes.",
+  "The fix is interface with depth and parallax, still keyed like a room."
+ ],
+ "prompt_intro": [
+  "Floating UI over [Subject], HUD, callouts, and interface planes in 3D space, the screen as a cockpit. Name what the panels say in plain language, keep type sharp, and say the planes parallax if the camera moves.",
+  "Ban unreadable scribble."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/video-game",
+   "title": "Video Game",
+   "blurb": "The world is playable."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  }
+ ],
+ "prompt_example": "Floating UI over [Subject], HUD, callouts, and interface planes in 3D space, the screen as a cockpit.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Floating+UI+over+[Subject],+HUD,+callouts,+and+interface+planes+in+3D+space,+the+screen+as+a+cockpit.",
+ "in_film_text": [
+  "*Minority Report* treats data as planes a body can shove. *Iron Man* puts callouts in the helmet's air.",
+  "Both are grammar for readable interface in 3D, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is floating UI in film?",
+   "a": "Floating UI places HUD, callouts, and interface planes in 3D space around the subject. Data lives in the air, as if the room were a cockpit."
+  },
+  {
+   "q": "Floating UI vs projections",
+   "a": "Projections are light thrown onto surfaces. Floating UI hangs readable panels in space with their own depth. One is a wall that becomes a screen. The other is a diagram you can stand inside."
+  },
+  {
+   "q": "When should I use floating UI?",
+   "a": "Use it when a character must read or move data in the air. Skip it when you only need a caption or a wall of signage."
+  },
+  {
+   "q": "How do I prompt floating UI for AI image or video?",
+   "a": "Write Floating UI over [Subject], HUD, callouts, and interface planes in 3D space. Demand readable type and parallax if the camera moves. Do not glue graphics to the frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/video-game",
+   "title": "Video Game"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/floating-ui-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/floating-ui-floating-ui-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/floating-ui.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/floating-ui/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/floating-ui-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/video-game-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Hud Overlay Cinematography: Definition and Examples",
+  "description": "Floating UI, or HUD overlay cinematography, places readable interface, callouts, and data planes in the air of the scene so information lives in space, not on",
+  "og_title": "Hud Overlay Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "category": "camera-angles",
+ "slug": "hip-level",
+ "path": "/cinematic-techniques/camera-angles/hip-level",
+ "title": "Hip Level",
+ "aliases": [],
+ "definition": "A hip-level shot sits the camera around belt or holster height so hands, gait, and weapons share the plane of focus. It is a height choice, usually with a level horizon: the hands will decide.",
+ "narrative": [
+  "Westerns minted it because a draw happens at the belt. The face is still in the upper frame, but the story is in the fingers, the buckle, the coat hem at the wrist.",
+  "Tension reads before anyone looks up. Crime films stole the height for a gun that might come out during a talk.",
+  "It is not a Cowboy Shot , which is a frame size from mid-thigh up and can be taken from eye height. It is not a Low Angle unless you also pitch up.",
+  "Hip-level can stay level and still make the holster the equator of the picture."
+ ],
+ "how": [
+  "Pedestal to belt height on a standing adult (roughly 90 to 110 cm). Keep roll level.",
+  "A slight look-up is optional; a true hip-level often aims through the hands toward the far figure. Depth of field should hold the holster and the facing body.",
+  "A wider lens at this height will stretch legs; a longer lens compresses the standoff. Prompt: hip-level camera, gunbelt height, hands and holster in the plane of focus."
+ ],
+ "when": [
+  "Use it when the hands will decide: a standoff, a pocketed weapon, a key passed at waist height. Concrete beat: two standing figures, belts in a line, fingers idle near leather.",
+  "Do not use it when the face is the only event; rise to Shoulder Level or Eye Level ."
+ ],
+ "vs_text": [
+  "Cowboy Shot crops mid-thigh as a size; hip-level is where the lens sits. Ground Level is on the dirt and privileges boots.",
+  "Low Angle pitches up for monument. Shoulder Level is a walking companion, closer to the face.",
+  "Eye Level ignores the belt."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Low Angle power tilt or a Cowboy Shot from standing eye height. Tell: nostrils and ceiling, or a mid-thigh crop taken from above the chest.",
+  "Fix: camera at belt, looking through the hands, horizon level. If only boots are sharp, you dropped to Ground Level ."
+ ],
+ "prompt_intro": [
+  "Name belt height, not low camera. Quote: Hip-level camera on [Subject], gunbelt height, Western stance, hands and holster in the plane of focus.",
+  "Add: horizon through the hands, level roll, face still in the upper frame, not a worm's-eye, not mid-thigh crop unless you also want a cowboy size."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot",
+   "blurb": "Show hands, weapons, or stance without going full body."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level",
+   "blurb": "Start from the dirt."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Hip-level camera on [Subject], gunbelt height, Western stance, hands and holster in the plane of focus.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Hip-level+camera+on+[Subject],+gunbelt+height,+Western+stance,+hands+and+holster+in+the+plane+of+focus.",
+ "in_film_text": [
+  "*The Good, the Bad and the Ugly* keeps holsters and hands alive in the line of the lens during standoffs. *No Country for Old Men* works at belt and pocket height so a captured bolt pistol is as present as a face.",
+  "Borrow the height of the hands, not a copied desert."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is hip level in film?",
+   "a": "A hip-level shot places the camera at belt or holster height. Hands, gait, and weapons sit in the plane of focus; the face remains in the upper frame."
+  },
+  {
+   "q": "Hip level vs cowboy shot",
+   "a": "Hip level is camera height at the belt. A cowboy shot is a frame size from mid-thigh up. You can combine them, but a cowboy can also be taken from eye height."
+  },
+  {
+   "q": "When should I use hip level?",
+   "a": "Use it when hands and a possible draw are the beat. Do not use it for a seated talk or a face that needs to fill the frame."
+  },
+  {
+   "q": "How do I prompt hip level for AI image or video?",
+   "a": "Write: Hip-level camera on [Subject], gunbelt height, hands and holster in the plane of focus, horizon through the hands, not a low-angle tilt."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/046-low-seated-viewpoint-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hip-level-046-low-seated-viewpoint-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/hip-level.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hip-level/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/046-low-seated-viewpoint-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Hip Level Shot: Definition and Examples",
+  "description": "A hip-level shot sits the camera around belt or holster height so hands, gait, and weapons share the plane of focus. It is a height choice, usually with a lev",
+  "og_title": "Hip Level Shot: Definition and Examples"
+ }
+}

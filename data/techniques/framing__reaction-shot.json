@@ -1,0 +1,134 @@
+{
+ "category": "framing",
+ "slug": "reaction-shot",
+ "path": "/cinematic-techniques/framing/reaction-shot",
+ "title": "Reaction Shot",
+ "aliases": [
+  "Kuleshov effect",
+  "Associative reaction construction"
+ ],
+ "definition": "A reaction shot shows a character's response to an event, a line, or an unseen stimulus. The important action is watching; the face (or body) is the cut.",
+ "narrative": [
+  "A reaction shot is coverage of receiving. The gunshot, the insult, the courtyard window: we often learn what it meant by looking at the person who saw it.",
+  "Meaning can be constructed between shots. A relatively still face reads differently depending on what came before, which is the Kuleshov lesson, not a demand that you fake a historical clip.",
+  "It is the wrong tool when the speaker's line still needs to be seen, or when you over-act the response so the audience is told the emotion. It is a function, not a size: often a close-up, sometimes an MCU, occasionally a full-body flinch."
+ ],
+ "how": [
+  "Point the eyeline at the stimulus, even if that stimulus is offscreen. Hold.",
+  "Minimize explanatory mugging if you want the cut to do the work. Match Look Space and eyeline to the previous shot.",
+  "Size is usually Close-Up or Medium Close-Up . Prompt: Reaction close-up of [Subject] receiving news they cannot speak yet, the face as the cut."
+ ],
+ "when": [
+  "Use it when the important action is watching: the face after an offscreen shot, the listener who cannot speak yet. Do not use it as a blink after every clause, and do not perform the entire emotion so the juxtaposition has nothing to do."
+ ],
+ "vs_text": [
+  "A Close-Up is a size; a reaction is why that size is here. Over-the-shoulder coverage still includes the partner as a shoulder; a reaction single can drop them.",
+  "A Cutaway may be a non-human comment; a reaction is a person's response. Keep the face fixed if you want to test Kuleshov; changing the expression changes the experiment."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic Close-Up of the speaker, or an overplayed grimace. The tell is mouth moving through the line, or eyebrows explaining the plot.",
+  "Fix: this person is receiving, not delivering. Point the eyes; hold."
+ ],
+ "prompt_intro": [
+  "Name receiving. Example: Reaction close-up of [Subject] receiving news they cannot speak yet, the face as the cut.",
+  "Specify eyeline offscreen or toward a known object. For video, hold a small physical change (a swallow, a blink) rather than a tour of expressions."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up",
+   "blurb": "Read micro-expression. Default for important dialogue."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot",
+   "blurb": "Emotion with nowhere to hide."
+  }
+ ],
+ "prompt_example": "Generate one neutral close-up of a woman looking slightly down and right. Reuse the identical clip in three short edits: after a broken heirloom, after a sleeping puppy and after an unsigned contract. Generate the inserts separately and keep the reaction genuinely unchanged. Compare the meanings created by the juxtaposition.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+one+neutral+close-up+of+a+woman+looking+slightly+down+and+right.+Reuse+the+identical+clip+in+three+short+edits:+after+a+broken+heirloom,+after+a+sleeping+puppy+and+after+an+unsigned+contract.+Generate+the+inserts+separately+and+keep+the+reaction+genuinely+unchanged.+Compare+the+meanings+created+by+the+juxtaposition.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Godfather* often lets receiving carry the beat. *Whiplash* cuts to the face that has to survive the next bar.",
+  "*Rear Window* builds Jeff's looks so courtyard views change what the same face means. Grammar: watch the watcher."
+ ],
+ "scenes": [
+  {
+   "film": "Rear Window",
+   "year": "1954",
+   "note": "Jeff’s looks acquire different meanings through the courtyard views placed beside them.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Reaction Shot in film?",
+   "a": "A reaction shot shows a character's response to an event, a line, or an unseen stimulus. It is a coverage function: the important action is watching, and the face or body is what the cut is about."
+  },
+  {
+   "q": "Reaction Shot vs Close-Up",
+   "a": "A close-up is a crop: head and upper shoulders. A reaction shot is a job: this image exists because of what was just seen or heard. Reactions are often close-ups, but a close-up of someone speaking is not a reaction."
+  },
+  {
+   "q": "When should I use Reaction Shot?",
+   "a": "Use it when watching is the event and the audience should read the receiver. Do not stack one after every sentence, and do not over-act the face if the cut is supposed to supply meaning."
+  },
+  {
+   "q": "How do I prompt Reaction Shot for AI image or video?",
+   "a": "Write Reaction close-up of [Subject] receiving news they cannot speak yet, the face as the cut. Put the eyeline in the prompt. Keep the expression restrained unless the scene needs a big flinch."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/093-reaction-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/reaction-shot-093-reaction-shot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/reaction-shot.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/reaction-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/093-reaction-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Reaction Shot: Definition and Examples",
+  "description": "A reaction shot shows a character's response to an event, a line, or an unseen stimulus. The important action is watching; the face (or body) is the cut. The ",
+  "og_title": "Reaction Shot: Definition and Examples"
+ }
+}

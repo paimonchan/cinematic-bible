@@ -1,0 +1,130 @@
+{
+ "category": "camera-movement",
+ "slug": "follow",
+ "path": "/cinematic-techniques/camera-movement/follow",
+ "title": "Follow Shot",
+ "aliases": [
+  "lead shot",
+  "side-follow",
+  "chase shot",
+  "walk-and-talk"
+ ],
+ "definition": "A follow shot trails a moving subject at a fixed offset, usually from behind. The back of the head becomes foreground and the world opens ahead, so pursuit, haunting, or arrival is felt as walking into space.",
+ "narrative": [
+  "You are taken with them, not shown beside them. Doorways reveal themselves as they would to a stalker or a guardian.",
+  "The face is withheld, which can be predatory or intimate depending on distance and height. It is the wrong tool when the audience must read both faces of a conversation, and the wrong tool if the camera is bolted to the chest looking back at the actor.",
+  "Behind is a choice; body-mount is another."
+ ],
+ "how": [
+  "Match movement through the space at a fixed offset. Steadicam, gimbal, or handheld can execute it; the grammar is the trailing station, not the vest.",
+  "Keep the head as a stable foreground mass. Prompt a follow shot behind the subject, camera trailing at a fixed offset, back of the head as foreground, the world opening ahead."
+ ],
+ "when": [
+  "Use it for pursuit, haunting, or walking someone into a room. Concrete beat: behind a child on a tricycle as the corridor keeps producing corners.",
+  "Do not follow if the scene is a two-hander that needs eyes."
+ ],
+ "vs_text": [
+  "Tracking Shot often rides beside and shows the body's full action. Steadicam is a common support for follow.",
+  "A SnorriCam is mounted to the performer and faces them, so the face is pinned and the world sloshes. Follow looks at their back, not into their face from a chest rig."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a side Tracking Shot shot or a SnorriCam . The tell is a full profile, or a pinned face with a sliding world.",
+  "The fix: behind, fixed offset, head as foreground, space opening ahead."
+ ],
+ "prompt_intro": [
+  "Follow shot behind [Subject], camera trailing at a fixed offset, the back of the head as foreground, the world opening ahead. For motion: the camera follows behind [Subject], matching their movement through the space."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam",
+   "blurb": "Trap the audience in a body that cannot get out."
+  }
+ ],
+ "prompt_example": "The camera follows behind [Subject], matching their movement through the space.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+follows+behind+[Subject],+matching+their+movement+through+the+space.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* puts us behind Danny in the hotel so corners arrive as he arrives. *Enter the Void* uses trailing and floating follow as afterlife grammar.",
+  "*Goodfellas*' Copa entrance is a follow that becomes a social descent into a room. Path grammar, not a hotel to rebuild."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Follow Shot in film?",
+   "a": "It is a camera that trails a mover, usually from behind, matching their path so we enter rooms as they do."
+  },
+  {
+   "q": "Follow Shot vs Tracking Shot",
+   "a": "Tracking is the family of subject-locked travel and is often lateral. Follow specifies the trailing station: back of the head, world ahead."
+  },
+  {
+   "q": "When should I use Follow Shot?",
+   "a": "When pursuit or entrance should be experienced from behind. Do not use it when both faces of a talk must read."
+  },
+  {
+   "q": "How do I prompt Follow Shot for AI image or video?",
+   "a": "Write camera follows behind [Subject], fixed offset, back of the head in foreground, matching movement. Ban a side track and ban a chest-mounted face cam."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/005-rear-follow-tracking-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/follow-005-rear-follow-tracking-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/follow.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/follow/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/005-rear-follow-tracking-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/018-body-mounted-face-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Follow Shot: Definition and Examples",
+  "description": "A follow shot trails a moving subject at a fixed offset, usually from behind. The back of the head becomes foreground and the world opens ahead, so pursuit, h",
+  "og_title": "Follow Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "3d-rotation",
+ "path": "/cinematic-techniques/camera-movement/3d-rotation",
+ "title": "3D Rotation",
+ "aliases": [],
+ "definition": "A 3d rotation camera treats the figure as a sculptural object on a virtual turntable of space. The world may be a cyc or a void; the point is every side, not a street orbit.",
+ "narrative": [
+  "Show every side. Inspection, toys, a character as merchandise: even lighting or studio, the person as a model.",
+  "Combine with a computed look if they should feel rendered. A chase does not want a turntable.",
+  "A 360 walk around a street is an orbit: walls and extras shear in a real room. This is product-space.",
+  "A slight arc is not enough; we should sense the back will arrive."
+ ],
+ "how": [
+  "Virtual camera on a circular or spherical spline, subject locked, often studio or void. One axis unless you mean a tumble.",
+  "Prompt: 3D rotation around [Subject], a turntable of space, the figure as a sculptural object in orbit."
+ ],
+ "when": [
+  "Use it to inspect a figure as an object. Do not use it in a chase or a blocked room that must stay a room."
+ ],
+ "vs_text": [
+  "360-Degree Orbit walks a real environment. Lazy Susan often rotates the subject on a physical disc with the camera locked.",
+  "3D rotation is the virtual turntable of space, sculpture grammar, sometimes a freeze-turn."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a slight arc in a street. The tell: a living room shears a little and we never see the back.",
+  "The fix: full turntable energy, subject as sculpture, studio or void, the back will arrive."
+ ],
+ "prompt_intro": [
+  "Turntable of space, figure as object. Still: 3D rotation around [Subject], a turntable of space, the figure as a sculptural object in orbit.",
+  "Video: The camera rotates in 3D around [Subject] as if on a virtual turntable. Studio or void helps.",
+  "One axis."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/lazy-susan",
+   "title": "Lazy Susan",
+   "blurb": "Show an object or costume from every side."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera rotates in 3D around [Subject] as if on a virtual turntable.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+rotates+in+3D+around+[Subject]+as+if+on+a+virtual+turntable.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Product films are the native grammar. *The Matrix freeze*-turn is the narrative cousin: a body as a sculpture in computed space.",
+  "Use the grammar, not the frame."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 3D Rotation in film?",
+   "a": "3D rotation treats the figure as a sculptural object on a virtual turntable of space, often in a studio or void, so every side can be shown."
+  },
+  {
+   "q": "3D Rotation vs Lazy Susan",
+   "a": "A lazy susan often turns a physical object while the camera stays put. 3D rotation is a virtual camera orbiting a figure as a model in computed or studio space."
+  },
+  {
+   "q": "When should I use 3D Rotation?",
+   "a": "Use it to inspect a person or prop as an object. Do not use it for a chase or a real-room conversation."
+  },
+  {
+   "q": "How do I prompt 3D Rotation for AI image or video?",
+   "a": "Write a virtual turntable and the figure as sculpture. Example: 3D rotation around [Subject], a turntable of space, the figure as a sculptural object in orbit."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/lazy-susan",
+   "title": "Lazy Susan"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/3d-rotation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/3d-rotation-3d-rotation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/3d-rotation.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/3d-rotation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/3d-rotation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/lazy-susan-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "3d Rotation Camera: Definition and Examples",
+  "description": "A 3d rotation camera treats the figure as a sculptural object on a virtual turntable of space. The world may be a cyc or a void; the point is every side, not ",
+  "og_title": "3d Rotation Camera: Definition and Examples"
+ }
+}

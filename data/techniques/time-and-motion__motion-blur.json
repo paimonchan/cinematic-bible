@@ -1,0 +1,128 @@
+{
+ "category": "time-and-motion",
+ "slug": "motion-blur",
+ "path": "/cinematic-techniques/time-and-motion/motion-blur",
+ "title": "Motion Blur",
+ "aliases": [],
+ "definition": "Motion blur cinematography is the streaking or softness caused by subject or camera movement during exposure. The longer the gate stays open relative to the motion, the more the image paints, so edges fail on purpose.",
+ "narrative": [
+  "Use it when speed or trauma should smear: headlights as ribbons, a body that cannot be counted, a whip that erases geography for a frame. Normal 180-degree film already has some blur.",
+  "This look commits further, so edges fail on purpose. It is the wrong tool for staccato combat that should feel like discrete fragments.",
+  "That is short shutter, often misfiled under the same war films. Slow motion with dense samples can look sharper, not smearier.",
+  "Do not add a blur overlay on a sharp take and call it shutter."
+ ],
+ "how": [
+  "Expose long enough, or move fast enough, that edges streak within the frame. A Whip Pan is a burst of this.",
+  "A locked camera with a racing subject is the other axis. Night lamps help because they write ribbons.",
+  "Prompt: Long-shutter motion blur on [Subject] or the world, streaks of light, bodies smearing."
+ ],
+ "when": [
+  "Use it when a night street or a panicked camera move should smear, such as lamps dragging during a run. Do not use it when you want *Saving Private Ryan*'s crisp, segmented droplets."
+ ],
+ "vs_text": [
+  "Motion blur is smear from exposure. Low Shutter in this library is short shutter: reduced blur, staccato edges.",
+  "A Whip Pan is camera rotation fast enough to erase the middle. Slow Motion often looks sharper because each high-fps frame is a shorter exposure.",
+  "Step Printing smears and steps. Do not confuse photography's 'low shutter speed' with film's low shutter angle."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Low Shutter (short shutter angle). The tell is crispy rain and chopped limbs with no ribbons.",
+  "Fix: drag the shutter or increase motion until lights streak. If you wanted SPR cadence, change technique rather than adding a blur filter."
+ ],
+ "prompt_intro": [
+  "Commit to streaks. Still: lamps as ribbons, bodies smearing, a subject sharp only if they held still.",
+  "Video: Heavy motion blur as [Subject] or the camera moves, light streaking, shutter dragged. If every raindrop is crisp, the shutter was too short."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  }
+ ],
+ "prompt_example": "Heavy motion blur as [Subject] or the camera moves, light streaking, shutter dragged.",
+ "prompt_video_link": "/ai-video-generator?prompt=Heavy+motion+blur+as+[Subject]+or+the+camera+moves,+light+streaking,+shutter+dragged.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Cloverfield* lets handheld panic smear the monster and the street. Whip-heavy action (the Bourne films among them) uses bursts of blur as geography fails.",
+  "*Saving Private Ryan* is often listed here, but Omaha Beach is largely short-shutter staccato, the cousin, not the smear."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Motion Blur in film?",
+   "a": "Motion blur is streaking or softness from subject or camera movement while the shutter is open. It is exposure plus velocity, not a separate object."
+  },
+  {
+   "q": "Motion Blur vs Low Shutter",
+   "a": "Motion blur is smear from a longer exposure relative to movement. Low shutter here means a short shutter angle: sharper, staccato frames with less blur."
+  },
+  {
+   "q": "When should I use Motion Blur?",
+   "a": "When speed or trauma should paint: night lamps as ribbons, a whip that erases the middle, a body that cannot be counted."
+  },
+  {
+   "q": "How do I prompt Motion Blur for AI image or video?",
+   "a": "Write long-shutter streaks, dragging lights, and smearing bodies. Demand that raindrops and limbs are not all crisp."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/01-motion-blur-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/motion-blur-01-motion-blur-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/motion-blur.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/motion-blur/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-motion-blur-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Motion Blur Cinematography: Definition and Examples",
+  "description": "Motion blur cinematography is the streaking or softness caused by subject or camera movement during exposure. The longer the gate stays open relative to the m",
+  "og_title": "Motion Blur Cinematography: Definition and Examples"
+ }
+}

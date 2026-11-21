@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "conveyor",
+ "path": "/cinematic-techniques/camera-movement/conveyor",
+ "title": "Conveyor",
+ "aliases": [],
+ "definition": "A conveyor camera treats the world as a belt: relentless lateral travel at constant speed, factory or infinite product-line geometry. The subject can stand still while the line delivers the next unit past the frame.",
+ "narrative": [
+  "Industry, process, no escape from the line. The shot says labor is a machine: bodies, boxes, or faces arrive and leave at one speed.",
+  "Comedy and paranoia both live here. It is the wrong tool for a walker you are meant to accompany.",
+  "If the person is choosing a path, truck or track with them. A conveyor that speeds up and slows with emotion is no longer a belt."
+ ],
+ "how": [
+  "Lateral dolly, slider, or a treadmill-like set, constant velocity, often a wide or moderate-wide so units repeat. Foreground machinery should cross faster than the far wall.",
+  "Exposure can be industrial: hard practicals, green or sodium, no beauty key. Prompt: Conveyor move past [Subject], the world sliding on a belt, factory or infinite product line, relentless lateral travel."
+ ],
+ "when": [
+  "Use it for a factory, an assembly of faces, a process that will not stop. Do not use it beside a casual sidewalk chat."
+ ],
+ "vs_text": [
+  "Trucking stays beside a walker; speed is human. Tracking Shot follows a chosen path.",
+  "Conveyor is the line that does not care. A Dolly can go any direction; this one is lateral and metronomic."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a trucking shot with a walker. The tell: the subject is strolling and the camera is being polite.",
+  "The fix: constant lateral speed, repeating units, the person as another item on the line."
+ ],
+ "prompt_intro": [
+  "Name the belt and the constant speed. Still: Conveyor move past [Subject], the world sliding on a belt, factory or infinite product line, relentless lateral travel.",
+  "Video: The world slides past [Subject] as if on a conveyor, constant lateral speed. Forbid a halt in the middle unless the line jams on purpose."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/trucking",
+   "title": "Trucking",
+   "blurb": "Stay beside a walker."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The world slides past [Subject] as if on a conveyor, constant lateral speed.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+world+slides+past+[Subject]+as+if+on+a+conveyor,+constant+lateral+speed.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Modern Times* turns the factory into a belt the body cannot leave. *The Parallax View* uses industrial process and test-film geometry as a trap.",
+  "Grammar: constant lateral speed, repeating units."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Conveyor in film?",
+   "a": "A conveyor camera is relentless lateral travel at constant speed, as if the world were a factory belt. The subject can be still while units keep arriving."
+  },
+  {
+   "q": "Conveyor vs Trucking",
+   "a": "Trucking stays beside a person walking. Conveyor is industrial: one speed, repeating units, process without escape."
+  },
+  {
+   "q": "When should I use Conveyor?",
+   "a": "Use it for factories, process, and systems that swallow people. Do not use it for a casual walk-and-talk."
+  },
+  {
+   "q": "How do I prompt Conveyor for AI image or video?",
+   "a": "Write constant lateral speed and a belt or product line. Example: Conveyor move past [Subject], the world sliding on a belt, factory or infinite product line, relentless lateral travel."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/trucking",
+   "title": "Trucking"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/conveyor-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/conveyor-conveyor-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/conveyor.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/conveyor/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/conveyor-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/trucking-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Conveyor Camera: Definition and Examples",
+  "description": "A conveyor camera treats the world as a belt: relentless lateral travel at constant speed, factory or infinite product-line geometry. The subject can stand st",
+  "og_title": "Conveyor Camera: Definition and Examples"
+ }
+}

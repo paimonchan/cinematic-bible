@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "spotlight",
+ "path": "/cinematic-techniques/lighting/spotlight",
+ "title": "Spotlight",
+ "aliases": [],
+ "definition": "A spotlight in spotlight cinematography is a focused, hard-edged pool from a theatrical or similar instrument, with darkness around the circle. The person is treated as an act inside that pool.",
+ "narrative": [
+  "The stage is a circle of light. A drummer, a speaker, a dancer: the instrument has a beam you can see the edge of, and stepping out of it is stepping out of the scene.",
+  "Theatre and concert coverage use it because the world really is that lamp. It is the wrong tool for a motivated apartment, or for a soft cameo with no circle.",
+  "If the pool has no edge, you have a general key in a dark room. If the figure is isolated but the source is a large silk, that is cameo , not a spot."
+ ],
+ "how": [
+  "Use a focused fixture (ellipsoidal, follow spot, PAR with a tight lens) with shutters or an iris so the pool has a hard edge. Place it high and frontal or high and slightly front-side, the theatrical default.",
+  "Hardness is hard; falloff at the circle is sudden. Color is often white or a theatrical gel.",
+  "The surround is unlit. Prompt: Spotlight on [Subject], a hard pool, theater darkness around, the person as an act."
+ ],
+ "when": [
+  "Use it when the stage is a circle of light, a solo, a speech, a club act. Do not use it as the key in a kitchen that has no such instrument."
+ ],
+ "vs_text": [
+  "Cameo lighting is isolation; a spotlight is one hard instrument that can create that isolation with a visible circle. Hard light is the quality.",
+  "Top light may come from above without a circular shuttered pool. Cross lighting is two concert keys, not necessarily irised spots.",
+  "Epiphany is a story-timed change, which a spotlight snap can serve."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a soft cameo or a general hard key. The tell is no circle, or wrap that lights the floor evenly.",
+  "Fix it by irising a focused fixture and letting the edge of the pool be visible."
+ ],
+ "prompt_intro": [
+  "Demand a hard pool and a dark surround. \" Mention a visible circle or shuttered edge.",
+  "Forbid a large soft wrap."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/cameo-lighting",
+   "title": "Cameo Lighting",
+   "blurb": "Erase the world. Keep the person."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Spotlight on [Subject], a hard pool, theater darkness around, the person as an act.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Spotlight+on+[Subject],+a+hard+pool,+theater+darkness+around,+the+person+as+an+act.",
+ "in_film_text": [
+  "*Whiplash* puts players in hard stage pools. *Birdman*'s theatre scenes treat follow spots and stage lamps as the world of the act.",
+  "The edge of the circle is the set line."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a spotlight in film?",
+   "a": "A focused, hard-edged pool from a theatrical or similar instrument, with darkness around. The subject stands in a circle of light."
+  },
+  {
+   "q": "Spotlight vs cameo lighting",
+   "a": "A spotlight is the instrument and its hard pool. Cameo is the result of isolating a modeled figure on black, which can also be done with a softer key and no visible circle."
+  },
+  {
+   "q": "When should I use a spotlight?",
+   "a": "Use it for stage, concert, and any beat where stepping out of the circle leaves the scene. Skip it in ordinary rooms with no such lamp."
+  },
+  {
+   "q": "How do I prompt a spotlight for AI image or video?",
+   "a": "Specify a hard pool, theater darkness around, a visible circular or shuttered edge. The person is an act. No soft wrap on the floor."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/cameo-lighting",
+   "title": "Cameo Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/spotlight.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/spotlight/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Spotlight Cinematography: Definition and Examples",
+  "description": "A spotlight in spotlight cinematography is a focused, hard-edged pool from a theatrical or similar instrument, with darkness around the circle. The person is ",
+  "og_title": "Spotlight Cinematography: Definition and Examples"
+ }
+}

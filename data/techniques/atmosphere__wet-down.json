@@ -1,0 +1,124 @@
+{
+ "category": "atmosphere",
+ "slug": "wet-down",
+ "path": "/cinematic-techniques/atmosphere/wet-down",
+ "title": "Wet-Down",
+ "aliases": [],
+ "definition": "A wet-down sprays pavement, asphalt, and cars so night lights double themselves in reflection, often with no rain in the air. The street is the effect; water is a surface treatment, not weather.",
+ "narrative": [
+  "Sodium, neon, a traffic headlamp: each finds a second copy on blacktop. Night exteriors that must sparkle.",
+  "Studio crews invented this because dry asphalt eats light. The trick is the shine, not the storm.",
+  "Use it when a night street, alley, or overpass must specularize practicals. It is the wrong tool when you need falling streaks and umbrellas as percussion: add Rain .",
+  "It is the wrong tool when the color should come only from tubes on walls with a dry floor: that is Neon Practicals without a mirror. If the air is full of drops, you have rain (usually on top of a wet-down).",
+  "If the air is empty and the ground is a black mirror, you have the wet-down alone."
+ ],
+ "how": [
+  "Hose or rain-bar the travel path until it sheets. Place practicals (sodium, neon, shop windows) so their reflections fall in frame.",
+  "Keep the camera low enough to catch the mirror, or lose it. No need for backlight in the air unless rain is also falling.",
+  "Prompt: wet-down streets around [Subject], pavement sprayed for night, double the lights by reflection."
+ ],
+ "when": [
+  "Use it for night driving, a sidewalk wait, a neon block. Do not soak a dusty noon street unless the story has just rained.",
+  "A wet-down in hard sun can look like a spill, not night grammar."
+ ],
+ "vs_text": [
+  "Rain puts drops in the optical path. Neon Practicals is the source color; wet-down is how that color doubles on the ground.",
+  "Fog blooms lamps in air. Wet-down blooms them on the floor.",
+  "Atmospheric Haze does not spec the asphalt."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Rain (streaks in air) or a glossy grade on dry pavement. The tell: drops around lamps, or no reflections despite 'wet streets.' The fix: sheet the ground, place lights that can reflect, keep air empty if rain is not the job."
+ ],
+ "prompt_intro": [
+  "Wet-down streets around [Subject], pavement sprayed for night, double the lights by reflection. Name the practicals, the sheeting water on asphalt, and empty air unless rain is also requested.",
+  "For video, moving reflections, tire tracks in water, no falling streaks if you do not want rain."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals",
+   "blurb": "The city is the lighting department."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog",
+   "blurb": "Hide geography. Delay the reveal."
+  }
+ ],
+ "prompt_example": "Wet-down streets around [Subject], pavement sprayed for night, double the lights by reflection, studio-night trick made beautiful.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Wet-down+streets+around+[Subject],+pavement+sprayed+for+night,+double+the+lights+by+reflection,+studio-night+trick+made+beautiful.",
+ "in_film_text": [
+  "*Drive* and *Collateral* make Los Angeles nights out of wet asphalt and practicals. Who Framed Roger Rabbit's night streets use the same studio-wet logic so lamps have copies.",
+  "Use the mirror, not a copied car."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Wet-Down in film?",
+   "a": "A wet-down is a sprayed street or surface that turns night practicals into reflections. It is a ground treatment. Rain is optional."
+  },
+  {
+   "q": "Wet-Down vs Rain",
+   "a": "Rain is weather in the air. Wet-down is water on the ground so lights double. Night work often uses both; they are not the same request."
+  },
+  {
+   "q": "When should I use Wet-Down?",
+   "a": "Use it when a night exterior must sparkle from the pavement. Do not use it as a substitute for falling rain, and do not soak a dry noon scene without a story reason."
+  },
+  {
+   "q": "How do I prompt Wet-Down for AI image or video?",
+   "a": "Ask for sprayed pavement and reflected practicals. Example: wet-down streets around [Subject], pavement sprayed for night, double the lights by reflection. Specify empty air if you do not want rain."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/wet-down.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/wet-down/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Wet Down Cinematography: Definition and Examples",
+  "description": "A wet-down sprays pavement, asphalt, and cars so night lights double themselves in reflection, often with no rain in the air. The street is the effect; water ",
+  "og_title": "Wet Down Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "ultraviolet",
+ "path": "/cinematic-techniques/viral-looks/ultraviolet",
+ "title": "Ultraviolet",
+ "aliases": [],
+ "definition": "Ultraviolet, the ultraviolet lighting look, is black-light cinema: a UV lamp as author, whites that scream, colors that only exist under that tube. The unseen made loud: a purple LUT on daylight is not a black light.",
+ "narrative": [
+  "Clubs, forensics, a dream of a poster: teeth and cotton go radioactive, surroundings fall toward void. Glam is beauty key.",
+  "Neon practicals are colored tubes you can see as signage. UV is a lamp whose effect is the palette.",
+  "It is the wrong tool on a daylight exterior with a purple wash, and the wrong tool if cotton and teeth stay normal. If the whites are not blazing, the lamp is not UV."
+ ],
+ "how": [
+  "Eye height, 35mm, lock-off. A black-light source in frame or implied as the only key.",
+  "Fluorescent whites, tonic violets, face with teeth and cotton blazing. Surroundings void.",
+  "No neon-sign letters. Prompt: Ultraviolet light on [Subject], black-light cinema, whites that scream, colors that only exist under that lamp."
+ ],
+ "when": [
+  "A club, a forensic still, a poster dream. Do not fake it with a purple wash on daylight."
+ ],
+ "vs_text": [
+  "Glam is beauty key and catchlights. Neon Practicals is visible colored tubes.",
+  "Ultraviolet is a black-light source whose fluorescence is the image. If cotton does not blaze, you have a purple grade, not UV."
+ ],
+ "mistakes": [
+  "A purple LUT, or Neon Practicals signage. The tell is normal teeth and cotton.",
+  "Fix it: black-light source, fluorescent whites, void around the body."
+ ],
+ "prompt_intro": [
+  "Name the black light, then the blazing whites. Ultraviolet light on [Subject], black-light cinema, whites that scream, colors that only exist under that lamp.",
+  "Add UV source, teeth and cotton radioactive, surroundings void, no daylight purple wash, no sign letters."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam",
+   "blurb": "Sell the face."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals",
+   "blurb": "The city is the lighting department."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Ultraviolet light on [Subject], black-light cinema, whites that scream, colors that only exist under that lamp.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Ultraviolet+light+on+[Subject],+black-light+cinema,+whites+that+scream,+colors+that+only+exist+under+that+lamp.",
+ "in_film_text": [
+  "Club cinema and forensic blacklight stills are the well-known uses: the lamp is the author. *Spring Breakers*-adjacent party blacks can share the fluorescence if you specify the tube.",
+  "Not a purple LUT. Not a title to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Ultraviolet in film?",
+   "a": "A lighting-device look: black-light cinema, whites that scream, colors that only exist under that lamp. Not a purple grade on daylight."
+  },
+  {
+   "q": "Ultraviolet vs Neon Practicals",
+   "a": "Neon practicals are visible colored tubes in the set. Ultraviolet is a black light whose fluorescence is the palette. If you can read a neon word, you wanted neon. If teeth blaze in a void, you wanted UV."
+  },
+  {
+   "q": "When should I use Ultraviolet?",
+   "a": "Clubs, forensics, poster dreams. Skip daylight exteriors with a purple wash."
+  },
+  {
+   "q": "How do I prompt Ultraviolet for AI image or video?",
+   "a": "Name a black-light source, then: Ultraviolet light on [Subject], black-light cinema, whites that scream, colors that only exist under that lamp. Demand blazing cotton and teeth. Forbid a purple daylight LUT."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ultraviolet-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/ultraviolet-ultraviolet-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/ultraviolet.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/ultraviolet/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ultraviolet-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Ultraviolet Lighting Look: Definition and Examples",
+  "description": "Ultraviolet, the ultraviolet lighting look, is black-light cinema: a UV lamp as author, whites that scream, colors that only exist under that tube. The unseen",
+  "og_title": "Ultraviolet Lighting Look: Definition and Examples"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "category": "lenses",
+ "slug": "tilt-shift",
+ "path": "/cinematic-techniques/lenses/tilt-shift",
+ "title": "Tilt-Shift",
+ "aliases": [
+  "Tilt-shift look",
+  "Diorama illusion"
+ ],
+ "definition": "Tilt-shift cinematography tilts the lens relative to the sensor so the plane of focus rotates, and may also shift the lens to slide perspective. A narrow band or shaped region of sharpness, often from a high viewpoint, can make a real-scale scene resemble a small model.",
+ "narrative": [
+  "Tilt is not a blur sticker. The Scheimpflug relation puts a slice of the world in focus along a plane that is no longer parallel to the sensor: a street of rowers, a crowd, a tabletop of people who suddenly read as toys.",
+  "Shift is a different job: it slides the image to keep verticals parallel or to look around a corner without rotating the camera. It is the wrong tool when you only wanted a face isolated from a wall.",
+  "That is Shallow Focus on a normal plane. It is also the wrong tool if the miniature effect has no high viewpoint and no consistent focus band.",
+  "A horizontal blur strip that ignores perspective is a post fake, not this optic."
+ ],
+ "how": [
+  "Tilt the lens so the focus plane cuts through the subject as a thin band or a wedge. A high angle helps the diorama reading because we look down on models.",
+  "Match blur to depth; as perspective changes, the band should follow the plane, not a 2D stripe. Shift independently if you need to correct converging buildings.",
+  "Prompt: A real-scale city or citadel with [Subject] human-sized. A thin band of focus across the subject, foreground and far ground softly blurred, no hard seam across the frame."
+ ],
+ "when": [
+  "Use it to make a city a model, or to slice focus through a crowd on a tilted plane. Do not use it as a synonym for shallow portrait focus, and do not lay a blur bar across a flat image."
+ ],
+ "vs_text": [
+  "Shallow Focus keeps the focus plane parallel to the sensor and isolates by distance. Tilt rotates that plane.",
+  "Macro is close-up scale, not a diorama of a city. Bird's-Eye View can supply the high viewpoint the miniature reading often needs, but a bird's-eye without a tilted focus plane is just a map."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Shallow Focus on a face, or a post miniature with a 2D blur strip. The tell is a portrait with creamy background, or a seam that ignores buildings' depth.",
+  "Fix: high view, human-sized figures, focus as a plane through the scene, blur that follows depth."
+ ],
+ "prompt_intro": [
+  "Name real scale, then the thin focus plane. A real-scale city or citadel with [Subject] human-sized.",
+  "A thin horizontal band of focus across the subject, foreground and far ground softly blurred, no hard seam across the frame. Add a high viewpoint if you want the diorama.",
+  "Do not write shallow bokeh portrait, and do not ask for a hard blur stripe."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide",
+   "blurb": "Person plus place, neither winning."
+  }
+ ],
+ "prompt_example": "High oblique view of two rowing teams moving along a river, with a narrow depth-aware focus region around the boats and smoothly increasing blur nearer and farther away. Slightly brisk motion and crisp miniature-like detail. No actual toy proportions, no arbitrary blurry stripe across faces.",
+ "prompt_video_link": "/ai-video-generator?prompt=High+oblique+view+of+two+rowing+teams+moving+along+a+river,+with+a+narrow+depth-aware+focus+region+around+the+boats+and+smoothly+increasing+blur+nearer+and+farther+away.+Slightly+brisk+motion+and+crisp+miniature-like+detail.+No+actual+toy+proportions,+no+arbitrary+blurry+stripe+across+faces.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Social Network*'s Henley rowing sequence gives real-scale action a miniature-like appearance through a thin, high, diorama focus. Miniature-city treatments in other films follow the same grammar: high view, shallow band, motion that reads like a toy.",
+  "Borrow the plane, not a still of the race."
+ ],
+ "scenes": [
+  {
+   "film": "The Social Network",
+   "year": "2010",
+   "note": "The Henley rowing sequence gives real-scale action a miniature-like appearance.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tilt-shift/famous/00-the-social-network-2010.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is tilt-shift in film?",
+   "a": "Tilt rotates the plane of focus relative to the sensor. Shift slides the lens to change perspective without tilting the camera. Together they can isolate a band of sharpness or make real scenes read as models."
+  },
+  {
+   "q": "Tilt-Shift vs Shallow Focus",
+   "a": "Shallow focus keeps the focus plane parallel to the sensor and falls off with distance. Tilt-shift can put a wedge or band of focus through a scene, including a high diorama view of a city. Blur shape is the difference."
+  },
+  {
+   "q": "When should I use tilt-shift?",
+   "a": "Use it to slice focus through a crowd or to turn real-scale action into a model. Skip it for ordinary portraits that only need a fast 85mm."
+  },
+  {
+   "q": "How do I prompt tilt-shift for AI image or video?",
+   "a": "Write that the subject is human-sized in a real city, with a thin band of focus and no hard seam. Add a high viewpoint for the diorama. Forbid a flat blur stripe and ordinary portrait bokeh."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/062-miniature-look-selective-focus-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tilt-shift-062-miniature-look-selective-focus-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/tilt-shift.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tilt-shift/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/tilt-shift/famous/00-the-social-network-2010.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/062-miniature-look-selective-focus-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tilt Shift Cinematography: Definition and Examples",
+  "description": "Tilt-shift cinematography tilts the lens relative to the sensor so the plane of focus rotates, and may also shift the lens to slide perspective. A narrow band",
+  "og_title": "Tilt Shift Cinematography: Definition and Examples"
+ }
+}

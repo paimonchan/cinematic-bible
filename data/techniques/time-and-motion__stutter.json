@@ -1,0 +1,128 @@
+{
+ "category": "time-and-motion",
+ "slug": "stutter",
+ "path": "/cinematic-techniques/time-and-motion/stutter",
+ "title": "Stutter / Stop-Stutter",
+ "aliases": [],
+ "definition": "Stutter editing drops or repeats frames so playback skips and the world's clock hitches. It is an anxious rhythm, not the lyric smear of step printing and not a jump cut's spatial jump.",
+ "narrative": [
+  "Use it when thought itself is damaged: obsession, panic, a headache that cuts time into chips. The picture may stay in the same setup while frames go missing or repeat.",
+  "Cadence is the meaning. A little is a twitch.",
+  "A lot is a seizure. It is the wrong tool for Wong Kar-wai rain, for Godard-style discontinuous geography, or for stop-motion craft.",
+  "If the smear is romantic, you wanted step printing. If the camera angle or body position jumps, you wanted a jump cut.",
+  "Do not add a codec glitch unless the story is a broken file."
+ ],
+ "how": [
+  "Start from a clean take, then remove or duplicate frames on a planned irregular grid. You can also skip in camera by lowering sample rate without long-exposure smear.",
+  "Keep identity and space continuous so the hitch reads as time, not as a cut. Prompt: Stuttered motion of [Subject], frames dropping or repeating, a glitch in time, anxiety as rhythm."
+ ],
+ "when": [
+  "Use it when a thought or a panic attack should skip, such as a close face whose blinks do not land on a steady clock. Do not use it as lyric street texture."
+ ],
+ "vs_text": [
+  "Stutter is not Step Printing , which reprints long-exposure frames into a smeared delay. It is not a Jump Cut , which discards time and often shows a spatial jump in the same setup.",
+  "Stop Motion is pose-to-pose craft. Datamosh is compression damage.",
+  "Keep them separate in the prompt."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Step Printing or Jump Cut . The tell is romantic long-exposure crowds, or a sudden change of body position that reads as an edit.",
+  "Fix: keep space continuous and make the cadence irregular. Count the missing frames."
+ ],
+ "prompt_intro": [
+  "Write frames dropping or repeating, not smear and not a jump in angle. Still: a face or gesture that looks temporally sampled, slight after-images only if they come from repeats.",
+  "Video: Stuttering playback of [Subject], frames repeating and skipping, anxious rhythm. Same setup, no lyric blur, no datamosh."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing",
+   "blurb": "Longing that cannot move at normal speed."
+  },
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut",
+   "blurb": "Do not soothe. Show the skip."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Stuttering playback of [Subject], frames repeating and skipping, anxious rhythm.",
+ "prompt_video_link": "/ai-video-generator?prompt=Stuttering+playback+of+[Subject],+frames+repeating+and+skipping,+anxious+rhythm.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Pi uses staccato, high-contrast skipping so numbers and pain share a rhythm. Music videos often stutter a gesture as a beat.",
+  "Aronofsky's later montage grammar (Requiem among them) neighbors this hitch without being identical to skip-frame stutter."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Stutter / Stop-Stutter in film?",
+   "a": "Stutter is playback that drops or repeats frames so time hitches. The setup usually stays put while the clock skips."
+  },
+  {
+   "q": "Stutter vs Step Printing",
+   "a": "Step printing is smeared, lyric, duplicated-frame delay. Stutter is anxious skip-or-repeat rhythm without requiring long-exposure texture."
+  },
+  {
+   "q": "When should I use Stutter?",
+   "a": "When panic, obsession, or pain should make the mind skip. Keep the same setup so the hitch is temporal."
+  },
+  {
+   "q": "How do I prompt Stutter for AI image or video?",
+   "a": "Write frames repeating and skipping, anxious rhythm, same camera setup. Forbid smooth slow motion, romantic smear, and jump-cut geography."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing"
+  },
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/086-short-shutter-staccato-action-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/stutter-086-short-shutter-staccato-action-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/stutter.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/stutter/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/086-short-shutter-staccato-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/119-jump-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Stutter Editing: Definition and Examples",
+  "description": "Stutter editing drops or repeats frames so playback skips and the world's clock hitches. It is an anxious rhythm, not the lyric smear of step printing and not",
+  "og_title": "Stutter Editing: Definition and Examples"
+ }
+}

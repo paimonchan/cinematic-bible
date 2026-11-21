@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "hero-cam",
+ "path": "/cinematic-techniques/camera-movement/hero-cam",
+ "title": "Hero Cam",
+ "aliases": [],
+ "definition": "Hero cam is a low three-quarter tracking walk with rim light, a comic-book arrival at walking speed. The recipe is height plus travel plus a hard edge of light, not a static low angle.",
+ "narrative": [
+  "They should look inevitable. Arrivals, title walks, a character who has already won in their head: the camera tracks at hip or knee, three-quarter, rim, slow walk.",
+  "Glam is beauty without the walk. A low-angle still of a standing person is not this shot.",
+  "They should be walking. The camera should travel.",
+  "Do not crash-zoom."
+ ],
+ "how": [
+  "Track at hip or knee height, three-quarter front, one direction. Rim or kicker separates the figure from dust or city.",
+  "Pace is a walk, not a sprint unless you say so. Prompt: Hero-cam on [Subject], low three-quarter, rim light, a walk that sells myth, comic-book arrival."
+ ],
+ "when": [
+  "Use it for an arrival walk that should feel inevitable. Do not use it on a seated talk."
+ ],
+ "vs_text": [
+  "Low Angle is a height and can be locked. Tracking Shot follows at any height without the rim-and-walk recipe.",
+  "Glam is a beauty key, not a path. Hero cam is the walk plus the low three-quarter plus the rim."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a static low-angle portrait. The tell: standing, no travel, no walk.",
+  "The fix: track at hip or knee, three-quarter, rim, walking pace."
+ ],
+ "prompt_intro": [
+  "Walk, low, rim. Still: Hero-cam on [Subject], low three-quarter, rim light, a walk that sells myth, comic-book arrival.",
+  "Video: Low heroic tracking on [Subject] walking, rim light, mythic pace. They must be walking.",
+  "One direction. No crash zoom."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam",
+   "blurb": "Sell the face."
+  }
+ ],
+ "prompt_example": "Low heroic tracking on [Subject] walking, rim light, mythic pace.",
+ "prompt_video_link": "/ai-video-generator?prompt=Low+heroic+tracking+on+[Subject]+walking,+rim+light,+mythic+pace.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Dark Knight* and *Black Panther* title walks are the grammar: myth at walking speed, low three-quarter, an edge of light. Use them as a recipe, not as frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Hero Cam in film?",
+   "a": "Hero cam is a low three-quarter tracking walk with rim light. It is an arrival recipe: height, travel, and an edge of light at walking speed."
+  },
+  {
+   "q": "Hero Cam vs Low Angle",
+   "a": "A low angle can be a locked still. Hero cam requires a walk, a tracking camera, and usually a rim. The person should look inevitable because they are moving."
+  },
+  {
+   "q": "When should I use Hero Cam?",
+   "a": "Use it for arrivals and title walks. Do not use it on a seated conversation."
+  },
+  {
+   "q": "How do I prompt Hero Cam for AI image or video?",
+   "a": "Write a low three-quarter tracking walk with rim light. Example: Hero-cam on [Subject], low three-quarter, rim light, a walk that sells myth, comic-book arrival."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/hero-cam-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hero-cam-hero-cam-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/hero-cam.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hero-cam/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/hero-cam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Hero Cam: Definition and Examples",
+  "description": "Hero cam is a low three-quarter tracking walk with rim light, a comic-book arrival at walking speed. The recipe is height plus travel plus a hard edge of ligh",
+  "og_title": "Hero Cam: Definition and Examples"
+ }
+}

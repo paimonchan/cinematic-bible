@@ -1,0 +1,129 @@
+{
+ "category": "effects",
+ "slug": "match-morph",
+ "path": "/cinematic-techniques/effects/match-morph",
+ "title": "Morph",
+ "aliases": [
+  "Morphing / Dissolve Effect"
+ ],
+ "definition": "A morphing effect transforms one image, face, shape, or object into another by interpolating corresponding geometry over time. It is a continuous becoming, not a crossfade of opacities and not two exposures stacked.",
+ "narrative": [
+  "A face does not cut to another face. Vertices travel.",
+  "The nose, the jaw, the silhouette pass through illegal in-between states. Identity is unstable for a measured number of seconds, then a new form is solid.",
+  "Use it when the story is transformation: a liquid metal man, a mask that is anatomy, a person becoming another person. The audience should watch the change, not infer it across a dissolve.",
+  "It is the wrong tool when two images should merely trade dominance (dissolve), coexist (double exposure), or rhyme across a cut (match cut). If you still see both complete faces as ghosts, you dissolved.",
+  "If the cut is hard and only the outline matches, you graphic-matched."
+ ],
+ "how": [
+  "Establish correspondence: eyes to eyes, contour to contour. Interpolate, often with a cross-dissolve of textures on top of the warp.",
+  "Duration is part of the grammar (a six-second become is a sentence). Prompt: [Subject] morphs into a named second form over N seconds, continuous transformation, not a dissolve, not a cut."
+ ],
+ "when": [
+  "A face becomes another face over about six seconds, features traveling, one identity at the end. Do not crossfade two full portraits and call it a morph."
+ ],
+ "vs_text": [
+  "Dissolve changes opacity from shot A to shot B. Forms do not have to correspond.",
+  "Double Exposure holds both images. Match Cut joins two shots at a similar shape without interpolating the in-between.",
+  "Duplication places two solid versions of one person in a space. Morph turns one into the other."
+ ],
+ "mistakes": [
+  "Wrong cousin: dissolve, double exposure, or match cut. Tell: two ghosts, a hard cut on similar shapes, or a texture fade with no warp.",
+  "Fix: require corresponding features to travel, show illegal in-betweens, land on one solid form."
+ ],
+ "prompt_intro": [
+  "Name both states and the duration. Still: Morph between [Subject] and another named state, face or body becoming, in-between geometry visible.",
+  "Video: [Subject] morphs into another form or face over 6 seconds, a continuous transformation, not a dissolve."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve",
+   "blurb": "Memory, passage, or a gentle death of a scene."
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "[Subject] morphs into another form or face over 6 seconds, a continuous transformation.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+morphs+into+another+form+or+face+over+6+seconds,+a+continuous+transformation.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Terminator 2* interpolates the T-1000 through chrome and human geometry. *The Mask* treats anatomy as a morph target.",
+  "*Willow* (1988) and Michael Jackson's Black or White are early digital morph grammar: correspondence plus time."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a morph in film?",
+   "a": "A continuous geometric transformation from one image or body into another. Features correspond and interpolate. It is not a fade and not a stack."
+  },
+  {
+   "q": "Morph vs dissolve",
+   "a": "A dissolve is opacity. A morph is shape. In a dissolve you can see two complete pictures. In a morph you see one picture whose anatomy is traveling."
+  },
+  {
+   "q": "When should I use a morph?",
+   "a": "When identity or matter is unstable and the change must be watched. Do not use it as a fancy dissolve between unrelated scenes."
+  },
+  {
+   "q": "How do I prompt a morph for AI image or video?",
+   "a": "Name the start form, the end form, and the duration. Demand continuous transformation with traveling features. Ban dissolve and double exposure."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve"
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/108-morph-transition-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/match-morph-108-morph-transition-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/match-morph.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/match-morph/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/108-morph-transition-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Morphing Effect: Definition and Examples",
+  "description": "A morphing effect transforms one image, face, shape, or object into another by interpolating corresponding geometry over time. It is a continuous becoming, no",
+  "og_title": "Morphing Effect: Definition and Examples"
+ }
+}

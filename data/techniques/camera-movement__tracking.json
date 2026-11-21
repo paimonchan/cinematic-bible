@@ -1,0 +1,208 @@
+{
+ "category": "camera-movement",
+ "slug": "tracking",
+ "path": "/cinematic-techniques/camera-movement/tracking",
+ "title": "Tracking Shot",
+ "aliases": [
+  "traveling shot",
+  "follow shot",
+  "lead shot",
+  "side-follow",
+  "chase shot",
+  "walk-and-talk",
+  "The Oldboy corridor fight"
+ ],
+ "definition": "A tracking shot moves with, beside, ahead of, or behind a moving subject, typically matching pace on a parallel path. The person supplies the motion; the camera keeps distance, height, and scale while foreground, mid-ground, and deep background peel.",
+ "narrative": [
+  "Accompany a walker. The picture is not a postcard of a person; it is duration spent in their path.",
+  "Side-on tracking keeps cause, distance, and fatigue visible, which is why corridor fights and long walks live here. It is the wrong tool for a seated confession, and the wrong tool if you only panned from a locked tripod with a long lens.",
+  "If foreground does not slide, you did not track."
+ ],
+ "how": [
+  "Use dolly, Steadicam, gimbal, or vehicle on a path parallel to the action. Match speed.",
+  "Hold a consistent distance and shoulder height unless the story changes rank. One direction.",
+  "Prompt a lateral tracking shot, camera matching pace on a parallel path, shoulder height, parallax of three planes."
+ ],
+ "when": [
+  "Use it to accompany a walker through space that must stay readable. Concrete beat: a side-on corridor fight in which exhaustion is as visible as the hits.",
+  "Do not track a still interrogation."
+ ],
+ "vs_text": [
+  "A Follow Shot trails behind, using the back of the head as foreground. A Walk and Talk is tracking put to conversation coverage.",
+  "Steadicam is a support that often executes tracks. A Dolly Left can track a still line; tracking as a job is subject-locked travel.",
+  "Do not confuse it with a static telephoto pan."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Pan Left from a locked head, or a Slow Zoom In that only changes size. The tell is no sliding foreground.",
+  "The fix: a traveling support, matching pace, near objects passing."
+ ],
+ "prompt_intro": [
+  "Lateral tracking shot of [Subject], camera matching pace on a parallel path, shoulder height, parallax of foreground, mid-ground, and deep background. For motion: the camera tracks alongside [Subject] at walking pace, holding a consistent distance."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/follow",
+   "title": "Follow Shot",
+   "blurb": "Pursuit, haunting, or walking someone into a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/walk-and-talk",
+   "title": "Walk and Talk",
+   "blurb": "Information and geography move together."
+  }
+ ],
+ "prompt_example": "Side-on continuous shot of a tired security guard trying to pass three obstructing figures in a narrow service corridor. Choreographed non-graphic action, visible pauses and fatigue, full bodies readable, camera tracks only laterally. No rapid edits, no impossible acrobatics, no concealed geography.",
+ "prompt_video_link": "/ai-video-generator?prompt=Side-on+continuous+shot+of+a+tired+security+guard+trying+to+pass+three+obstructing+figures+in+a+narrow+service+corridor.+Choreographed+non-graphic+action,+visible+pauses+and+fatigue,+full+bodies+readable,+camera+tracks+only+laterally.+No+rapid+edits,+no+impossible+acrobatics,+no+concealed+geography.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Touch of Evil* opens with a long traveling sentence. *Children of Men* and *1917* keep geography continuous while people move.",
+  "*Oldboy*'s hammer fight is predominantly side-on tracking in a narrow corridor. *The 400 Blows* ends on Antoine's run toward the sea.",
+  "Grammar of matched pace, not a stunt to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Oldboy",
+   "year": "2003",
+   "note": "The hammer fight in the narrow corridor.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-oldboy-2003.jpg"
+  },
+  {
+   "film": "Oldboy",
+   "year": "2003",
+   "note": "The corridor hammer fight seen predominantly from the side.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/02-oldboy-2003.jpg"
+  },
+  {
+   "film": "The 400 Blows",
+   "year": "1959",
+   "note": "Antoine’s run toward the sea near the end.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-400-blows-1959.jpg"
+  },
+  {
+   "film": "Elephant",
+   "year": "2003",
+   "note": "Extended walks behind students through school corridors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-elephant-2003.jpg"
+  },
+  {
+   "film": "The Wrestler",
+   "year": "2008",
+   "note": "Randy’s backstage and service-corridor walks.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-wrestler-2008.jpg"
+  },
+  {
+   "film": "Contact",
+   "year": "1997",
+   "note": "The camera retreats ahead of young Ellie running upstairs before the mirror reveal.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-contact-1997.jpg"
+  },
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "Moving conversations and hotel exploration.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-shining-1980.jpg"
+  },
+  {
+   "film": "Goodfellas",
+   "year": "1990",
+   "note": "Henry takes Karen through the service entrance, kitchen and nightclub to a table.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-goodfellas-1990.jpg"
+  },
+  {
+   "film": "Boogie Nights",
+   "year": "1997",
+   "note": "The opening enters the nightclub and introduces its social world.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-boogie-nights-1997.jpg"
+  },
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "Danny rides his tricycle through the hotel corridors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tracking/famous/02-the-shining-1980.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Tracking Shot in film?",
+   "a": "It is a camera move that travels with a subject, usually matching their pace and holding distance so the world slides past in parallax."
+  },
+  {
+   "q": "Tracking Shot vs Follow Shot",
+   "a": "Follow typically sits behind and uses the back of the head as a foreground. Tracking is the broader job and often rides beside, keeping a side-on view of action."
+  },
+  {
+   "q": "When should I use Tracking Shot?",
+   "a": "When walking, running, or fighting must stay continuous in space. Do not use it for a seated scene that only needed a slow push."
+  },
+  {
+   "q": "How do I prompt Tracking Shot for AI image or video?",
+   "a": "Write camera tracks alongside [Subject] at matching pace, consistent distance, shoulder height, foreground parallax. One direction. No tripod pan."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/follow",
+   "title": "Follow Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/walk-and-talk",
+   "title": "Walk and Talk"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tracking-006-leading-tracking-shot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/tracking.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tracking/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-oldboy-2003.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/02-oldboy-2003.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-400-blows-1959.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-elephant-2003.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-wrestler-2008.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-contact-1997.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-the-shining-1980.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/00-goodfellas-1990.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/01-boogie-nights-1997.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tracking/famous/02-the-shining-1980.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/005-rear-follow-tracking-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/walk-and-talk-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tracking Shot: Definition and Examples",
+  "description": "A tracking shot moves with, beside, ahead of, or behind a moving subject, typically matching pace on a parallel path. The person supplies the motion; the came",
+  "og_title": "Tracking Shot: Definition and Examples"
+ }
+}

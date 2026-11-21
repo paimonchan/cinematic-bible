@@ -1,0 +1,127 @@
+{
+ "category": "genre-looks",
+ "slug": "dreamcore",
+ "path": "/cinematic-techniques/genre-looks/dreamcore",
+ "title": "Dreamcore",
+ "aliases": [],
+ "definition": "The dreamcore aesthetic is a soft, liminal interior look: empty rooms, pools, and suburban halls lit by childhood practicals gone slightly wrong, with low contrast and unresolved space. Nostalgia is present. Safety is not.",
+ "narrative": [
+  "A corridor continues too far. A fluorescent is a little green.",
+  "A window is over-bloomed like a memory. The person may be small or absent.",
+  "Nothing jumps. The dread is that the room will not resolve into a place you can leave.",
+  "It is not Weirdcore (low-res digital, captions, early-web jokes that threaten). It is not Altered State (smear, afterimage, unhooked color as perception failure).",
+  "It is not Magical Realism (a recognizable world with one impossible fact treated as weather). Dreamcore is the memory-room."
+ ],
+ "how": [
+  "Wide 24mm to 35mm, eye level, often locked. Soft sources: fluorescent, a cheap tungsten lamp, a blown window.",
+  "Keep contrast low. Fog the blacks a little.",
+  "Palette: 1990s suburban pastel or pool cyan, slightly sick. Empty the mid-ground.",
+  "Prompt liminal rooms, soft dread, childhood lighting gone wrong, a memory that will not resolve."
+ ],
+ "when": [
+  "Use it when nostalgia must lose its safety in an empty interior. Do not use it for JPEG horror, for a miracle in daylight realism, or for a warped trip sequence."
+ ],
+ "vs_text": [
+  "Dreamcore is soft analog liminal space. Weirdcore is degraded digital and captioned.",
+  "Altered State warps the image physically. Magical Realism keeps ordinary light and one impossible fact.",
+  "If you add clipart and 240p, you have left dreamcore."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Weirdcore or Altered State : chunky artifacts and captions, or trailing edges. The tell is low-res clipart or a trip warp.",
+  "Fix: keep resolution continuous, soften the key, empty the corridor, and let the light be almost-childhood."
+ ],
+ "prompt_intro": [
+  "Dreamcore image of [Subject], liminal rooms, soft fluorescent or blown window, childhood lighting gone wrong, low contrast, a memory that will not resolve. Name the empty hall or pool.",
+  "Do not add JPEG captions or psychedelic smear."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/weirdcore",
+   "title": "Weirdcore",
+   "blurb": "The familiar is incorrectly rendered."
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State",
+   "blurb": "The mind is the location."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Dreamcore image of [Subject], liminal rooms, soft dread, childhood lighting gone wrong, a memory that will not resolve.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dreamcore+image+of+[Subject],+liminal+rooms,+soft+dread,+childhood+lighting+gone+wrong,+a+memory+that+will+not+resolve.",
+ "in_film_text": [
+  "*Synecdoche, New York* (rooms that replicate and will not end, theater as a memory warehouse). *The Backrooms culture* (liminal empty interiors as internet folklore).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dreamcore in film?",
+   "a": "A liminal, soft-interior look: empty rooms, childhood practicals gone wrong, low contrast, and unresolved space. Nostalgia remains. Safety does not."
+  },
+  {
+   "q": "Dreamcore vs Weirdcore",
+   "a": "Dreamcore is analog-soft and spatial. Weirdcore is early-web: low-res, cropped, captioned, a joke that threatens. One is a room you almost remember. The other is a file you should not have opened."
+  },
+  {
+   "q": "When should I use Dreamcore?",
+   "a": "When an empty interior must feel like a memory with the safety removed. Skip it for captioned JPEG horror, for perception smear, or for a daylight miracle in a real town."
+  },
+  {
+   "q": "How do I prompt Dreamcore for AI image or video?",
+   "a": "Write: Dreamcore image of [Subject], liminal rooms, soft dread, childhood lighting gone wrong, low contrast, empty hall. Do not add captions, JPEG crunch, or trip smear."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/weirdcore",
+   "title": "Weirdcore"
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dreamcore.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dreamcore/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dreamcore Aesthetic: Definition and Examples",
+  "description": "The dreamcore aesthetic is a soft, liminal interior look: empty rooms, pools, and suburban halls lit by childhood practicals gone slightly wrong, with low con",
+  "og_title": "Dreamcore Aesthetic: Definition and Examples"
+ }
+}

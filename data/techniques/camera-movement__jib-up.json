@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "jib-up",
+ "path": "/cinematic-techniques/camera-movement/jib-up",
+ "title": "Jib Up",
+ "aliases": [
+  "short crane up"
+ ],
+ "definition": "A jib up camera is a short rising arm that gives a table or face back to the room, human-scale lift. Who else is present appears; a skyline does not have to.",
+ "narrative": [
+  "Leave the face, keep the architecture small. Endings of talks, a stand-up, a reveal of who else is in the room.",
+  "Intimate lift, not a city crane-up. If the background does not parallax, the arm did not move: you tilted.",
+  "A Technocrane that finds a skyline is a different scale. One axis, a short rise, a near object shearing."
+ ],
+ "how": [
+  "Short jib, start on the subject, end with the room. Parallax of a near object (table edge, lamp, shoulder).",
+  "Prompt: Jib up from [Subject], a short rising arm, the table or face giving the room back, human-scale lift."
+ ],
+ "when": [
+  "Use it to leave a face and show who else is in the room. Do not use it when the beat is a person becoming a city."
+ ],
+ "vs_text": [
+  "Crane Up climbs toward rooftops and maps, often easing back. Jib Down sits in.",
+  "A Tilt Up only pitches. Jib up is a few feet of true boom."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a tilt up. The tell: no shear of a table or lamp, only a change of angle.",
+  "The fix: boom a short arm, let a near object slide, end on the room."
+ ],
+ "prompt_intro": [
+  "Short rise, room returns. Still: Jib up from [Subject], a short rising arm, the table or face giving the room back, human-scale lift.",
+  "Video: A short jib up from [Subject], revealing who else is in the room. Demand parallax.",
+  "Forbid a tilt."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/jib-down",
+   "title": "Jib Down",
+   "blurb": "A full crane is too much city. Sit down into the talk."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A short jib up from [Subject], revealing who else is in the room.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+short+jib+up+from+[Subject],+revealing+who+else+is+in+the+room.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Music videos and *dialogue coverage* use the polite cousin of crane-up: human-scale lift off a face or a table. Grammar: the room is given back, not a skyline."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Jib Up in film?",
+   "a": "A jib up is a short rising crane arm that leaves a face or table and gives the room back. Human-scale lift, not a city climb."
+  },
+  {
+   "q": "Jib Up vs Crane Up",
+   "a": "A crane-up can rise and ease back until a person is geography. A jib up is a few feet, revealing who else is in the room."
+  },
+  {
+   "q": "When should I use Jib Up?",
+   "a": "Use it to leave a face and show the rest of a small space. Do not use it when the world must become a skyline."
+  },
+  {
+   "q": "How do I prompt Jib Up for AI image or video?",
+   "a": "Write a short rising arm and a room reveal. Example: Jib up from [Subject], a short rising arm, the table or face giving the room back, human-scale lift."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/jib-down",
+   "title": "Jib Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/jib-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/jib-up-jib-up-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/jib-up.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/jib-up/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/jib-down-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/jib-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Jib Up Camera: Definition and Examples",
+  "description": "A jib up camera is a short rising arm that gives a table or face back to the room, human-scale lift. Who else is present appears; a skyline does not have to. ",
+  "og_title": "Jib Up Camera: Definition and Examples"
+ }
+}

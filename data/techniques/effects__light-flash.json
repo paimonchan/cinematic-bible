@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "light-flash",
+ "path": "/cinematic-techniques/effects/light-flash",
+ "title": "Light Flash",
+ "aliases": [],
+ "definition": "A light flash transition is a brief blowout of the frame to white or near-white, then a return, as if a bulb, explosion, or memory dump hit the emulsion. It is a temporal event, often a cut hidden in the peak, not a standing lens flare.",
+ "narrative": [
+  "The picture goes. For a few frames there is only density failure: a bulb, a muzzle, a Polaroid, a trauma.",
+  "Then the next image, or the same room, settles back. The flash is both a wound and a splice.",
+  "Use it when the cut should hurt: memory stings, explosions, still cameras in a crowd, a mind skipping. The white is the edit.",
+  "It is the wrong tool for a sun ghost that stays in shot, or for a smash cut that is only a hard join of two dark images. If the flare hangs and tracks a lamp, that is flare.",
+  "If you simply jump scenes with no blowout, that is a smash cut."
+ ],
+ "how": [
+  "Overexpose a practical, a strobe, or a muzzle until clipping, or animate a white frame at the cut. Recovery can carry a lingering veil.",
+  "In camera, a still photographer's flash or a door onto daylight can do it live. Prompt: frame going to white then returning, bulb or explosion or memory sting, not a persistent source-linked flare."
+ ],
+ "when": [
+  "A hard flash blows out a face, then settles into the next memory, as in a sting cut. Do not leave a decorative streak parked on the lens after the white is gone."
+ ],
+ "vs_text": [
+  "Smash Cut is an abrupt edit without a required white-out. A light flash is the white that can carry that cut.",
+  "Lens Flare is scatter that remains while a source is in the optic. Fade In / Fade Out goes slowly to black or white as a chapter mark.",
+  "A flash is fast. Iris closes a circle.",
+  "It does not blow the whole field."
+ ],
+ "mistakes": [
+  "Wrong cousin: persistent lens flare or a smash cut with no exposure event. Tell: a rainbow streak that never whites the frame, or a hard cut in full detail.",
+  "Fix: clip to white (or near-white) for frames, then recover. Hide the splice in the peak if it is a transition."
+ ],
+ "prompt_intro": [
+  "Make it an event with a recovery. Still: Blinding light flash over [Subject], a bulb, explosion, or memory cut, the frame going to white then returning.",
+  "Video: A hard light flash blows out [Subject] then settles back, as a memory or explosion sting."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/smash-cut",
+   "title": "Smash Cut",
+   "blurb": "The next image should hurt."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  }
+ ],
+ "prompt_example": "A hard light flash blows out [Subject] then settles back, as a memory or explosion sting.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+hard+light+flash+blows+out+[Subject]+then+settles+back,+as+a+memory+or+explosion+sting.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Memento* uses white flashes as memory dumps between Polaroids and the present. *Saving Private Ryan* lets muzzle flashes and overload wipe the frame as combat sting.",
+  "*Raging Bull*'s camera flashes in the ring are the still-photographer version of the same blowout."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a light flash in film?",
+   "a": "A brief blowout of the image to white, then a return, used as a sting or as a cut. It is overexposure as an event, not a standing artifact."
+  },
+  {
+   "q": "Light flash vs lens flare",
+   "a": "Flare is stray light in the optic that can last as long as the source is in play. A light flash is a temporal wipe of the frame, often covering an edit."
+  },
+  {
+   "q": "When should I use a light flash?",
+   "a": "When a cut or a shock should be a wound of light: memory, explosion, still-camera flash. Do not use it as decoration on a quiet master."
+  },
+  {
+   "q": "How do I prompt a light flash for AI image or video?",
+   "a": "For video, describe a blowout to white and a settle-back, and name the cause (bulb, muzzle, memory). For stills, show the peak or the recovery, not a parked streak."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/smash-cut",
+   "title": "Smash Cut"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/light-flash-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/light-flash-light-flash-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/light-flash.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/light-flash/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/165-smash-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/light-flash-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Light Flash Transition: Definition and Examples",
+  "description": "A light flash transition is a brief blowout of the frame to white or near-white, then a return, as if a bulb, explosion, or memory dump hit the emulsion. It i",
+  "og_title": "Light Flash Transition: Definition and Examples"
+ }
+}

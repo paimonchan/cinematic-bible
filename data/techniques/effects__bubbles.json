@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "bubbles",
+ "path": "/cinematic-techniques/effects/bubbles",
+ "title": "Bubbles",
+ "aliases": [],
+ "definition": "Bubbles cinematography fills the air with little lenses: soap films that refract the subject, rainbow edges, wet highlights. Each bubble is an optic, not a disk of bokeh.",
+ "narrative": [
+  "A face repeats in a drifting sphere. Joy or threat depends on the light.",
+  "Use it when the air should be glass, cheap optics that still photograph. It is the wrong tool for a boardroom, and for sparks that have no film surface.",
+  "If the bits are solid motes, you want particles. If the picture is a mirror or a wet street, you want reflections on a plane."
+ ],
+ "how": [
+  "Backlight or side-light soap films so each sphere shows a highlight and a refraction of the face. Keep surfaces: thin-film color at the edge, a wet tick.",
+  "The subject remains readable through the swarm. Shallow space helps.",
+  "Do not replace bubbles with out-of-focus lamps. Prompt bubbles around the subject: refraction worlds that still read as joy or threat.",
+  "Name soap or air bubbles, not bokeh."
+ ],
+ "when": [
+  "Use it for joy, drowning, a spell, an underwater breath. Do not use it as fake bokeh on a night street with no soap films."
+ ],
+ "vs_text": [
+  "Particles are solid, countable motes: dust, sparks, pollen. Bubbles have surfaces and refraction.",
+  "Reflections are images on glass, water, or chrome planes. A bubble is a tiny closed optic in the air."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bokeh disks or a particle mist. The tell is circles with no surface, no refraction, no wet edge.",
+  "The fix is soap films as little lenses, highlights on a skin of air."
+ ],
+ "prompt_intro": [
+  "Bubbles around [Subject], refraction worlds that still read as joy or threat. Demand soap-film surfaces, rainbow edges, and a repeated face in the spheres.",
+  "Ban bokeh circles that are only out-of-focus lamps."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles",
+   "blurb": "The air should be countable."
+  },
+  {
+   "path": "/cinematic-techniques/composition/reflections",
+   "title": "Reflections",
+   "blurb": "Show looking and the looked-at together."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Bubbles around [Subject], refraction worlds, cheap magic that still reads as joy or threat.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Bubbles+around+[Subject],+refraction+worlds,+cheap+magic+that+still+reads+as+joy+or+threat.",
+ "in_film_text": [
+  "*The Shape of Water* lets water optics and drifting spheres share space with a body. Music videos use soap-film refraction as a lyric field.",
+  "Grammar of air as glass, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is bubbles in film?",
+   "a": "Bubbles are little lenses in the air: soap films that refract the subject, with rainbow edges and wet highlights. Each one is an optic, not a blur disk."
+  },
+  {
+   "q": "Bubbles vs particles",
+   "a": "Particles are solid bits. Bubbles have a film surface and refraction. One you could sweep up. The other is a sphere of air with a wet skin."
+  },
+  {
+   "q": "When should I use bubbles?",
+   "a": "Use them when the air should be glass: joy, drowning, a spell. Skip them in a dry room that only needs dust, and skip fake bokeh."
+  },
+  {
+   "q": "How do I prompt bubbles for AI image or video?",
+   "a": "Write Bubbles around [Subject], refraction worlds. Demand soap-film surfaces, rainbow edges, and the face repeating in the spheres. Do not ask for bokeh lamps."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles"
+  },
+  {
+   "path": "/cinematic-techniques/composition/reflections",
+   "title": "Reflections"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/bubbles-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bubbles-bubbles-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/bubbles.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bubbles/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/bubbles-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/particles-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Bubbles Cinematography: Definition and Examples",
+  "description": "Bubbles cinematography fills the air with little lenses: soap films that refract the subject, rainbow edges, wet highlights. Each bubble is an optic, not a di",
+  "og_title": "Bubbles Cinematography: Definition and Examples"
+ }
+}

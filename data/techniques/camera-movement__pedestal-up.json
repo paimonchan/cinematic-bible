@@ -1,0 +1,128 @@
+{
+ "category": "camera-movement",
+ "slug": "pedestal-up",
+ "path": "/cinematic-techniques/camera-movement/pedestal-up",
+ "title": "Pedestal Up",
+ "aliases": [
+  "boom up",
+  "pedestal down"
+ ],
+ "definition": "A pedestal shot moves the entire camera vertically without changing its tilt. The lens rises on a column, eyeline climbs, and architecture slides down the frame while pitch stays constant.",
+ "narrative": [
+  "Height changes without the drama of a crane arc. You are still looking the same way, only from higher, so rank and horizon shift together.",
+  "It is a formal lift, useful when the camera must stay architecturally true. It is the wrong tool when you need to boom out over a crowd or ease back as you rise.",
+  "A pedestal does not draw an arc; a crane does."
+ ],
+ "how": [
+  "Use a studio pedestal, a column, or a virtual Y-axis translate. Lock tilt and usually lock yaw.",
+  "The nodal point gains height, so you get vertical parallax: near objects drop faster than the far skyline. Prompt a pedestal up, camera rising vertically on a column with no tilt change, eyeline climbing."
+ ],
+ "when": [
+  "Use it to change height without the drama of a crane arc. Concrete beat: from a tabletop to the standing speaker, looking the same direction the whole way.",
+  "Do not add a tilt-up and call it a pedestal."
+ ],
+ "vs_text": [
+  "A Crane Up arcs through space and often eases backward, changing X and Z as well as Y. A Tilt Up only pitches from a fixed height.",
+  "A Jib Shot is a short pivoting arm, so its path is an arc, not a column. Pedestal Down is the same column the other way."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Tilt Up or a Crane Up . The tell is a pitching horizon, or a backward boom that reveals a city.",
+  "The fix: straight Y travel, tilt locked, no arc."
+ ],
+ "prompt_intro": [
+  "Pedestal up on [Subject], camera rising vertically on a column with no tilt change, eyeline climbing, architecture sliding down the frame. For motion: the camera rises straight up on a pedestal, keeping the same tilt, lifting past [Subject]."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-down",
+   "title": "Pedestal Down",
+   "blurb": "Return to human height after a high formal view."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera rises straight up on a pedestal, keeping the same tilt, lifting past [Subject].",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+rises+straight+up+on+a+pedestal,+keeping+the+same+tilt,+lifting+past+[Subject].",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*2001: A Space Odyssey* treats vertical camera placement as spacecraft geometry rather than as a flourish. Studio multi-camera drama uses the pedestal column as the default lift.",
+  "Pair those as grammar for tilt-locked height, not as a look to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pedestal Up in film?",
+   "a": "It is a straight vertical rise of the whole camera with tilt held constant, so you look from a higher station in the same direction."
+  },
+  {
+   "q": "Pedestal Up vs Crane Up",
+   "a": "Crane up follows an arm's arc and often backs away. Pedestal up is a column: height only, pitch unchanged."
+  },
+  {
+   "q": "When should I use Pedestal Up?",
+   "a": "When you need a clean height change and a stable horizon, often in architecture or studio blocking. Do not use it for a skyline reveal that requires boom-out."
+  },
+  {
+   "q": "How do I prompt Pedestal Up for AI image or video?",
+   "a": "Say camera rises straight up on a pedestal, no tilt change, no crane arc. Name start height and end height."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pedestal-down",
+   "title": "Pedestal Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/06-pedestal-up-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pedestal-up-06-pedestal-up-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pedestal-up-06-pedestal-up-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pedestal-up/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-pedestal-up-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pedestal-down-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pedestal Shot: Definition and Examples",
+  "description": "A pedestal shot moves the entire camera vertically without changing its tilt. The lens rises on a column, eyeline climbs, and architecture slides down the fra",
+  "og_title": "Pedestal Shot: Definition and Examples"
+ }
+}

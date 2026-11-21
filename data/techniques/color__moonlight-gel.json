@@ -1,0 +1,141 @@
+{
+ "category": "color",
+ "slug": "moonlight-gel",
+ "path": "/cinematic-techniques/color/moonlight-gel",
+ "title": "Moonlight Gel",
+ "aliases": [
+  "Gel-color world",
+  "Unmotivated expressive color"
+ ],
+ "definition": "*Moonlight* gel in moonlight lighting gel work is a cool, often cyan or steel-green key standing in for the moon, usually a large source from above or through trees. Night stays sculpted: there is a direction, a rim, and deep underexposure, not only a blue grade.",
+ "narrative": [
+  "A single cool key as the moon, silver edges, ground barely held. Fire, a cabin window, or a lantern can oppose it as a warm hearth.",
+  "The audience should feel a source in the sky even when the moon disc is out of frame. It is the wrong tool when you are faking night with underexposed noon ( Day for Night ).",
+  "It is the wrong tool when the whole file is merely cooled in the timeline ( Cool Blue ) with no sculpted key. Strongly colored, unmotivated gels (academy reds and greens in *Suspiria*, nightmare color in *Mandy*) are cousins in expressive gel work; if the beat is psychological color rather than a moon, say so, and do not call every gelled nightmare moonlight."
+ ],
+ "how": [
+  "Hang a large cool source high, gel toward cyan, steel blue, or pale green, and underexpose the fill so night remains night. Edge the figure with that key; keep faces just inside readability.",
+  "A warm practical can sit in the frame as opposition. Control spill so the moon stays one direction.",
+  "Prompt: *Moonlight* gel on [Subject], cyan-green night, a single cool key as the moon, deep underexposure, silver edges."
+ ],
+ "when": [
+  "Use it for night that is still sculpted: a forest approach, a snow field, a cabin under a false moon. Do not use it as a blue LUT on day, and do not flatten night into even cool fill."
+ ],
+ "vs_text": [
+  "Cool Blue is a grade. Day for Night is daylight sold as night.",
+  "Blue Hour is real dusk. Tungsten Balance will make a cool gel even colder if the camera is set to 3200K.",
+  "Hyper-Saturation plus gels becomes expressive color (*Suspiria*, *Mandy*), which is related gel language but not a moon key."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Cool Blue fill or Day for Night sun. The tell is no key direction, or hard noon shadows tinted blue.",
+  "Fix: one high cool source, silver rims, packed night, maybe one warm opposing practical."
+ ],
+ "prompt_intro": [
+  "Name the cool key and the underexposure. *Moonlight* gel on [Subject], cyan-green night, a single cool key as the moon, deep underexposure, silver edges.",
+  "Add a warm practical only if it exists in the scene. Do not write day-for-night, and do not fill the night until it is even."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/blue-hour",
+   "title": "Blue Hour",
+   "blurb": "Day is gone but the sky still works."
+  },
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue",
+   "blurb": "Cold institutions, night, or alienation."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "A dancer crosses an empty rehearsal room divided between deep crimson side light and cold cobalt light from the opposite side. Colors remain spatially separate and shift across her body as she moves. Rich blacks, deliberate theatrical unreality, no rainbow lighting or pulsing nightclub effects.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+dancer+crosses+an+empty+rehearsal+room+divided+between+deep+crimson+side+light+and+cold+cobalt+light+from+the+opposite+side.+Colors+remain+spatially+separate+and+shift+across+her+body+as+she+moves.+Rich+blacks,+deliberate+theatrical+unreality,+no+rainbow+lighting+or+pulsing+nightclub+effects.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Revenant* uses cool night against fire so moon and hearth compete. *The Witch* sculpts dark-forest night as a directional cool.",
+  "*Suspiria* and Mandy show how far gel color can leave natural moon; use them as grammar for expressive gels, not as default moonlight. Borrow direction and underexposure."
+ ],
+ "scenes": [
+  {
+   "film": "Suspiria",
+   "year": "1977",
+   "note": "The dance academy’s saturated red, blue and green interiors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/moonlight-gel/famous/00-suspiria-1977.jpg"
+  },
+  {
+   "film": "Mandy",
+   "year": "2018",
+   "note": "Extreme colored light supports a subjective nightmare atmosphere.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/moonlight-gel/famous/01-mandy-2018.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is moonlight gel in film?",
+   "a": "It is a cool gelled key used as moonlight: cyan, steel, or pale green from above, with night still underexposed and sculpted. It is lighting, not only a grade."
+  },
+  {
+   "q": "Moonlight Gel vs Cool Blue",
+   "a": "Cool blue can be a global grade with no clear source. *Moonlight* gel is a directional key that stands in for the moon. If there is no silver edge and no dark fill, you probably only cooled the file."
+  },
+  {
+   "q": "When should I use moonlight gel?",
+   "a": "Use it when night must be sculpted by a moon-like key. Skip it for day-for-night terrain tricks and for even cool fills with no direction."
+  },
+  {
+   "q": "How do I prompt moonlight gel for AI image or video?",
+   "a": "Write: *Moonlight* gel on [Subject], cyan-green night, a single cool key as the moon, deep underexposure, silver edges. Forbid sunny day-for-night cues and even blue fill."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/blue-hour",
+   "title": "Blue Hour"
+  },
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/moonlight-gel.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/moonlight-gel/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/moonlight-gel/famous/00-suspiria-1977.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/moonlight-gel/famous/01-mandy-2018.jpg"
+  ],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Moonlight Lighting Gel: Definition and Examples",
+  "description": "Moonlight gel in moonlight lighting gel work is a cool, often cyan or steel-green key standing in for the moon, usually a large source from above or through t",
+  "og_title": "Moonlight Lighting Gel: Definition and Examples"
+ }
+}

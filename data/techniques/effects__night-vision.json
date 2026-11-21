@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "night-vision",
+ "path": "/cinematic-techniques/effects/night-vision",
+ "title": "Night Vision",
+ "aliases": [],
+ "definition": "Night vision in night vision cinematography is image intensification: residual photons, and often a near-IR illuminator, amplified through a photocathode and microchannel plate onto a phosphor. The picture is typically green, grainy, blooming around lamps, with the framing of goggles, a weapon sight, or a camera in the dark.",
+ "narrative": [
+  "Someone is hunting or hiding. The world is a tube.",
+  "Speculars bloom. Resolution is poor.",
+  "Grain is the gain. You are not looking at a graded night exterior.",
+  "You are looking through a device that makes the dark usable. Use it as a point of view: a raid, a found camera, a basement with goggles on.",
+  "The green (or white phosphor) is the display, not a color grade on a normal sensor. It is the wrong tool for a moonlit scene, for pale IR woods, or for heat outlines.",
+  "If trees go white and skies black in clean daylight contrast, that is infrared photography. If bodies are warm masks against cold walls, that is thermal."
+ ],
+ "how": [
+  "Motivate the device: goggles, rifle sight, security cam. High gain, scintillation, blooming highlights, limited dynamic range, maybe a circular or binocular mask, maybe an IR illuminator hot-spot.",
+  "Prompt: green phosphor, grainy intensification, surveillance or military eye, blooming lamps, not a teal grade, not thermal."
+ ],
+ "when": [
+  "A figure on a snow platform seen through goggles, green, noisy, lamps blooming, as a hunter's feed. Do not paint a normal night master green."
+ ],
+ "vs_text": [
+  "Thermal sees emitted heat, not intensified light. Faces become temperature.",
+  "Infrared is a near-IR photograph of reflectance, often in daylight woods. Found Footage is the amateur or diegetic-camera wrapper that night vision often sits inside.",
+  "Night vision is the tube. Found footage is the alibi."
+ ],
+ "mistakes": [
+  "Wrong cousin: a green color grade, thermal ironbow, or infrared woods. Tell: normal contrast with a hue shift, or heat-colored people, or no grain and no bloom.",
+  "Fix: high gain noise, phosphor color, highlight bloom, diegetic device framing."
+ ],
+ "prompt_intro": [
+  "Make it a device, not a grade. Example: Night-vision green phosphor of [Subject], grainy image intensification, blooming lamps, goggle or sight framing, surveillance or military eye, not a thermal palette."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/thermal",
+   "title": "Thermal",
+   "blurb": "See temperature, not light."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/found-footage-look",
+   "title": "Found Footage",
+   "blurb": "The operator is in danger too."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Night-vision green phosphor of [Subject], grainy, surveillance, found-footage military eye.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Night-vision+green+phosphor+of+[Subject],+grainy,+surveillance,+found-footage+military+eye.",
+ "in_film_text": [
+  "*The Hurt Locker* uses intensification as a combat eye. *Zero Dark Thirty* uses goggle and raid imagery as the operation's seeing.",
+  "*The Silence of the Lambs* puts the audience in night-vision goggles in the dark."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is night vision in film?",
+   "a": "Image intensification of residual light onto a phosphor, usually green and grainy, as goggles, a sight, or a camera in the dark. It is a device look, not a grade."
+  },
+  {
+   "q": "Night vision vs thermal",
+   "a": "Night vision amplifies light. Thermal maps temperature. One blooms lamps and shows a grainy room. The other paints heat and can ignore visible lamps."
+  },
+  {
+   "q": "When should I use night vision?",
+   "a": "When a character or camera is hunting in the dark through a tube. Do not use it as a green wash on a normally exposed night scene."
+  },
+  {
+   "q": "How do I prompt night vision for AI image or video?",
+   "a": "Specify green (or white) phosphor, grain, blooming highlights, and goggle or sight framing. Forbid thermal palettes and ordinary night grades."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/thermal",
+   "title": "Thermal"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/found-footage-look",
+   "title": "Found Footage"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/167-found-footage-framing-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/night-vision.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/night-vision/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/167-found-footage-framing-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Night Vision Cinematography: Definition and Examples",
+  "description": "Night vision in night vision cinematography is image intensification: residual photons, and often a near-IR illuminator, amplified through a photocathode and ",
+  "og_title": "Night Vision Cinematography: Definition and Examples"
+ }
+}

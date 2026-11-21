@@ -1,0 +1,145 @@
+{
+ "category": "lighting",
+ "slug": "backlight",
+ "path": "/cinematic-techniques/lighting/backlight",
+ "title": "Backlight",
+ "aliases": [
+  "hair light when on hair",
+  "Volumetric shafts",
+  "Light beams in haze"
+ ],
+ "definition": "Backlight in backlight cinematography is light coming from behind the subject toward the camera, tracing edges and lifting the figure off the background. It may stay a thin rim or, in haze, become a visible shaft.",
+ "narrative": [
+  "A dark coat in a dark room disappears without an edge. Backlight draws that edge on hair, shoulders, and hat brim so the cutout reads.",
+  "In rain, dust, or smoke the same rear source can turn into volume, implying a world outside the frame: a searchlight, a high window, the sun. It is the wrong tool when you need the face, not the outline.",
+  "If you expose for the backlight, you get a silhouette . If you wrap it around to the cheek, you have started a kicker , not a true back."
+ ],
+ "how": [
+  "Place the source behind and usually above, aimed toward camera, flagged so it does not flare unless you want veil. Hardness can be hard (sun, PAR, searchlight) for a sharp rim or softer for a glow in hair.",
+  "Color is often warmer than the key so the edge reads as sun or tungsten. Suspended particles make the beam itself photograph; without them you only see the rim on the body.",
+  "Prompt: Backlight on [Subject] from behind, rim of light tracing edges, slight veil, separation from background."
+ ],
+ "when": [
+  "Use it to separate a dark figure from a dark world, as in a smoky interior with one high window behind. Do not use it as the only light on a scene that still needs a face."
+ ],
+ "vs_text": [
+  "Rim light is the thin highlight backlight can produce when tightly flagged. Kicker sits behind and to the side, kissing jaw or shoulder rather than wrapping the whole outline.",
+  "Silhouette exposes for the bright ground and lets the figure go black. Volumetric light needs haze so the beam, not just the rim, is visible.",
+  "Hair light is backlight aimed only at the hair."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a silhouette or a neon stroke. The tell is zero facial exposure, or a cartoon ring disconnected from any lamp.",
+  "Fix it by exposing a little of the key side and attaching the rim to a real rear source."
+ ],
+ "prompt_intro": [
+  "Put the source behind the body, not on the nose. \" Name hair, coat edge, and whether haze is present.",
+  "Do not ask for a glowing outline sticker."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light",
+   "blurb": "Graphic silhouette with just enough flesh."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette",
+   "blurb": "Identity is less important than shape."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A conservator enters a dark archive where one high window sends a narrow hard shaft through suspended dust. Her body briefly interrupts the beam, producing a coherent moving shadow in the haze. Deep room, restrained atmosphere, no magical glowing particles.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+conservator+enters+a+dark+archive+where+one+high+window+sends+a+narrow+hard+shaft+through+suspended+dust.+Her+body+briefly+interrupts+the+beam,+producing+a+coherent+moving+shadow+in+the+haze.+Deep+room,+restrained+atmosphere,+no+magical+glowing+particles.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Blade Runner* cuts searchlights through smoky interiors so backlight becomes architecture. *The Exorcist* uses a powerful house light behind Merrin as he arrives.",
+  "*Days of Heaven* and *Blade Runner 2049* keep the sun or a hard rear source as the edge that holds a figure in a bright or dusty ground."
+ ],
+ "scenes": [
+  {
+   "film": "Blade Runner",
+   "year": "1982",
+   "note": "Searchlights and hard shafts cut through smoky interiors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/backlight/famous/00-blade-runner-1982.jpg"
+  },
+  {
+   "film": "The Exorcist",
+   "year": "1973",
+   "note": "Merrin arrives beneath the powerful light from the house.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/backlight/famous/01-the-exorcist-1973.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is backlight in film?",
+   "a": "Light from behind the subject toward the camera. It separates the figure with an edge, and in particles it can show a beam."
+  },
+  {
+   "q": "Backlight vs rim light",
+   "a": "Backlight is the direction. Rim light is the narrow highlight that direction can paint on the outline when the source is flagged tight."
+  },
+  {
+   "q": "When should I use backlight?",
+   "a": "Use it when a dark subject would otherwise merge with a dark background, or when a rear sun or window should halo the figure."
+  },
+  {
+   "q": "How do I prompt backlight for AI image or video?",
+   "a": "Say the lamp or sun is behind the subject, name the edges that catch, and say whether the face stays dark. Add haze only if you want a visible shaft."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/backlight-067-hard-backlight-through-atmosphere-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/backlight.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/backlight/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/backlight/famous/00-blade-runner-1982.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/backlight/famous/01-the-exorcist-1973.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Backlight Cinematography: Definition and Examples",
+  "description": "Backlight in backlight cinematography is light coming from behind the subject toward the camera, tracing edges and lifting the figure off the background. It m",
+  "og_title": "Backlight Cinematography: Definition and Examples"
+ }
+}

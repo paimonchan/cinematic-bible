@@ -1,0 +1,125 @@
+{
+ "category": "effects",
+ "slug": "collage",
+ "path": "/cinematic-techniques/effects/collage",
+ "title": "Collage",
+ "aliases": [],
+ "definition": "Collage cinematography builds a frame from torn, cut, or mixed pieces: different stocks, paper, print, and live action sharing one plane with visible joins. Edges are graphic, and the stack is a construction, not an optical blend.",
+ "narrative": [
+  "A head from one still, a building from another, newsprint, a painted sky. You can see the scissors.",
+  "Mixed grain, mixed contrast, maybe a bit of tape. One image was not enough, so the frame was assembled.",
+  "Use it when sources should remain sources: titles, satire, memory as scrapbook, a graphic sequence that refuses photographic unity. It is the wrong tool when two photographs should fuse as density (double exposure) or when live action and animation share a photographed space without torn edges.",
+  "Mixed media can do either. Collage insists on the cut."
+ ],
+ "how": [
+  "Shoot or collect plates. Cut them.",
+  "Leave borders, torn fiber, misregistered printing, different grain structures. Composite with hard or torn masks, not a screen blend.",
+  "Prompt: torn layers, mixed stocks, cut paper and live action sharing one plane, visible joins, not a smooth double exposure."
+ ],
+ "when": [
+  "A portrait built from a live face, a city fragment, and newsprint, joins visible. Do not dissolve the same elements into a ghosted overlay and call it collage."
+ ],
+ "vs_text": [
+  "Double Exposure is an optical or additive stack without scissors. Mixed Media is the broader family (animation plus live, print plus plate).",
+  "Collage is the cut-and-paste grammar inside that family. Split Screen divides the frame into simultaneous pictures with a designed border, usually live.",
+  "Collage can ignore a shared timebase."
+ ],
+ "mistakes": [
+  "Wrong cousin: double exposure or a clean split-screen. Tell: translucent blend, matching grain across pieces, or a hard live divider without paper or tear.",
+  "Fix: mismatched stocks, torn or cut borders, graphic stacking."
+ ],
+ "prompt_intro": [
+  "Show the joins. Example: Collage frame of [Subject], torn layers, mixed stocks, cut paper and live action sharing one plane, visible edges, not a smooth optical overlay."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media",
+   "blurb": "No single medium owns the truth."
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Collage frame of [Subject], torn layers, mixed stocks, cut paper and live action sharing one plane.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Collage+frame+of+[Subject],+torn+layers,+mixed+stocks,+cut+paper+and+live+action+sharing+one+plane.",
+ "in_film_text": [
+  "Terry Gilliam's *Monty Python* work is cut-out collage in motion. *The Jinx titles* treat documents and images as a stacked graphic plane.",
+  "Bruce Conner's A Movie is found-footage collage as a film, which is grammar for the cut, not a look to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is collage in film?",
+   "a": "A frame assembled from cut or torn pieces of different images and materials, with joins meant to be seen. It is construction, not a seamless composite."
+  },
+  {
+   "q": "Collage vs double exposure",
+   "a": "Double exposure blends records as density. Collage keeps edges: scissors, paper, mixed stocks. One is optical stack. The other is cut and paste."
+  },
+  {
+   "q": "When should I use collage?",
+   "a": "When one photograph is not enough and the sources should stay visible. Do not use it for a ghosted memory overlay or a seamless twin shot."
+  },
+  {
+   "q": "How do I prompt collage for AI image or video?",
+   "a": "Ask for torn layers, mixed film stocks or paper, live action plus cut pieces, and visible joins. Ban smooth double exposure."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media"
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/collage.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/collage/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Collage Cinematography: Definition and Examples",
+  "description": "Collage cinematography builds a frame from torn, cut, or mixed pieces: different stocks, paper, print, and live action sharing one plane with visible joins. E",
+  "og_title": "Collage Cinematography: Definition and Examples"
+ }
+}

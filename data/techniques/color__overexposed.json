@@ -1,0 +1,124 @@
+{
+ "category": "color",
+ "slug": "overexposed",
+ "path": "/cinematic-techniques/color/overexposed",
+ "title": "Overexposed",
+ "aliases": [],
+ "definition": "Overexposed cinematography lets values clip or bloom toward white on purpose so information in the highlights is burned. It is a choice to lose the top of the scale, not the same as high-key lighting, which can stay bright while still holding detail.",
+ "narrative": [
+  "Blow the whites as a choice. A window becomes heaven or fluorescent hell.",
+  "Faces can go toward erasure. The image says there is more light than the medium will hold: revelation, amnesia, a club, a death, a childhood sun that cannot be looked at.",
+  "It is the wrong tool when the scene is simply bright and even with detail in the shirts ( High-Key Lighting ). It is the wrong tool for a white flash as an edit event ( Light Flash ) if the shot itself is normally exposed.",
+  "Do not underexpose and crush, then call it the opposite. Clipping is directional: you are throwing away the top, not the bottom."
+ ],
+ "how": [
+  "Expose until the shoulder clips or the highlights bloom beyond recovery. Decide what must survive (eyes, a silhouette) and let the rest go.",
+  "A blooming lens and Halation can soften the burn; a digital clip is harder-edged unless you diffuse. Prompt: Overexposed [Subject], values clipping toward heaven or fluorescent hell, information burned on purpose."
+ ],
+ "when": [
+  "Use it when blowing the whites is the sentence: a door onto blinding sun, a memory that erases, a club strobe that stays. Do not use it as a synonym for high-key beauty, and do not clip by accident and keep the take."
+ ],
+ "vs_text": [
+  "High-Key Lighting is low-contrast bright lighting that usually still holds detail. Light Flash is a transient white event, often an edit.",
+  "Filmic Faded rolls highlights instead of clipping them. Halation blooms bright points without necessarily destroying the whole shoulder."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is High-Key Lighting (bright, detailed, low contrast) or a Light Flash cut. The tell is a bright image with texture in the shirts, or a single frame of white in an otherwise normal shot.",
+  "Fix: clipped or blooming highlights, lost highlight information, the burn as the point."
+ ],
+ "prompt_intro": [
+  "Name the burn. Overexposed [Subject], values clipping toward heaven or fluorescent hell, information burned on purpose.",
+  "Say what still holds (eyes, a doorway silhouette). Do not write high-key with detail in the whites, and do not crush the blacks as a substitute."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting",
+   "blurb": "Comedy, heaven, hospital, or candy."
+  },
+  {
+   "path": "/cinematic-techniques/effects/light-flash",
+   "title": "Light Flash",
+   "blurb": "A cut that is also a wound of light."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Overexposed [Subject], values clipping toward heaven or fluorescent hell, information burned on purpose.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Overexposed+[Subject],+values+clipping+toward+heaven+or+fluorescent+hell,+information+burned+on+purpose.",
+ "in_film_text": [
+  "*The Tree of Life* lets sun and windows blow so childhood light exceeds the medium. *Enter the Void* uses overbright interiors and flashes as sensory overload.",
+  "Grammar of burned information, not a copied still of a child."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is overexposed in film?",
+   "a": "It is an image whose highlights are allowed to clip or bloom so information at the top of the scale is burned on purpose. Brightness plus lost detail is the fact."
+  },
+  {
+   "q": "Overexposed vs High-Key Lighting",
+   "a": "High-key lighting is bright and low in contrast, but it can still hold detail in whites. Overexposure throws highlight information away. A white shirt with buttons still visible is not overexposed; it is just bright."
+  },
+  {
+   "q": "When should I use overexposed?",
+   "a": "Use it when losing the top of the scale is the meaning: blinding sun, erasure, overload. Skip it when you wanted a bright, detailed, high-key scene."
+  },
+  {
+   "q": "How do I prompt overexposed for AI image or video?",
+   "a": "Write: Overexposed [Subject], values clipping toward heaven or fluorescent hell, information burned on purpose. Say what still survives. Forbid detailed high-key whites."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/effects/light-flash",
+   "title": "Light Flash"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/overexposed.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/overexposed/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/light-flash-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Overexposed Cinematography: Definition and Examples",
+  "description": "Overexposed cinematography lets values clip or bloom toward white on purpose so information in the highlights is burned. It is a choice to lose the top of the",
+  "og_title": "Overexposed Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "genre-looks",
+ "slug": "magical-realism",
+ "path": "/cinematic-techniques/genre-looks/magical-realism",
+ "title": "Magical Realism",
+ "aliases": [],
+ "definition": "Magical realism cinematography treats an extraordinary event as ordinary inside a recognizable world: the same window light, the same 35mm coverage, with one impossible fact staged as if it were weather. The camera does not gawk, add a rim, or warp the lens.",
+ "narrative": [
+  "A girl sees a monster and the exposure does not change. Snow falls in a kitchen and the practicals stay kitchen practicals.",
+  "Wonder is not a lighting cue. If you add shafts, dutch angles, and a choir of haze, you have left the contract.",
+  "It is not Dreamcore (liminal rooms, unresolved memory). It is not Altered State (perception smear).",
+  "It is not blockbuster spectacle. The world stays real.",
+  "One fact does not."
+ ],
+ "how": [
+  "Motivated naturalistic light: window, overcast, a household bulb. 35mm or 50mm, eye level, coverage as if nothing were impossible.",
+  "Play the miracle in the same size you would play a kettle. Do not under-light, dutch, or add volumetric spectacle for the impossible beat.",
+  "Prompt ordinary light, one impossible fact treated as weather."
+ ],
+ "when": [
+  "Use it when a miracle must not become a set-piece. Do not use it for a trip sequence, a liminal corridor, or an effects showcase."
+ ],
+ "vs_text": [
+  "Magical Realism keeps ordinary light and one impossible fact. Dreamcore empties and softens the room.",
+  "Altered State warps perception. Southern Gothic can host strange events but its optical problem is heat and decay, not a calmly covered miracle.",
+  "If the camera gawks, it is spectacle, not this look."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Dreamcore , Altered State , or gloss: a liminal hall, a smear, or a volumetric miracle. The tell is a lighting change at the impossible beat.",
+  "Fix: keep the same key, the same lens height, and stage the impossibility as weather."
+ ],
+ "prompt_intro": [
+  "Magical-realist image of [Subject], ordinary window or overcast light, 35mm eye level, one impossible fact treated as weather, no extra rim, no dutch. Name the ordinary room and the single impossibility.",
+  "Do not add spectacle shafts."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore",
+   "blurb": "Nostalgia with the safety removed."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/neo-noir",
+   "title": "Neo-Noir",
+   "blurb": "Noir after color was invented."
+  }
+ ],
+ "prompt_example": "Magical-realist image of [Subject], ordinary light, one impossible fact treated as weather.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Magical-realist+image+of+[Subject],+ordinary+light,+one+impossible+fact+treated+as+weather.",
+ "in_film_text": [
+  "*The Spirit of the Beehive* (honeyed natural light, a child's encounter played as afternoon). *Beasts of the Southern Wild* (aural and visual wonders inside humid daylight realism).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Magical Realism in film?",
+   "a": "A look that covers extraordinary events with ordinary, motivated light and realist blocking. The camera does not change grammar for the miracle. The world stays recognizable. One fact does not."
+  },
+  {
+   "q": "Magical Realism vs Dreamcore",
+   "a": "Dreamcore is an unresolved liminal interior with childhood light gone wrong. Magical realism is a real town or house with one impossible fact played like weather. Different rooms, different contracts."
+  },
+  {
+   "q": "When should I use Magical Realism?",
+   "a": "When a miracle must not become spectacle. Skip it for trip warps, for empty memory halls, for cosmic scale, or for a lighting cue that announces wonder."
+  },
+  {
+   "q": "How do I prompt Magical Realism for AI image or video?",
+   "a": "Write: Magical-realist image of [Subject], ordinary light, one impossible fact treated as weather, 35mm eye level, no extra rim. Name the room and the single impossibility."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/dreamcore",
+   "title": "Dreamcore"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/neo-noir",
+   "title": "Neo-Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/magical-realism.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/magical-realism/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Magical Realism Cinematography: Definition and Examples",
+  "description": "Magical realism cinematography treats an extraordinary event as ordinary inside a recognizable world: the same window light, the same 35mm coverage, with one ",
+  "og_title": "Magical Realism Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "toxic",
+ "path": "/cinematic-techniques/viral-looks/toxic",
+ "title": "Toxic",
+ "aliases": [],
+ "definition": "Toxic, in toxic look cinematography, is air as contamination: sick greens, yellow haze, fumes you can backlight. The air is a hazard, and a teal grade with no particles is not poison.",
+ "narrative": [
+  "Hell, industry, a joke about a city: wet industrial ground, drums optional as objects not as icons, a figure in it. Atmosphere as contamination.",
+  "A pastoral picnic dies here. It is the wrong tool when you only tint the frame green.",
+  "Show the air as matter. No biohazard letters.",
+  "Models ruin type."
+ ],
+ "how": [
+  "Eye height or slightly low, 35mm, lock-off. Backlight the fumes so the poison is visible.",
+  "Acid greens and urine yellows, wet ground, a figure. Prompt: Toxic air around [Subject], sick greens, yellow haze, poison you can see."
+ ],
+ "when": [
+  "Industrial hell, a city as a joke about poison, a hazard beat. Do not use it on a pastoral picnic, and do not fake it with a green LUT."
+ ],
+ "vs_text": [
+  "Fog is water in air, usually white or grey. Particles is bits without a chemical law.",
+  "Toxic is fumes with a sick palette, backlight so the air is matter. If you cannot see the poison, you have a grade, not this look."
+ ],
+ "mistakes": [
+  "A teal or green grade with no fumes, or hazard icons. The tell is clean air.",
+  "Fix it: visible poison, backlight, sick green and yellow, a body in it."
+ ],
+ "prompt_intro": [
+  "Backlight the fumes. Toxic air around [Subject], sick greens, yellow haze, poison you can see.",
+  "Add wet industrial ground, a figure, particles in air, no biohazard type. Not a teal wash."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog",
+   "blurb": "Hide geography. Delay the reveal."
+  },
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles",
+   "blurb": "The air should be countable."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Toxic air around [Subject], sick greens, yellow haze, poison you can see.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Toxic+air+around+[Subject],+sick+greens,+yellow+haze,+poison+you+can+see.",
+ "in_film_text": [
+  "*Chernobyl* treats air as a hazard you can almost see. Comic-book ooze is the well-known graphic cousin: weather that can kill you.",
+  "Grammar of contamination, not a logo."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Toxic in film?",
+   "a": "Chemical weather: sick greens, yellow haze, fumes you can see. The air is the hazard. A green LUT is not enough."
+  },
+  {
+   "q": "Toxic vs Fog",
+   "a": "Fog is water droplets, usually neutral. Toxic is contamination with a sick palette and visible fumes. If the air is white and harmless, you wanted fog."
+  },
+  {
+   "q": "When should I use Toxic?",
+   "a": "Industry, hell, a poisoned city. Skip picnics and clean-air grades."
+  },
+  {
+   "q": "How do I prompt Toxic for AI image or video?",
+   "a": "Backlight fumes, then: Toxic air around [Subject], sick greens, yellow haze, poison you can see. Forbid biohazard letters. Keep a readable figure."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog"
+  },
+  {
+   "path": "/cinematic-techniques/effects/particles",
+   "title": "Particles"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/toxic-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/toxic-toxic-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/toxic.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/toxic/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/particles-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/toxic-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Toxic Look Cinematography: Definition and Examples",
+  "description": "Toxic, in toxic look cinematography, is air as contamination: sick greens, yellow haze, fumes you can backlight. The air is a hazard, and a teal grade with no",
+  "og_title": "Toxic Look Cinematography: Definition and Examples"
+ }
+}

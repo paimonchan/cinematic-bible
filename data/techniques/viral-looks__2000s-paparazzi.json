@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "2000s-paparazzi",
+ "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+ "title": "2000s Paparazzi",
+ "aliases": [],
+ "definition": "2000s paparazzi, the 2000s paparazzi look, is on-camera flash from a compact digital: greenish white balance, hard wall-shadow, sidewalk glare, a face not ready. Fame as a strobe: the theft is the lighting.",
+ "narrative": [
+  "Scandal, youth, a character hunted by attention: club rope, sidewalk, car door, night. Motion smear is allowed.",
+  "Beauty light is not. Superstar is the sanctioned cousin.",
+  "Magazine is the page. This is the accident you keep.",
+  "It is the wrong tool for a royal portrait, a beauty cover, or a planned fashion key. If the red-eye and the wall-shadow are gone, you shot glam."
+ ],
+ "how": [
+  "Chest to eye height, 28mm to 50mm, as if a compact in a crowd. Direct on-camera flash, hard shadow on a wall, compact-camera artifacts, sidewalk or club rope.",
+  "Do not beauty-light the face. No masthead.",
+  "Prompt: 2000s paparazzi of [Subject], on-camera flash, compact digital, sidewalk fame, a decade of glare."
+ ],
+ "when": [
+  "A hunted exit, a scandal still, youth under theft-light. Do not use it for a sanctioned cover or a beauty dish."
+ ],
+ "vs_text": [
+  "Superstar is consent and cover light. Flash Cut is an edit of white frames.",
+  "2000s paparazzi is the still of that theft: compact digital, on-camera flash, face not posed. Glam is the opposite discipline."
+ ],
+ "mistakes": [
+  "Soft flash that still looks like fashion, or a slide into Superstar . The tell is no wall-shadow and no compact artifact.",
+  "Fix it: on-camera flash, ugly, accidental, face not ready."
+ ],
+ "prompt_intro": [
+  "Direct flash, not ready, sidewalk. 2000s paparazzi of [Subject], on-camera flash, compact digital, sidewalk fame, a decade of glare.",
+  "Add hard wall-shadow, greenish compact white balance, motion smear allowed, no beauty key, no masthead type."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/superstar",
+   "title": "Superstar",
+   "blurb": "They are already famous in the frame."
+  },
+  {
+   "path": "/cinematic-techniques/editing/flash-cut",
+   "title": "Flash Cut",
+   "blurb": "A thought that lasts three frames."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "2000s paparazzi of [Subject], on-camera flash, compact digital, sidewalk fame, a decade of glare.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=2000s+paparazzi+of+[Subject],+on-camera+flash,+compact+digital,+sidewalk+fame,+a+decade+of+glare.",
+ "in_film_text": [
+  "*The Bling Ring* lives in sidewalk fame and ugly flash. *Paparazzi* (2004) treats the compact strobe as a weapon.",
+  "A thousand club-exit stills are the grammar. The frame should look accidental."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 2000s Paparazzi in film?",
+   "a": "A theft-light recipe: on-camera flash, compact digital, sidewalk glare, a face not ready. It is a lamp and a sensor, not a camera move."
+  },
+  {
+   "q": "2000s Paparazzi vs Superstar",
+   "a": "Superstar is sanctioned beauty and a room already looking. 2000s paparazzi is stolen strobe. If the person looks ready and rich in the light, you wanted superstar."
+  },
+  {
+   "q": "When should I use 2000s Paparazzi?",
+   "a": "Scandal, hunted exits, youth under attention. Skip royal portraits and beauty covers."
+  },
+  {
+   "q": "How do I prompt 2000s Paparazzi for AI image or video?",
+   "a": "Compact flash, sidewalk, then: 2000s paparazzi of [Subject], on-camera flash, compact digital, sidewalk fame, a decade of glare. Keep the wall-shadow. Do not beauty-light."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/superstar",
+   "title": "Superstar"
+  },
+  {
+   "path": "/cinematic-techniques/editing/flash-cut",
+   "title": "Flash Cut"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/2000s-paparazzi-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/2000s-paparazzi-2000s-paparazzi-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/2000s-paparazzi.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/2000s-paparazzi/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/03-flash-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/2000s-paparazzi-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/superstar-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "2000s Paparazzi Look: Definition and Examples",
+  "description": "2000s paparazzi, the 2000s paparazzi look, is on-camera flash from a compact digital: greenish white balance, hard wall-shadow, sidewalk glare, a face not rea",
+  "og_title": "2000s Paparazzi Look: Definition and Examples"
+ }
+}

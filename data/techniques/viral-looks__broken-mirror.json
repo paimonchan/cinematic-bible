@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "broken-mirror",
+ "path": "/cinematic-techniques/viral-looks/broken-mirror",
+ "title": "Broken Mirror",
+ "aliases": [],
+ "definition": "Broken mirror, the broken mirror look, shards a person across cracked silver: one face that does not agree with itself, each shard a slightly different angle or time. Identity as a pile of cuts, and a crack overlay on a single face is not enough.",
+ "narrative": [
+  "Breakdowns, vanity, a lie: bathroom or dressing-room practical, silver in the near plane, pieces of room in the glass. Argus is many eyes.",
+  "This is one face in pieces. A team photo does not want this.",
+  "It is the wrong tool when the shards do not hold different bits of the room, and the wrong tool if you wanted intact Reflections . Glass as a cut."
+ ],
+ "how": [
+  "Lock off through the glass, 35mm to 50mm, bathroom practical. Cracked silver, multiple slices of the same person, shards as glass not as a kaleidoscope filter.",
+  "Prompt: Broken-mirror of [Subject], silver shards, one face that does not agree with itself."
+ ],
+ "when": [
+  "A breakdown at a mirror, vanity that splits, a lie. Do not use it as a crack sticker on a single portrait, and do not use it for a team photo."
+ ],
+ "vs_text": [
+  "Fragments is editing as shards of coverage. Reflections is intact glass.",
+  "Broken mirror is cracked silver in camera, different bits of face and room per shard. If every piece matches, you have a filter."
+ ],
+ "mistakes": [
+  "A face with a crack overlay, or intact Reflections . The tell is one angle in every shard.",
+  "Fix it: glass pieces, different bits of room, face that does not agree with itself."
+ ],
+ "prompt_intro": [
+  "Cracked silver, different slices. Broken-mirror of [Subject], silver shards, one face that does not agree with itself.",
+  "Add bathroom practical, shards holding different bits of room, same person, no kaleidoscope pack."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/fragments",
+   "title": "Fragments",
+   "blurb": "Do not give the whole."
+  },
+  {
+   "path": "/cinematic-techniques/composition/reflections",
+   "title": "Reflections",
+   "blurb": "Show looking and the looked-at together."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Broken-mirror of [Subject], silver shards, one face that does not agree with itself.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Broken-mirror+of+[Subject],+silver+shards,+one+face+that+does+not+agree+with+itself.",
+ "in_film_text": [
+  "*Black Swan* dressing rooms split a dancer across glass. Film-noir bathrooms use mirrors as moral cuts.",
+  "Glass as a cut. Grammar, not a copied bathroom."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Broken Mirror in film?",
+   "a": "Cracked silver as a split of identity: shards of one face that do not agree, each piece a slightly different angle or time. Not a crack sticker."
+  },
+  {
+   "q": "Broken Mirror vs Reflections",
+   "a": "Reflections uses intact glass. Broken mirror uses shards that disagree. If the mirror is whole, you wanted reflections."
+  },
+  {
+   "q": "When should I use Broken Mirror?",
+   "a": "Breakdowns, vanity, a lie. Skip team photos and overlay cracks."
+  },
+  {
+   "q": "How do I prompt Broken Mirror for AI image or video?",
+   "a": "Bathroom practical, then: Broken-mirror of [Subject], silver shards, one face that does not agree with itself. Each shard must hold a different bit of room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/fragments",
+   "title": "Fragments"
+  },
+  {
+   "path": "/cinematic-techniques/composition/reflections",
+   "title": "Reflections"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/broken-mirror-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/broken-mirror-broken-mirror-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/broken-mirror.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/broken-mirror/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/176-fragmented-action-and-implied-impact-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/broken-mirror-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Broken Mirror Look: Definition and Examples",
+  "description": "Broken mirror, the broken mirror look, shards a person across cracked silver: one face that does not agree with itself, each shard a slightly different angle ",
+  "og_title": "Broken Mirror Look: Definition and Examples"
+ }
+}

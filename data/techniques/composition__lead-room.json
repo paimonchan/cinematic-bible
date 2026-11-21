@@ -1,0 +1,128 @@
+{
+ "category": "composition",
+ "slug": "lead-room",
+ "path": "/cinematic-techniques/composition/lead-room",
+ "title": "Lead Room",
+ "aliases": [
+  "nose room",
+  "looking room"
+ ],
+ "definition": "Lead room in lead room cinematography (nose room, looking room) is space in the direction a subject looks or moves. More frame sits ahead of the walk or the gaze than behind the head, so the surplus is the path rather than leftover wallpaper.",
+ "narrative": [
+  "The horizontal diagram assigns the future. Air in front of the nose is the path, the other person, the door.",
+  "Air behind the skull is the past or a trap. Classical coverage buys this air by default.",
+  "It is the wrong tool when the character has nowhere to go. A prisoner, a liar pinned by a question, a car about to hit a wall: giving them lead room is politeness the scene does not want.",
+  "Lead room is not automatically thirds. You can give a walker a huge field (almost a landscape) or a modest band in a close-up.",
+  "The direction of the surplus is the definition."
+ ],
+ "how": [
+  "Put the look or the motion toward the empty side. If they walk screen-left, leave more frame on the left.",
+  "Pan with a walker to keep that surplus, or let them eat it if arrival is the point. A profile needs more lead than a three-quarter.",
+  "Prompt: Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative."
+ ],
+ "when": [
+  "Use it for walks, looks that will be answered, and any coverage that should feel like forward grammar. Do not give lead room to a character you mean to trap.",
+  "That is Short Siding 's job."
+ ],
+ "vs_text": [
+  "Short Siding crushes the look against the edge they face and parks dead air behind them. Rule of Thirds often creates lead room as a side effect of an offset face.",
+  "Look Space is the field a gaze owns, especially when the object is off-screen. Lead room includes motion.",
+  "A still look can be either, but a sprint is lead room first. Headroom is the vertical cousin."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Short Siding by accident. The tell is a profile kissing the edge they look toward, with a warehouse of wallpaper behind the hair.",
+  "The fix is to pan toward the look until the surplus sits ahead, unless the trap was intended."
+ ],
+ "prompt_intro": [
+  "Name the direction of the surplus. Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative.",
+  "Say looking left or walking right, more frame ahead of the face than behind the head. Do not write balanced."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/short-siding",
+   "title": "Short Siding",
+   "blurb": "Deny the character air."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio",
+   "blurb": "A more secret order than thirds."
+  }
+ ],
+ "prompt_example": "Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Lead+room+in+front+of+[Subject]'s+look+or+walk,+more+space+in+the+direction+of+attention+than+behind,+forward+narrative.",
+ "in_film_text": [
+  "Classical coverage puts looking room in front of singles as default grammar, from studio talkies onward. Westerns and road films extend that air into landscape so a rider has a country to enter.",
+  "When a film withholds it, you feel the withheld future immediately."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is lead room in film?",
+   "a": "It is extra space in the direction of a look or a move. More frame ahead of the nose than behind the head. The surplus is the path. Classical coverage treats it as default manners."
+  },
+  {
+   "q": "Lead Room vs Short Siding",
+   "a": "Lead room gives the character air to look or walk into. Short siding puts the face against the edge it faces and leaves the empty field behind. One is forward grammar. The other is a trap or a jolt."
+  },
+  {
+   "q": "When should I use lead room?",
+   "a": "Use it when they are going somewhere, even standing: a look that will cut to an object, a walk, a car in motion. Do not use it when you mean to deny the future."
+  },
+  {
+   "q": "How do I prompt lead room for AI image or video?",
+   "a": "State the look direction and the surplus. Example: Lead room in front of [Subject]'s look or walk, more space in the direction of attention than behind, forward narrative. Say looking screen-left, empty frame ahead of the eyes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/short-siding",
+   "title": "Short Siding"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  },
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lead-room.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lead-room/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Lead Room Cinematography: Definition and Examples",
+  "description": "Lead room in lead room cinematography (nose room, looking room) is space in the direction a subject looks or moves. More frame sits ahead of the walk or the g",
+  "og_title": "Lead Room Cinematography: Definition and Examples"
+ }
+}

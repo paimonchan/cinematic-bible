@@ -1,0 +1,2049 @@
+[
+ {
+  "slug": "camera-movement",
+  "path": "/cinematic-techniques/camera-movement",
+  "title": "Camera Movement Techniques",
+  "lede": "Camera movement cinematography is the path the support takes through space: dolly, crane, pan, orbit, handheld, FPV. The lens can zoom, but zoom is optics, not travel. Each page names the job, the physics, and a prompt you can run.",
+  "body": "A move earns its keep when the last frame shows a fact the first frame could not: new geography, new rank, a door that was offscreen. Dolly In and Push In raise pressure. Tracking Shot and Follow Shot stay with a walker. Crane Up hands a person back to a place. If you only write \"the camera moves,\" generators invent a zoom or a shake. Write start height, direction, speed, and the end composition.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/framing",
+    "title": "Framing and Shot Size"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles",
+    "title": "Camera Angles"
+   },
+   {
+    "path": "/cinematic-techniques/lenses",
+    "title": "Lenses and Optics"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+    "title": "Slow Zoom In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+    "title": "Slow Zoom Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+    "title": "Crash Zoom In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+    "title": "Crash Zoom Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-in",
+    "title": "Dolly In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-out",
+    "title": "Dolly Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-left",
+    "title": "Dolly Left"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-right",
+    "title": "Dolly Right"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pan-left",
+    "title": "Pan Left"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pan-right",
+    "title": "Pan Right"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/tilt-up",
+    "title": "Tilt Up"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/tilt-down",
+    "title": "Tilt Down"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/whip-pan",
+    "title": "Whip Pan"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/whip-tilt",
+    "title": "Whip Tilt"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pedestal-up",
+    "title": "Pedestal Up"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pedestal-down",
+    "title": "Pedestal Down"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crane-up",
+    "title": "Crane Up"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crane-down",
+    "title": "Crane Down"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crane-over",
+    "title": "Crane Over"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/jib",
+    "title": "Jib Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/orbit-360",
+    "title": "360-Degree Orbit"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/arc-left",
+    "title": "Arc Left"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/arc-right",
+    "title": "Arc Right"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/tracking",
+    "title": "Tracking Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/follow",
+    "title": "Follow Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/steadicam",
+    "title": "Steadicam"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/handheld",
+    "title": "Handheld"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/gimbal",
+    "title": "Gimbal Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/fpv-drone",
+    "title": "FPV Drone"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+    "title": "Aerial Pullback"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/aerial-push",
+    "title": "Aerial Push In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/push-in",
+    "title": "Push In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pull-out",
+    "title": "Pull Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/static",
+    "title": "Static Locked-Off"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+    "title": "Dolly Zoom"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dutch-roll",
+    "title": "Dutch Roll"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/camera-roll",
+    "title": "Camera Roll"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/double-dolly",
+    "title": "Double Dolly"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/snorricam",
+    "title": "SnorriCam"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/locked-on",
+    "title": "Locked-On"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/walk-and-talk",
+    "title": "Walk and Talk"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/hyperlapse",
+    "title": "Hyperlapse"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/slider",
+    "title": "Slider Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/lazy-susan",
+    "title": "Lazy Susan"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/bolt-cam",
+    "title": "Bolt Cam"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/aerial",
+    "title": "Aerial"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/arc",
+    "title": "Arc"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/choreo",
+    "title": "Choreo"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/conveyor",
+    "title": "Conveyor"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly",
+    "title": "Dolly"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/falling",
+    "title": "Falling"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/fixed-cam",
+    "title": "Fixed Cam"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/omnidirectional",
+    "title": "Omnidirectional"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pan",
+    "title": "Pan"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/parallax",
+    "title": "Parallax"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/pass-through",
+    "title": "Pass Through"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/tilt",
+    "title": "Tilt"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/trucking",
+    "title": "Trucking"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/wandering",
+    "title": "Wandering"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/zoom",
+    "title": "Zoom"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/eyes-in",
+    "title": "Eyes In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/mouth-in",
+    "title": "Mouth In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/eating-zoom",
+    "title": "Eating Zoom"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/buckle-up",
+    "title": "Buckle Up"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/car-chasing",
+    "title": "Car Chasing"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/car-grip",
+    "title": "Car Grip"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/road-rush",
+    "title": "Road Rush"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/flying-cam-transition",
+    "title": "Flying Cam Transition"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/through-object-in",
+    "title": "Through Object In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/through-object-out",
+    "title": "Through Object Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/super-dolly-in",
+    "title": "Super Dolly In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/super-dolly-out",
+    "title": "Super Dolly Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-zoom-in",
+    "title": "Dolly Zoom In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/dolly-zoom-out",
+    "title": "Dolly Zoom Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/yoyo-zoom",
+    "title": "YoYo Zoom"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/rapid-zoom-in",
+    "title": "Rapid Zoom In"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/rapid-zoom-out",
+    "title": "Rapid Zoom Out"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/head-tracking",
+    "title": "Head Tracking"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/hero-cam",
+    "title": "Hero Cam"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/robo-arm",
+    "title": "Robo Arm"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/wiggle",
+    "title": "Wiggle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/3d-rotation",
+    "title": "3D Rotation"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/crane-over-the-head",
+    "title": "Crane Over The Head"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/earth-zoom",
+    "title": "Earth Zoom"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/jib-down",
+    "title": "Jib Down"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement/jib-up",
+    "title": "Jib Up"
+   }
+  ],
+  "meta": {
+   "title": "Camera Movement Cinematography: Dolly, Crane, Pan, Orbit"
+  },
+  "count": 86
+ },
+ {
+  "slug": "effects",
+  "path": "/cinematic-techniques/effects",
+  "title": "In-Camera and Optical Effects",
+  "lede": "In-camera effects cinematography should look like photography first: light hitting glass, a focus pull, a double exposure. Not a filter stacked at the end of a sentence.",
+  "body": "Lens Flare and Anamorphic Flare are bright points in the lens. Rack Focus is attention as a verb. Forced Perspective cheats scale in front of the camera. Double Exposure and Light Leak are accidents you choose. Prompt the physical cause. If you only name the plugin, the picture has no glass.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/lenses",
+    "title": "Lenses and Optics"
+   },
+   {
+    "path": "/cinematic-techniques/lighting",
+    "title": "Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/editing",
+    "title": "Editing and Transitions"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/effects/lens-flare",
+    "title": "Lens Flare"
+   },
+   {
+    "path": "/cinematic-techniques/effects/anamorphic-flare",
+    "title": "Anamorphic Flare"
+   },
+   {
+    "path": "/cinematic-techniques/effects/halation",
+    "title": "Halation"
+   },
+   {
+    "path": "/cinematic-techniques/effects/film-grain",
+    "title": "Film Grain"
+   },
+   {
+    "path": "/cinematic-techniques/effects/bokeh",
+    "title": "Bokeh"
+   },
+   {
+    "path": "/cinematic-techniques/effects/double-exposure",
+    "title": "Double Exposure"
+   },
+   {
+    "path": "/cinematic-techniques/effects/rack-focus",
+    "title": "Rack Focus"
+   },
+   {
+    "path": "/cinematic-techniques/effects/shallow-focus",
+    "title": "Shallow Focus"
+   },
+   {
+    "path": "/cinematic-techniques/effects/deep-focus",
+    "title": "Deep Focus"
+   },
+   {
+    "path": "/cinematic-techniques/effects/forced-perspective",
+    "title": "Forced Perspective"
+   },
+   {
+    "path": "/cinematic-techniques/effects/light-leak",
+    "title": "Light Leak"
+   },
+   {
+    "path": "/cinematic-techniques/effects/vignette",
+    "title": "Vignette"
+   },
+   {
+    "path": "/cinematic-techniques/effects/chromatic-aberration",
+    "title": "Chromatic Aberration"
+   },
+   {
+    "path": "/cinematic-techniques/effects/infrared",
+    "title": "Infrared"
+   },
+   {
+    "path": "/cinematic-techniques/effects/night-vision",
+    "title": "Night Vision"
+   },
+   {
+    "path": "/cinematic-techniques/effects/thermal",
+    "title": "Thermal"
+   },
+   {
+    "path": "/cinematic-techniques/effects/slit-scan",
+    "title": "Slit-Scan"
+   },
+   {
+    "path": "/cinematic-techniques/effects/kaleidoscope",
+    "title": "Kaleidoscope"
+   },
+   {
+    "path": "/cinematic-techniques/effects/light-flash",
+    "title": "Light Flash"
+   },
+   {
+    "path": "/cinematic-techniques/effects/projection-mapping",
+    "title": "Projections"
+   },
+   {
+    "path": "/cinematic-techniques/effects/match-morph",
+    "title": "Morph"
+   },
+   {
+    "path": "/cinematic-techniques/effects/altered-state",
+    "title": "Altered State"
+   },
+   {
+    "path": "/cinematic-techniques/effects/anthropo",
+    "title": "Anthropo"
+   },
+   {
+    "path": "/cinematic-techniques/effects/cinemagraph",
+    "title": "Cinemagraph"
+   },
+   {
+    "path": "/cinematic-techniques/effects/collage",
+    "title": "Collage"
+   },
+   {
+    "path": "/cinematic-techniques/effects/datamosh",
+    "title": "Datamosh"
+   },
+   {
+    "path": "/cinematic-techniques/effects/diorama",
+    "title": "Diorama"
+   },
+   {
+    "path": "/cinematic-techniques/effects/distortions",
+    "title": "Distortions"
+   },
+   {
+    "path": "/cinematic-techniques/effects/duplication",
+    "title": "Duplication"
+   },
+   {
+    "path": "/cinematic-techniques/effects/echo-print",
+    "title": "Echo Print"
+   },
+   {
+    "path": "/cinematic-techniques/effects/feedback",
+    "title": "Feedback"
+   },
+   {
+    "path": "/cinematic-techniques/effects/floating-ui",
+    "title": "Floating UI"
+   },
+   {
+    "path": "/cinematic-techniques/effects/focal-shift",
+    "title": "Focal Shift"
+   },
+   {
+    "path": "/cinematic-techniques/effects/generative",
+    "title": "Generative"
+   },
+   {
+    "path": "/cinematic-techniques/effects/levitation",
+    "title": "Levitation"
+   },
+   {
+    "path": "/cinematic-techniques/effects/masking",
+    "title": "Masking"
+   },
+   {
+    "path": "/cinematic-techniques/effects/mixed-media",
+    "title": "Mixed Media"
+   },
+   {
+    "path": "/cinematic-techniques/effects/morphing",
+    "title": "Morphing"
+   },
+   {
+    "path": "/cinematic-techniques/effects/object-portal",
+    "title": "Object Portal"
+   },
+   {
+    "path": "/cinematic-techniques/effects/photogrammetry",
+    "title": "Photogrammetry"
+   },
+   {
+    "path": "/cinematic-techniques/effects/ratio-switch",
+    "title": "Ratio Switch"
+   },
+   {
+    "path": "/cinematic-techniques/effects/scale-shift",
+    "title": "Scale Shift"
+   },
+   {
+    "path": "/cinematic-techniques/effects/shadow-box",
+    "title": "Shadow Box"
+   },
+   {
+    "path": "/cinematic-techniques/effects/transformation",
+    "title": "Transformation"
+   },
+   {
+    "path": "/cinematic-techniques/effects/typography",
+    "title": "Typography"
+   },
+   {
+    "path": "/cinematic-techniques/effects/wigglegram",
+    "title": "Wigglegram"
+   },
+   {
+    "path": "/cinematic-techniques/effects/x-ray",
+    "title": "X-Ray"
+   },
+   {
+    "path": "/cinematic-techniques/effects/zoetrope",
+    "title": "Zoetrope"
+   },
+   {
+    "path": "/cinematic-techniques/effects/focus-change",
+    "title": "Focus Change"
+   },
+   {
+    "path": "/cinematic-techniques/effects/floating-fall",
+    "title": "Floating Fall"
+   },
+   {
+    "path": "/cinematic-techniques/effects/smash-and-grab",
+    "title": "Smash and Grab"
+   },
+   {
+    "path": "/cinematic-techniques/effects/cyclope",
+    "title": "Cyclope"
+   },
+   {
+    "path": "/cinematic-techniques/effects/particles",
+    "title": "Particles"
+   },
+   {
+    "path": "/cinematic-techniques/effects/argus",
+    "title": "Argus"
+   },
+   {
+    "path": "/cinematic-techniques/effects/sticker-peel",
+    "title": "Sticker Peel"
+   },
+   {
+    "path": "/cinematic-techniques/effects/selfie-twin",
+    "title": "Selfie Twin"
+   },
+   {
+    "path": "/cinematic-techniques/effects/bubbles",
+    "title": "Bubbles"
+   }
+  ],
+  "meta": {
+   "title": "In-Camera Effects: Flare, Rack Focus, Double Exposure"
+  },
+  "count": 57
+ },
+ {
+  "slug": "viral-looks",
+  "path": "/cinematic-techniques/viral-looks",
+  "title": "Viral Cinematic Looks and Presets",
+  "lede": "Viral AI video presets are named visual recipes. The grammar is still cinematography: what the camera does, what the light does, what happens to the subject. Do not paste the preset name and hope.",
+  "body": "Looks like Cinemagraph , Pixel Art , Vaporwave , and Datamosh only work when you specify the physical or digital cause. A recipe still needs a stand, a key, and an end frame. If the named look can be deleted and the shot still means the same thing, you wanted coverage, not a preset.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/effects",
+    "title": "In-Camera and Optical Effects"
+   },
+   {
+    "path": "/cinematic-techniques/color",
+    "title": "Color and Film Look"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks",
+    "title": "Genre Looks"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/viral-looks/agamemnon",
+    "title": "Agamemnon"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/ink-riot",
+    "title": "Ink Riot"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/fallen-angel",
+    "title": "Fallen Angel"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/fairytale-castle",
+    "title": "Fairytale Castle"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/comic",
+    "title": "Comic"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/cold-vision",
+    "title": "Cold Vision"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/casual-monster-slayer",
+    "title": "Casual Monster Slayer"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/mighty-fighter",
+    "title": "Mighty Fighter"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/canvas",
+    "title": "Canvas"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/pigeons",
+    "title": "Pigeons"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/superstar",
+    "title": "Superstar"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/pearl-earring",
+    "title": "Pearl Earring"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/lsd",
+    "title": "LSD"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/blue-depth",
+    "title": "Blue Depth"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/knights-diary",
+    "title": "Knight's Diary"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+    "title": "2000s Paparazzi"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/dolphin-ride",
+    "title": "Dolphin Ride"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/multiverse",
+    "title": "Multiverse"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/skatedog",
+    "title": "Skatedog"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/sketch",
+    "title": "Sketch"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/monet-muse",
+    "title": "Monet Muse"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/akrill",
+    "title": "Akrill"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/magazine",
+    "title": "Magazine"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/lost-in-a-book",
+    "title": "Lost in a Book"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/penguin-ride",
+    "title": "Penguin Ride"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/3d-render",
+    "title": "3D Render"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/action-figure",
+    "title": "Action Figure"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/orbital-presence",
+    "title": "Orbital Presence"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/acid",
+    "title": "Acid"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/noir",
+    "title": "Noir"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/race-track",
+    "title": "Race Track"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/flash-comic",
+    "title": "Flash Comic"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/paper",
+    "title": "Paper"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/random-glow",
+    "title": "Random Glow"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/toxic",
+    "title": "Toxic"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/broken-mirror",
+    "title": "Broken Mirror"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/hand-paint",
+    "title": "Hand Paint"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/lava",
+    "title": "Lava"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/marble",
+    "title": "Marble"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/modern",
+    "title": "Modern"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/puffin-ride",
+    "title": "Puffin Ride"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/origami",
+    "title": "Origami"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/two-color",
+    "title": "Two Color"
+   },
+   {
+    "path": "/cinematic-techniques/viral-looks/ultraviolet",
+    "title": "Ultraviolet"
+   }
+  ],
+  "meta": {
+   "title": "Viral AI Video Presets Written as Cinematography"
+  },
+  "count": 44
+ },
+ {
+  "slug": "lighting",
+  "path": "/cinematic-techniques/lighting",
+  "title": "Cinematic Lighting Techniques",
+  "lede": "Cinematic lighting is a decision about shadow as much as light. Name a motivated source (window, practical, sun), then key side, hardness, and color. The eye goes to the brightest readable thing.",
+  "body": "Rembrandt Lighting and Split Lighting are portrait patterns. Chiaroscuro and Low-Key Lighting build night as contrast, not mud. Motivated Lighting keeps every lamp honest to the room. Golden Hour and Blue Hour are timed daylight, not filters. Write the source, the key side, and what must stay readable. If you only write \"cinematic lighting,\" you get a poster.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/color",
+    "title": "Color and Film Look"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere",
+    "title": "Atmosphere and Weather"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/lighting/three-point-lighting",
+    "title": "Three-Point Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/key-light",
+    "title": "Key Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/fill-light",
+    "title": "Fill Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/backlight",
+    "title": "Backlight"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/rim-light",
+    "title": "Rim Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/kicker",
+    "title": "Kicker"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/hair-light",
+    "title": "Hair Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/eye-light",
+    "title": "Eye Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/high-key",
+    "title": "High-Key Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/low-key",
+    "title": "Low-Key Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/chiaroscuro",
+    "title": "Chiaroscuro"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/rembrandt",
+    "title": "Rembrandt Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/butterfly-lighting",
+    "title": "Butterfly Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/loop-lighting",
+    "title": "Loop Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/split-lighting",
+    "title": "Split Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/short-lighting",
+    "title": "Short Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/broad-lighting",
+    "title": "Broad Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/silhouette",
+    "title": "Silhouette"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/motivated-lighting",
+    "title": "Motivated Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/practical-lighting",
+    "title": "Practical Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/available-light",
+    "title": "Available Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/naturalistic-ambient",
+    "title": "Naturalistic Ambient"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/bounce-light",
+    "title": "Bounce Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/hard-light",
+    "title": "Hard Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/soft-light",
+    "title": "Soft Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/side-lighting",
+    "title": "Side Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/top-light",
+    "title": "Top Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/under-light",
+    "title": "Underlighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/cross-lighting",
+    "title": "Cross Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/window-light",
+    "title": "Window Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/candlelight",
+    "title": "Candlelight"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/neon-practical",
+    "title": "Neon Practicals"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/golden-hour",
+    "title": "Golden Hour"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/blue-hour",
+    "title": "Blue Hour"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/dappled-light",
+    "title": "Dappled Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/gobo-lighting",
+    "title": "Gobo Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/volumetric-light",
+    "title": "Volumetric Light"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/cameo-lighting",
+    "title": "Cameo Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/epiphany",
+    "title": "Epiphany"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/spotlight",
+    "title": "Spotlight"
+   },
+   {
+    "path": "/cinematic-techniques/lighting/glam",
+    "title": "Glam"
+   }
+  ],
+  "meta": {
+   "title": "Cinematic Lighting Techniques: Key, Rembrandt, Motivated"
+  },
+  "count": 41
+ },
+ {
+  "slug": "composition",
+  "path": "/cinematic-techniques/composition",
+  "title": "Cinematic Composition Techniques",
+  "lede": "Cinematic composition is the path the eye is forced to walk. Describe the frame as a diagram: who owns space, what is blocked, whether edges are clean or dirty.",
+  "body": "Rule of Thirds is a default, not a law. Central Framing and Symmetry put a figure on the axis. Leading Lines and Vanishing Point pull the eye through architecture. Negative Space and Short Siding are about usable air, not empty taste. Dirty Frame chews the edges; Clean Frame refuses accidents. Power comes from blocking, not from a slogan about low angles.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/framing",
+    "title": "Framing and Shot Size"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles",
+    "title": "Camera Angles"
+   },
+   {
+    "path": "/cinematic-techniques/lenses",
+    "title": "Lenses and Optics"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/composition/rule-of-thirds",
+    "title": "Rule of Thirds"
+   },
+   {
+    "path": "/cinematic-techniques/composition/golden-ratio",
+    "title": "Golden Ratio"
+   },
+   {
+    "path": "/cinematic-techniques/composition/central-framing",
+    "title": "Central Framing"
+   },
+   {
+    "path": "/cinematic-techniques/composition/centered-composition",
+    "title": "Centered Composition"
+   },
+   {
+    "path": "/cinematic-techniques/composition/symmetry",
+    "title": "Symmetry"
+   },
+   {
+    "path": "/cinematic-techniques/composition/asymmetry",
+    "title": "Asymmetry"
+   },
+   {
+    "path": "/cinematic-techniques/composition/leading-lines",
+    "title": "Leading Lines"
+   },
+   {
+    "path": "/cinematic-techniques/composition/frame-in-frame",
+    "title": "Frame within Frame"
+   },
+   {
+    "path": "/cinematic-techniques/composition/negative-space",
+    "title": "Negative Space"
+   },
+   {
+    "path": "/cinematic-techniques/composition/foreground-interest",
+    "title": "Foreground Interest"
+   },
+   {
+    "path": "/cinematic-techniques/composition/layered-depth",
+    "title": "Layered Depth"
+   },
+   {
+    "path": "/cinematic-techniques/composition/diagonal-composition",
+    "title": "Diagonal Composition"
+   },
+   {
+    "path": "/cinematic-techniques/composition/triangular-composition",
+    "title": "Triangular Composition"
+   },
+   {
+    "path": "/cinematic-techniques/composition/headroom",
+    "title": "Headroom"
+   },
+   {
+    "path": "/cinematic-techniques/composition/lead-room",
+    "title": "Lead Room"
+   },
+   {
+    "path": "/cinematic-techniques/composition/short-siding",
+    "title": "Short Siding"
+   },
+   {
+    "path": "/cinematic-techniques/composition/visual-weight",
+    "title": "Visual Weight"
+   },
+   {
+    "path": "/cinematic-techniques/composition/repetition-pattern",
+    "title": "Repetition and Pattern"
+   },
+   {
+    "path": "/cinematic-techniques/composition/figure-ground",
+    "title": "Figure-Ground"
+   },
+   {
+    "path": "/cinematic-techniques/composition/contrast-composition",
+    "title": "Tonal Contrast"
+   },
+   {
+    "path": "/cinematic-techniques/composition/one-point-perspective",
+    "title": "One-Point Perspective"
+   },
+   {
+    "path": "/cinematic-techniques/composition/vanishing-point",
+    "title": "Vanishing Point"
+   },
+   {
+    "path": "/cinematic-techniques/composition/dirty-frame",
+    "title": "Dirty Frame"
+   },
+   {
+    "path": "/cinematic-techniques/composition/clean-frame",
+    "title": "Clean Frame"
+   },
+   {
+    "path": "/cinematic-techniques/composition/look-space",
+    "title": "Look Space"
+   },
+   {
+    "path": "/cinematic-techniques/composition/architexture",
+    "title": "Architexture"
+   },
+   {
+    "path": "/cinematic-techniques/composition/reflections",
+    "title": "Reflections"
+   },
+   {
+    "path": "/cinematic-techniques/composition/screen-in-screen",
+    "title": "Screen in Screen"
+   },
+   {
+    "path": "/cinematic-techniques/composition/tableau",
+    "title": "Tableau"
+   },
+   {
+    "path": "/cinematic-techniques/composition/void",
+    "title": "Void"
+   },
+   {
+    "path": "/cinematic-techniques/composition/voyeur",
+    "title": "Voyeur"
+   },
+   {
+    "path": "/cinematic-techniques/composition/windows",
+    "title": "Windows"
+   }
+  ],
+  "meta": {
+   "title": "Cinematic Composition: Thirds, Symmetry, Leading Lines"
+  },
+  "count": 32
+ },
+ {
+  "slug": "genre-looks",
+  "path": "/cinematic-techniques/genre-looks",
+  "title": "Genre Cinematography Looks",
+  "lede": "A genre look is a complete visual language: light, palette, lens, and blocking together. If you only say the genre name, you get a poster.",
+  "body": "Film Noir is motivated hard light and a world that withholds. Giallo is color as violence. Found Footage is a diegetic camera with mass and mistakes. German Expressionism bends sets and shadows until psychology is architecture. Write the lights, the lens, and who can move. The genre name is the last word, not the first.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/lighting",
+    "title": "Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/color",
+    "title": "Color and Film Look"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/genre-looks/film-noir",
+    "title": "Film Noir"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/neo-noir",
+    "title": "Neo-Noir"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/german-expressionism",
+    "title": "German Expressionism"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/giallo-look",
+    "title": "Giallo"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/spaghetti-western",
+    "title": "Spaghetti Western"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/found-footage-look",
+    "title": "Found Footage"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/cinema-verite",
+    "title": "Cinéma Vérité"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/french-new-wave",
+    "title": "French New Wave"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/wuxia-look",
+    "title": "Wuxia"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/tech-noir",
+    "title": "Tech Noir"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/southern-gothic",
+    "title": "Southern Gothic"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/cosmic-horror-look",
+    "title": "Cosmic Horror"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/vaporwave-look",
+    "title": "Vaporwave"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/documentary-look",
+    "title": "Documentary"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/blockbuster-gloss",
+    "title": "Blockbuster Gloss"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/arthouse",
+    "title": "Arthouse"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/animation",
+    "title": "Animation"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/bts",
+    "title": "BTS"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/dreamcore",
+    "title": "Dreamcore"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/dystopian",
+    "title": "Dystopian"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/magical-realism",
+    "title": "Magical Realism"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/maximalism",
+    "title": "Maximalism"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/photography",
+    "title": "Photography"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/pixel-art",
+    "title": "Pixel Art"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/stylistic-suck",
+    "title": "Stylistic Suck"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/video-game",
+    "title": "Video Game"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks/weirdcore",
+    "title": "Weirdcore"
+   }
+  ],
+  "meta": {
+   "title": "Genre Cinematography Looks: Noir, Giallo, Found Footage"
+  },
+  "count": 27
+ },
+ {
+  "slug": "framing",
+  "path": "/cinematic-techniques/framing",
+  "title": "Shot Sizes and Framing Techniques",
+  "lede": "Shot size cinematography is how much body and world stay in the rectangle, from Extreme Close-Up to Extreme Long Shot . Size is a sentence. Change it only when the new scale reveals a fact the previous frame could not.",
+  "body": "A Wide Shot maps who can reach the door. A Medium Shot lets people talk with geography still readable. A Close-Up is a new fact on a face, not a beauty setting. Two-Shot and Over-the-Shoulder Coverage keep a relation in one picture instead of ping-pong singles. Coverage that never changes size feels like a slideshow. Match reverse size, or the cut will feel like a different scene.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/camera-angles",
+    "title": "Camera Angles"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement",
+    "title": "Camera Movement"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/framing/extreme-close-up",
+    "title": "Extreme Close-Up"
+   },
+   {
+    "path": "/cinematic-techniques/framing/choker",
+    "title": "Choker Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/close-up",
+    "title": "Close-Up"
+   },
+   {
+    "path": "/cinematic-techniques/framing/medium-close-up",
+    "title": "Medium Close-Up"
+   },
+   {
+    "path": "/cinematic-techniques/framing/medium-shot",
+    "title": "Medium Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/cowboy-shot",
+    "title": "Cowboy Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/full-body",
+    "title": "Full Body"
+   },
+   {
+    "path": "/cinematic-techniques/framing/long-shot",
+    "title": "Long Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/extreme-long-shot",
+    "title": "Extreme Long Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/establishing-shot",
+    "title": "Establishing Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/master-shot",
+    "title": "Master Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/two-shot",
+    "title": "Two-Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/three-shot",
+    "title": "Three-Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/group-shot",
+    "title": "Group Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/insert",
+    "title": "Insert Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/cutaway",
+    "title": "Cutaway"
+   },
+   {
+    "path": "/cinematic-techniques/framing/reaction-shot",
+    "title": "Reaction Shot"
+   },
+   {
+    "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+    "title": "Over-the-Shoulder Coverage"
+   },
+   {
+    "path": "/cinematic-techniques/framing/single",
+    "title": "Single"
+   },
+   {
+    "path": "/cinematic-techniques/framing/cut-ins",
+    "title": "Cut-ins"
+   },
+   {
+    "path": "/cinematic-techniques/framing/gesture",
+    "title": "Gesture"
+   },
+   {
+    "path": "/cinematic-techniques/framing/interview",
+    "title": "Interview"
+   },
+   {
+    "path": "/cinematic-techniques/framing/product",
+    "title": "Product"
+   },
+   {
+    "path": "/cinematic-techniques/framing/video-portraits",
+    "title": "Video Portraits"
+   },
+   {
+    "path": "/cinematic-techniques/framing/wide-shot",
+    "title": "Wide Shot"
+   }
+  ],
+  "meta": {
+   "title": "Shot Sizes in Film: Wide, Medium, Close-Up, ECU"
+  },
+  "count": 25
+ },
+ {
+  "slug": "editing",
+  "path": "/cinematic-techniques/editing",
+  "title": "Visual Editing Techniques and Transitions",
+  "lede": "Film editing techniques that still read as images: match cuts, jump cuts, smash cuts, wipes, iris, split screen. An image model given only one pretty frame cannot invent a relationship. Describe both sides of the join.",
+  "body": "A Match Cut rhymes shape or motion across a splice. A Jump Cut skips time inside a continuous setup. A Smash Cut slams unlike worlds together. Split Screen and Iris make the join visible on purpose. Write the outgoing frame and the incoming frame. If nothing is shared, you do not have a match. You have two shots.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/time-and-motion",
+    "title": "Time and Motion"
+   },
+   {
+    "path": "/cinematic-techniques/effects",
+    "title": "In-Camera and Optical Effects"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/editing/match-cut",
+    "title": "Match Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/graphic-match",
+    "title": "Graphic Match"
+   },
+   {
+    "path": "/cinematic-techniques/editing/match-action",
+    "title": "Match on Action"
+   },
+   {
+    "path": "/cinematic-techniques/editing/jump-cut",
+    "title": "Jump Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/smash-cut",
+    "title": "Smash Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/dissolve",
+    "title": "Dissolve"
+   },
+   {
+    "path": "/cinematic-techniques/editing/fade",
+    "title": "Fade In / Fade Out"
+   },
+   {
+    "path": "/cinematic-techniques/editing/wipe",
+    "title": "Wipe"
+   },
+   {
+    "path": "/cinematic-techniques/editing/iris",
+    "title": "Iris"
+   },
+   {
+    "path": "/cinematic-techniques/editing/cross-cut",
+    "title": "Cross-Cutting"
+   },
+   {
+    "path": "/cinematic-techniques/editing/split-screen",
+    "title": "Split Screen"
+   },
+   {
+    "path": "/cinematic-techniques/editing/montage",
+    "title": "Montage"
+   },
+   {
+    "path": "/cinematic-techniques/editing/axial-cut",
+    "title": "Axial Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/invisible-cut",
+    "title": "Invisible Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/l-cut-visual",
+    "title": "J-Cut / L-Cut (Visual Setup)"
+   },
+   {
+    "path": "/cinematic-techniques/editing/crash-cut",
+    "title": "Crash Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/flash-cut",
+    "title": "Flash Cut"
+   },
+   {
+    "path": "/cinematic-techniques/editing/match-motion",
+    "title": "Match Motion"
+   },
+   {
+    "path": "/cinematic-techniques/editing/match-split",
+    "title": "Match Split"
+   },
+   {
+    "path": "/cinematic-techniques/editing/quick-cuts",
+    "title": "Quick Cuts"
+   },
+   {
+    "path": "/cinematic-techniques/editing/set-transition",
+    "title": "Set Transition"
+   },
+   {
+    "path": "/cinematic-techniques/editing/transitions",
+    "title": "Transitions"
+   },
+   {
+    "path": "/cinematic-techniques/editing/fragments",
+    "title": "Fragments"
+   }
+  ],
+  "meta": {
+   "title": "Film Editing Techniques: Match Cut, Jump Cut, Smash Cut"
+  },
+  "count": 23
+ },
+ {
+  "slug": "time-and-motion",
+  "path": "/cinematic-techniques/time-and-motion",
+  "title": "Time, Speed, and Motion Techniques",
+  "lede": "Slow motion cinematography and its cousins treat time as a material: stretched, crushed, frozen, or left to run. Write the frame-rate feel and whether motion blur is silk or stutter.",
+  "body": "Slow Motion makes a hit, a look, or a fall readable. Speed Ramp changes rate inside the shot. Freeze Frame stops a fact on a still. Bullet Time and Timelapse Landscape are different machines: one is spatial sampling around an instant, the other is hours on one geography. Mark the beat a ramp or freeze hits. If time never changes the meaning, shoot it normal.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/camera-movement",
+    "title": "Camera Movement"
+   },
+   {
+    "path": "/cinematic-techniques/editing",
+    "title": "Editing and Transitions"
+   },
+   {
+    "path": "/cinematic-techniques/effects",
+    "title": "In-Camera and Optical Effects"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/time-and-motion/slow-motion",
+    "title": "Slow Motion"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/fast-motion",
+    "title": "Fast Motion"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+    "title": "Speed Ramp"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/freeze-frame",
+    "title": "Freeze Frame"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/time-lapse",
+    "title": "Time-Lapse"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/step-printing",
+    "title": "Step Printing"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/reverse-motion",
+    "title": "Reverse Motion"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/bullet-time",
+    "title": "Bullet Time"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/long-take",
+    "title": "Long Take"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/one-er",
+    "title": "Oner"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/motion-blur",
+    "title": "Motion Blur"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/stutter",
+    "title": "Stutter / Stop-Stutter"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/boomerang",
+    "title": "Boomerang"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/infinite-loop",
+    "title": "Infinite Loop"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/stop-motion",
+    "title": "Stop Motion"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/low-shutter",
+    "title": "Low Shutter"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/timelapse-glam",
+    "title": "Timelapse Glam"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/timelapse-human",
+    "title": "Timelapse Human"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/timelapse-landscape",
+    "title": "Timelapse Landscape"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/frozen-in-motion",
+    "title": "Frozen in Motion"
+   },
+   {
+    "path": "/cinematic-techniques/time-and-motion/moonwalk",
+    "title": "Moonwalk"
+   }
+  ],
+  "meta": {
+   "title": "Slow Motion Cinematography, Speed Ramps, Freeze Frames"
+  },
+  "count": 21
+ },
+ {
+  "slug": "camera-angles",
+  "path": "/cinematic-techniques/camera-angles",
+  "title": "Camera Angles and Point of View",
+  "lede": "Camera angles cinematography is where the lens sits relative to the eyes: height, tilt, and whose look we inhabit. Rank is assigned before anyone speaks.",
+  "body": "Eye Level is equality. A Low Angle looks up (power or awe). A High Angle looks down (pity or a map). Dutch Angle means the world is already off its axis. Point of View and Over-the-Shoulder Coverage are angles that also choose a mind. Match reverse height to the opposing body: sit versus stand, adult versus child. Prompt the horizon, the eyeline, and whether verticals converge.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/framing",
+    "title": "Framing and Shot Size"
+   },
+   {
+    "path": "/cinematic-techniques/camera-movement",
+    "title": "Camera Movement"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/camera-angles/eye-level",
+    "title": "Eye Level"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/high-angle",
+    "title": "High Angle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/low-angle",
+    "title": "Low Angle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/birds-eye",
+    "title": "Bird's-Eye View"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/worms-eye",
+    "title": "Worm's-Eye View"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/overhead",
+    "title": "Overhead Top-Down"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/ground-level",
+    "title": "Ground Level"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/dutch-angle",
+    "title": "Dutch Angle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/pov",
+    "title": "Point of View"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/profile",
+    "title": "Profile"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/three-quarter",
+    "title": "Three-Quarter Angle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/reverse-angle",
+    "title": "Reverse Angle"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/trunk-shot",
+    "title": "Trunk Shot"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/hip-level",
+    "title": "Hip Level"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/shoulder-level",
+    "title": "Shoulder Level"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/first-person",
+    "title": "First-Person"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/fourth-wall",
+    "title": "Fourth Wall"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/object-pov",
+    "title": "Object POV"
+   },
+   {
+    "path": "/cinematic-techniques/camera-angles/incline",
+    "title": "Incline"
+   }
+  ],
+  "meta": {
+   "title": "Camera Angles in Film: High, Low, Dutch, POV"
+  },
+  "count": 19
+ },
+ {
+  "slug": "color",
+  "path": "/cinematic-techniques/color",
+  "title": "Color Grading and Film Looks",
+  "lede": "Cinematic color grading is a contract of time, place, and source logic. Highlights and shadows can belong to different hues. A color change is an event, not a drift.",
+  "body": "Teal and Orange is a complementary split, not a requirement. Bleach Bypass and Monochrome remove ease. Warm Amber and Cool Blue are motivated by lamps and sky, or they look pasted. Day for Night is a lighting and exposure lie that still needs physics. Keep match-previous coverage on the same contract. Do not teal-orange a scene that was tungsten five seconds ago.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/lighting",
+    "title": "Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/genre-looks",
+    "title": "Genre Looks"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere",
+    "title": "Atmosphere and Weather"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/color/teal-orange",
+    "title": "Teal and Orange"
+   },
+   {
+    "path": "/cinematic-techniques/color/bleach-bypass",
+    "title": "Bleach Bypass"
+   },
+   {
+    "path": "/cinematic-techniques/color/monochrome",
+    "title": "Monochrome"
+   },
+   {
+    "path": "/cinematic-techniques/color/sepia",
+    "title": "Sepia"
+   },
+   {
+    "path": "/cinematic-techniques/color/desaturation",
+    "title": "Desaturation"
+   },
+   {
+    "path": "/cinematic-techniques/color/hyper-saturation",
+    "title": "Hyper-Saturation"
+   },
+   {
+    "path": "/cinematic-techniques/color/cool-blue",
+    "title": "Cool Blue"
+   },
+   {
+    "path": "/cinematic-techniques/color/warm-amber",
+    "title": "Warm Amber"
+   },
+   {
+    "path": "/cinematic-techniques/color/filmic-faded",
+    "title": "Filmic Faded"
+   },
+   {
+    "path": "/cinematic-techniques/color/cross-process",
+    "title": "Cross Process"
+   },
+   {
+    "path": "/cinematic-techniques/color/day-for-night",
+    "title": "Day for Night"
+   },
+   {
+    "path": "/cinematic-techniques/color/tungsten-balance",
+    "title": "Tungsten Balance"
+   },
+   {
+    "path": "/cinematic-techniques/color/moonlight-gel",
+    "title": "Moonlight Gel"
+   },
+   {
+    "path": "/cinematic-techniques/color/split-tone",
+    "title": "Split Toning"
+   },
+   {
+    "path": "/cinematic-techniques/color/natural-grade",
+    "title": "Natural Grade"
+   },
+   {
+    "path": "/cinematic-techniques/color/color-shift",
+    "title": "Color Shift"
+   },
+   {
+    "path": "/cinematic-techniques/color/vintage",
+    "title": "Vintage"
+   },
+   {
+    "path": "/cinematic-techniques/color/palette",
+    "title": "Palette"
+   },
+   {
+    "path": "/cinematic-techniques/color/overexposed",
+    "title": "Overexposed"
+   }
+  ],
+  "meta": {
+   "title": "Cinematic Color Grading: Teal and Orange, Bleach, Mono"
+  },
+  "count": 19
+ },
+ {
+  "slug": "lenses",
+  "path": "/cinematic-techniques/lenses",
+  "title": "Cinematic Lenses, Focal Length, and Optical Effects",
+  "lede": "A cinematic lens changes space itself. Decide where the camera stands before naming glass. Distance creates the relationship. Focal length chooses how much of that view to include.",
+  "body": "24mm Wide and 35mm Moderate Wide hold person and place. 50mm Normal editorializes less. 85mm Portrait and 135mm Telephoto compress and isolate. Anamorphic and Fisheye are optical events, not moods. Rack Focus and Split Diopter put two planes in play. Do not write a focal length as an emotion. Write the stand, then the glass.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/camera-movement",
+    "title": "Camera Movement"
+   },
+   {
+    "path": "/cinematic-techniques/framing",
+    "title": "Framing and Shot Size"
+   },
+   {
+    "path": "/cinematic-techniques/effects",
+    "title": "In-Camera and Optical Effects"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+    "title": "14mm Ultra-Wide"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/24mm-wide",
+    "title": "24mm Wide"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/35mm-moderate",
+    "title": "35mm Moderate Wide"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/50mm-normal",
+    "title": "50mm Normal"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/85mm-portrait",
+    "title": "85mm Portrait"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/135mm-telephoto",
+    "title": "135mm Telephoto"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/200mm-long",
+    "title": "200mm Long Telephoto"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/anamorphic",
+    "title": "Anamorphic"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/spherical",
+    "title": "Spherical"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/fisheye",
+    "title": "Fisheye"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/tilt-shift",
+    "title": "Tilt-Shift"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/macro",
+    "title": "Macro"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/probe-lens",
+    "title": "Probe Lens"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/split-diopter",
+    "title": "Split Diopter"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/vintage-cine",
+    "title": "Vintage Cine Glass"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/compression",
+    "title": "Telephoto Compression"
+   },
+   {
+    "path": "/cinematic-techniques/lenses/magnification",
+    "title": "Magnification"
+   }
+  ],
+  "meta": {
+   "title": "Cinematic Lenses and Focal Length: Wide, Normal, Anamorphic"
+  },
+  "count": 17
+ },
+ {
+  "slug": "atmosphere",
+  "path": "/cinematic-techniques/atmosphere",
+  "title": "Atmospheric and Weather Techniques",
+  "lede": "Cinematic atmosphere is weather in the frame: rain, fog, haze, smoke, dust, steam. Air has to be visible. Backlight the particles. Wet the ground if you want night to sparkle.",
+  "body": "Fog is a wall. Mist is lyric. Rain needs highlights on water, not a drizzle sticker. Wet-Down makes pavement a mirror so practicals read. Dust Motes need a still beam. Volumetric Light is God rays only when the volume is real. Atmosphere is not a mood word. It is matter in the air.",
+  "see_also": [
+   {
+    "path": "/cinematic-techniques/lighting",
+    "title": "Lighting"
+   },
+   {
+    "path": "/cinematic-techniques/color",
+    "title": "Color and Film Look"
+   },
+   {
+    "path": "/cinematic-techniques/composition",
+    "title": "Composition"
+   }
+  ],
+  "items": [
+   {
+    "path": "/cinematic-techniques/atmosphere/rain",
+    "title": "Rain"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/fog",
+    "title": "Fog"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/mist",
+    "title": "Mist"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/haze",
+    "title": "Atmospheric Haze"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/smoke",
+    "title": "Smoke"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/dust-motes",
+    "title": "Dust Motes"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/steam",
+    "title": "Steam"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/snow",
+    "title": "Snow"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/wet-down",
+    "title": "Wet-Down"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/sparks",
+    "title": "Sparks and Embers"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/dust-storm",
+    "title": "Dust and Sand"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/underwater",
+    "title": "Underwater"
+   },
+   {
+    "path": "/cinematic-techniques/atmosphere/ocean",
+    "title": "Ocean"
+   }
+  ],
+  "meta": {
+   "title": "Cinematic Atmosphere: Rain, Fog, Haze, Smoke, Wet-Down"
+  },
+  "count": 13
+ }
+]

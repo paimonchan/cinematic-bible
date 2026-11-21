@@ -1,0 +1,147 @@
+{
+ "category": "composition",
+ "slug": "layered-depth",
+ "path": "/cinematic-techniques/composition/layered-depth",
+ "title": "Layered Depth",
+ "aliases": [
+  "Foreground-midground-background action"
+ ],
+ "definition": "Layered depth, or layered composition, stages important action on at least two distances, typically foreground, midground, and background in one picture. Depth staging is that arrangement, while deep focus is a separate optical choice about how much of it is sharp.",
+ "narrative": [
+  "Social geometry becomes visible at once. Adults sign a boy's future in a near room while the boy plays in a distant window.",
+  "A phone booth and a piano split a bar. Who owns space is a matter of which plane can still act.",
+  "It is the wrong tool when only one plane has story. Three pretty layers of wallpaper are not layered depth.",
+  "If you cannot imagine walking from the near object to the far door, the diagram is a collage. Do not assume every deep stage must be uniformly sharp.",
+  "You can hold two actions and still rack. The arrangement is the composition.",
+  "The iris is the optics."
+ ],
+ "how": [
+  "Place meaningful bodies or objects on separate planes with readable gaps. Keep sightlines and entrances clear.",
+  "Choose a wider lens and more distance if you want natural deep space. Stop down (and add light) if several planes must be sharp.",
+  "A split diopter is a different cheat. Prompt: Three-plane composition around [Subject], foreground, mid, and deep background all carrying information, deep staging."
+ ],
+ "when": [
+  "Use it when two relationships must be true in one hold: a deal and a child, a dance and a call, a guard and a prisoner. Do not stack bric-a-brac in three zones and call it staging."
+ ],
+ "vs_text": [
+  "Deep Focus is the optical result of small aperture and sufficient light, or a digital imitation. Layered depth can exist with selective focus.",
+  "Foreground Interest only guarantees a near layer. Layered depth requires the far planes to work.",
+  "Tableau may be deep or flat, but it privileges a fixed arrangement over cutting. One-Point Perspective can organize the walkable space as a tunnel."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Deep Focus wallpaper. The tell is everything sharp and only one action.",
+  "The fix is to put a second story on another plane, or to admit you wanted a single-plane portrait and simplify."
+ ],
+ "prompt_intro": [
+  "Assign jobs to planes. Three-plane composition around [Subject], foreground, mid, and deep background all carrying information, deep staging.",
+  "Name what happens near, middle, and far. Say whether all planes are sharp or which one holds focus.",
+  "Do not write 3D as a slogan."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus",
+   "blurb": "Let the audience find the story in the whole room."
+  },
+  {
+   "path": "/cinematic-techniques/composition/foreground-interest",
+   "title": "Foreground Interest",
+   "blurb": "Put air and obstacle between us and them."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "A landlord signs a document in the near foreground while, through an open doorway, a family quietly packs in the distant room. Hold both actions in one wide composition. The foreground gesture must not obscure the family. No cut or explanatory insert.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+landlord+signs+a+document+in+the+near+foreground+while,+through+an+open+doorway,+a+family+quietly+packs+in+the+distant+room.+Hold+both+actions+in+one+wide+composition.+The+foreground+gesture+must+not+obscure+the+family.+No+cut+or+explanatory+insert.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* stages Kane's future indoors while the boy plays outside the window, planes in one sentence. *The Best Years of Our Lives* splits a bar between piano and telephone booth so attention has to choose.",
+  "*The Conformist* uses fascist architecture as deep, walkable politics. Grammar of staging, not a focus preset."
+ ],
+ "scenes": [
+  {
+   "film": "Citizen Kane",
+   "year": "1941",
+   "note": "The adults arrange Kane’s future while the boy plays outside the window.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/layered-depth/famous/00-citizen-kane-1941.jpg"
+  },
+  {
+   "film": "The Best Years of Our Lives",
+   "year": "1946",
+   "note": "The bar scene distributes attention between the piano area and the telephone booth.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/layered-depth/famous/01-the-best-years-of-our-lives-1946.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is layered depth in film?",
+   "a": "Important actions occupy different distances in one composition. Foreground, midground, and background can all carry information. The shot is walkable. That arrangement is depth staging, whether or not every plane is sharp."
+  },
+  {
+   "q": "Layered Depth vs Deep Focus",
+   "a": "Layered depth is spatial organization: who stands where. Deep focus is optics: how much is sharp. You can stage three planes and rack between them. You can also stop down so the whole stage holds. Do not conflate the two."
+  },
+  {
+   "q": "When should I use layered depth?",
+   "a": "Use it when two or more relationships should be visible at once without a cut. Skip it when only one plane has a job. Pretty receding walls are not enough."
+  },
+  {
+   "q": "How do I prompt layered depth for AI image or video?",
+   "a": "Name three planes and their actions. Example: Three-plane composition around [Subject], foreground, mid, and deep background all carrying information, deep staging. State focus treatment. If you only say depth, you may get blur and no staging."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus"
+  },
+  {
+   "path": "/cinematic-techniques/composition/foreground-interest",
+   "title": "Foreground Interest"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/039-deep-space-staging-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/layered-depth-039-deep-space-staging-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/layered-depth.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/layered-depth/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/layered-depth/famous/00-citizen-kane-1941.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/layered-depth/famous/01-the-best-years-of-our-lives-1946.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/039-deep-space-staging-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Layered Composition: Definition and Examples",
+  "description": "Layered depth, or layered composition, stages important action on at least two distances, typically foreground, midground, and background in one picture. Dept",
+  "og_title": "Layered Composition: Definition and Examples"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "category": "effects",
+ "slug": "kaleidoscope",
+ "path": "/cinematic-techniques/effects/kaleidoscope",
+ "title": "Kaleidoscope",
+ "aliases": [],
+ "definition": "Kaleidoscope cinematography fragments the image with mirrors or radial repetition so one subject becomes a symmetric pattern. The camera looks into angled glass, or the staging itself is a kaleidoscope: bodies arranged around an axis, often from above.",
+ "narrative": [
+  "A shard repeats. A face, a limb, a lamp becomes an ornament.",
+  "*Busby Berkeley* built this with dancers and an overhead camera. A kaleidoscope adapter builds it with mirrors in front of the lens.",
+  "Chorus girls, jewels, a subjective break: the picture is multiplication, not smear. Use it when pattern is the point: a musical number, a jewel-box interior, a decorative fracture of a face.",
+  "It is the wrong tool for a stargate of streaks, for a simple birds-eye that does not repeat, or for a collage of torn edges. If there is no mirror logic and no radial repeat, it is just a busy frame."
+ ],
+ "how": [
+  "Physical: kaleidoscope prism or three-mirror tube on the lens, or a mirrored set. Staging: radial choreography shot from Bird's-Eye View .",
+  "Keep a clear axis of symmetry and repeating shards. Prompt: kaleidoscopic fragmentation, mirrored shards, radial repeat of [Subject], not slit-scan streaks."
+ ],
+ "when": [
+  "A figure in a red dress multiplied into mirrored shards, jewel symmetry, like looking into a toy kaleidoscope. Do not stretch her along a vanishing-point tunnel and call it kaleidoscope."
+ ],
+ "vs_text": [
+  "Slit-Scan smears time into a corridor. Kaleidoscope repeats space with mirrors.",
+  "Repetition and Pattern is compositional repeat in a normal photograph (windows, soldiers). Kaleidoscope is optical or staged radial multiplication.",
+  "Bird's-Eye View is the overhead angle Berkeley used. Without mirroring or radial design it is only a top view."
+ ],
+ "mistakes": [
+  "Wrong cousin: slit-scan, birds-eye without repeat, or collage. Tell: streaks to a vanishing point, a plain overhead, or torn paper layers.",
+  "Fix: clear mirror axes, repeating fragments of the same subject, jewel symmetry."
+ ],
+ "prompt_intro": [
+  "Demand mirrors or radial shards. Example: Kaleidoscopic fragmentation of [Subject], mirrored shards, radial symmetry, *Busby Berkeley* from inside a jewel, not a slit-scan tunnel."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/repetition-pattern",
+   "title": "Repetition and Pattern",
+   "blurb": "Systems, armies, hotels, factories."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Kaleidoscopic fragmentation of [Subject], mirrored shards, Busby Berkeley from inside a jewel.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Kaleidoscopic+fragmentation+of+[Subject],+mirrored+shards,+Busby+Berkeley+from+inside+a+jewel.",
+ "in_film_text": [
+  "*Busby Berkeley* numbers (42nd Street, Gold Diggers of 1933) turn chorus girls into kaleidoscopic geometry from above. *2001: A Space Odyssey* also uses radial, jewel-like fragmentation in passages of the Star Gate, which is a cousin of the mirror, not the slit alone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is kaleidoscope in film?",
+   "a": "An image multiplied by mirrors or by radial staging so one subject becomes a symmetric pattern. It is repetition in space, not a time smear."
+  },
+  {
+   "q": "Kaleidoscope vs slit-scan",
+   "a": "Slit-scan accumulates through a slit over time into streaks. Kaleidoscope reflects a fragment around an axis. Corridor versus jewel."
+  },
+  {
+   "q": "When should I use kaleidoscope?",
+   "a": "For ornament, musical geometry, or a mirrored subjective beat. Do not use it when you need a structured light tunnel or a documentary overhead."
+  },
+  {
+   "q": "How do I prompt kaleidoscope for AI image or video?",
+   "a": "Ask for mirrored shards, radial symmetry, and a repeating subject. Forbid slit-scan corridors and torn-collage edges unless those are separate."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/repetition-pattern",
+   "title": "Repetition and Pattern"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/kaleidoscope.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/kaleidoscope/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Kaleidoscope Cinematography: Definition and Examples",
+  "description": "Kaleidoscope cinematography fragments the image with mirrors or radial repetition so one subject becomes a symmetric pattern. The camera looks into angled gla",
+  "og_title": "Kaleidoscope Cinematography: Definition and Examples"
+ }
+}

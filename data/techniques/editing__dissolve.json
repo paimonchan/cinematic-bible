@@ -1,0 +1,160 @@
+{
+ "category": "editing",
+ "slug": "dissolve",
+ "path": "/cinematic-techniques/editing/dissolve",
+ "title": "Dissolve",
+ "aliases": [
+  "cross-dissolve",
+  "Audio match transition",
+  "Sonic metamorphosis"
+ ],
+ "definition": "A dissolve gradually overlaps the outgoing shot with the incoming shot so both images occupy the frame for a measurable duration. Opacity of A falls as opacity of B rises; at the midpoint you are looking at two ghosts.",
+ "narrative": [
+  "A face thins. A landscape thickens through it.",
+  "Time has passed, or memory has, and the cut did not want to be a door slam. Dissolves are for passage, recollection, or the gentle death of a scene.",
+  "It is the wrong tool when the next image should hurt, or when the correspondence should snap. Hurt is a Smash Cut .",
+  "Snap-rhyme is a Match Cut or Graphic Match . If you hold the overlap as a meaning in itself, you are in Double Exposure territory, not a transition.",
+  "A dissolve does not automatically mean years have passed. Duration, sound, and context do that work.",
+  "A two-frame dissolve is just a soft cut."
+ ],
+ "how": [
+  "Mix A and B over time: typically a dozen frames to a few seconds. Keep a shared compositional hook if you want the overlap to read (a fan through a rotor, a face through a ceiling).",
+  "Decide whether sound dissolves with picture or bridges first. This is an optical or digital mix, not a camera move.",
+  "Prompt: dissolve from [Subject] into another time or place, overlapping ghosts, longer than a cut admits."
+ ],
+ "when": [
+  "Use it for memory, montage-like passage, or a scene that should die instead of stop. Do not use it to hide a bad match on action.",
+  "If the two sides should collide, cut hard."
+ ],
+ "vs_text": [
+  "A Fade In / Fade Out goes to a uniform field (black or color) so there is a moment with no scene. A dissolve never empties the frame; B is already there.",
+  "Double Exposure holds two images as a stacked meaning, not as a handoff. Morph warps contours; dissolve only changes opacity.",
+  "Wipe uses a traveling boundary instead of a mix."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Fade In / Fade Out (empty field in the middle) or a morph . The tell: the frame goes to black, or A warps into B.",
+  "The fix: keep both pictures intact, change only opacity, let the midpoint show two readable images."
+ ],
+ "prompt_intro": [
+  "Dissolve from [Subject] into another time or place, overlapping ghosts, a longer time than a cut admits. Name both images, a shared hook if any (shape, motion, sound), and the mix duration.",
+  "For video, two full shots plus an opacity crossfade; do not morph bodies or melt sets."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/fade",
+   "title": "Fade In / Fade Out",
+   "blurb": "A scene is a book chapter."
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "End on an old projector turning in a dark room. Let its rhythmic mechanical chatter continue across a cut to a sewing workshop, then resolve naturally into the sewing machine now on screen. Generate both pictures separately and match the two sound rhythms without a decorative visual dissolve.",
+ "prompt_video_link": "/ai-video-generator?prompt=End+on+an+old+projector+turning+in+a+dark+room.+Let+its+rhythmic+mechanical+chatter+continue+across+a+cut+to+a+sewing+workshop,+then+resolve+naturally+into+the+sewing+machine+now+on+screen.+Generate+both+pictures+separately+and+match+the+two+sound+rhythms+without+a+decorative+visual+dissolve.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* uses dissolves as time's grammar through a life. *The Godfather* lets faces and rooms bleed across turns of power.",
+  "*Apocalypse Now* layers hotel fan, jungle, and helicopter so picture and sound dissolve together. *The 39 Steps* bridges a scream into a train whistle, a sonic cousin of the mix.",
+  "Grammar of overlap, not a look to steal."
+ ],
+ "scenes": [
+  {
+   "film": "Apocalypse Now",
+   "year": "1979",
+   "note": "Helicopter imagery and hotel-fan perception are linked through sound and image.",
+   "image": ""
+  },
+  {
+   "film": "The 39 Steps",
+   "year": "1935",
+   "note": "A scream is bridged into a train whistle.",
+   "image": ""
+  },
+  {
+   "film": "The Stendhal Syndrome",
+   "year": "1996",
+   "note": "The painting and subjective immersion are linked through overlapping images.",
+   "image": ""
+  },
+  {
+   "film": "Apocalypse Now",
+   "year": "1979",
+   "note": "The opening layers landscape, face and interior imagery.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Dissolve in film?",
+   "a": "A dissolve overlaps the outgoing shot with the incoming shot so both are visible for a duration. One side fades in presence while the other takes over; there is no empty field in between."
+  },
+  {
+   "q": "Dissolve vs Fade In / Fade Out",
+   "a": "A fade goes to or from a uniform black or color field, a pause with no scene. A dissolve hands one picture to another through a mix. Fade punctuates; dissolve bleeds."
+  },
+  {
+   "q": "When should I use Dissolve?",
+   "a": "Use it for memory, elapsed time, or a scene that should die softly. Do not use it when the next image should smash or when a hard graphic rhyme is the point."
+  },
+  {
+   "q": "How do I prompt Dissolve for AI image or video?",
+   "a": "Name both shots and the overlap. Example: Dissolve from [Subject] into another time or place, overlapping ghosts. Specify a mix, not a morph, and how long the ghosts share the frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/fade",
+   "title": "Fade In / Fade Out"
+  },
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dissolve-102-dissolve-and-temporal-layering-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dissolve.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dissolve/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/103-fade-to-a-field-of-black-or-color-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dissolve Transition: Definition and Examples",
+  "description": "A dissolve gradually overlaps the outgoing shot with the incoming shot so both images occupy the frame for a measurable duration. Opacity of A falls as opacit",
+  "og_title": "Dissolve Transition: Definition and Examples"
+ }
+}

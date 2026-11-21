@@ -1,0 +1,137 @@
+{
+ "category": "camera-movement",
+ "slug": "through-object-out",
+ "path": "/cinematic-techniques/camera-movement/through-object-out",
+ "title": "Through Object Out",
+ "aliases": [
+  "The Passenger final shot",
+  "Viewpoint detaches from protagonist"
+ ],
+ "definition": "Through object out leaves the subject by traveling out through an object into a wider world, interior becoming exterior. The viewpoint can abandon the person and let the decisive event happen off its direct attention.",
+ "narrative": [
+  "Leave through a thing. Endings, a mind opening onto a city, a room that becomes a street by way of a window, a pupil, a barred frame: absence can be the dramatic center.",
+  "The effect is the viewpoint abandoning the person, not merely passing an obstacle. A zoom out that never enters matter is not this shot.",
+  "The object must occupy the frame as a tunnel."
+ ],
+ "how": [
+  "Stage room, object, and exterior as one spatial problem. Removable barrier, support transfer, or composite.",
+  "Choreograph exterior action and offscreen sound to carry the event if the camera looks away. Prompt: Through-object-out from [Subject], the camera exiting via an object into a wider world, the interior becoming exterior."
+ ],
+ "when": [
+  "Use it to leave a person through a thing into a larger space. Do not use a plain pull-out and claim a portal."
+ ],
+ "vs_text": [
+  "Through Object In arrives. Aerial Pullback leaves by gaining altitude until geography wins, without needing a prop as tunnel.",
+  "Through-object-out needs the object as the exit."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a zoom out or a crane-up. The tell: the world enlarges but no object ever fills the frame as a passage.",
+  "The fix: occupy the lens with the object, travel through it, then the wider world."
+ ],
+ "prompt_intro": [
+  "Start on the subject, name the object, arrive larger. Still: Through-object-out from [Subject], the camera exiting via an object into a wider world, the interior becoming exterior.",
+  "Video: The camera leaves [Subject] by traveling out through an object into a larger space. The object must be a tunnel."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/through-object-in",
+   "title": "Through Object In",
+   "blurb": "Enter through a thing."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Begin inside a quiet hotel room with a traveler seated near the edge of frame. Slowly approach a barred window, pass beyond it without visible interruption, drift into the courtyard, then turn to look back at the room. The traveler remains offscreen during a muffled disturbance. Use a planned barrier-removal composite, not bending metal.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+inside+a+quiet+hotel+room+with+a+traveler+seated+near+the+edge+of+frame.+Slowly+approach+a+barred+window,+pass+beyond+it+without+visible+interruption,+drift+into+the+courtyard,+then+turn+to+look+back+at+the+room.+The+traveler+remains+offscreen+during+a+muffled+disturbance.+Use+a+planned+barrier-removal+composite,+not+bending+metal.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Passenger*'s late hotel-room shot moves toward and beyond a barred window, then looks back. *Contact* and *The Tree of Life* use exits of scale and matter as revelation.",
+  "Grammar: leave through a thing, interior becoming exterior."
+ ],
+ "scenes": [
+  {
+   "film": "The Passenger",
+   "year": "1975",
+   "note": "The late hotel-room shot moves toward and beyond the barred window, then looks back toward the room.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/through-object-out/famous/00-the-passenger-1975.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Through Object Out in film?",
+   "a": "Through object out is a moving viewpoint that leaves a subject by traveling out through an object into a larger space, interior becoming exterior."
+  },
+  {
+   "q": "Through Object Out vs Through Object In",
+   "a": "Through-object-in enters via a prop and arrives on the person. Through-object-out exits via a prop and can abandon the person to a wider world."
+  },
+  {
+   "q": "When should I use Through Object Out?",
+   "a": "Use it for endings and scale reveals that leave through a thing. Do not use a plain pull-out with no portal."
+  },
+  {
+   "q": "How do I prompt Through Object Out for AI image or video?",
+   "a": "Start on the subject, travel out through a named object, arrive in a larger space. Example: Through-object-out from [Subject], the camera exiting via an object into a wider world."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/through-object-in",
+   "title": "Through Object In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/through-object-out-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/through-object-out-through-object-out-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/through-object-out.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/through-object-out/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/through-object-out/famous/00-the-passenger-1975.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/through-object-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/through-object-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Through Object Out: Definition and Examples",
+  "description": "Through object out leaves the subject by traveling out through an object into a wider world, interior becoming exterior. The viewpoint can abandon the person ",
+  "og_title": "Through Object Out: Definition and Examples"
+ }
+}

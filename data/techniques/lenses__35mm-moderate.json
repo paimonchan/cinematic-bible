@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "35mm-moderate",
+ "path": "/cinematic-techniques/lenses/35mm-moderate",
+ "title": "35mm Moderate Wide",
+ "aliases": [],
+ "definition": "A 35mm moderate wide in 35mm cinematography is the common narrative wide-normal: natural perspective with a little more world than a 50mm. It is default coverage for scenes that need both face and room.",
+ "narrative": [
+  "Most talking scenes want this field. You see the listener's shoulder, a lamp, a slice of wall, and a face that does not balloon.",
+  "The glass does a little editorial work (more place than a 50) without turning the room into a character the way 24mm and 14mm do. It is the wrong tool when the location must dominate, or when the person must become the only landscape.",
+  "Street masters and kitchen two-shots often belong at 24mm. Isolation close-ups belong at 85mm.",
+  "If you shoot every size on 35mm, the coverage matches, but you never change how space feels."
+ ],
+ "how": [
+  "Stand at a conversational distance, roughly the same as a person talking across a table or a small room. On Super 35, 35mm sits near format-normal; on full frame it is a mild wide.",
+  "Either way the perspective is gentle if you do not crowd the nose. Keep verticals honest unless a tilt is the sentence.",
+  "Prompt: 35mm on [Subject], storyteller focal length, natural perspective with a little more world than 50."
+ ],
+ "when": [
+  "Use it for most narrative coverage that should feel human but not telephoto: a two-shot at a table, a walk through a doorway. Do not use it as the only length in a film that needs space to change meaning."
+ ],
+ "vs_text": [
+  "24mm Wide shows more architecture and more stretch. 50mm Normal crops toward the conversation and editorialize less.",
+  "85mm Portrait from farther back isolates the face and stacks the background. 35mm is the middle storyteller, not a look."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 50mm Normal (too little room) or 24mm Wide (too much stretch). The tell is either a tight conversational crop with a melted wall, or a reportage wide with looming furniture.",
+  "Fix: conversational stand, face plus a true slice of place, mild perspective."
+ ],
+ "prompt_intro": [
+  "Name the storyteller length and the extra world. 35mm on [Subject], storyteller focal length, natural perspective with a little more world than 50.",
+  "Add the room slice (kitchen, porch, car interior). Do not write bokeh wash or ultra-wide stretch."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal",
+   "blurb": "You do not want the glass to editorialize."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide",
+   "blurb": "Person plus place, neither winning."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "35mm on [Subject], the classic storyteller focal length, natural perspective with a little more world than 50.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=35mm+on+[Subject],+the+classic+storyteller+focal+length,+natural+perspective+with+a+little+more+world+than+50.",
+ "in_film_text": [
+  "*Moonlight* often covers faces in rooms at a moderate wide-normal so Miami stays present without becoming a postcard. *Manchester by the Sea* does the same with New England interiors: people in places, neither squeezed nor stretched.",
+  "Grammar for default coverage, not a frame to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 35mm moderate wide in film?",
+   "a": "It is the common narrative wide-normal: a little more world than a 50mm, without the stretch of a 24mm. Faces stay human and rooms stay readable."
+  },
+  {
+   "q": "35mm Moderate Wide vs 50mm Normal",
+   "a": "35mm includes more of the room from the same stand. 50mm is tighter and less willing to show place. 35mm is default story coverage. 50mm is the glass that refuses to editorialize."
+  },
+  {
+   "q": "When should I use 35mm moderate wide?",
+   "a": "Use it for most talk and coverage that needs face and room together. Skip it when the location should dominate or when the face should be the whole country."
+  },
+  {
+   "q": "How do I prompt 35mm moderate wide for AI image or video?",
+   "a": "Write: 35mm on [Subject], storyteller focal length, natural perspective with a little more world than 50. Name a slice of the room. Forbid 14mm distortion and 85mm isolation."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/35mm-moderate.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/35mm-moderate/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "35mm Cinematography: Definition and Examples",
+  "description": "A 35mm moderate wide in 35mm cinematography is the common narrative wide-normal: natural perspective with a little more world than a 50mm. It is default cover",
+  "og_title": "35mm Cinematography: Definition and Examples"
+ }
+}

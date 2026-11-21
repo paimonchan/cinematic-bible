@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "car-grip",
+ "path": "/cinematic-techniques/camera-movement/car-grip",
+ "title": "Car Grip",
+ "aliases": [],
+ "definition": "A car mount camera bolts to hood, door, or bumper so bodywork sits in the near plane and asphalt slides underneath. Chrome and road share one rigid relationship because the rig is the machine.",
+ "narrative": [
+  "Bolt the camera to the machine. Product, chase punctuation, a car as the hero: we are glued to this one body, dirt on the lens allowed.",
+  "A tracking shot from another car that never sees this car's body is not grip. Buckle-up is inside; grip is the metal."
+ ],
+ "how": [
+  "Suction, hostess, or a rigid cage on hood, door, bumper, or wheel arch. Wide.",
+  "Part of the body in frame, wheels or asphalt traveling. Prompt: Car-grip mount on [Subject]'s vehicle, hood or door as the rig, chrome and asphalt in one plane."
+ ],
+ "when": [
+  "Use it when the machine is the hero or when a chase needs a body-mounted beat. Do not use it for a cabin talk."
+ ],
+ "vs_text": [
+  "Buckle Up is the cabin. Locked-On is the general glued-to-subject idea.",
+  "Low Angle is a height that can be static on the street; grip is low because the bumper is low, and the road is sliding because the car is moving."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a tracking shot from another vehicle with no bodywork in frame. The tell: a clean three-quarter of a car, camera floating.",
+  "The fix: bolt to this car, keep metal in the near plane, let the road slide."
+ ],
+ "prompt_intro": [
+  "Show the mount's privilege. Still: Car-grip mount on [Subject]'s vehicle, hood or door as the rig, chrome and asphalt in one plane.",
+  "Video: Camera mounted to the car with [Subject], bodywork in the foreground, road sliding underneath. Wide.",
+  "Dirt allowed."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/buckle-up",
+   "title": "Buckle Up",
+   "blurb": "The car is the tripod."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/locked-on",
+   "title": "Locked-On",
+   "blurb": "One thing is the only stable point in a moving world."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  }
+ ],
+ "prompt_example": "Camera mounted to the car with [Subject], bodywork in the foreground, road sliding underneath.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+mounted+to+the+car+with+[Subject],+bodywork+in+the+foreground,+road+sliding+underneath.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Ronin* and *Baby Driver* use hood and door mounts so metal stays in the near plane while the road travels. Grammar: bodywork plus asphalt in one rigid pair."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Car Grip in film?",
+   "a": "Car grip is a camera bolted to the vehicle's bodywork. Hood, door, or bumper stays in the near plane while the road slides underneath."
+  },
+  {
+   "q": "Car Grip vs Buckle Up",
+   "a": "Buckle up is inside the cabin with the people. Car grip is outside on the metal, chrome and asphalt in one plane."
+  },
+  {
+   "q": "When should I use Car Grip?",
+   "a": "Use it when the machine is the subject or a chase needs a body-mounted beat. Do not use it for a cabin dialogue."
+  },
+  {
+   "q": "How do I prompt Car Grip for AI image or video?",
+   "a": "Write a mount on hood or door with bodywork in frame. Example: Car-grip mount on [Subject]'s vehicle, hood or door as the rig, chrome and asphalt in one plane."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/buckle-up",
+   "title": "Buckle Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/locked-on",
+   "title": "Locked-On"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/car-grip-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/car-grip-car-grip-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/car-grip.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/car-grip/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/020-object-locked-moving-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/buckle-up-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/car-grip-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Car Mount Camera: Definition and Examples",
+  "description": "A car mount camera bolts to hood, door, or bumper so bodywork sits in the near plane and asphalt slides underneath. Chrome and road share one rigid relationsh",
+  "og_title": "Car Mount Camera: Definition and Examples"
+ }
+}

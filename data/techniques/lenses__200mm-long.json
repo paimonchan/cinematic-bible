@@ -1,0 +1,123 @@
+{
+ "category": "lenses",
+ "slug": "200mm-long",
+ "path": "/cinematic-techniques/lenses/200mm-long",
+ "title": "200mm Long Telephoto",
+ "aliases": [],
+ "definition": "A 200mm long telephoto in 200mm cinematography is an extreme long lens used from a very distant stand so size differences between planes almost vanish. Heat shimmer, stacked terrain, and sniper intimacy are the physical leftovers of that throw.",
+ "narrative": [
+  "At 200mm you are often so far that the air itself becomes part of the optic: heat, dust, and haze sit in layers. A walker seems not to approach.",
+  "A face can be in their pores while the desert, the compound, or the crowd is a flat wall glued to their shoulders. It is the wrong tool for any scene that must explain left and right in a room.",
+  "It is also the wrong tool if you only wanted portrait isolation; 85mm already does that without the shimmer and the unreachable camera. If the stack is a city street rather than a desert or a sniper line, 135mm Telephoto is usually enough."
+ ],
+ "how": [
+  "Stand very far first, then restore size with 200mm. Support the camera; angular shake is huge at this length.",
+  "Focus is unforgiving. Expect a thin slice of sharpness and, outdoors, visible atmospheric disturbance along the path.",
+  "Do not confuse this with digital zoom from a 50mm stand: that crop has no compression because you never moved. Prompt: 200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy."
+ ],
+ "when": [
+  "Use it when you must be far away and still in their pores: a desert rider, a compound watch, a face across a canyon of air. Do not use it for *dialogue coverage* or for a portrait you could have made at 85mm."
+ ],
+ "vs_text": [
+  "135mm Telephoto is the nearer long lens, stacked but less extreme. Telephoto Compression names the viewpoint effect 200mm often shows.",
+  "85mm Portrait is intimacy from a portrait stand, not this throw. Macro is the opposite: inches, not hundreds of meters."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 135mm Telephoto or a cropped 50mm labeled 200mm. The tell is too much remaining depth, or no atmospheric stack.",
+  "Fix: put real distance between camera and subject, let planes glue together, allow haze or heat if outdoors."
+ ],
+ "prompt_intro": [
+  "Name the extreme throw and the air. 200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy.",
+  "Say the camera is hundreds of feet away. Do not write portrait 85mm, and do not ask for a wide establishing field."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/135mm-telephoto",
+   "title": "135mm Telephoto",
+   "blurb": "Surveillance, sports, or stacked city."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/compression",
+   "title": "Telephoto Compression",
+   "blurb": "The city or army is right on their back."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=200mm+long+lens+on+[Subject],+extreme+compression,+heat+shimmer,+isolated+from+a+distance,+sniper+intimacy.",
+ "in_film_text": [
+  "*Lawrence of Arabia* uses heat telephotos so distant riders take an age to arrive through shimmer. *Zero Dark Thirty* uses long glass as watcher's distance on compounds and streets.",
+  "Grammar of throw and air, not a poster of a silhouette."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 200mm long telephoto in film?",
+   "a": "It is an extreme long lens used from a very distant stand. Planes stack until there is almost no escape in depth, and air or heat often sits in the image."
+  },
+  {
+   "q": "200mm Long Telephoto vs 135mm Telephoto",
+   "a": "Both stack space from far away. 200mm needs more throw, compresses harder, and more often shows heat shimmer or sniper distance. 135mm is stacked city or sports. 200mm is the farther wall."
+  },
+  {
+   "q": "When should I use 200mm long telephoto?",
+   "a": "Use it for desert approaches, compound surveillance, or any beat that must stay far and still read pores. Skip it for rooms, talk, and ordinary portraits."
+  },
+  {
+   "q": "How do I prompt 200mm long telephoto for AI image or video?",
+   "a": "Write: 200mm long lens on [Subject], extreme compression, heat shimmer, isolated from a distance, sniper intimacy. State the huge throw. Forbid wide fields and close-stand faces."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/135mm-telephoto",
+   "title": "135mm Telephoto"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/compression",
+   "title": "Telephoto Compression"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/200mm-long.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/200mm-long/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "200mm Cinematography: Definition and Examples",
+  "description": "A 200mm long telephoto in 200mm cinematography is an extreme long lens used from a very distant stand so size differences between planes almost vanish. Heat s",
+  "og_title": "200mm Cinematography: Definition and Examples"
+ }
+}

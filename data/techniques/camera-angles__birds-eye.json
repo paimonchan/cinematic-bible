@@ -1,0 +1,130 @@
+{
+ "category": "camera-angles",
+ "slug": "birds-eye",
+ "path": "/cinematic-techniques/camera-angles/birds-eye",
+ "title": "Bird's-Eye View",
+ "aliases": [
+  "top down",
+  "overhead still"
+ ],
+ "definition": "A bird's-eye view shot looks steeply or directly down from a great height so people and furniture become a map. Height, not just distance, is the point of view: life reads as a board game or a ritual seen from above.",
+ "narrative": [
+  "From up there the body is a token. Circulation, grouping, and the shape of a courtyard or a table take over.",
+  "You use it to turn a fight, a dinner, or a street into a pattern the participants cannot see. The camera is high enough that the floor is the picture, but unlike a close Overhead Top-Down you still feel drop: altitude, not a light stand over a desk.",
+  "It is the wrong tool when you need a face, a line of dialogue, or a simple sense that someone is small in a room. That last job is often a High Angle from a balcony.",
+  "If the model flies and tours, you have left the still viewpoint for a drone move."
+ ],
+ "how": [
+  "Place the camera well above the action and pitch it steeply down, approaching 70 to 90 degrees. Great height is required: a ceiling corner of a lobby, a crane, a rooftop, a high grid.",
+  "Anatomy foreshortens; heads and shoulders become discs. Keep extra limbs out of a seated tableau or the map grows a mutant.",
+  "Light from above will flatten; a raking key throws shadows as drawing on the floor. Prompt: bird's-eye straight down from a great height, floor as a map, no extra limbs."
+ ],
+ "when": [
+  "Use it to turn life into a board game or a ritual. Concrete beat: one seated person and a table seen from the ceiling so plates and hands are the story.",
+  "Do not use it as a sightseeing flyover when the beat is still a person."
+ ],
+ "vs_text": [
+  "High Angle looks down obliquely; the face remains a face. Overhead Top-Down is a 90-degree top-down, often closer, a flat-lay or room plan whose tabletop must stay rectangular.",
+  "Crane Over is the path that can arrive at a bird's-eye. Aerial and FPV Drone add flight; bird's-eye can be a locked steep look."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a mild High Angle (too little height) or a close Overhead Top-Down (too little altitude, too much product photography). Tell: a readable standing portrait from a step-stool, or a desk filling the frame with no drop.",
+  "Fix: camera high above, looking steeply down, bodies foreshortened, floor as geography. Ban extra arms in seated groups."
+ ],
+ "prompt_intro": [
+  "Lock height and pitch. Quote: Bird's-eye view straight down on [Subject], camera over one seated person and a table, floor as a map, no extra limbs.",
+  "Add: great height, steeply downward, people as pieces, not an oblique high angle, not a tabletop product flat-lay unless the scale is a room seen from the ceiling."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down",
+   "blurb": "Table, crime scene, or dance formation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Bird's-eye view straight down on [Subject], camera over one seated person and a table, floor as a map, no extra limbs.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Bird's-eye+view+straight+down+on+[Subject],+camera+over+one+seated+person+and+a+table,+floor+as+a+map,+no+extra+limbs.",
+ "in_film_text": [
+  "*The Grand Budapest Hotel* uses steep downward views so hotels, desks, and ceremonies read as designed diagrams. *Requiem for a Dream* looks down until apartments and bodies are patterns of habit.",
+  "Use the altitude and the map, not a copied lobby."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is bird's-eye view in film?",
+   "a": "A bird's-eye view looks steeply or straight down from a great height. People and furniture become a map; altitude is the viewpoint."
+  },
+  {
+   "q": "Bird's-eye view vs overhead",
+   "a": "Bird's-eye implies great height and a map of a place. Overhead top-down is 90 degrees and often closer: a table, a crime scene, or a dance as a graphic plan."
+  },
+  {
+   "q": "When should I use bird's-eye view?",
+   "a": "Use it when grouping, ritual, or circulation should win over any one face. Do not use it for dialogue or for a product lying on a table."
+  },
+  {
+   "q": "How do I prompt bird's-eye view for AI image or video?",
+   "a": "Write: Bird's-eye view straight down on [Subject] from a great height, floor as a map, bodies foreshortened, no extra limbs. Say not a high-angle portrait and not a 90-degree desk flat-lay."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/birds-eye-045-top-down-diagrammatic-view-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/birds-eye.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/birds-eye/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/overhead-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Birds Eye View Shot: Definition and Examples",
+  "description": "A bird's-eye view shot looks steeply or directly down from a great height so people and furniture become a map. Height, not just distance, is the point of vie",
+  "og_title": "Birds Eye View Shot: Definition and Examples"
+ }
+}

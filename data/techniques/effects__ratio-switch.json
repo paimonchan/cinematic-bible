@@ -1,0 +1,143 @@
+{
+ "category": "effects",
+ "slug": "ratio-switch",
+ "path": "/cinematic-techniques/effects/ratio-switch",
+ "title": "Ratio Switch",
+ "aliases": [
+  "Expanding frame",
+  "Narrative frame boundary"
+ ],
+ "definition": "An aspect ratio switch changes the image's visible boundaries so the container itself widens or closes as the story changes register. The picture is not stretched: previously unseen area is revealed, or the crop tightens.",
+ "narrative": [
+  "A square world learns it can become a wide one. A scope picture suddenly sits in a taller box.",
+  "The frame is a character. Use it when a period, a freedom, or a constraint should be felt as the edge of the movie.",
+  "It is the wrong tool for a zoom, and it is not a mask inside the picture. If the lens merely tightens, the container never changed.",
+  "If a keyhole sits inside a stable 16:9, that is masking."
+ ],
+ "how": [
+  "Compose protected areas for both ratios. Animate the crop or the side mattes.",
+  "Preserve subject geometry. Bodies must not squash to fill the new frame.",
+  "The camera may be locked. The event is the bounds.",
+  "Prompt an aspect-ratio switch on the subject: the frame itself widening or closing. For video, a visible crop or reveal during the sequence."
+ ],
+ "when": [
+  "Use it for the beat when a character pushes the world open, or when a new time period deserves a different box. Do not use it as a zoom-out that only changes shot size."
+ ],
+ "vs_text": [
+  "Masking cuts a shape inside a stable container. A ratio switch changes the container.",
+  "Wide Shot is a shot size inside whatever ratio you already have. Switching ratio is not going wider with the lens."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are a zoom and a stretch. The tell is the body fattening to fill the new box, or the lens punching in with no matte move.",
+  "The fix is a crop or reveal of extra picture, geometry preserved."
+ ],
+ "prompt_intro": [
+  "Aspect-ratio switch on [Subject], the frame itself widening or closing as the story changes register. Video: The frame around [Subject] changes aspect ratio during the sequence, a visible crop or reveal.",
+  "Say the image does not stretch. Name the start ratio and the end ratio."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/masking",
+   "title": "Masking",
+   "blurb": "Show looking as an object."
+  },
+  {
+   "path": "/cinematic-techniques/framing/wide-shot",
+   "title": "Wide Shot",
+   "blurb": "Do not isolate yet."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Begin with a young cyclist confined within a square image. As she reaches an open seaside road and takes a deep breath, widen the frame smoothly to a broad rectangle, revealing the ocean on both sides. Reveal previously unseen image area; never stretch her body or bicycle. Animate the framing in post.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+with+a+young+cyclist+confined+within+a+square+image.+As+she+reaches+an+open+seaside+road+and+takes+a+deep+breath,+widen+the+frame+smoothly+to+a+broad+rectangle,+revealing+the+ocean+on+both+sides.+Reveal+previously+unseen+image+area;+never+stretch+her+body+or+bicycle.+Animate+the+framing+in+post.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Mommy* lets Steve appear to open a constrained frame outward. *The Grand Budapest Hotel* assigns different narrative periods different frame shapes.",
+  "*Ozark* and other *Xavier Dolan films* use the same container-as-event grammar. Not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Mommy",
+   "year": "2014",
+   "note": "Steve appears to open the constrained frame outward.",
+   "image": ""
+  },
+  {
+   "film": "The Grand Budapest Hotel",
+   "year": "2014",
+   "note": "Different narrative periods use different frame shapes.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a ratio switch in film?",
+   "a": "A ratio switch changes the visible boundaries of the image, widening or closing the container. It marks a shift in time, viewpoint, or possibility. The picture is not stretched."
+  },
+  {
+   "q": "Ratio switch vs masking",
+   "a": "Masking puts a shape inside the picture. A ratio switch changes the outer bounds of the movie. One is a hole. The other is a new box."
+  },
+  {
+   "q": "When should I use a ratio switch?",
+   "a": "Use it when the container should act: a period change, a sudden freedom, a learned restriction opening. Skip it when you only need a wider lens or a tighter close-up."
+  },
+  {
+   "q": "How do I prompt a ratio switch for AI image or video?",
+   "a": "Write Aspect-ratio switch on [Subject], the frame widening or closing. Name both ratios. Demand a crop or reveal, not a zoom, and no stretching of the body."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/masking",
+   "title": "Masking"
+  },
+  {
+   "path": "/cinematic-techniques/framing/wide-shot",
+   "title": "Wide Shot"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/109-aspect-ratio-change-as-an-event-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/ratio-switch-109-aspect-ratio-change-as-an-event-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/ratio-switch.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/ratio-switch/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/109-aspect-ratio-change-as-an-event-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/masking-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Aspect Ratio Switch: Definition and Examples",
+  "description": "An aspect ratio switch changes the image's visible boundaries so the container itself widens or closes as the story changes register. The picture is not stret",
+  "og_title": "Aspect Ratio Switch: Definition and Examples"
+ }
+}

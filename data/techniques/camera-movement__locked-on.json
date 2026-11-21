@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "locked-on",
+ "path": "/cinematic-techniques/camera-movement/locked-on",
+ "title": "Locked-On",
+ "aliases": [],
+ "definition": "A locked-on shot keeps one object or face glued in frame while the world streams past, as if the camera were bolted to a vehicle, a fall, or a spinning set. The subject is the only stable point.",
+ "narrative": [
+  "One thing is the only law in a moving world. A steering wheel, a spinning astronaut, a driver's eyes: everything else is weather.",
+  "The constraint is rigidity to the subject, not a vest walking nearby. It is the wrong tool when you wanted a body-mounted face rig, and the wrong tool when a normal track should keep a walking distance.",
+  "Bolted is not following."
+ ],
+ "how": [
+  "Mount to the subject, the vehicle, or match-move as if bolted. Distance and angle to the chosen object stay nearly constant; background parallax and rotation can be extreme.",
+  "Prompt a locked-on move, camera glued to one object or face, environment streaming past, as if bolted to a vehicle or a falling body."
+ ],
+ "when": [
+  "Use it when one thing is the only stable point in a moving world. Concrete beat: a close steering wheel and dash while the city smears the windows.",
+  "Do not use it for a sidewalk follow."
+ ],
+ "vs_text": [
+  "A SnorriCam is a specific body-mount facing the actor. Tracking Shot holds distance to a mover but is not bolted; the relationship can breathe.",
+  "Locked-on is a rigid constraint: the camera and the chosen subject share a mount or a match-move as if they did."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Follow Shot or SnorriCam . The tell is a walking offset behind a person, or a chest rig whose job is the face as tripod for a sidewalk.",
+  "The fix: name the mount, keep subject scale and angle constant, let only the world stream."
+ ],
+ "prompt_intro": [
+  "Locked-on move with [Subject], camera glued to one object or face while the environment streams past, as if bolted to a vehicle or a falling body. For motion: the camera stays locked on [Subject] while the environment streams past them."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam",
+   "blurb": "Trap the audience in a body that cannot get out."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera stays locked on [Subject] while the environment streams past them.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+stays+locked+on+[Subject]+while+the+environment+streams+past+them.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Gravity* treats falling bodies and visors as the stable mount while Earth streams. *Baby Driver* bolts attention to drivers, wheels, and the car's interior while streets smear.",
+  "Use the rigid glue, not the soundtrack."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Locked-On in film?",
+   "a": "It is a camera rigidly tied to one subject so that object stays glued in frame while the environment moves around it."
+  },
+  {
+   "q": "Locked-On vs SnorriCam",
+   "a": "SnorriCam is a body-mount facing the wearer. Locked-on is the broader bolt: a car, a helmet, a falling body, any subject as the only stable point."
+  },
+  {
+   "q": "When should I use Locked-On?",
+   "a": "When a vehicle, a fall, or an object should be the still law. Do not use it as a synonym for following someone down a hall."
+  },
+  {
+   "q": "How do I prompt Locked-On for AI image or video?",
+   "a": "Write camera glued to [Subject], as if bolted, environment streaming past, subject size and angle constant. Name the mount."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/snorricam",
+   "title": "SnorriCam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/020-object-locked-moving-camera-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/locked-on-020-object-locked-moving-camera-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/locked-on.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/locked-on/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/018-body-mounted-face-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/020-object-locked-moving-camera-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Locked On Camera: Definition and Examples",
+  "description": "A locked-on shot keeps one object or face glued in frame while the world streams past, as if the camera were bolted to a vehicle, a fall, or a spinning set. T",
+  "og_title": "Locked On Camera: Definition and Examples"
+ }
+}

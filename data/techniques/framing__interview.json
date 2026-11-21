@@ -1,0 +1,125 @@
+{
+ "category": "framing",
+ "slug": "interview",
+ "path": "/cinematic-techniques/framing/interview",
+ "title": "Interview",
+ "aliases": [],
+ "definition": "Interview cinematography is a talking-head setup: stable size, eyeline just off the lens, a listener implied. Someone is answering a question we often do not hear.",
+ "narrative": [
+  "An interview frame is not merely an MCU. It is a social geometry: the subject speaks to a person beside the camera, look space opens toward that listener, and the audience sits in on an answered question.",
+  "Direct address into the lens is a different contract (confession, host, warning). It is the wrong tool when two fictional characters are in a scene together and you needed OTS or a two-shot.",
+  "It is also the wrong tool if the eyeline hits the glass and you did not mean to break the fourth wall. Keep the size stable; hunting around the face turns testimony into a music video."
+ ],
+ "how": [
+  "Size usually Medium Close-Up or a loose Close-Up . Camera at Eye Level .",
+  "Eyeline a few degrees off lens, toward an implied interviewer. Give Look Space on the look side.",
+  "Motivated, simple key; catchlight in the eyes. Prompt: Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied."
+ ],
+ "when": [
+  "Use it when someone is answering a question we did not hear: documentary testimony, a fake-doc confession, a talking-head insert in a drama. Do not put the eyeline into the lens unless you mean direct address, and do not use this grammar for a two-person scene that should be OTS."
+ ],
+ "vs_text": [
+  "A Medium Close-Up is only a crop; interview is the off-lens eyeline plus implied listener. Eye level is the height.",
+  "Over-the-Shoulder would show the questioner. A video portrait holds a face as a study, often without the Q&A contract.",
+  "Interview means testimony geometry."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic Medium Close-Up with eyes into the lens, or an Over-the-Shoulder Coverage of a scene. The tell is a host stare, or a second character in a fictional blocking.",
+  "Fix: off-lens eyeline, implied listener, stable talking-head size."
+ ],
+ "prompt_intro": [
+  "Lock eyeline and size. Example: Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied.",
+  "Specify look space toward camera-left or camera-right. For video, hold; small hand motion is fine.",
+  "Do not stare down the lens unless you want direct address."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/medium-close-up",
+   "title": "Medium Close-Up",
+   "blurb": "Talk without losing body language."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Interview+frame+of+[Subject],+talking-head+distance,+eyeline+just+off+lens,+a+listener+implied.",
+ "in_film_text": [
+  "*The Fog of War* parks a speaker in this grammar so policy becomes a face answering questions. Many social-issue films borrow the same talking-head language (including The Social Dilemma's interview mode): stable size, off-lens eyeline, a listener we take on faith.",
+  "Grammar: someone is being asked."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Interview in film?",
+   "a": "Interview cinematography is a talking-head setup in which the subject answers an offscreen questioner. Size is stable, the eyeline sits just off the lens, and a listener is implied even if we never see them."
+  },
+  {
+   "q": "Interview vs Medium Close-Up",
+   "a": "MCU is a chest-up crop that can be used for any dialogue. Interview is a setup: off-lens eyeline, look space toward a questioner, testimony as the job. You can shoot an MCU that is not an interview, and an interview that is slightly tighter or looser than MCU."
+  },
+  {
+   "q": "When should I use Interview?",
+   "a": "Use it for testimony, documentary talking heads, or a drama that borrows that contract. Do not use it when two characters should share a scene in OTS, and do not aim the eyes at the lens unless you mean direct address."
+  },
+  {
+   "q": "How do I prompt Interview for AI image or video?",
+   "a": "Write Interview frame of [Subject], talking-head distance, eyeline just off lens, a listener implied. Add look space and eye-level. For video, hold the size; do not tour the room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/medium-close-up",
+   "title": "Medium Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/interview.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/interview/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Interview Cinematography: Definition and Examples",
+  "description": "Interview cinematography is a talking-head setup: stable size, eyeline just off the lens, a listener implied. Someone is answering a question we often do not ",
+  "og_title": "Interview Cinematography: Definition and Examples"
+ }
+}

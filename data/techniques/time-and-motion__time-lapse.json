@@ -1,0 +1,148 @@
+{
+ "category": "time-and-motion",
+ "slug": "time-lapse",
+ "path": "/cinematic-techniques/time-and-motion/time-lapse",
+ "title": "Time-Lapse",
+ "aliases": [
+  "Interval photography",
+  "Time compression"
+ ],
+ "definition": "Time-lapse cinematography captures frames at long intervals so slow change plays as continuous motion, hours becoming seconds as shadows sweep and crowds become flow. It is interval photography, not a sped-up ordinary take.",
+ "narrative": [
+  "Use it to reveal a pattern no one can stand still long enough to see. Weather, construction, traffic, a plant, a city emptying and filling.",
+  "People often stop being protagonists and become a system. The camera is usually locked so the only motion is time.",
+  "It is the wrong tool for a comic undercrank of a performance, or for a still hero in a racing crowd (that is a different recipe). If the camera must walk the street while hours collapse, you wanted a hyperlapse.",
+  "Do not call a fast crowd under a stuck sun a full day-to-night lapse."
+ ],
+ "how": [
+  "Plan interval, total duration, exposure, and stability. A locked head is the default.",
+  "For day-to-night, ramp exposure so windows light as the sky dies. The sun and shadows must travel if the claim is a full day.",
+  "Prompt: Time-lapse of [Subject] or the world around them, hours in seconds, shadows sweeping, crowds as smoke."
+ ],
+ "when": [
+  "Use it to show weather, construction, or a night becoming morning from a stable viewpoint. Do not use it to make an actor's performance merely faster."
+ ],
+ "vs_text": [
+  "Time-lapse is not Fast Motion , which accelerates a continuous take. Hyperlapse adds significant camera travel through space on top of the interval.",
+  "Timelapse Landscape is the weather-and-shadow specialty. Timelapse Human freezes one will inside a racing crowd.",
+  "Timelapse Glam interval-samples wardrobe on a held face."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Fast Motion . The tell is smeared pedestrians under a sun that never moves, or architecture that morphs.",
+  "Fix: write hours in seconds, a stable camera, and continuous shadow travel. If only people race, you have not shown a day."
+ ],
+ "prompt_intro": [
+  "Name the interval collapse and what must move. Still: matched architecture at one implied phase, or a composite of sun angles only if you label it a study.",
+  "Video: Time-lapse around [Subject], light and crowds moving at accelerated speed while the camera stays or moves slowly. Shadows must travel.",
+  "Buildings stay solid."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/hyperlapse",
+   "title": "Hyperlapse",
+   "blurb": "Show duration as velocity."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Locked high view of a public square from early morning to night, compressed into ten seconds. Shadows move continuously, crowds form and dissolve, windows light up gradually. Stable buildings and weather logic, no morphing architecture. Generate controlled day-phase keyframes and assemble a time-lapse progression.",
+ "prompt_video_link": "/ai-video-generator?prompt=Locked+high+view+of+a+public+square+from+early+morning+to+night,+compressed+into+ten+seconds.+Shadows+move+continuously,+crowds+form+and+dissolve,+windows+light+up+gradually.+Stable+buildings+and+weather+logic,+no+morphing+architecture.+Generate+controlled+day-phase+keyframes+and+assemble+a+time-lapse+progression.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Koyaanisqatsi* turns traffic, crowds, and urban cycles into large-scale patterns. *Baraka* organizes cities and ritual through altered temporal scales.",
+  "Both are grammar for interval sampling, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Koyaanisqatsi",
+   "year": "1982",
+   "note": "Traffic, crowds and urban cycles become large-scale patterns.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/time-lapse/famous/00-koyaanisqatsi-1982.jpg"
+  },
+  {
+   "film": "Baraka",
+   "year": "1992",
+   "note": "Cities and human activity are organized through altered temporal scales.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/time-lapse/famous/01-baraka-1992.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Time-Lapse in film?",
+   "a": "Time-lapse is interval photography: widely spaced frames played continuously so slow processes occupy a short passage."
+  },
+  {
+   "q": "Time-Lapse vs Fast Motion",
+   "a": "Fast motion speeds a continuous recording. Time-lapse skips long stretches between frames, which is how a day, a build, or a sky can play in seconds."
+  },
+  {
+   "q": "When should I use Time-Lapse?",
+   "a": "When the story is a process too slow for real time: weather, construction, crowds as flow, night becoming morning."
+  },
+  {
+   "q": "How do I prompt Time-Lapse for AI image or video?",
+   "a": "Write hours in seconds, sweeping shadows, and a stable viewpoint. Require the sun to move if you claim a full day. Do not only speed a crowd."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/hyperlapse",
+   "title": "Hyperlapse"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/time-lapse-084-time-lapse-and-accelerated-systems-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/time-lapse.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/time-lapse/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/time-lapse/famous/00-koyaanisqatsi-1982.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/time-lapse/famous/01-baraka-1992.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/hyperlapse-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Time Lapse Cinematography: Definition and Examples",
+  "description": "Time-lapse cinematography captures frames at long intervals so slow change plays as continuous motion, hours becoming seconds as shadows sweep and crowds beco",
+  "og_title": "Time Lapse Cinematography: Definition and Examples"
+ }
+}

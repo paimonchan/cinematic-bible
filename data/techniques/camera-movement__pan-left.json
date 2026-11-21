@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "pan-left",
+ "path": "/cinematic-techniques/camera-movement/pan-left",
+ "title": "Pan Left",
+ "aliases": [],
+ "definition": "A pan left is pan shot cinematography that rotates the camera on a fixed tripod or head around its vertical axis, sweeping the view to the left. The support does not travel; only the direction of the lens changes.",
+ "narrative": [
+  "Two facts in one geography get connected by a look. A rider and a doorway, a speaker and the person they will not face.",
+  "Because the sticks stay put, the audience remains in one station and is asked only to turn. It is the wrong tool when you must pass behind a column with true parallax, or when the blur of a whip is the point.",
+  "If foreground does not need to slide, a pan is enough. If it does, truck."
+ ],
+ "how": [
+  "Level the horizon on a fluid head. Rotate yaw only.",
+  "Start and end on composed frames, feather the start and stop, and keep the nodal point over the tripod so the pan does not walk. No body travel.",
+  "Prompt a slow pan left from a locked tripod, rotation on the vertical axis, level horizon, new architecture to the left."
+ ],
+ "when": [
+  "Use it to connect two things in one geography without moving the support. Concrete beat: a look off left, then the pan finds what they see.",
+  "Do not tour a whole room if a cut or a track would be cleaner."
+ ],
+ "vs_text": [
+  "A Dolly Left translates and peels planes. A Pan Right is the same rotation the other way.",
+  "A Whip Pan is this axis past the blur threshold, often used as a join. A Tilt Up rotates on the horizontal axis instead."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Left . The tell is missing parallax of near objects, or the opposite: you added a slide by accident.",
+  "The fix: freeze the tripod position, yaw left, level horizon, composed start and end."
+ ],
+ "prompt_intro": [
+  "Slow pan left from a locked tripod across [Subject], camera rotating on its vertical axis, horizon level, revealing new architecture to the left. For motion: the camera pans left from a fixed tripod, sweeping across [Subject] and the environment.",
+  "No body travel."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-right",
+   "title": "Pan Right",
+   "blurb": "Same as pan left, other direction. End on the story beat."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up",
+   "blurb": "Reveal height, awe, or a face last."
+  }
+ ],
+ "prompt_example": "The camera pans left from a fixed tripod, sweeping across [Subject] and the environment. No body travel.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+pans+left+from+a+fixed+tripod,+sweeping+across+[Subject]+and+the+environment.+No+body+travel.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Searchers* connects rider, land, and doorway with turning looks from a held position. *The Rules of the Game* (on the sister page as a right pan) is the same Renoir law: a head turn through deep space.",
+  "*Weekend* is often listed beside long connecting moves; confirm whether a given beat is a pan or a lateral track before copying its mechanism."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pan Left in film?",
+   "a": "It is a leftward rotation of a camera on a locked support around the vertical axis, changing where the lens points without relocating the tripod."
+  },
+  {
+   "q": "Pan Left vs Dolly Left",
+   "a": "Dolly left moves the camera sideways through space. Pan left only turns the head, so perspective from the station point stays the same."
+  },
+  {
+   "q": "When should I use Pan Left?",
+   "a": "When two facts share a geography and a turn of attention is enough. Do not pan if you need to physically pass objects in depth."
+  },
+  {
+   "q": "How do I prompt Pan Left for AI image or video?",
+   "a": "Say locked tripod, pan left, vertical-axis rotation only, level horizon, no body travel. Name the start subject and what is revealed to the left."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-right",
+   "title": "Pan Right"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tilt-up",
+   "title": "Tilt Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pan-left-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pan-left-pan-left-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pan-left.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pan-left/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/008-pan-and-discovery-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/009-tilt-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pan-left-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pan Shot Cinematography: Definition and Examples",
+  "description": "A pan left is pan shot cinematography that rotates the camera on a fixed tripod or head around its vertical axis, sweeping the view to the left. The support d",
+  "og_title": "Pan Shot Cinematography: Definition and Examples"
+ }
+}

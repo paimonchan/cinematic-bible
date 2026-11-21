@@ -1,0 +1,142 @@
+{
+ "category": "lenses",
+ "slug": "fisheye",
+ "path": "/cinematic-techniques/lenses/fisheye",
+ "title": "Fisheye",
+ "aliases": [
+  "Curvilinear ultra-wide view"
+ ],
+ "definition": "A fisheye in fisheye cinematography is a very wide curvilinear projection that bends straight lines, especially away from the center. The world wraps around the lens; architecture becomes a bowl rather than a rectilinear box.",
+ "narrative": [
+  "Put a face in the middle and the room circles them. Put them off-center and their skull stretches along the barrel.",
+  "The mapping can be circular (a round image in a black frame) or diagonal (the circle fills the rectangle). Either way, the mind of the shot is warped, or the space is a dome.",
+  "It is the wrong tool when you wanted extreme width with straight walls. That is a rectilinear 14mm Ultra-Wide .",
+  "Random wobbly architecture is a model failure, not fisheye projection. If the beat is only a mildly wide room, 24mm Wide already does it without the wrap."
+ ],
+ "how": [
+  "Choose circular or full-frame fisheye and stage faces near the center unless edge stretching is deliberate. Keep the distortion systematic: lines bow around a stable center, they do not ripple.",
+  "A zenith or dome shot will map the room as a globe. Prompt: Fisheye on [Subject], circular or extreme barrel distortion, a world wrapping around a face, subjective unreality."
+ ],
+ "when": [
+  "Use it when the mind is warped, or the space is a dome: a palace that should feel wrong, a subjective spiral, a helmet-cam joke. Do not use it as a synonym for 14mm, and do not apply random warping."
+ ],
+ "vs_text": [
+  "14mm Ultra-Wide is rectilinear: huge field, straight-ish lines, stretch from a close stand. Fisheye is curvilinear by design.",
+  "24mm Wide is moderate and polite. Kaleidoscope multiplies fragments; fisheye is one continuous wrap."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 14mm Ultra-Wide with extra warp, or a wavy hallucination. The tell is straight walls that should bow, or unstable rippling.",
+  "Fix: systematic barrel around a clear center, horizon curved, face protected unless you mean the stretch."
+ ],
+ "prompt_intro": [
+  "Name the projection. Fisheye on [Subject], circular or extreme barrel distortion, a world wrapping around a face, subjective unreality.",
+  "Say whether the image is a circle or fills the frame, and keep the face near center unless stretch is the point. Do not write 14mm rectilinear, and do not ask for random wobble."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide",
+   "blurb": "Person plus place, neither winning."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide",
+   "blurb": "Most narrative coverage. Human but not telephoto."
+  }
+ ],
+ "prompt_example": "A palace official stands small at the center of an enormous ornate chamber, filmed with a frame-filling fisheye look. Walls bow smoothly toward the edges, ceiling and floor remain structurally coherent. Slow restrained action, locked camera, no circular black border.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+palace+official+stands+small+at+the+center+of+an+enormous+ornate+chamber,+filmed+with+a+frame-filling+fisheye+look.+Walls+bow+smoothly+toward+the+edges,+ceiling+and+floor+remain+structurally+coherent.+Slow+restrained+action,+locked+camera,+no+circular+black+border.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Favourite* bends palace interiors under conspicuously wide, curvilinear views. *Poor Things* uses highly distorted wide-angle views so the world stays unfamiliar.",
+  "*A Clockwork Orange* and *Being John Malkovich* have used extreme wide wrap as subjective pressure. Grammar of bowing space, not a filter preset."
+ ],
+ "scenes": [
+  {
+   "film": "The Favourite",
+   "year": "2018",
+   "note": "Palace interiors bend under conspicuously wide, curvilinear views.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/fisheye/famous/00-the-favourite-2018.jpg"
+  },
+  {
+   "film": "Poor Things",
+   "year": "2023",
+   "note": "Highly distorted wide-angle views contribute to an unfamiliar world.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/fisheye/famous/01-poor-things-2023.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is fisheye in film?",
+   "a": "It is a curvilinear ultra-wide projection that bends straight lines away from the center. The field wraps around the lens instead of drawing a rectilinear box."
+  },
+  {
+   "q": "Fisheye vs 14mm Ultra-Wide",
+   "a": "A 14mm rectilinear ultra-wide keeps lines mostly straight and exaggerates size from a close stand. A fisheye bows those lines on purpose. Width is not the same as wrap."
+  },
+  {
+   "q": "When should I use fisheye?",
+   "a": "Use it when unreality, comedy, or a dome of space is the point. Skip it for ordinary wides and for rectilinear 14mm intrusion."
+  },
+  {
+   "q": "How do I prompt fisheye for AI image or video?",
+   "a": "Write: Fisheye on [Subject], circular or extreme barrel distortion, a world wrapping around a face, subjective unreality. Specify circular versus full-frame fill. Forbid random wobble and rectilinear 14mm."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/35mm-moderate",
+   "title": "35mm Moderate Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/059-fisheye-space-distortion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fisheye-059-fisheye-space-distortion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fisheye.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fisheye/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/fisheye/famous/00-the-favourite-2018.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/fisheye/famous/01-poor-things-2023.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/059-fisheye-space-distortion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fisheye Cinematography: Definition and Examples",
+  "description": "A fisheye in fisheye cinematography is a very wide curvilinear projection that bends straight lines, especially away from the center. The world wraps around t",
+  "og_title": "Fisheye Cinematography: Definition and Examples"
+ }
+}

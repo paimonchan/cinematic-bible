@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "thermal",
+ "path": "/cinematic-techniques/effects/thermal",
+ "title": "Thermal",
+ "aliases": [],
+ "definition": "Thermal imaging cinematography maps emitted long-wave infrared (heat), not reflected light. A microbolometer or similar sensor assigns a palette (white-hot, black-hot, ironbow) to temperature, so faces, engines, and blood read warm while cold metal and night air do not.",
+ "narrative": [
+  "You are not lighting the scene. You are reading temperature.",
+  "A body is a mask. A recently used gun is a bright shape.",
+  "Walls may be dark. Visible lamps do not necessarily dominate.",
+  "The camera is forensic or predatory. Use it when the story is heat: a hunter's vision, search and rescue, a border raid, an alien targeting system.",
+  "The palette is a legend, not a grade. It is the wrong tool for green goggle work or for pale-leaf IR photography.",
+  "If lamps bloom and the room is grainy green, that is night vision. If foliage is white under a black sky, that is near-IR stills."
+ ],
+ "how": [
+  "No key light in the usual sense. Contrast is delta-T.",
+  "Choose a palette and keep it consistent. Warm cores, cooler edges, possible bloom on the hottest spots.",
+  "Glass windows can block LWIR, so a face behind glass may fail. Prompt: thermal palette, heat as color, faces as warm masks, not green phosphor, not near-IR foliage."
+ ],
+ "when": [
+  "A rider and horse as warm shapes on a cold ridge, ironbow or white-hot, breath as a plume, stone dark. Do not render it as a green night-vision feed or as daylight IR woods."
+ ],
+ "vs_text": [
+  "Night Vision intensifies residual light on a phosphor. Infrared photographs near-IR reflectance (white leaves, dark sky).",
+  "Thermal is emitted LWIR. Monochrome is visible-light grey.",
+  "A thermal image can look mono in white-hot, but its tones follow heat, not albedo."
+ ],
+ "mistakes": [
+  "Wrong cousin: night vision or near-IR photography. Tell: green grain with blooming streetlights, or white trees and black sky, or normal modeling from a key light.",
+  "Fix: temperature-based tones, warm bodies, cold surroundings, a named palette."
+ ],
+ "prompt_intro": [
+  "Map temperature, not lamps. Example: Thermal palette of [Subject], heat as color, faces as warm masks, ironbow or white-hot, search-and-rescue or predator vision, not night-vision green, not pale infrared foliage."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/night-vision",
+   "title": "Night Vision",
+   "blurb": "Someone is hunting in the dark."
+  },
+  {
+   "path": "/cinematic-techniques/effects/infrared",
+   "title": "Infrared",
+   "blurb": "The world should look like another planet that is still Earth."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Thermal palette of [Subject], heat as color, faces as warm masks, Predator vision or search-and-rescue.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Thermal+palette+of+[Subject],+heat+as+color,+faces+as+warm+masks,+Predator+vision+or+search-and-rescue.",
+ "in_film_text": [
+  "*Predator* makes heat the alien's sight: bodies as warm figures in a cool jungle. *Sicario* uses thermal and related electro-optical views as raid and border seeing.",
+  "Those are device palettes, not looks to photocopy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is thermal in film?",
+   "a": "An image of emitted heat mapped to a false-color or white-hot palette. It records temperature, not the light a normal camera would see."
+  },
+  {
+   "q": "Thermal vs night vision",
+   "a": "Night vision amplifies light and usually looks green and grainy. Thermal paints heat. A cold dark room can still show a warm body on thermal."
+  },
+  {
+   "q": "When should I use thermal?",
+   "a": "When the beat is temperature: hunting, rescue, targeting. Do not use it as a sci-fi grade on a normally lit scene."
+  },
+  {
+   "q": "How do I prompt thermal for AI image or video?",
+   "a": "Name the palette (ironbow, white-hot), say heat as color, warm faces, cool environment. Forbid green phosphor and near-IR foliage looks."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/night-vision",
+   "title": "Night Vision"
+  },
+  {
+   "path": "/cinematic-techniques/effects/infrared",
+   "title": "Infrared"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/thermal.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/thermal/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Thermal Imaging Cinematography: Definition and Examples",
+  "description": "Thermal imaging cinematography maps emitted long-wave infrared (heat), not reflected light. A microbolometer or similar sensor assigns a palette (white-hot, b",
+  "og_title": "Thermal Imaging Cinematography: Definition and Examples"
+ }
+}

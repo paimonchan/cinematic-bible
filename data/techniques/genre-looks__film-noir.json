@@ -1,0 +1,123 @@
+{
+ "category": "genre-looks",
+ "slug": "film-noir",
+ "path": "/cinematic-techniques/genre-looks/film-noir",
+ "title": "Film Noir",
+ "aliases": [],
+ "definition": "Film noir lighting is a low-key, high-contrast setup: a hard key, often cut by a venetian gobo or a streetlamp cookie, leaves one cheek in true black while wet pavement returns silver. The camera sits at eye height on a 35mm or 50mm spherical lens, tungsten practicals as motivated sources, and blocking that isolates a figure in a doorway, an alley, or a pool of light.",
+ "narrative": [
+  "The shot withholds the room. A face is half a mask.",
+  "Guilt has to live in the sliver that remains, which is why voice-over can sit on this image without explaining the picture. Streets are wet so the night has a specular path back to the lens.",
+  "It is the wrong tool when the crime is colorful, fashionable, or futuristic. If the threat is a gelled primary, use Giallo .",
+  "If the night is neon and the year is now, use Neo-Noir . If the architecture itself is bent, use German Expressionism , not a wet street."
+ ],
+ "how": [
+  "Key with a hard Fresnel or open-face through slats, 45 to 90 degrees off camera, fill killed so the ratio sits near 8:1. Wet-down the street so the same key returns as bounce.",
+  "Practicals (desk lamp, cafe sign, streetlamp) must match the direction even if they are not the exposure. Lens: 35mm for a street, 50mm for a face, moderate stop so walls fall off.",
+  "Camera locked or a short dolly, eye level or a touch below. Prompt the gobo, the unfilled cheek, the wet asphalt, and 1940s crime blocking."
+ ],
+ "when": [
+  "Use it when a character steps under a streetlamp and the shadow has to accuse them. Do not use it as a generic dark-crime grade on a color-saturated fashion interior."
+ ],
+ "vs_text": [
+  "Film noir is silver, hard, and unfilled. Neo-noir keeps the guilty geometry but paints it with color practicals.",
+  "Tech noir adds future screens as keys. Giallo is the opposite palette: hyper-saturated primaries, not black-and-white pools.",
+  "German Expressionism distorts the set; noir usually keeps real streets and lets light do the distortion. Kit cousins: Low-Key Lighting , Gobo Lighting , Wet-Down , Chiaroscuro ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Neo-Noir or generic Low-Key Lighting : color neon rain, or a softly underexposed room with no hard edge. The tell is a filled shadow, dry pavement, and no slat texture on the wall.",
+  "Fix: kill the fill, add a venetian or tree cookie, wet the ground, and keep the palette silver."
+ ],
+ "prompt_intro": [
+  "Lead with the treatment, then lock physics. Film-noir treatment of [Subject], hard venetian gobos, unfilled far cheek, wet-down street bounce, 50mm spherical, 1940s crime blocking.",
+  "Name who stands where and which practical is the motivated key. Do not replace the gobo, the ratio, and the wet pavement with mood adjectives."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting",
+   "blurb": "The room writes on the person."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/wet-down",
+   "title": "Wet-Down",
+   "blurb": "Night exteriors that must sparkle."
+  }
+ ],
+ "prompt_example": "Film-noir treatment of [Subject], hard venetian gobos, wet streets, fedora shadows, moral night, 1940s crime grammar.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Film-noir+treatment+of+[Subject],+hard+venetian+gobos,+wet+streets,+fedora+shadows,+moral+night,+1940s+crime+grammar.",
+ "in_film_text": [
+  "*The Third Man* (wet Vienna, hard raking keys, a face in a doorway). *Double Indemnity* (venetian gobos, a confession in a dark living room).",
+  "*The Big Combo* (a fogged spotlight as the only map of a killing ground). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Film Noir in film?",
+   "a": "A 1940s crime look built from hard, unfilled keys, gobo texture, wet streets, and eye-level 35mm or 50mm blocking. The picture withholds information. Silver contrast does the work that color would do in later noir."
+  },
+  {
+   "q": "Film Noir vs Neo-Noir",
+   "a": "Film noir is low-key silver with tungsten practicals and wet-down bounce. Neo-noir keeps the guilty geometry but keys with color: sodium, neon, and contemporary flesh. If you can name a gel hue as the mood, you have left classic noir."
+  },
+  {
+   "q": "When should I use Film Noir?",
+   "a": "When a crime scene needs the room to refuse the face: a doorway, a slatted office, a wet alley. Skip it for fashion-horror color, future screens, or any beat that needs a readable, filled close-up."
+  },
+  {
+   "q": "How do I prompt Film Noir for AI image or video?",
+   "a": "Write: Film-noir treatment of [Subject], hard venetian gobos, unfilled far cheek, wet-down street, 50mm spherical, 1940s crime blocking. Specify the practical that motivates the key. Do not ask for color neon or a soft underexposed room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/wet-down",
+   "title": "Wet-Down"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/film-noir.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/film-noir/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Film Noir Lighting: Definition and Examples",
+  "description": "Film noir lighting is a low-key, high-contrast setup: a hard key, often cut by a venetian gobo or a streetlamp cookie, leaves one cheek in true black while we",
+  "og_title": "Film Noir Lighting: Definition and Examples"
+ }
+}

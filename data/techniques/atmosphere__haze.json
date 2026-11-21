@@ -1,0 +1,132 @@
+{
+ "category": "atmosphere",
+ "slug": "haze",
+ "path": "/cinematic-techniques/atmosphere/haze",
+ "title": "Atmospheric Haze",
+ "aliases": [
+  "haze",
+  "fog",
+  "smoke",
+  "dust",
+  "rain",
+  "snow",
+  "steam"
+ ],
+ "definition": "Atmospheric haze is scattering over distance: far planes go paler and often cooler, so kilometers of air become the depth cue. The particles are too small to read as drops; the air is matter you measure in ridges, not in globes around a near lamp.",
+ "narrative": [
+  "A citadel sits in a paler key than the rider. The next cliff is paler still.",
+  "Show kilometers, not just meters. Depth is weather, not a second fog machine at the actor's feet.",
+  "Use it for desert, city, sea, any wide that must recede. It is the wrong tool when the next person should vanish at five meters ( Fog ) or when you want a shaft you can cut with a hand ( Volumetric Light in a smoky room).",
+  "Haze is aerial perspective, not a local veil. If the foreground is milky, you hazed the lens, not the distance."
+ ],
+ "how": [
+  "Keep the near ground relatively clean. Let successive planes lift in value, lose contrast, and often shift toward the sky color.",
+  "Dust, humidity, or pollution can be real; a graded aerial perspective can stand in if the physics hold. Hard sun through haze becomes a disk.",
+  "Prompt: atmospheric haze stacking distance around [Subject], aerial perspective, far planes paler, depth as weather."
+ ],
+ "when": [
+  "Use it on a ridge, a skyline, a valley, a megacity grid. Do not use it to hide a monster in a corridor.",
+  "If the scare is in the room, use fog, smoke, or darkness."
+ ],
+ "vs_text": [
+  "Mist is local layered moisture at human distances. Fog is dense and near.",
+  "Volumetric Light is a beam made visible by particles, often indoors. Dust and Sand is wind-driven grit that attacks the near ground too.",
+  "Haze leaves the subject sharp and sends the world backward."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Fog on the actor, or a low-contrast grade on every plane. The tell: the face is milky, or the far citadel is as sharp as the horse.",
+  "The fix: sharp near, paler far, several stacked distances, particles too small to resolve."
+ ],
+ "prompt_intro": [
+  "Atmospheric haze stacking distance around [Subject], aerial perspective, far planes paler, depth as weather. Keep the near subject contrasty; name two or three receding planes.",
+  "For video, stable long-distance paleness, not swirling soup around the lens. No globes on a foreground practical unless you also have local fog."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light",
+   "blurb": "Air has to be photographed, not just the subject."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist",
+   "blurb": "Softer mystery than fog. Lyric, not monster."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Atmospheric haze stacking distance around [Subject], aerial perspective, far planes paler, depth as weather.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Atmospheric+haze+stacking+distance+around+[Subject],+aerial+perspective,+far+planes+paler,+depth+as+weather.",
+ "in_film_text": [
+  "*Lawrence of Arabia* lets desert distance go paler until armies are weather. *Blade Runner 2049* stacks orange and pale planes so the city has kilometers.",
+  "Use successive paler ridges, not a fogged close-up."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Atmospheric Haze in film?",
+   "a": "Atmospheric haze is air scattering over long distance. Far planes go paler and lower in contrast while the near subject stays readable, so kilometers become visible."
+  },
+  {
+   "q": "Atmospheric Haze vs Mist",
+   "a": "Mist is a local, often wet veil at walking distances. Haze is aerial perspective over kilometers. Mist can wet your coat; haze pales a mountain range."
+  },
+  {
+   "q": "When should I use Atmospheric Haze?",
+   "a": "Use it when a wide must recede: desert, city, sea, valley. Do not use it to hide a figure in a room."
+  },
+  {
+   "q": "How do I prompt Atmospheric Haze for AI image or video?",
+   "a": "Keep the subject sharp and pale the distance. Example: atmospheric haze stacking distance around [Subject], far planes paler. Name successive ridges or blocks of city, not a fog bank at the lens."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/haze.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/haze/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Atmospheric Haze Cinematography: Definition and Examples",
+  "description": "Atmospheric haze is scattering over distance: far planes go paler and often cooler, so kilometers of air become the depth cue. The particles are too small to ",
+  "og_title": "Atmospheric Haze Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "category": "viral-looks",
+ "slug": "3d-render",
+ "path": "/cinematic-techniques/viral-looks/3d-render",
+ "title": "3D Render",
+ "aliases": [
+  "Motion capture",
+  "Digitally embodied performance"
+ ],
+ "definition": "3D render, the 3d render look, is a person as product visualization: clean global illumination, shader skin slightly too perfect, infinite cyc, contact shadows that never dirty. They should look computed, and photochemical grain is a joke if you add it.",
+ "narrative": [
+  "Fashion that wants to be a toy, ads, a character who is not quite flesh: studio HDRI, turntable still, no film grain unless you are hybridizing on purpose. A period drama usually dies here.",
+  "The library cousin is motion capture into an invented body, where attention and hesitation matter more than spectacle. The named look on the page is the computed surface.",
+  "Do not confuse a photograph labeled CGI with this. If pores and grain survive, you still shot a camera."
+ ],
+ "how": [
+  "Lock a studio camera, 50mm to 85mm, eye height or a slight turntable three-quarter. HDRI wrap, subsurface that is slightly too even, infinite cyc, perfect contacts.",
+  "No grain, no dirty anamorphic. Prompt: 3D-render look of [Subject], CG shader, clean GI, a person as a product visualization."
+ ],
+ "when": [
+  "A product-person still, an ad, a character who should not quite be flesh. Do not use it on a period drama unless the point is that they are computed."
+ ],
+ "vs_text": [
+  "Photogrammetry is a scan of real surfaces, dirt and all. Product is the lighting and turntable discipline for objects.",
+  "3D render applies that computed wrap to a person. Action Figure is polymer toy matter, not shader skin.",
+  "Marble is geology, not GI."
+ ],
+ "mistakes": [
+  "A photograph with CGI in the prompt that still has pores and grain, or a slide into Photogrammetry dirt. The tell is photochemical noise.",
+  "Fix it: shader wrap, clean GI, cyc, computed skin."
+ ],
+ "prompt_intro": [
+  "Kill the grain, wrap the light. 3D-render look of [Subject], CG shader, clean GI, a person as a product visualization.",
+  "Add studio HDRI, infinite cyc, too-perfect subsurface, turntable still, no film grain, no dirty flare."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/photogrammetry",
+   "title": "Photogrammetry",
+   "blurb": "Reality, captured as geometry."
+  },
+  {
+   "path": "/cinematic-techniques/framing/product",
+   "title": "Product",
+   "blurb": "Sell the thing by lighting it like a face."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "A small fictional creature receives a repaired toy from a human friend. Preserve a specific performance: guarded gaze, delayed recognition, relaxed shoulders and a tentative reach. Stable character model, precise finger contact and matched eye level. Use performance reference and animation rather than relying on a generic happy expression.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+small+fictional+creature+receives+a+repaired+toy+from+a+human+friend.+Preserve+a+specific+performance:+guarded+gaze,+delayed+recognition,+relaxed+shoulders+and+a+tentative+reach.+Stable+character+model,+precise+finger+contact+and+matched+eye+level.+Use+performance+reference+and+animation+rather+than+relying+on+a+generic+happy+expression.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "TRON: Legacy's clean CG bodies, *The Congress*, and the invented-body work in *The Lord of the Rings: The Two Towers*, *Rise of the Planet of the Apes*, and *Avatar*. Borrow computed light and a stable model, not a still.",
+  "Capture is not a finished performance if you are doing the mocap cousin."
+ ],
+ "scenes": [
+  {
+   "film": "The Lord of the Rings: The Two Towers",
+   "year": "2002",
+   "note": "Gollum’s expressive interactions with Frodo and Sam.",
+   "image": ""
+  },
+  {
+   "film": "Rise of the Planet of the Apes",
+   "year": "2011",
+   "note": "Caesar’s changing social and emotional behavior.",
+   "image": ""
+  },
+  {
+   "film": "Avatar",
+   "year": "2009",
+   "note": "Live-action and virtual character imagery share a coherent visual world.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is 3D Render in film?",
+   "a": "A computed-surface look: clean GI, shader skin, product-visualization light on a person. Related pipelines include motion capture into an invented body, which still needs animation judgment."
+  },
+  {
+   "q": "3D Render vs Photogrammetry",
+   "a": "Photogrammetry captures real surfaces, including dirt. 3D render is shader and GI, too clean on purpose. If you can see scanned grime, you wanted photogrammetry."
+  },
+  {
+   "q": "When should I use 3D Render?",
+   "a": "Ads, toy-fashion, a character who is not quite flesh. Skip period realism unless the computation is the point."
+  },
+  {
+   "q": "How do I prompt 3D Render for AI image or video?",
+   "a": "Studio HDRI, no grain, then: 3D-render look of [Subject], CG shader, clean GI, a person as a product visualization. Demand infinite cyc and too-perfect skin."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/photogrammetry",
+   "title": "Photogrammetry"
+  },
+  {
+   "path": "/cinematic-techniques/framing/product",
+   "title": "Product"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/photogrammetry-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/3d-render.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/3d-render/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/photogrammetry-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "3d Render Look: Definition and Examples",
+  "description": "3D render, the 3d render look, is a person as product visualization: clean global illumination, shader skin slightly too perfect, infinite cyc, contact shadow",
+  "og_title": "3d Render Look: Definition and Examples"
+ }
+}

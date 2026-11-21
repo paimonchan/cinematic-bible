@@ -1,0 +1,150 @@
+{
+ "category": "camera-angles",
+ "slug": "dutch-angle",
+ "path": "/cinematic-techniques/camera-angles/dutch-angle",
+ "title": "Dutch Angle",
+ "aliases": [
+  "canted angle",
+  "oblique angle",
+  "Dutch tilt",
+  "Canted framing",
+  "Plan débullé"
+ ],
+ "definition": "A Dutch angle rolls the camera so verticals and the horizon appear tilted. The cant is usually static: gravity's down is no longer the bottom of the frame, which is why the world reads as off its axis.",
+ "narrative": [
+  "Pitch looks up or down. Roll breaks the floor.",
+  "A Dutch (canted, oblique) shot is a choice about gravity, not about power height. Use it when the moral or mental line is already bent: a sick city, a fight that will not stay fair, a mind that cannot stand up.",
+  "Adjacent level shots make the cant mean something. If every setup is Dutch, nothing is.",
+  "It is not a Low Angle . Looking up with a level roll is a different axis.",
+  "It is not a Dutch Roll either: that is the move that rotates into a cant during the shot. A static Dutch is a frozen decision."
+ ],
+ "how": [
+  "Rotate the camera around the lens axis. A readable working cant is about 15 to 30 degrees; past 45 the frame often just looks like a mistake.",
+  "Compose diagonals on purpose: stair rails, streets, a leaning body that agrees or argues with the roll. Keep the set rigid.",
+  "The sensation should come from the viewpoint, not from warped walls. Decide whether the reverse stays level for contrast.",
+  "Prompt: Dutch angle, camera rolled 20 to 30 degrees, diagonal horizon."
+ ],
+ "when": [
+  "Use it when the world is off its axis. Concrete beat: a stairwell confrontation, banister as a diagonal, both feet still planted on real steps.",
+  "Do not use it as decoration on every villain or every night street."
+ ],
+ "vs_text": [
+  "Eye Level with a level horizon is the control condition. Incline is a gentler cant, a few degrees of slope rather than a full lean.",
+  "Dutch Roll and Camera Roll are motion on this axis. Low Angle pitches up; High Angle pitches down.",
+  "Neither is a Dutch until you also roll."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Low Angle (pitch) or a moving Dutch Roll . Tell: ceiling in frame but horizon level, or the camera rotating during the shot when you wanted a still lean.",
+  "Fix: level pitch, roll 20 to 30 degrees, lock it. The other failure is 60-degree decoration on every setup.",
+  "If the next shot is also canted, the cant has no contrast."
+ ],
+ "prompt_intro": [
+  "Name the roll in degrees and keep the buildings straight. Quote: Dutch angle of [Subject], camera rolled 20 to 30 degrees, diagonal horizon, moral or mental tilt.",
+  "Add: static cant, walls rigid, not a low angle, not a rolling camera. If the model warps anatomy, say natural body proportions, only the horizon is tilted."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dutch-roll",
+   "title": "Dutch Roll",
+   "blurb": "Unease that arrives in time, not as a still cant."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  }
+ ],
+ "prompt_example": "A tenant confronts a landlord in a narrow stairwell. Static camera canted fifteen degrees, strong diagonal banister, rigid walls and natural anatomy. Both actors remain grounded. No rolling camera, fisheye distortion or vibrating image; the tension comes from the tilted composition.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+tenant+confronts+a+landlord+in+a+narrow+stairwell.+Static+camera+canted+fifteen+degrees,+strong+diagonal+banister,+rigid+walls+and+natural+anatomy.+Both+actors+remain+grounded.+No+rolling+camera,+fisheye+distortion+or+vibrating+image;+the+tension+comes+from+the+tilted+composition.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Third Man* cants Vienna's streets and encounters so the postwar city will not sit true. *Do the Right Thing* angles selected confrontations rather than the whole film.",
+  "*Mission: Impossible* uses canted Prague coverage; the later rotating vault is a different trick (the set moves). Borrow a motivated static roll, not a permanent lean."
+ ],
+ "scenes": [
+  {
+   "film": "The Third Man",
+   "year": "1949",
+   "note": "Canted views of Vienna’s streets and encounters.",
+   "image": ""
+  },
+  {
+   "film": "Do the Right Thing",
+   "year": "1989",
+   "note": "Angled compositions intensify selected confrontations.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a Dutch angle in film?",
+   "a": "A Dutch angle rolls the camera so the horizon and verticals tilt. The frame's relationship to gravity is broken on purpose, usually as a static cant."
+  },
+  {
+   "q": "Dutch angle vs low angle",
+   "a": "A low angle pitches the camera up from below the eyes. A Dutch angle rolls the camera; the floor slants. You can combine them, but they are different axes."
+  },
+  {
+   "q": "When should I use a Dutch angle?",
+   "a": "Use it when disequilibrium, aggression, or a stylized sick world should be in the geometry. Do not use it as a default mood for night or villains."
+  },
+  {
+   "q": "How do I prompt a Dutch angle for AI image or video?",
+   "a": "Write: Dutch angle of [Subject], camera rolled 20 to 30 degrees, diagonal horizon, static cant, walls not warped. Say it is not a low angle and not a rolling camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dutch-roll",
+   "title": "Dutch Roll"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dutch-angle-161-dutch-angle-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dutch-angle.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dutch-angle/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dutch-roll-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dutch Angle: Definition and Examples",
+  "description": "A Dutch angle rolls the camera so verticals and the horizon appear tilted. The cant is usually static: gravity's down is no longer the bottom of the frame, wh",
+  "og_title": "Dutch Angle: Definition and Examples"
+ }
+}

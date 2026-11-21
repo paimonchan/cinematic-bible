@@ -1,0 +1,142 @@
+{
+ "category": "color",
+ "slug": "palette",
+ "path": "/cinematic-techniques/color/palette",
+ "title": "Palette",
+ "aliases": [
+  "Palette as location or story state"
+ ],
+ "definition": "A color palette in color palette cinematography is a restricted set of hues used as law across set, costume, light, and grade. Too many colors would be noise; a few chosen hues do all the work and can mark location, timeline, or story state.",
+ "narrative": [
+  "Design as law. A yellow desert chapter, a red-cloth lie, a mint hotel: the audience learns the rule and then feels the break.",
+  "*Traffic* can tint strands so you know which plot you are in. A hotel can live in pinks and purples until a new room breaks the set.",
+  "It is the wrong tool when the location must keep its un-designed color science ( Natural Grade ). It is the wrong tool if the only restriction is no chroma ( Monochrome ).",
+  "A Split Toning paints the curve; a palette paints the world, including walls and clothes. Palette changes should distinguish meaningful states, not create arbitrary variety."
+ ],
+ "how": [
+  "Define a palette rule for each strand across set design, costume, lighting, and grading. Keep the rule stable enough to be learned before breaking it deliberately.",
+  "Remove extra hues from frame (a stray neon, a blue plastic bag). Prompt: Restricted palette on [Subject], a few chosen hues doing all the work, design as law."
+ ],
+ "when": [
+  "Use it when too many colors would be noise, or when strands of a story must be recognizable by hue. Do not use it as random look-variety, and do not confuse it with a grade-only split on a messy set."
+ ],
+ "vs_text": [
+  "Monochrome is one scale, no hue. Split Toning is highlight versus shadow in the grade.",
+  "Color Shift is a change you watch. Hyper-Saturation can live inside a palette (*Hero*) but saturation is not the restriction.",
+  "Palette is the designed set of allowed hues."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Split Toning on an uncontrolled set, or a Natural Grade with a LUT. The tell is extra hues leaking from wardrobe and extras, or a grade fighting the furniture.",
+  "Fix: control walls, clothes, and lights first, then grade inside that law."
+ ],
+ "prompt_intro": [
+  "Name the allowed hues and ban the rest. Restricted palette on [Subject], a few chosen hues doing all the work, design as law.",
+  "List the two or three hues. Do not write mixed complementary clutter, and do not say colorful."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/split-tone",
+   "title": "Split Toning",
+   "blurb": "Shadows and lights belong to different gods."
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome",
+   "blurb": "Strip to drawing."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Generate three matched views of one train-station meeting as alternate recollections: warm amber, cool blue-gray and restrained white-green. Keep blocking and character identities identical while wardrobe accents, environment and light follow each version’s palette. Assemble as distinct narrative strands rather than cycling hues within one shot.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+three+matched+views+of+one+train-station+meeting+as+alternate+recollections:+warm+amber,+cool+blue-gray+and+restrained+white-green.+Keep+blocking+and+character+identities+identical+while+wardrobe+accents,+environment+and+light+follow+each+version%E2%80%99s+palette.+Assemble+as+distinct+narrative+strands+rather+than+cycling+hues+within+one+shot.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Hero organizes successive versions of events around changing dominant colors. *The Grand Budapest Hotel* runs hotel spaces as a learned set of pastels and purples.",
+  "*Traffic* uses distinct visual color treatments for different story strands. Grammar of rules, not a still of a desert army."
+ ],
+ "scenes": [
+  {
+   "film": "Traffic",
+   "year": "2000",
+   "note": "Different story strands use distinct visual color treatments.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/palette/famous/00-traffic-2000.jpg"
+  },
+  {
+   "film": "Hero",
+   "year": "2002",
+   "note": "Successive versions of events are organized around changing dominant colors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/palette/famous/01-hero-2002.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a palette in film?",
+   "a": "It is a restricted set of hues used as a rule for a place, a timeline, or a story strand. Set, costume, light, and grade all obey the same few colors."
+  },
+  {
+   "q": "Palette vs Split Toning",
+   "a": "Split toning colors highlights and shadows in the grade. A palette is designed into the world: walls, clothes, props, and lights. You can split-tone a messy full-spectrum set. A palette would not allow that mess."
+  },
+  {
+   "q": "When should I use a palette?",
+   "a": "Use it when a few hues should do all the work, or when strands must be recognized by color. Skip it when the real location must remain undesigned."
+  },
+  {
+   "q": "How do I prompt a palette for AI image or video?",
+   "a": "Write: Restricted palette on [Subject], a few chosen hues doing all the work, design as law. List the hues. Forbid extra colors in wardrobe and set."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/split-tone",
+   "title": "Split Toning"
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/palette.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/palette/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/palette/famous/00-traffic-2000.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/palette/famous/01-hero-2002.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Color Palette Cinematography: Definition and Examples",
+  "description": "A color palette in color palette cinematography is a restricted set of hues used as law across set, costume, light, and grade. Too many colors would be noise;",
+  "og_title": "Color Palette Cinematography: Definition and Examples"
+ }
+}

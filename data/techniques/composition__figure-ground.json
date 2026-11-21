@@ -1,0 +1,127 @@
+{
+ "category": "composition",
+ "slug": "figure-ground",
+ "path": "/cinematic-techniques/composition/figure-ground",
+ "title": "Figure-Ground",
+ "aliases": [],
+ "definition": "Figure-ground composition separates the subject from the field so the person or object reads in under a second. Contrast of tone, color, or focus does the split, and if figure and ground share the same value the diagram fails even if the acting is good.",
+ "narrative": [
+  "First read is survival. A face against a matching wall disappears.",
+  "A dark coat against a dark street disappears. The audience should not have to hunt the subject unless hunting is the beat (camouflage, a sniper, a ghost).",
+  "It is the wrong tool to solve with a fake halo on every shot. Sometimes the story is that they do not separate: a clerk eaten by an office, a dancer eaten by a crowd.",
+  "Then you are composing fusion on purpose. Clean edges help.",
+  "Dirty edges and busy wallpaper fight figure-ground unless the figure has a stronger currency: backlight rim, color, or a pool of focus."
+ ],
+ "how": [
+  "Park the subject against a simpler or opposite field. A rim or backlight traces the outline.",
+  "A shallow plane of focus melts the ground. A costume change (dark on light, light on dark, a single saturated piece) is cheaper than a new set.",
+  "Check a squint test: if the silhouette dies when you defocus your eyes, the split is weak. Prompt: Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly."
+ ],
+ "when": [
+  "Use it as default whenever a person must be found immediately: coverage, posters, any beat that is not hide-and-seek. Do not separate a character who is meant to be eaten by the room."
+ ],
+ "vs_text": [
+  "Silhouette is a hard version: figure as outline against a brighter field, interior detail sacrificed. Shallow Focus buys separation with optics.",
+  "Figure-ground can also be a sharp, deep picture with tonal contrast. Tonal Contrast is the graphic extreme of lightest versus darkest mass.",
+  "Cameo Lighting isolates with a pool against dark. Architexture may intentionally lose the person in the building."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a matching suit on a matching wall. The tell is a hunt for the head.",
+  "The fix is a rim, a different backdrop value, a costume change, or Shallow Focus . If they should vanish, own it and stop claiming a portrait."
+ ],
+ "prompt_intro": [
+  "Name the split method. Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly.",
+  "Say dark figure on a pale wall, or sharp subject, background soft, or a rim outlining the coat. Do not write pops."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette",
+   "blurb": "Identity is less important than shape."
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Clear+figure-ground+separation+of+[Subject]+from+background,+contrast+of+tone,+color,+or+focus+so+the+person+reads+instantly.",
+ "in_film_text": [
+  "Classical cinematography treats instant separation as manners: rim, backlight, and costume contrast so a face reads in a theater. Westerns park figures against sky.",
+  "Noir parks them against wet highlights. When a film withholds the split, it is usually a hide, not a mistake."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is figure-ground in film?",
+   "a": "It is the split between the subject and the field so the figure reads immediately. Tone, color, or focus can do the job. If the person and the wall share a value, the composition has not separated them."
+  },
+  {
+   "q": "Figure-Ground vs Silhouette",
+   "a": "A silhouette is figure-ground taken to outline: the field is brighter, the interior of the body goes dark. Figure-ground also includes a fully lit face against a darker or softer field. Silhouette sacrifices face for shape. Figure-ground may keep the face."
+  },
+  {
+   "q": "When should I use figure-ground?",
+   "a": "By default, whenever the audience must find the person in a glance. Withhold it when camouflage, crowd, or architecture should swallow them."
+  },
+  {
+   "q": "How do I prompt figure-ground for AI image or video?",
+   "a": "State how they separate. Example: Clear figure-ground separation of [Subject] from background, contrast of tone, color, or focus so the person reads instantly. Add dark coat against snow, or shallow focus, or rim light. Models often blend subject and wallpaper."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette"
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/figure-ground.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/figure-ground/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Figure Ground Composition: Definition and Examples",
+  "description": "Figure-ground composition separates the subject from the field so the person or object reads in under a second. Contrast of tone, color, or focus does the spl",
+  "og_title": "Figure Ground Composition: Definition and Examples"
+ }
+}

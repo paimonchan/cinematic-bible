@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "mighty-fighter",
+ "path": "/cinematic-techniques/viral-looks/mighty-fighter",
+ "title": "Mighty Fighter",
+ "aliases": [],
+ "definition": "Mighty fighter, the mighty fighter look, is a living champion posed like cabinet art: oversized stance, hard rim, toy-box color, the city small behind them. It is a lock-off win pose, not a camera move and not motion blur.",
+ "narrative": [
+  "Title cards, arrivals, comic action: one figure, three-quarter low, stance wider than polite, background as a stage. Clothes may be stylized or street, but the body is a fighting-game select screen.",
+  "A whispering drama does not need a sprite. It is the wrong tool when the person should look tired and real, or when you wanted plastic merchandise.",
+  "If they look documentary, you missed the toy-box. If they look like a doll, you wandered into action-figure."
+ ],
+ "how": [
+  "Three-quarter Low Angle , 24mm to 35mm, lock-off. Hard Rim Light opposite a saturated but sharp key.",
+  "One figure. Background graphic, not a documentary street.",
+  "No motion blur. Prompt: Mighty-fighter frame of [Subject], toy-box combat, oversized stance, a champion posed for a cabinet art."
+ ],
+ "when": [
+  "A title card, an arrival, a comic-action beat where they should look like a sprite that won. Do not use it on a quiet confession."
+ ],
+ "vs_text": [
+  "Hero Cam is the low heroic axis without the cabinet-art color. Action Figure is polymer joints and blister-card lighting.",
+  "Casual Monster Slayer is the grocery-store cousin. Mighty fighter is the living win pose."
+ ],
+ "mistakes": [
+  "A generic low-angle with no toy-box color, or a slide into Action Figure plastic. The tell is tired real skin, or visible doll joints.",
+  "Fix it: stance, rim, cabinet clarity, living body."
+ ],
+ "prompt_intro": [
+  "Lock a low three-quarter, then the pose. Mighty-fighter frame of [Subject], toy-box combat, oversized stance, a champion posed for a cabinet art.",
+  "Add hard rim, saturated sharp color, one figure, stage background, no motion blur."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/hero-cam",
+   "title": "Hero Cam",
+   "blurb": "They should look inevitable."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/action-figure",
+   "title": "Action Figure",
+   "blurb": "Sell them in a box."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Mighty-fighter frame of [Subject], toy-box combat, oversized stance, a champion posed for a cabinet art.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Mighty-fighter+frame+of+[Subject],+toy-box+combat,+oversized+stance,+a+champion+posed+for+a+cabinet+art.",
+ "in_film_text": [
+  "*Street Fighter openings* pose champions as cabinet art. *Kung Fury* does the same with a straight face and a hard rim.",
+  "Borrow stance and rim, not a sprite sheet."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Mighty Fighter in film?",
+   "a": "A posed champion look: low three-quarter, oversized stance, hard rim, toy-box color. It is cabinet art of a living body, not a camera move and not a plastic toy."
+  },
+  {
+   "q": "Mighty Fighter vs Action Figure",
+   "a": "Action figure is merchandise: joints, polymer, blister-card light. Mighty fighter is a living sprite in a win pose. If you can see rivets, you crossed."
+  },
+  {
+   "q": "When should I use Mighty Fighter?",
+   "a": "Title cards, arrivals, comic action. Skip whispering drama and documentary tiredness."
+  },
+  {
+   "q": "How do I prompt Mighty Fighter for AI image or video?",
+   "a": "Low three-quarter lock-off, hard rim, one figure, then: Mighty-fighter frame of [Subject], toy-box combat, oversized stance, a champion posed for a cabinet art. No motion blur."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/hero-cam",
+   "title": "Hero Cam"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/action-figure",
+   "title": "Action Figure"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/mighty-fighter-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/mighty-fighter-mighty-fighter-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/mighty-fighter.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/mighty-fighter/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/hero-cam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mighty-fighter-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Mighty Fighter Look: Definition and Examples",
+  "description": "Mighty fighter, the mighty fighter look, is a living champion posed like cabinet art: oversized stance, hard rim, toy-box color, the city small behind them. I",
+  "og_title": "Mighty Fighter Look: Definition and Examples"
+ }
+}

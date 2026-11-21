@@ -1,0 +1,146 @@
+{
+ "category": "editing",
+ "slug": "match-motion",
+ "path": "/cinematic-techniques/editing/match-motion",
+ "title": "Match Motion",
+ "aliases": [
+  "Motion bridge",
+  "Seamless spatial jump"
+ ],
+ "definition": "A match-motion cut continues direction and speed across the splice so the cut rides a vector even when location, time, or reality changes. One side of the join starts a movement; the other side keeps that movement, and the world around the body may be new.",
+ "narrative": [
+  "A fall toward a mattress becomes a fall toward grass. A dive into a pool completes as a lunge onto a bed.",
+  "Hide the cut inside a vector. The body is the continuity; the room is allowed to lie.",
+  "Use it to carry someone through an impossible transition: dream to street, train to meadow, one chase into another. It is the wrong tool when you are still in the same room and only changing cameras on one gesture: that is Match on Action .",
+  "Matching only the actor's face, with no shared phase of motion, will not hide the leap. A whip can supply the blur that sells the vector ( Whip Pan ), but the match is the body's direction and speed, not the smear alone."
+ ],
+ "how": [
+  "Match pose, screen position, camera angle, motion direction, and speed at the cut. Plan the two shots as a pair (or a shared rig).",
+  "Cut at a readable phase: mid-fall, mid-turn, mid-stride. The outgoing world and the incoming world can disagree; the vector must not.",
+  "Prompt: match-motion cut on [Subject], direction and speed continuing across the join so the cut rides the movement."
+ ],
+ "when": [
+  "Use it to leave a dream, to stitch a chase across towns, to let a dance continue in another decade. Do not use it as ordinary coverage inside one hallway.",
+  "If the action is the same event, match on action. If only the contour matches and the body is still, use a Graphic Match or Match Cut ."
+ ],
+ "vs_text": [
+  "Match on Action is one continuous event, two views, same world. Match-motion can change the world if the vector holds.",
+  "A Whip Pan hides a cut in camera blur; match-motion hides it in subject motion (they can combine). A Match Cut may be still.",
+  "Invisible Cut conceals a splice in occlusion; the motion match is a visible, readable continuation."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Match on Action (same room) or a Match Cut of two stills. The tell: the walk resets, speed changes, or the subject is static on both sides.",
+  "The fix: match phase, direction, and speed; let geography jump; cut during the move."
+ ],
+ "prompt_intro": [
+  "Match-motion cut on [Subject], direction and speed continuing across the join so the cut rides the movement. Name the outgoing path, the incoming path, matched pose and velocity, and what world changes.",
+  "For video, two shots with aligned motion phase, hard cut, no dissolving body."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/match-action",
+   "title": "Match on Action",
+   "blurb": "Hide the cut in a movement."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "Generate A: a woman falls backward onto a train berth. Generate B: the same woman completes the identical backward movement onto grass in a sunlit field. Match body pose, clothing, framing and velocity at the cut. Hard transition between worlds, no dissolving mattress or body morph.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+A:+a+woman+falls+backward+onto+a+train+berth.+Generate+B:+the+same+woman+completes+the+identical+backward+movement+onto+grass+in+a+sunlit+field.+Match+body+pose,+clothing,+framing+and+velocity+at+the+cut.+Hard+transition+between+worlds,+no+dissolving+mattress+or+body+morph.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Graduate* connects pool and bedroom through Benjamin's movement so the body finishes what the water started. *Paprika* carries gestures between incompatible dream spaces.",
+  "*Baby Driver* rides motion from music and cars across joins. *Lawrence of Arabia*'s match-to-sun is more a still match cut; use it only if you are matching a rising gesture, not just a circle.",
+  "Borrow the vector, not the wardrobe."
+ ],
+ "scenes": [
+  {
+   "film": "The Graduate",
+   "year": "1967",
+   "note": "Benjamin’s movement connects the swimming pool and bedroom imagery.",
+   "image": ""
+  },
+  {
+   "film": "Paprika",
+   "year": "2006",
+   "note": "Dream transitions carry gestures and movement between incompatible spaces.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Match Motion in film?",
+   "a": "A match-motion cut continues direction and speed across the edit so the splice rides a vector. One side starts the movement; the other keeps it, even if place or reality changes."
+  },
+  {
+   "q": "Match Motion vs Match on Action",
+   "a": "Match on action hides a camera change inside one continuous event in one world. Match motion can carry that event's vector into another location, time, or dream."
+  },
+  {
+   "q": "When should I use Match Motion?",
+   "a": "Use it when a body should tow the viewer through an impossible change of world. Do not use it for ordinary coverage of one gesture in one room."
+  },
+  {
+   "q": "How do I prompt Match Motion for AI image or video?",
+   "a": "Describe the same direction and speed on both sides, and name the world change. Example: Match-motion cut on [Subject], direction and speed continuing across the join. Hard cut, matched pose, no morph."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/match-action",
+   "title": "Match on Action"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/04-match-motion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/match-motion-04-match-motion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/match-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/match-motion/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-match-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/091-match-on-action-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Match Motion Cut: Definition and Examples",
+  "description": "A match-motion cut continues direction and speed across the splice so the cut rides a vector even when location, time, or reality changes. One side of the joi",
+  "og_title": "Match Motion Cut: Definition and Examples"
+ }
+}

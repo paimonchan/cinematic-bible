@@ -1,0 +1,162 @@
+{
+ "category": "composition",
+ "slug": "screen-in-screen",
+ "path": "/cinematic-techniques/composition/screen-in-screen",
+ "title": "Screen in Screen",
+ "aliases": [
+  "Desktop film",
+  "Interface as the camera"
+ ],
+ "definition": "Screen in screen (desktop film, interface as the camera) nests a monitor, phone, television, or cinema inside the cinema so someone is watching a picture of someone. The inner image has its own crop, delay, and artifacts, and nested looking is the diagram.",
+ "narrative": [
+  "A picture of a picture changes ownership. The person on the inner screen is already framed by someone else: a director, a hacker, a parent, a god.",
+  "We watch the watcher, or we become them if the interface takes over the outer frame. It is the wrong tool when the inner screen is an unreadable glow.",
+  "If text, faces, or timing cannot be parsed, you have set dressing. Desktop films live or die on exact writing and cursor behavior.",
+  "This is not split screen. Split screen is a graphic of two presents.",
+  "Screen-in-screen is a nested world with a power relation."
+ ],
+ "how": [
+  "Design a real timeline and a legible inner frame. Photograph or generate the inner picture as an asset, then place it in a monitor with correct perspective, refresh, and reflections.",
+  "Do not ask a generator to invent stable UI and accurate text in one pass if the words matter. Prompt: Screen-in-screen of [Subject], a monitor, phone, or cinema inside the cinema, nested looking."
+ ],
+ "when": [
+  "Use it when looking is already mediated: security, live TV, a search on a laptop, a projectionist, a god's control room. Do not add a TV that plays nothing relevant."
+ ],
+ "vs_text": [
+  "Frame within Frame is usually architecture. Screen-in-screen is a display with its own image.",
+  "Split Screen tiles simultaneous presents without one being a device in the other. Windows stacks architectural panes of lives.",
+  "Voyeur may watch a screen, but voyeur is the concealment ethic. Reflections can stack a face on a dark monitor, a hybrid."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a blurry TV set, or a fake Split Screen . The tell is unreadable text, melting UI, or two images tiled with no device.",
+  "The fix is to treat the inner picture as a designed insert with real words and a physically plausible monitor."
+ ],
+ "prompt_intro": [
+  "Specify the outer view and the inner picture. Screen-in-screen of [Subject], a monitor, phone, or cinema inside the cinema, nested looking.",
+  "Name the device, the content on it, and whether we see the watcher, only the UI, or both. If text matters, write the exact words.",
+  "Keep the inner image stable."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame",
+   "blurb": "Someone is watched, trapped, or pictured."
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen",
+   "blurb": "Two rooms, one moment."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Create a desktop-screen short: a woman starts writing an apology email, deletes it, receives an old photo and opens a video call she hesitates to answer. Generate the photo and call footage separately. Build the interface, readable text, cursor path and notification timing with code or compositing. No unreadable AI-generated UI text.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+a+desktop-screen+short:+a+woman+starts+writing+an+apology+email,+deletes+it,+receives+an+old+photo+and+opens+a+video+call+she+hesitates+to+answer.+Generate+the+photo+and+call+footage+separately.+Build+the+interface,+readable+text,+cursor+path+and+notification+timing+with+code+or+compositing.+No+unreadable+AI-generated+UI+text.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Truman Show* makes the world a production watched on screens. *Videodrome* infects the watcher through the tube.",
+  "*Searching* and *Unfriended* run investigation and terror through interfaces whose text and timing are the coverage. Sherlock Jr.",
+  "lets a projectionist enter the inner picture. Grammar of nested looking, not a wallpaper of monitors."
+ ],
+ "scenes": [
+  {
+   "film": "Searching",
+   "year": "2018",
+   "note": "The investigation is presented through screens, calls and digital activity.",
+   "image": ""
+  },
+  {
+   "film": "Unfriended",
+   "year": "2014",
+   "note": "The action unfolds through a computer interface and group call.",
+   "image": ""
+  },
+  {
+   "film": "Sherlock Jr.",
+   "year": "1924",
+   "note": "The projectionist enters the world of the cinema screen.",
+   "image": ""
+  },
+  {
+   "film": "The Stendhal Syndrome",
+   "year": "1996",
+   "note": "Anna’s perception carries her into a painting.",
+   "image": ""
+  },
+  {
+   "film": "Paprika",
+   "year": "2006",
+   "note": "Images and screens become passages between dream spaces.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is screen in screen in film?",
+   "a": "A display inside the shot carries its own picture: monitor, phone, cinema screen. Someone is watching a picture of someone. The inner crop, delay, and artifacts are part of the grammar."
+  },
+  {
+   "q": "Screen in Screen vs Split Screen",
+   "a": "Split screen tiles two or more presents as a graphic. Screen-in-screen puts one picture inside a device in the other. Power and mediation differ. A control-room wall of monitors is nested looking. A graphic half-and-half of two callers is split screen unless those halves are phones in a room."
+  },
+  {
+   "q": "When should I use screen in screen?",
+   "a": "Use it when looking is already a broadcast, a search, a tape, or a show: surveillance, desktop investigation, a film within the film. Do not add a glowing panel with no content."
+  },
+  {
+   "q": "How do I prompt screen in screen for AI image or video?",
+   "a": "Name device and inner content. Example: Screen-in-screen of [Subject], a monitor, phone, or cinema inside the cinema, nested looking. For UI stories, render text deterministically. Do not generate the whole interface as unstable video if words must be exact."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/frame-in-frame",
+   "title": "Frame within Frame"
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/screen-in-screen.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/screen-in-screen/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/041-frame-within-the-frame-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Screen In Screen: Definition and Examples",
+  "description": "Screen in screen (desktop film, interface as the camera) nests a monitor, phone, television, or cinema inside the cinema so someone is watching a picture of s",
+  "og_title": "Screen In Screen: Definition and Examples"
+ }
+}

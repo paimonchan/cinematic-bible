@@ -1,0 +1,150 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-out",
+ "path": "/cinematic-techniques/camera-movement/dolly-out",
+ "title": "Dolly Out",
+ "aliases": [
+  "truck out",
+  "pull back",
+  "Dolly shot",
+  "dolly in",
+  "lateral dolly",
+  "diagonal dolly",
+  "Pull-back reveal",
+  "Travelling arrière"
+ ],
+ "definition": "A dolly out shot withdraws the entire camera through space on a wheeled or tracked support. The world widens with true parallax, and the subject shrinks inside architecture because the station point has actually retreated.",
+ "narrative": [
+  "We understand an expression first, then discover the social situation or danger that gives it meaning. Leaving someone behind is a spatial fact: the camera walks away, so the person is abandoned in a real room.",
+  "It is the wrong tool when you only need a detached, flat widening, or when the famous pull-back you remember was actually a zoom. Check perspective before you name the rig."
+ ],
+ "how": [
+  "Compose the tight and wide endpoints first. Reveal surrounding elements in a deliberate order as the dolly retreats.",
+  "Keep focal length fixed so size change comes from distance. Foreground will enter from the edges.",
+  "Prompt a physical dolly out on track, true parallax, subject shrinking inside architecture, no zoom-out."
+ ],
+ "when": [
+  "Use it to leave someone behind, or to show how small they are in the system. Concrete beat: a confession in close coverage, then the camera retreats until the office owns them.",
+  "Do not call every famous pull-back a dolly."
+ ],
+ "vs_text": [
+  "A Pull Out is the generic retreat job and may be virtual, Steadicam, or crane-backed; dolly out specifies wheeled translation at human height. A Slow Zoom Out widens without walking.",
+  "An Aerial Pullback leaves the ground and hands the scene to geography from above."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Slow Zoom Out . The tell is a flat grow of the frame with no new overlap of furniture.",
+  "The fix: translate backward, keep the lens fixed, and let foreground objects arrive at the edges in order."
+ ],
+ "prompt_intro": [
+  "Physical dolly out from [Subject], camera retreating on track, the world widening with true parallax, subject shrinking inside architecture. For motion: the camera physically dollies backward away from [Subject], revealing more environment with parallax."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Start tightly on a calm pianist’s face. Pull the camera backward in one uninterrupted shot, fixed focal length, gradually revealing that the grand piano stands alone in a flooded ballroom. Keep the face natural and delay the water reveal until the middle of the shot.",
+ "prompt_video_link": "/ai-video-generator?prompt=Start+tightly+on+a+calm+pianist%E2%80%99s+face.+Pull+the+camera+backward+in+one+uninterrupted+shot,+fixed+focal+length,+gradually+revealing+that+the+grand+piano+stands+alone+in+a+flooded+ballroom.+Keep+the+face+natural+and+delay+the+water+reveal+until+the+middle+of+the+shot.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*A Clockwork Orange* withdraws from Alex to reveal the Korova Milk Bar. *The Godfather* opens by withdrawing from Bonasera until the office encounter is the room.",
+  "*The Truman Show* uses retreat to disclose the container around a life. Confirm each shot's parallax before treating it as track."
+ ],
+ "scenes": [
+  {
+   "film": "A Clockwork Orange",
+   "year": "1971",
+   "note": "Opening withdrawal from Alex to reveal the Korova Milk Bar.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-out/famous/00-a-clockwork-orange-1971.jpg"
+  },
+  {
+   "film": "The Godfather",
+   "year": "1972",
+   "note": "Opening withdrawal from Bonasera reveals the office encounter.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/dolly-out/famous/01-the-godfather-1972.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Dolly Out in film?",
+   "a": "It is a physical retreat of the camera on wheels or track, opening space around a subject with changing perspective and parallax."
+  },
+  {
+   "q": "Dolly Out vs Slow Zoom Out",
+   "a": "Slow zoom out stays put and only widens the lens. Dolly out moves the camera backward, so the room's layers slide and the person is left in real space."
+  },
+  {
+   "q": "When should I use Dolly Out?",
+   "a": "When isolation, abandonment, or a revealed system must be walked, not merely disclosed by the lens. Do not use it for a sting widen."
+  },
+  {
+   "q": "How do I prompt Dolly Out for AI image or video?",
+   "a": "Write physical dolly backward on track, fixed focal length, parallax, subject shrinking in architecture. Ban optical zoom out."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-out-04-dolly-out-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-out-04-dolly-out-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-out/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/dolly-out/famous/00-a-clockwork-orange-1971.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/dolly-out/famous/01-the-godfather-1972.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Out Shot: Definition and Examples",
+  "description": "A dolly out shot withdraws the entire camera through space on a wheeled or tracked support. The world widens with true parallax, and the subject shrinks insid",
+  "og_title": "Dolly Out Shot: Definition and Examples"
+ }
+}

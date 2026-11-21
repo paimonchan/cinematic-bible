@@ -1,0 +1,128 @@
+{
+ "category": "composition",
+ "slug": "contrast-composition",
+ "path": "/cinematic-techniques/composition/contrast-composition",
+ "title": "Tonal Contrast",
+ "aliases": [],
+ "definition": "Tonal contrast, the contrast composition of lightest against darkest mass, organizes the frame as a fight of value with the subject as one of those poles. Graphic punch replaces mid-grey mush, so the diagram reads as a poster of value rather than a gentle range of detail.",
+ "narrative": [
+  "Make a poster out of a frame and the eye cannot miss the subject. A white face in a black room, a black coat on a white street, a lighthouse beam cutting tar: value owns space more loudly than furniture.",
+  "It is the wrong tool for a scene that lives in complexion, food, or mixed daylight conversation. If you crush the mids, you lose the sweat.",
+  "Not every picture should be a woodcut. Tonal contrast is composition, not automatically Low-Key Lighting lighting.",
+  "You can shoot high contrast at noon with hard sun and deep shade. Low-key is a lighting ratio.",
+  "Contrast composition is where the masses sit."
+ ],
+ "how": [
+  "Meter for the winner. Let the other mass fall off or blow, on purpose.",
+  "Hard light and a dark flag help. A backlight rim can keep a dark figure readable on dark.",
+  "Expose for highlights if the subject is the bright mass. Kill fill if the subject is the dark mass on a bright field.",
+  "Prompt: High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush."
+ ],
+ "when": [
+  "Use it for night hunts, moral binaries, graphic titles, and any beat that should read at a distance. Do not crush a scene whose information lives in the midtones."
+ ],
+ "vs_text": [
+  "Low-Key Lighting is a lighting style with dominant shadow. Tonal contrast can also be a bright graphic (white wall, black figure).",
+  "Silhouette gives up interior detail. Contrast composition may still keep an eye.",
+  "Figure-Ground is the broader first-read split, including color and focus. Chiaroscuro is the painterly modeling of form with light and dark, which may be less poster-flat.",
+  "Void deletes the field. Contrast still has two masses."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is muddy mid-grey. The tell is a face, a wall, and a coat all sitting in the same value band.",
+  "The fix is to pick the lightest or darkest mass and send the rest away with flags, exposure, or costume."
+ ],
+ "prompt_intro": [
+  "Declare which pole the subject occupies. High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush.",
+  "Say pale face in a black field, or black coat on white concrete. Forbid even grey fill."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette",
+   "blurb": "Identity is less important than shape."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=High+tonal+contrast+composition+with+[Subject]+as+the+lightest+or+darkest+mass,+graphic+punch,+no+mid-gray+mush.",
+ "in_film_text": [
+  "*Sin City language* turns faces and streets into ink and paper. *The Lighthouse* grinds value until salt, beam, and body are almost woodcut.",
+  "Both make composition out of value first. Grammar, not a comic-panel kit to steal."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is tonal contrast in film?",
+   "a": "It is a composition built from strong light and dark masses, with the subject as one of those poles. The picture reads as a graphic. Mid-grey detail is reduced so value, not clutter, owns the frame."
+  },
+  {
+   "q": "Tonal Contrast vs Low-Key Lighting",
+   "a": "Low-key is a lighting ratio: little fill, dominant shadow. Tonal contrast is where light and dark sit as shapes. A noon street with hard sun and deep shade can be high contrast without being a night interior. A low-key room can still be a soft, detailed face."
+  },
+  {
+   "q": "When should I use tonal contrast?",
+   "a": "Use it when the shot should read as a poster: night, moral split, graphic title, a figure as a cut-out. Do not crush scenes that need skin, food, or mixed conversation detail."
+  },
+  {
+   "q": "How do I prompt tonal contrast for AI image or video?",
+   "a": "Name the poles. Example: High tonal contrast composition with [Subject] as the lightest or darkest mass, graphic punch, no mid-gray mush. Say which one they are. Ban even illumination."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/silhouette",
+   "title": "Silhouette"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/contrast-composition.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/contrast-composition/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Contrast Composition: Definition and Examples",
+  "description": "Tonal contrast, the contrast composition of lightest against darkest mass, organizes the frame as a fight of value with the subject as one of those poles. Gra",
+  "og_title": "Contrast Composition: Definition and Examples"
+ }
+}

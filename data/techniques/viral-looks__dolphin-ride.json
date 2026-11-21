@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "dolphin-ride",
+ "path": "/cinematic-techniques/viral-looks/dolphin-ride",
+ "title": "Dolphin Ride",
+ "aliases": [],
+ "definition": "Dolphin ride, as a dolphin ride preset, is impossible tourism played straight: a body mounted on a sea creature, bright water, honest horizon, splash readable. The gag is the vehicle, and swimming near a dolphin is not the sentence.",
+ "narrative": [
+  "Vacation myths, dream logistics, a postcard that cannot be true: the face is serious or delighted but not winking. Wide enough to see the animal as the engine.",
+  "Documentary camera on a miracle nobody should file as nature. It is the wrong tool for a respectful wildlife film, and the wrong tool if the person is only nearby in the water.",
+  "Penguin ride is the ice version. Puffin ride leaves the water for cliffs."
+ ],
+ "how": [
+  "Wide, horizon honest, camera at rider height or slightly off the water, 24mm to 35mm. Bright sun, speculars on water, splash as physical spray.",
+  "The person is mounted, moving, animal readable. No logos.",
+  "Still: Dolphin-ride of [Subject], a body carried by a sea creature, impossible tourism, joy as a gag. Video: [Subject] rides a dolphin through bright water, a tourist miracle."
+ ],
+ "when": [
+  "A gag, a vacation myth, a dream commute across water. Do not use it in a nature documentary that wants respect, and do not stage a swim-beside."
+ ],
+ "vs_text": [
+  "Penguin Ride is ice and a flightless mount. Puffin Ride is cliffs and a flying seabird.",
+  "Underwater is the medium without the mounted gag. Dolphin ride is bright water and a cetacean as engine."
+ ],
+ "mistakes": [
+  "A person swimming near a dolphin, or a wink to camera. The tell is no mount and no engine.",
+  "Fix it: they are on the animal, the animal is moving, spray in the air, face played straight."
+ ],
+ "prompt_intro": [
+  "Mounted, moving, horizon honest. Dolphin-ride of [Subject], a body carried by a sea creature, impossible tourism, joy as a gag.",
+  "Add wide lens, bright water, splash, face committed. Video: [Subject] rides a dolphin through bright water, a tourist miracle.",
+  "No logos. Not swimming nearby."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/penguin-ride",
+   "title": "Penguin Ride",
+   "blurb": "The vehicle is the joke."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater",
+   "blurb": "Leave air."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "[Subject] rides a dolphin through bright water, a tourist miracle.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+rides+a+dolphin+through+bright+water,+a+tourist+miracle.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Big Miracle* and other rescue dramas give honest water and animal bodies. Viral AI rides are the well-known use of the mounted gag.",
+  "Play it as a postcard that cannot be true, not as a copied still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolphin Ride in film?",
+   "a": "A straight-faced mount gag: a person riding a dolphin through bright water. Documentary camera, impossible tourism. Nearby swimming does not count."
+  },
+  {
+   "q": "Dolphin Ride vs Penguin Ride",
+   "a": "Dolphin ride is sea, splash, a cetacean engine. Penguin ride is ice or a wrong city, flightless mount. Same postcard law, different animal physics."
+  },
+  {
+   "q": "When should I use Dolphin Ride?",
+   "a": "Gags, vacation myths, dream travel. Skip respectful wildlife coverage."
+  },
+  {
+   "q": "How do I prompt Dolphin Ride for AI image or video?",
+   "a": "Wide water, mounted [Subject], then: Dolphin-ride of [Subject], a body carried by a sea creature, impossible tourism, joy as a gag. For video: [Subject] rides a dolphin through bright water. Face committed. No logos."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/penguin-ride",
+   "title": "Penguin Ride"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/dolphin-ride-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolphin-ride-dolphin-ride-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolphin-ride.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolphin-ride/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/dolphin-ride-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/penguin-ride-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/underwater-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolphin Ride Preset: Definition and Examples",
+  "description": "Dolphin ride, as a dolphin ride preset, is impossible tourism played straight: a body mounted on a sea creature, bright water, honest horizon, splash readable",
+  "og_title": "Dolphin Ride Preset: Definition and Examples"
+ }
+}

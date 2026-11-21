@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "push-in",
+ "path": "/cinematic-techniques/camera-movement/push-in",
+ "title": "Push In",
+ "aliases": [],
+ "definition": "A push in shot moves physically or virtually closer to the subject so size grows because the camera walks. It is a short pressure advance, often so gradual the audience feels the walls close before they notice motion.",
+ "narrative": [
+  "A thought lands. Do not rush it.",
+  "The job is the realization, the lie, the trap, not the display of a rig. Parallax still appears, even if the travel is only a meter, because the station point changes.",
+  "It is the wrong tool when you wanted optical compression from a locked body, and the wrong tool when you wanted a long track into a room as geography. If you add a second flourish, the thought is gone."
+ ],
+ "how": [
+  "Dolly, slider, Steadicam, or virtual camera on the Z axis, usually from medium to medium close-up. Keep the lens fixed so the push is distance, not zoom.",
+  "Tiny parallax is the honesty. Prompt an imperceptibly slow push in, medium into medium close-up, walls closing before the motion is noticed."
+ ],
+ "when": [
+  "Use it when a thought lands and you should not rush it. Concrete beat: a listener understands they are caught, medium to MCU over 6 seconds.",
+  "Do not push in on every line."
+ ],
+ "vs_text": [
+  "A Dolly In names the wheeled support and often travels farther, as geography. A Slow Zoom In never moves the camera, so there is no parallax.",
+  "Push in is the pressure beat: short, physical or virtual, tied to a thought. If the track is a room long, you are dollying."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Slow Zoom In . The tell is enlargement without sliding foreground.",
+  "The fix: translate closer, fixed lens, short path, end on the thought, no extra move."
+ ],
+ "prompt_intro": [
+  "Imperceptibly slow push in on [Subject], the camera closing from medium to medium close-up so gradually the audience feels walls closing before they notice motion. For motion: very slow push in toward [Subject] over 6 seconds, medium into medium close-up."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In",
+   "blurb": "Enter a mind, a room, or a threat. Geography changes because the camera walks."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out",
+   "blurb": "Reveal context, isolation, or a joke that was off-screen."
+  }
+ ],
+ "prompt_example": "Very slow push in toward [Subject] over 6 seconds, medium into medium close-up.",
+ "prompt_video_link": "/ai-video-generator?prompt=Very+slow+push+in+toward+[Subject]+over+6+seconds,+medium+into+medium+close-up.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Silence of the Lambs* uses slow physical approaches so conversations become traps. *The Shining* and *There Will Be Blood* let small advances register as mental weather.",
+  "Use the patience and the parallax, not a particular actor's blocking as a clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Push In in film?",
+   "a": "It is a short, usually slow advance of the camera toward a subject so the frame tightens because the lens occupies a nearer station."
+  },
+  {
+   "q": "Push In vs Dolly In",
+   "a": "Dolly in specifies a wheeled or tracked translation and can be a long geographic enter. Push in is the pressure job: often shorter, sometimes virtual, always tied to a thought landing."
+  },
+  {
+   "q": "When should I use Push In?",
+   "a": "When a realization or trap should close the air around a face. Do not use it as a default on every close-up."
+  },
+  {
+   "q": "How do I prompt Push In for AI image or video?",
+   "a": "Write very slow push in, camera walking closer, medium to MCU, 6 seconds, no optical zoom. Mention slight parallax."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/push-in-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/push-in-push-in-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/push-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/push-in/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-slow-zoom-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/push-in-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Push In Shot: Definition and Examples",
+  "description": "A push in shot moves physically or virtually closer to the subject so size grows because the camera walks. It is a short pressure advance, often so gradual th",
+  "og_title": "Push In Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-zoom-out",
+ "path": "/cinematic-techniques/camera-movement/dolly-zoom-out",
+ "title": "Dolly Zoom Out",
+ "aliases": [],
+ "definition": "A dolly zoom out retreats on wheels while the lens zooms in, the figure shrinking or holding while space yawns. The background stretches away; the face can stay as the room leaves.",
+ "narrative": [
+  "Leave, but keep the face. A hallway that lengthens, a room that becomes a tunnel, a person stranded in stretching space.",
+  "The retreat is physical; the glass fights it so the figure does not simply become a speck. A plain pull-out shrinks everyone honestly.",
+  "A plain zoom-in tightens from sticks. The compound keeps a face in play while geography yawns."
+ ],
+ "how": [
+  "Dolly out along the lens axis while zooming toward a longer focal length, timed so subject size holds or shrinks slowly. Background compresses and stretches away (more telephoto) as you retreat.",
+  "Prompt: Dolly zoom out on [Subject], the figure shrinking or holding while space yawns, a retreat that stretches the room."
+ ],
+ "when": [
+  "Use it to leave a person while keeping their face in the argument, the room stretching. Do not use it as a fancy pull-out for headroom."
+ ],
+ "vs_text": [
+  "Dolly Zoom is the parent. Pull Out retreats with honest perspective.",
+  "Dolly Zoom In approaches with the opposite glass. The out version is the *Vertigo* tower feeling: depth stretching as you leave."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a pull-out. The tell: the person shrinks and the room stays honest.",
+  "The fix: dolly out plus zoom in, background stretching, face held or slowly shrinking."
+ ],
+ "prompt_intro": [
+  "Dolly out, zoom in. Still: Dolly zoom out on [Subject], the figure shrinking or holding while space yawns, a retreat that stretches the room.",
+  "Video: Dolly out while zooming in on [Subject], background stretching away. Both halves required."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+   "title": "Dolly Zoom",
+   "blurb": "A realization that the ground is not stable. Use once."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Dolly out while zooming in on [Subject], background stretching away.",
+ "prompt_video_link": "/ai-video-generator?prompt=Dolly+out+while+zooming+in+on+[Subject],+background+stretching+away.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Poltergeist* stretches a hallway as a retreat that will not release the figure. *Goodfellas* again uses the compound when space should feel wrong.",
+  "Grammar: leave, keep the face, yawn the room."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolly Zoom Out in film?",
+   "a": "A dolly zoom out dollies away while zooming in, so the figure holds or shrinks slowly while the background stretches. The room yawns; the face can stay."
+  },
+  {
+   "q": "Dolly Zoom Out vs Pull Out",
+   "a": "A pull-out retreats with honest perspective and the person simply gets smaller. Dolly zoom out fights the retreat with a zoom-in so space warps."
+  },
+  {
+   "q": "When should I use Dolly Zoom Out?",
+   "a": "Use it to leave someone while keeping their face, the geography stretching. Do not use it for ordinary headroom."
+  },
+  {
+   "q": "How do I prompt Dolly Zoom Out for AI image or video?",
+   "a": "Write dolly out plus zoom in. Example: Dolly zoom out on [Subject], the figure shrinking or holding while space yawns, a retreat that stretches the room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+   "title": "Dolly Zoom"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/dolly-zoom-out-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-zoom-out-dolly-zoom-out-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-zoom-out.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/001-dolly-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dolly-zoom-out-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Zoom Out: Definition and Examples",
+  "description": "A dolly zoom out retreats on wheels while the lens zooms in, the figure shrinking or holding while space yawns. The background stretches away; the face can st",
+  "og_title": "Dolly Zoom Out: Definition and Examples"
+ }
+}

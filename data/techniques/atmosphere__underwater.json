@@ -1,0 +1,127 @@
+{
+ "category": "atmosphere",
+ "slug": "underwater",
+ "path": "/cinematic-techniques/atmosphere/underwater",
+ "title": "Underwater",
+ "aliases": [],
+ "definition": "Underwater cinematography leaves air: the camera is in water, so caustics, buoyancy, and a missing horizon rewrite every edge. The medium is the matter; particles are silt and bubbles, and bodies move as if the world had gone slow without a slow-motion shutter.",
+ "narrative": [
+  "Hair and cloth delay. Light arrives as moving lattice from a surface that is now a ceiling.",
+  "There is no standing horizon, only up toward silver and down toward dark. Leave air.",
+  "Use it when the scene is actually submerged: a pool, a sea, a tank, a flood. It is the wrong tool when you only want grace: dry Slow Motion with a blue grade is a lie, and it shows in hair that still falls at air speed.",
+  "It is the wrong tool when the story is on the swell with a sky: that is Ocean . Color dies with depth (reds first).",
+  "If the red dress is still loud at ten meters, you stayed in air."
+ ],
+ "how": [
+  "Put the lens in a housing in water (or a convincing tank). Expose for caustics from the real sun or a hard source through the surface.",
+  "Let bubbles and silt backlight. Wardrobe and hair must float.",
+  "Camera moves fight drag; they read slower. Prompt: underwater of [Subject], caustics, muffled space, hair and cloth in slow water, a world without horizon."
+ ],
+ "when": [
+  "Use it for a dive, a drowning, a creature, a flooded corridor. Do not use it as a look for a dry bedroom.",
+  "If you need the surface and the sky, shoot ocean, then go under for a beat if the story dives."
+ ],
+ "vs_text": [
+  "Ocean is the surface world: swell, horizon, salt light. Atmospheric Haze is air scatter.",
+  "Slow Motion is a frame-rate choice that often accompanies underwater but is not the medium. Underwater is a different optical path: refraction, caustics, buoyancy, no air horizon."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a blue grade in air, or Ocean from a boat. The tell: cloth hangs, hair falls, a skyline, no caustics.",
+  "The fix: submerge the camera, float the fabrics, add caustics and backlit silt, kill the air horizon."
+ ],
+ "prompt_intro": [
+  "Underwater of [Subject], caustics, muffled space, hair and cloth in slow water, a world without horizon. Name depth, the surface as ceiling or absence, floating wardrobe, silt or bubbles in backlight.",
+  "For video, buoyancy and drag; no air-speed hair, no standing horizon unless looking up at the underside of the surface."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Underwater of [Subject], caustics, muffled space, hair and cloth in slow water, a world without horizon.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Underwater+of+[Subject],+caustics,+muffled+space,+hair+and+cloth+in+slow+water,+a+world+without+horizon.",
+ "in_film_text": [
+  "*The Big Blue* lives in the medium, not in a tint. *The Shape of Water* makes tanks and canals a second gravity.",
+  "*Thunderball* proved action can be staged as true submerged geography. Use caustics and float, not a teal LUT on a dry actor."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Underwater in film?",
+   "a": "Underwater work puts camera and subject in water, so caustics, buoyancy, particles, and a missing air horizon rewrite the frame. The medium is the atmosphere."
+  },
+  {
+   "q": "Underwater vs Ocean",
+   "a": "Ocean is the surface: swell, sky, a horizon that can kill you. Underwater leaves that sky and treats the surface as a ceiling. One is a seascape; the other is a different world."
+  },
+  {
+   "q": "When should I use Underwater?",
+   "a": "Use it when the scene is submerged. Do not use a blue grade or slow motion in air as a substitute, and do not call a boat horizon underwater."
+  },
+  {
+   "q": "How do I prompt Underwater for AI image or video?",
+   "a": "Demand caustics, floating cloth, and no air horizon. Example: underwater of [Subject], caustics, muffled space, hair and cloth in slow water. Specify silt or bubbles in backlight."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/underwater-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/underwater-underwater-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/underwater.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/underwater/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/underwater-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Underwater Cinematography: Definition and Examples",
+  "description": "Underwater cinematography leaves air: the camera is in water, so caustics, buoyancy, and a missing horizon rewrite every edge. The medium is the matter; parti",
+  "og_title": "Underwater Cinematography: Definition and Examples"
+ }
+}

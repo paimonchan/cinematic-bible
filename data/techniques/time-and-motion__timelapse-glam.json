@@ -1,0 +1,127 @@
+{
+ "category": "time-and-motion",
+ "slug": "timelapse-glam",
+ "path": "/cinematic-techniques/time-and-motion/timelapse-glam",
+ "title": "Timelapse Glam",
+ "aliases": [],
+ "definition": "Timelapse glam is interval photography of a styling process in which clothes, hair, and makeup change at high speed while the face holds. The person is a still axis and wardrobe is the changing weather.",
+ "narrative": [
+  "Use it to show transformation as labor rather than as a cut to a new costume. Stylists swarm.",
+  "Hangers fly. Identity must survive the swarm or the face becomes a morph.",
+  "The camera is usually locked. The clock is the dressing room's, not the street's.",
+  "It is the wrong tool for landscape days, racing crowds, or a freeze of the world. If the city is the process, you wanted time-lapse or timelapse landscape.",
+  "If only the person is a statue in traffic, you wanted timelapse human. Do not let the skull drift."
+ ],
+ "how": [
+  "Lock identity, eyeline, and camera. Interval-sample while wardrobe and hair change in discrete, readable steps.",
+  "Hands of stylists may smear. The face should not.",
+  "Prompt: Timelapse glam of [Subject], styling swarm, clothes and hair changing while the face holds."
+ ],
+ "when": [
+  "Use it when a look is assembled in public, such as a held face while stylists swap dresses at interval speed. Do not use it to time-lapse a skyline."
+ ],
+ "vs_text": [
+  "This is a specialty of Time-Lapse , not a Glam lighting pattern alone. Timelapse Human holds a person while a crowd races.",
+  "Timelapse Landscape holds geography while weather races. A montage of costume changes with cuts is editing, not interval sampling."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a costume Montage or a face morph. The tell is a changing skull, or a city time-lapse with no styling work.",
+  "Fix: hold identity and camera, interval the wardrobe, keep stylist hands as the swarm."
+ ],
+ "prompt_intro": [
+  "Lock the face, accelerate the styling. Still: one held identity with evidence of process (hands, garments in mid-swap).",
+  "Video: Time-lapse around a still [Subject] as stylists and wardrobe change at high speed. Same skull, same eyeline, clothes as weather, no identity morph."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam",
+   "blurb": "Sell the face."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Time-lapse around a still [Subject] as stylists and wardrobe change at high speed.",
+ "prompt_video_link": "/ai-video-generator?prompt=Time-lapse+around+a+still+[Subject]+as+stylists+and+wardrobe+change+at+high+speed.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Vogue transformation films and fashion-week process pieces are the native grammar. Music videos use interval wardrobe bursts on a held star.",
+  "Feature films more often cut montages. If you need a narrative cousin, think process, not a copied title sequence."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Timelapse Glam in film?",
+   "a": "Timelapse glam interval-samples a styling session so clothes and hair change quickly while the face remains a stable identity."
+  },
+  {
+   "q": "Timelapse Glam vs Time-Lapse",
+   "a": "Time-lapse is the parent interval method. Timelapse glam restricts it to a held person whose wardrobe and hair are the changing weather."
+  },
+  {
+   "q": "When should I use Timelapse Glam?",
+   "a": "When transformation is the beat and should be seen as process: a look assembled, not a cut to a new costume."
+  },
+  {
+   "q": "How do I prompt Timelapse Glam for AI image or video?",
+   "a": "Write a still face, a styling swarm, and clothes changing at high speed. Lock identity. Forbid morphing skulls and city-only lapses."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/04-timelapse-glam-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/timelapse-glam-04-timelapse-glam-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/timelapse-glam.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/timelapse-glam/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/04-timelapse-glam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Timelapse Glam: Definition and Examples",
+  "description": "Timelapse glam is interval photography of a styling process in which clothes, hair, and makeup change at high speed while the face holds. The person is a stil",
+  "og_title": "Timelapse Glam: Definition and Examples"
+ }
+}

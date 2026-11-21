@@ -1,0 +1,152 @@
+{
+ "category": "effects",
+ "slug": "double-exposure",
+ "path": "/cinematic-techniques/effects/double-exposure",
+ "title": "Double Exposure",
+ "aliases": [
+  "Cloning",
+  "Split matte",
+  "Superimposition"
+ ],
+ "definition": "Double exposure in double exposure film combines two or more image records on one frame, in camera by winding back, optically in a printer, or digitally as an additive composite. Both pictures occupy the same emulsion or file unless a matte fully holds one off.",
+ "narrative": [
+  "A face in a city. A ghost in rain.",
+  "Fireplace flames laid over a locked interior. Two times share density.",
+  "The result can be lyrical (memory, a second self) or purely practical (an element you could not shoot with the first pass). Use it when two records should coexist: a thought over a room, a spirit over a landscape, fire added later.",
+  "Superimposition is the family. Actor doubling with a split matte is one application, not the whole technique.",
+  "It is the wrong tool when you need two solid bodies that occlude each other, cast contact shadows, and pass objects. That is duplication or a split-matte composite, not a ghosted overlay.",
+  "It is also the wrong tool when a dissolve would carry you from one time to the next instead of stacking them."
+ ],
+ "how": [
+  "In camera: expose, matte off part of the gate or shoot a full overlay, rewind, expose again with matched lighting. Optically: bi-pack or printer pass.",
+  "Digitally: additive mix or screened layers, or a hard split matte for twins. Lock the camera unless both passes share motion control.",
+  "Prompt two named images sharing one frame, optical overlay, not a hard cut and not a morph."
+ ],
+ "when": [
+  "A face superimposed over rain-soaked rooftops so memory and place occupy one still. Do not use a translucent overlay when two twins must sit at one table and pour tea."
+ ],
+ "vs_text": [
+  "Dissolve is a temporal crossfade from shot A to shot B. Double exposure holds both at once.",
+  "Duplication makes two solid performances of the same body in one space, usually with mattes, not ghosts. Morph interpolates geometry from one form into another.",
+  "Overlay is not transformation. Match Cut joins two shots.",
+  "Double exposure never cuts."
+ ],
+ "mistakes": [
+  "Wrong cousin: dissolve, morph, or twin duplication. Tell: one image simply fades into the next, or two solid people with no shared density, or a face melting into a building.",
+  "Fix: keep both images present, set opacity or a matte on purpose, and decide whether the second pass is ghost or solid."
+ ],
+ "prompt_intro": [
+  "Name both records and the mix. Example: Double exposure of [Subject] overlaid with a second named image, faces in cities, a ghost in rain, optical composite in camera, both exposures visible, not a morph and not a split-screen join."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve",
+   "blurb": "Memory, passage, or a gentle death of a scene."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A woman argues with an identical version of herself across a kitchen table. Generate each performance as a separate plate from the same locked camera and clean kitchen reference. Match eyelines and timing; keep their silhouettes separate. Composite them together with consistent shadows and no identity blending.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+woman+argues+with+an+identical+version+of+herself+across+a+kitchen+table.+Generate+each+performance+as+a+separate+plate+from+the+same+locked+camera+and+clean+kitchen+reference.+Match+eyelines+and+timing;+keep+their+silhouettes+separate.+Composite+them+together+with+consistent+shadows+and+no+identity+blending.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Persona* stacks faces until identity is a density problem. *The Tree of Life* lays memory over photographed nature.",
+  "*The Shining* adds fireplace flames with a separate exposure. *The Parent Trap* and *Adaptation* use related splitting and doubling when two bodies must coexist, which is the cousin, not the same overlay."
+ ],
+ "scenes": [
+  {
+   "film": "The Parent Trap",
+   "year": "1961",
+   "note": "The same performer appears as both twins in shared compositions.",
+   "image": ""
+  },
+  {
+   "film": "Adaptation",
+   "year": "2002",
+   "note": "Charlie and Donald occupy the same scenes.",
+   "image": ""
+  },
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "Fireplace flames were added with a separate exposure.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is double exposure in film?",
+   "a": "Two image records combined on one frame, in camera, in an optical printer, or digitally. Elements shot at different times appear together."
+  },
+  {
+   "q": "Double exposure vs dissolve",
+   "a": "A dissolve is a transition that leaves shot A for shot B. A double exposure is a stack: both pictures remain visible in the same frame."
+  },
+  {
+   "q": "When should I use double exposure?",
+   "a": "When two times, two selves, or two elements should occupy one image. Do not use it when you need two solid, occluding bodies."
+  },
+  {
+   "q": "How do I prompt double exposure for AI image or video?",
+   "a": "Name both images, say optical overlay or in-camera double exposure, and specify whether the second pass is translucent or matted. Ban morph and hard split-screen unless that is the job."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/double-exposure.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/double-exposure/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Double Exposure Film: Definition and Examples",
+  "description": "Double exposure in double exposure film combines two or more image records on one frame, in camera by winding back, optically in a printer, or digitally as an",
+  "og_title": "Double Exposure Film: Definition and Examples"
+ }
+}

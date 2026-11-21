@@ -1,0 +1,129 @@
+{
+ "category": "effects",
+ "slug": "focus-change",
+ "path": "/cinematic-techniques/effects/focus-change",
+ "title": "Focus Change",
+ "aliases": [],
+ "definition": "Focus change cinematography jumps or slides the plane of sharpness to a new fact, a rack without apology. The mid-blur is short, and the new plane owns the shot as soon as it lands.",
+ "narrative": [
+  "A glass goes soft. A face snaps true.",
+  "Attention relocates. Use it when the point is the new owner of the frame, not the poetry of traveling blur.",
+  "It is the wrong tool if you need to watch the plane walk slowly through a room, or if both planes must stay sharp. A lyric travel is a focal shift.",
+  "A two-mark textbook pull is a rack focus. This is the discrete change."
+ ],
+ "how": [
+  "Keep the camera locked or nearly so. Depth of field is shallow.",
+  "The follow-focus snaps or hard-slides from distance A to B. Do not linger in the mush.",
+  "End sharp on the new subject. A 75mm to 100mm makes the jump brutal.",
+  "A wider lens makes it weaker. Prompt a focus change on the subject: the plane of sharpness jumping or sliding to a new fact.",
+  "For video, focus changes from one plane onto the subject or away."
+ ],
+ "when": [
+  "Use it for the beat when a clue, a gun, or an eavesdropper must steal the shot at once. Do not use it as a slow search through several planes."
+ ],
+ "vs_text": [
+  "Focal Shift is the traveling plane as the event, including slow and multiple racks. Focus change is the relocate, jump or hard slide.",
+  "Rack Focus is the measured two-mark procedure. This one does not apologize for the snap."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a slow Focal Shift or a cut. The tell is a long mushy travel, or a hard cut that never pulled.",
+  "The fix is one shallow field, a snap or hard slide, a new sharp owner."
+ ],
+ "prompt_intro": [
+  "Focus change on [Subject], the plane of sharpness jumping or sliding to a new fact, a rack without apology. Video: Focus changes from one plane onto [Subject] or away from them.",
+  "Name both planes and that the mid-blur is brief."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/focal-shift",
+   "title": "Focal Shift",
+   "blurb": "Change who owns the shot without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus",
+   "blurb": "Change who owns the shot without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Focus changes from one plane onto [Subject] or away from them.",
+ "prompt_video_link": "/ai-video-generator?prompt=Focus+changes+from+one+plane+onto+[Subject]+or+away+from+them.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Graduate* still supplies the grammar of attention changing by focus, here read as a harder hand-off. *There Will Be Blood*'s interiors let sharpness relocate inside a held composition.",
+  "Same films as the cousin pulls, different timing. Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is focus change in film?",
+   "a": "A focus change jumps or slides the plane of sharpness to a new fact during the shot. Attention relocates without a cut, and the mid-blur does not linger."
+  },
+  {
+   "q": "Focus change vs focal shift",
+   "a": "A focal shift treats the travel of the plane as the sentence, slow or chained. A focus change is the discrete relocate: jump or hard slide, new fact in charge."
+  },
+  {
+   "q": "When should I use focus change?",
+   "a": "Use it when a new plane must steal the shot at once. Skip it when you want to watch blur walk, or when both subjects must stay sharp."
+  },
+  {
+   "q": "How do I prompt focus change for AI image or video?",
+   "a": "Write Focus change on [Subject], the plane of sharpness jumping or sliding to a new fact. Name the two planes. For video, change focus onto the subject or away, mid-blur short."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/focal-shift",
+   "title": "Focal Shift"
+  },
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/focus-change-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/focus-change-focus-change-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/focus-change.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/focus-change/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/053-rack-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/focal-shift-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/focus-change-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Focus Change Cinematography: Definition and Examples",
+  "description": "Focus change cinematography jumps or slides the plane of sharpness to a new fact, a rack without apology. The mid-blur is short, and the new plane owns the sh",
+  "og_title": "Focus Change Cinematography: Definition and Examples"
+ }
+}

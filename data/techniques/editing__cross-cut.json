@@ -1,0 +1,150 @@
+{
+ "category": "editing",
+ "slug": "cross-cut",
+ "path": "/cinematic-techniques/editing/cross-cut",
+ "title": "Cross-Cutting",
+ "aliases": [
+  "Misleading cross-cut",
+  "Wrong-door suspense"
+ ],
+ "definition": "Cross-cutting alternates two or more locations or action lines, often implying they are happening at the same time. Each side of the join is a complete strand; the engine is meanwhile, two clocks racing.",
+ "narrative": [
+  "A baptism in one room. Killings in others.",
+  "The film does not wait for one to finish. It braids them so ritual and murder share a tense.",
+  "Or: a team at a door, a listener at another door, and the cut teaches you they are about to meet until a reverse proves they are not. Use it when simultaneity, comparison, or false geography is the engine.",
+  "It is the wrong tool when you need one compressed idea from unlike images: that is Montage . It is also the wrong tool when two rooms must be visible at once: that is Split Screen .",
+  "Fair misdirection relies on inference. Do not show matching house numbers and then pretend the doors were different."
+ ],
+ "how": [
+  "Shoot each line so it can be interrupted: clear geography, readable time of day or clock, compatible but not identical details if you plan a wrong-door surprise. Alternate with tightening duration if you want the clocks to race.",
+  "Sound can bleed across (a bell, a vow) to bind the lines. Prompt: cross-cutting between [Subject] and a simultaneous other line, suspense by alternation, two clocks racing."
+ ],
+ "when": [
+  "Use it for a raid versus a doorbell, a ritual versus a crime, dream levels that must tick together. Do not use it to dump unused coverage of one scene.",
+  "If there is no second clock, you are just cutting."
+ ],
+ "vs_text": [
+  "Montage collides images to make an argument or to compress months; cross-cutting keeps parallel actions alive. A Smash Cut is one contrast join, not a braid.",
+  "Split Screen shows both lines at once instead of alternating. An L-cut lets sound from one line sit on the picture of the other without changing the picture's location."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Montage (idea by collision) or Split Screen (both at once). The tell: the second line has no clock, or both lines are clearly the same hallway.",
+  "The fix: two geographies, implied simultaneity, a reveal if you are lying about the door."
+ ],
+ "prompt_intro": [
+  "Cross-cutting between [Subject] and a simultaneous other line, suspense by alternation, two clocks racing. Name both geographies, what the viewer is invited to assume, and whether that assumption is true.",
+  "For video, two distinct spaces, alternating shots, tightening duration. Do not morph one room into the other."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/montage",
+   "title": "Montage",
+   "blurb": "You need months in a minute."
+  },
+  {
+   "path": "/cinematic-techniques/editing/smash-cut",
+   "title": "Smash Cut",
+   "blurb": "The next image should hurt."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "Generate A: a team approaches a building and presses a doorbell. Generate B: someone in a similar interior hears a bell and walks toward a door. Intercut as though they connect. Reveal in a wide reverse that B opens to a lone courier at a different address. Keep the earlier shots ambiguous rather than contradictory.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+A:+a+team+approaches+a+building+and+presses+a+doorbell.+Generate+B:+someone+in+a+similar+interior+hears+a+bell+and+walks+toward+a+door.+Intercut+as+though+they+connect.+Reveal+in+a+wide+reverse+that+B+opens+to+a+lone+courier+at+a+different+address.+Keep+the+earlier+shots+ambiguous+rather+than+contradictory.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Godfather* baptizes Michael while the rival killings land in other rooms. *The Silence of the Lambs* intercuts an FBI raid with a doorbell, then reveals the geography was wrong.",
+  "*Inception* alternates dream levels so one clock pressures another. Use the braid, not the blocking."
+ ],
+ "scenes": [
+  {
+   "film": "The Silence of the Lambs",
+   "year": "1991",
+   "note": "The FBI raid is intercut with the killer’s doorbell before the geography is revealed.",
+   "image": ""
+  },
+  {
+   "film": "The Godfather",
+   "year": "1972",
+   "note": "The baptism is intercut with the killings of Michael’s rivals.",
+   "image": ""
+  },
+  {
+   "film": "Inception",
+   "year": "2010",
+   "note": "The climax alternates between dream levels.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Cross-Cutting in film?",
+   "a": "Cross-cutting alternates locations or action lines, usually to imply they are simultaneous. Each side of the join is its own strand; the cut says meanwhile."
+  },
+  {
+   "q": "Cross-Cutting vs Montage",
+   "a": "Montage juxtaposes shots to compress time or produce an idea. Cross-cutting keeps two (or more) ongoing actions in play and braids them. One argues; the other races clocks."
+  },
+  {
+   "q": "When should I use Cross-Cutting?",
+   "a": "Use it when two lines must tick together: raid and doorbell, vow and murder, two escapes. Do not use it as a pile of unused singles from one room."
+  },
+  {
+   "q": "How do I prompt Cross-Cutting for AI image or video?",
+   "a": "Name both spaces and the race. Example: Cross-cutting between [Subject] and a simultaneous other line, two clocks racing. Keep the geographies distinct and the assumption of contact clear."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/montage",
+   "title": "Montage"
+  },
+  {
+   "path": "/cinematic-techniques/editing/smash-cut",
+   "title": "Smash Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/111-cross-cutting-between-converging-actions-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cross-cut-111-cross-cutting-between-converging-actions-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/cross-cut.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cross-cut/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/111-cross-cutting-between-converging-actions-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/114-elliptical-montage-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/165-smash-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cross Cutting: Definition and Examples",
+  "description": "Cross-cutting alternates two or more locations or action lines, often implying they are happening at the same time. Each side of the join is a complete strand",
+  "og_title": "Cross Cutting: Definition and Examples"
+ }
+}

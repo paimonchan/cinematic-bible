@@ -1,0 +1,145 @@
+{
+ "category": "editing",
+ "slug": "fade",
+ "path": "/cinematic-techniques/editing/fade",
+ "title": "Fade In / Fade Out",
+ "aliases": [
+  "Fade-out",
+  "Punctuation through absence"
+ ],
+ "definition": "A fade in or fade out takes the picture to or from a uniform field of black or color, rather than handing the frame straight to another visible scene. One side of the join is a world; the other side is absence, sleep, death, or a chapter break.",
+ "narrative": [
+  "The room goes. Red remains, or black does, long enough to feel like a closed book.",
+  "Then another room is born from the same field. A fade is punctuation, not a mix of two stories.",
+  "Use it when a scene is a chapter, when consciousness drops, or when you want a pause the audience can rest in. It is the wrong tool for a gentle bleed between two images that should both stay present: that is a Dissolve .",
+  "It is also the wrong tool if you only want to point at a face inside a shrinking circle: that is an Iris . A fade does not automatically mean a long period has passed.",
+  "Sound that continues over black can mean a second of unconsciousness. Sound that dies with the picture can mean an ending."
+ ],
+ "how": [
+  "Reduce the picture to a field (or raise a picture out of one). Choose black for neutral chaptering, or a color (deep red, white) when the field itself should feel like a mood.",
+  "Coordinate whether sound survives the empty picture. Do not fill the room with fog or smoke to fake a fade; the image must leave, not get weather.",
+  "Prompt: fade to or from black around [Subject], chapter punctuation, sleep, death, or the start of a world."
+ ],
+ "when": [
+  "Use it to open a film, close an act, or mark a blackout of awareness. Do not use it between every scene in a contemporary dialogue piece unless you want a period cadence.",
+  "If two pictures should overlap, dissolve."
+ ],
+ "vs_text": [
+  "A Dissolve overlaps two scenes; a fade empties the frame first. An Iris is a moving mask that points at a detail while the rest goes black, not a full-field fade.",
+  "A Wipe keeps both pictures alive, divided by a traveling edge. Vignette is optical falloff on a living image, not a transition."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dissolve (two pictures mixed) or fog as a fake fade. ' The fix: go to a uniform field, hold it, then let the next scene emerge.",
+  "No overlap, no weather."
+ ],
+ "prompt_intro": [
+  "Fade to or from black around [Subject], chapter punctuation, sleep, death, or the start of a world. Name the field color if it is not black.",
+  "For video, specify whether sound dies with the picture or hangs over the empty field. Do not describe smoke filling the room."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve",
+   "blurb": "Memory, passage, or a gentle death of a scene."
+  },
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris",
+   "blurb": "Point with the mask itself."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "A woman closes her eyes in a quiet room. Fade the image slowly into deep dark red while the room’s ticking continues for one second, then stops. Hold the empty color field before the next scene. Produce the fade and sound timing in post, not as red smoke filling the room.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+woman+closes+her+eyes+in+a+quiet+room.+Fade+the+image+slowly+into+deep+dark+red+while+the+room%E2%80%99s+ticking+continues+for+one+second,+then+stops.+Hold+the+empty+color+field+before+the+next+scene.+Produce+the+fade+and+sound+timing+in+post,+not+as+red+smoke+filling+the+room.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Cries and Whispers* uses red fields as emotional punctuation between rooms and crises. *1917* uses a blackout to separate lapse and return of consciousness.",
+  "Classical studio films chapter with fades to black as a default. Borrow the pause, not a tint as a trademark."
+ ],
+ "scenes": [
+  {
+   "film": "Cries and Whispers",
+   "year": "1972",
+   "note": "Red transitions give the film a distinctive emotional punctuation.",
+   "image": ""
+  },
+  {
+   "film": "1917",
+   "year": "2019",
+   "note": "A blackout separates the protagonist’s lapse and return of consciousness.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Fade In / Fade Out in film?",
+   "a": "A fade takes the image to or from a uniform black or color field. One side of the join is a scene; the other is absence, not another picture mixed on top."
+  },
+  {
+   "q": "Fade In / Fade Out vs Dissolve",
+   "a": "A dissolve overlaps two shots so both are visible at once. A fade inserts a field of black or color between worlds. Dissolve bleeds; fade punctuates."
+  },
+  {
+   "q": "When should I use Fade In / Fade Out?",
+   "a": "Use it for chapter breaks, openings, endings, sleep, or a loss of consciousness. Do not use it as a blend between two images that should share the frame."
+  },
+  {
+   "q": "How do I prompt Fade In / Fade Out for AI image or video?",
+   "a": "Name the subject and the field. Example: Fade to or from black around [Subject], chapter punctuation. Say whether sound continues over the empty field, and do not fake it with smoke."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/dissolve",
+   "title": "Dissolve"
+  },
+  {
+   "path": "/cinematic-techniques/editing/iris",
+   "title": "Iris"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/103-fade-to-a-field-of-black-or-color-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fade-103-fade-to-a-field-of-black-or-color-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fade.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fade/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/102-dissolve-and-temporal-layering-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/103-fade-to-a-field-of-black-or-color-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/104-iris-opening-or-closing-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fade In Fade Out: Definition and Examples",
+  "description": "A fade in or fade out takes the picture to or from a uniform field of black or color, rather than handing the frame straight to another visible scene. One sid",
+  "og_title": "Fade In Fade Out: Definition and Examples"
+ }
+}

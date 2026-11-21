@@ -1,0 +1,123 @@
+{
+ "category": "color",
+ "slug": "desaturation",
+ "path": "/cinematic-techniques/color/desaturation",
+ "title": "Desaturation",
+ "aliases": [],
+ "definition": "Desaturation in desaturated cinematography reduces color intensity while leaving hue present. The world is wintered or dusted; leftover accents still speak, but chroma is no longer loud.",
+ "narrative": [
+  "Drain the world without going fully mono. A grey-green England, a dusty border, a road the color of ash: emotion sits in whatever hue remains, a red taillight or a pale face.",
+  "The audience feels the withholding. It is the wrong tool when you needed silver density and harsh highlights.",
+  "That is Bleach Bypass . It is the wrong tool when hue should be gone entirely ( Monochrome ) or when feeling should be louder than fact ( Hyper-Saturation ).",
+  "A teal-orange split can coexist with moderate saturation; do not confuse a complementary grade with a drain."
+ ],
+ "how": [
+  "Pull global chroma down, then decide which accents survive (a practical, a costume, blood). Keep contrast independent: desaturation is not automatically high contrast.",
+  "Skin should stay identifiable as skin, just quieter. Prompt: Desaturated palette on [Subject], chroma pulled back, dusty, wintered, emotion in leftover color accents."
+ ],
+ "when": [
+  "Use it to drain the world without going fully mono: a refugee road, a winter city, a moral hangover. Do not use it as bleach-bypass, and do not desaturate until nothing but grey remains unless you meant monochrome."
+ ],
+ "vs_text": [
+  "Bleach Bypass adds silver contrast and metallic mids on top of a drain. Monochrome is zero chroma.",
+  "Cool Blue is a hue family, which may still be saturated. Hyper-Saturation is the opposite lever."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bleach Bypass or Monochrome . The tell is metallic packed blacks with harsh grain, or zero hue.",
+  "Fix: quieter chroma, identifiable leftover color, contrast set independently of the drain."
+ ],
+ "prompt_intro": [
+  "Pull chroma, keep accents. Desaturated palette on [Subject], chroma pulled back, dusty, wintered, emotion in leftover color accents.",
+  "Name the one leftover hue if there is one. Do not write bleach-bypass silver, and do not go fully black and white."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  },
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue",
+   "blurb": "Cold institutions, night, or alienation."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Desaturated palette on [Subject], chroma pulled back, dusty, wintered, emotion in leftover color accents.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Desaturated+palette+on+[Subject],+chroma+pulled+back,+dusty,+wintered,+emotion+in+leftover+color+accents.",
+ "in_film_text": [
+  "*Children of Men* winters a near-future England so leftover color hurts. *Sicario* dusts the border until chroma is a ration.",
+  "*The Road* goes further, almost ash. Grammar of withheld hue, not a copied sky."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is desaturation in film?",
+   "a": "It is a reduction of color intensity with hue still present. The image looks dusty or wintered, and leftover accents carry what emotion remains."
+  },
+  {
+   "q": "Desaturation vs Bleach Bypass",
+   "a": "Desaturation is a chroma lever. Bleach bypass is silver retention: denser contrast, metallic highlights, crushed color as a system. You can desaturate gently without that density."
+  },
+  {
+   "q": "When should I use desaturation?",
+   "a": "Use it when the world should be drained but not drawn in grey ink. Skip it for merciless silver processes and for loud, lacquered color."
+  },
+  {
+   "q": "How do I prompt desaturation for AI image or video?",
+   "a": "Write: Desaturated palette on [Subject], chroma pulled back, dusty, wintered, emotion in leftover color accents. Forbid full monochrome and bleach-bypass metal."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  },
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/desaturation.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/desaturation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Desaturated Cinematography: Definition and Examples",
+  "description": "Desaturation in desaturated cinematography reduces color intensity while leaving hue present. The world is wintered or dusted; leftover accents still speak, b",
+  "og_title": "Desaturated Cinematography: Definition and Examples"
+ }
+}

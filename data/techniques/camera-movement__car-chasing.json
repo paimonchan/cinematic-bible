@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "car-chasing",
+ "path": "/cinematic-techniques/camera-movement/car-chasing",
+ "title": "Car Chasing",
+ "aliases": [],
+ "definition": "Car chase cinematography covers pursuit from a second vehicle, matching speed, the road as the set. Two machines stay in a line of action; this is the hunter's lens, not a locked interior.",
+ "narrative": [
+  "Two machines, one argument. The camera is in the chasing car, or in a picture car matching the pair.",
+  "Trees, lamps, and lane lines shear because both vehicles are moving. A parked conversation does not need it.",
+  "Two cars in a lot is not a chase. Do not cut to a drone unless you mean aerial; the grammar here is matching speed from another machine."
+ ],
+ "how": [
+  "Process trailer, chase vehicle, or a matched virtual path. Long lens compresses the gap; wide includes both machines and the road.",
+  "Keep a line of action. Prompt: Car-chase coverage of [Subject], pursuit from a second vehicle, matching speed, road as the set."
+ ],
+ "when": [
+  "Use it for pursuit. Do not use it for a single parked car."
+ ],
+ "vs_text": [
+  "Road Rush is ground-level asphalt as the subject. Buckle Up is inside one cabin.",
+  "Tracking Shot can follow a person on foot; here the path is a road and the subject is a vehicle being hunted."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a beauty pass of one car. The tell: no second machine, no smear, no line of action.",
+  "The fix: pursuit from another vehicle, matching speed, something in the world streaking."
+ ],
+ "prompt_intro": [
+  "Two vehicles, matched speed. Still: Car-chase coverage of [Subject], pursuit from a second vehicle, matching speed, road as the set.",
+  "Video: Camera pursues [Subject] from another vehicle, matching speed, road parallax. Keep both machines in a relationship.",
+  "Forbid a parking-lot still."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/road-rush",
+   "title": "Road Rush",
+   "blurb": "The road is the subject."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/buckle-up",
+   "title": "Buckle Up",
+   "blurb": "The car is the tripod."
+  }
+ ],
+ "prompt_example": "Camera pursues [Subject] from another vehicle, matching speed, road parallax.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+pursues+[Subject]+from+another+vehicle,+matching+speed,+road+parallax.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Mad Max: Fury Road* keeps pursuing machines in relationship while desert tears past. *The French Connection* argues with a train from a car.",
+  "Grammar: matching speed, two machines."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Car Chasing in film?",
+   "a": "Car chasing is coverage of pursuit from a second vehicle at matching speed, with the road as the set and two machines in one argument."
+  },
+  {
+   "q": "Car Chasing vs Buckle Up",
+   "a": "Buckle up is locked inside one cabin. Car chasing is the hunter's lens from another vehicle, keeping a pursuit relationship."
+  },
+  {
+   "q": "When should I use Car Chasing?",
+   "a": "Use it when two machines are in pursuit. Do not use it for a parked talk or a single-car product pass."
+  },
+  {
+   "q": "How do I prompt Car Chasing for AI image or video?",
+   "a": "Write pursuit from a second vehicle and matching speed. Example: Car-chase coverage of [Subject], pursuit from a second vehicle, matching speed, road as the set."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/road-rush",
+   "title": "Road Rush"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/buckle-up",
+   "title": "Buckle Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/car-chasing-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/car-chasing-car-chasing-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/car-chasing.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/car-chasing/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/buckle-up-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/car-chasing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/road-rush-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Car Chase Cinematography: Definition and Examples",
+  "description": "Car chase cinematography covers pursuit from a second vehicle, matching speed, the road as the set. Two machines stay in a line of action; this is the hunter'",
+  "og_title": "Car Chase Cinematography: Definition and Examples"
+ }
+}

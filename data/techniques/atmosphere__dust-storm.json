@@ -1,0 +1,125 @@
+{
+ "category": "atmosphere",
+ "slug": "dust-storm",
+ "path": "/cinematic-techniques/atmosphere/dust-storm",
+ "title": "Dust and Sand",
+ "aliases": [],
+ "definition": "Dust and sand as weather is mineral grit driven by wind until the sun is a dull coin and figures become silhouettes. The land attacks: particles occupy near air, sting highlights, and erase the horizon that Atmospheric Haze would only pale.",
+ "narrative": [
+  "A rider is a cutout. The sun is a disk you can look at.",
+  "Grit crawls across metal and teeth. This is not a poetic far ridge.",
+  "This is the ground in the lungs. Use it when the environment is an antagonist: border desert, convoy, siege.",
+  "It is the wrong tool when you only need paler mountains behind a sharp hero ( Atmospheric Haze ). It is the wrong tool when the particles hang in a quiet indoor shaft ( Dust Motes ).",
+  "Hard Light through a storm becomes a brown disk; do not keep a crisp white sun and a clean face unless the storm is still on the way."
+ ],
+ "how": [
+  "Fill near and mid air with wind-driven particulates (fuller's earth, practical sand, or digital grit) so contrast collapses at working distance. Keep a strong directional wind.",
+  "Backlight or sun-through-dust to silhouette. Let highlights on skin and vehicles pick up specks.",
+  "Prompt: dust or sandstorm wrapping [Subject], sun as a dull coin, silhouettes, grit in the highlights."
+ ],
+ "when": [
+  "Use it for an ambush, a crossing, a road that should be unsurvivable. Do not use it as a warm grade on a calm dune.",
+  "If flags hang limp and pores are clean, there is no storm."
+ ],
+ "vs_text": [
+  "Atmospheric Haze is calm aerial perspective over kilometers, subject still sharp. Fog is water, grey-white, little wind required.",
+  "Smoke has a fire source. Hard Light is the sun's character; in a storm that sun is filtered.",
+  "Dust-storm is mineral, windy, and near."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Atmospheric Haze (sharp rider, paler citadel) or a brown grade. The tell: clean pores, limp flags, a white sun, crisp horizon.",
+  "The fix: wind, near-air grit, silhouettes, a dull solar disk, specks on highlights."
+ ],
+ "prompt_intro": [
+  "Dust or sandstorm wrapping [Subject], sun as a dull coin, silhouettes, grit in the highlights. Name wind direction, reduced visibility, and dirty speculars on skin and metal.",
+  "For video, horizontal grit, flapping cloth, no calm air, no sharp far town unless it is a brief hole in the storm."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Dust or sandstorm wrapping [Subject], sun as a dull coin, silhouettes, grit in the highlights, Sicario weather.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dust+or+sandstorm+wrapping+[Subject],+sun+as+a+dull+coin,+silhouettes,+grit+in+the+highlights,+Sicario+weather.",
+ "in_film_text": [
+  "*Sicario* lets desert particulate erase edges and turn daylight hostile. *Mad Max: Fury Road* drives through walls of grit and sun as a coin.",
+  "*Lawrence of Arabia* also uses blowing sand as an attack, not only distant haze. Use wind and near opacity, not a tan LUT."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dust and Sand in film?",
+   "a": "Dust and sand as a storm is wind-driven mineral in the air, dense enough to silhouette figures and turn the sun into a dull coin. The land occupies the near optical path."
+  },
+  {
+   "q": "Dust and Sand vs Atmospheric Haze",
+   "a": "Haze pales far planes and leaves the subject sharp. A dust storm attacks the near ground, reduces visibility, and needs wind. One is distance; the other is an assault."
+  },
+  {
+   "q": "When should I use Dust and Sand?",
+   "a": "Use it when the land should attack: crossings, convoys, sieges. Do not use it as a warm filter on a still desert portrait."
+  },
+  {
+   "q": "How do I prompt Dust and Sand for AI image or video?",
+   "a": "Ask for wind-driven grit and a dull sun. Example: dust or sandstorm wrapping [Subject], sun as a dull coin, silhouettes, grit in the highlights. Demand dirty air at working distance."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dust-storm.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dust-storm/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Dust Storm Cinematography: Definition and Examples",
+  "description": "Dust and sand as weather is mineral grit driven by wind until the sun is a dull coin and figures become silhouettes. The land attacks: particles occupy near a",
+  "og_title": "Dust Storm Cinematography: Definition and Examples"
+ }
+}

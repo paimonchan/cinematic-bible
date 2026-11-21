@@ -1,0 +1,131 @@
+{
+ "category": "camera-movement",
+ "slug": "walk-and-talk",
+ "path": "/cinematic-techniques/camera-movement/walk-and-talk",
+ "title": "Walk and Talk",
+ "aliases": [
+  "follow shot",
+  "lead shot",
+  "side-follow",
+  "chase shot",
+  "walk-and-talk"
+ ],
+ "definition": "A walk and talk shot moves with speaking people, camera leading or flanking at medium, so information and geography travel together. Architecture flows while a moving two-shot (or a moving single with interruptions) carries the dialogue.",
+ "narrative": [
+  "Talk does not pause for a room, and the room does not pause for talk. Doorways, extras, and turning corners become the punctuation of the lines.",
+  "The job is coverage of conversation in motion, not a silent hunt. It is the wrong tool for a chase with no words, and the wrong tool for a seated interrogation.",
+  "If nobody is walking while talking, it is just a track."
+ ],
+ "how": [
+  "Steadicam or gimbal, often leading, sometimes flanking. Hold a moving medium, shoulder height, leave headroom for doorways.",
+  "Recorders and extras must be blocked as part of the path. Prompt walk-and-talk tracking, camera leading or flanking at medium, architecture flowing, corridor energy."
+ ],
+ "when": [
+  "Use it when information and geography must move together. Concrete beat: two people argue policy while threading a bullpen, never sitting.",
+  "Do not walk-and-talk a scene that wants a table."
+ ],
+ "vs_text": [
+  "Tracking Shot is the broader travel job and may be silent action. A Follow Shot hides faces behind heads.",
+  "Steadicam is the usual support. Walk-and-talk is specifically dialogue plus path: West Wing grammar, not a hammer fight."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a silent Follow Shot or a seated two-shot with a slow Dolly In . The tell is the back of a head, or feet that do not walk.",
+  "The fix: people talking while walking, camera leading or flanking, faces readable, rooms changing."
+ ],
+ "prompt_intro": [
+  "Walk-and-talk tracking of [Subject] in conversation motion, camera leading or flanking at medium, architecture flowing, West Wing corridor energy. For motion: the camera leads [Subject] walking through a space, holding a moving medium two-shot energy even if one figure."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera leads [Subject] walking through a space, holding a moving medium two-shot energy even if one figure.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+leads+[Subject]+walking+through+a+space,+holding+a+moving+medium+two-shot+energy+even+if+one+figure.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The West Wing* made corridor walk-and-talk the series' coverage engine. *The Social Network* uses walking conversation so status and architecture share the lines.",
+  "*Birdman* is a cousin in longer connecting talk. Speech in motion: that is the grammar."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Walk and Talk in film?",
+   "a": "It is moving coverage of conversation: the camera travels with people who are walking while they speak, so the lines and the building unfold together."
+  },
+  {
+   "q": "Walk and Talk vs Tracking Shot",
+   "a": "Tracking can follow a silent walker or a fight. Walk-and-talk requires dialogue in motion, usually as a leading or flanking medium."
+  },
+  {
+   "q": "When should I use Walk and Talk?",
+   "a": "When exposition or argument should happen on the move through a workplace or campus. Do not use it for a still confession."
+  },
+  {
+   "q": "How do I prompt Walk and Talk for AI image or video?",
+   "a": "Write camera leads or flanks [Subject] walking and talking, moving medium, architecture flowing, faces readable. Ban a silent follow from behind."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/walk-and-talk-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/walk-and-talk-walk-and-talk-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/walk-and-talk.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/walk-and-talk/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/walk-and-talk-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Walk And Talk Shot: Definition and Examples",
+  "description": "A walk and talk shot moves with speaking people, camera leading or flanking at medium, so information and geography travel together. Architecture flows while ",
+  "og_title": "Walk And Talk Shot: Definition and Examples"
+ }
+}

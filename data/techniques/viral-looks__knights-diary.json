@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "knights-diary",
+ "path": "/cinematic-techniques/viral-looks/knights-diary",
+ "title": "Knight's Diary",
+ "aliases": [],
+ "definition": "Knight's diary, the medieval diary look, treats the frame as an illuminated page that still has mud on it: gold leaf as light, iron texture, dirt on cloth, a tired face like a saint who has been outside. It is period matter, not a plastic castle fair.",
+ "narrative": [
+  "Quest, confession, a modern person dressed by a medieval grade: gold in the highlights, chain or plate as texture, a shallow interior or a wet field. Agamemnon is antique sun on a king.",
+  "This is the book of the war. It is the wrong tool for clean LARP, shiny swords, and tourist battlements.",
+  "If there is no dirt and no gold, it is just the word medieval."
+ ],
+ "how": [
+  "Eye height, 35mm to 50mm, lock-off. Gold leaf as highlight, not as a filter.",
+  "Hard or hard-soft daylight, mud on cloth, iron that has weight. One figure readable.",
+  "Avoid clean costume steel. Prompt: Knight's-diary image of [Subject], illuminated-manuscript gold, iron, mud, a page from a crusade."
+ ],
+ "when": [
+  "A quest still, a confession, a crusade page that has a living face. Do not use it for a shiny fairground knight."
+ ],
+ "vs_text": [
+  "Agamemnon is bronze dusk and tragic scale under a bad sky. Knight's diary is gold leaf, iron, and mud, manuscript as living picture.",
+  "Hard Light is the lamp. Here the lamp is gold on dirt."
+ ],
+ "mistakes": [
+  "Fantasy stock with shiny swords, or a slide into Agamemnon bruise-dusk. The tell is chrome steel and no dirt.",
+  "Fix it: gold leaf, iron weight, mud, a saint who is tired."
+ ],
+ "prompt_intro": [
+  "Gold, iron, mud, one tired face. Knight's-diary image of [Subject], illuminated-manuscript gold, iron, mud, a page from a crusade.",
+  "Add 35mm lock-off, hard daylight, dirty cloth, gold as highlight, no clean LARP steel."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot",
+   "blurb": "The image should spill."
+  }
+ ],
+ "prompt_example": "Knight's-diary image of [Subject], illuminated-manuscript gold, iron, mud, a page from a crusade.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Knight's-diary+image+of+[Subject],+illuminated-manuscript+gold,+iron,+mud,+a+page+from+a+crusade.",
+ "in_film_text": [
+  "*The Green Knight* puts mud, metal, and uncanny gold around a tired quester. *A Knight's Tale* still has quiet frames of iron and pageantry before the joke.",
+  "Page and mud together. Not a still to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Knight's Diary in film?",
+   "a": "A medieval matter recipe: illuminated gold, iron, mud, a living face on a crusade page. It is texture and light, not a castle establishing shot."
+  },
+  {
+   "q": "Knight's Diary vs Agamemnon",
+   "a": "Agamemnon is bronze sun and a bruise sky. Knight's diary is gold leaf and mud, manuscript logic. Same hunger for antique metal, different page."
+  },
+  {
+   "q": "When should I use Knight's Diary?",
+   "a": "Quest, confession, a period grade on a tired face. Skip clean LARP and shiny swords."
+  },
+  {
+   "q": "How do I prompt Knight's Diary for AI image or video?",
+   "a": "Name iron, mud, and gold as light, then: Knight's-diary image of [Subject], illuminated-manuscript gold, iron, mud, a page from a crusade. Lock the camera. Keep one readable figure."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/knights-diary.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/knights-diary/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Medieval Diary Look: Definition and Examples",
+  "description": "Knight's diary, the medieval diary look, treats the frame as an illuminated page that still has mud on it: gold leaf as light, iron texture, dirt on cloth, a ",
+  "og_title": "Medieval Diary Look: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "aerial-pullback",
+ "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+ "title": "Aerial Pullback",
+ "aliases": [],
+ "definition": "An aerial pullback rises and recedes until a person or building becomes a small mark in a landscape. The move hands the scene from a character to geography, from helicopter or high-drone height rather than from a ground crane.",
+ "narrative": [
+  "Close a chapter. Geography wins.",
+  "The figure remains trackable long enough to prove continuity, then land, city, or army takes the frame. Timing decides whether the feeling is release or erasure.",
+  "It is the wrong tool at the start of a scene that still needs a face, and the wrong tool if a Technocrane's tens of feet would suffice. If you never leave human-scale air, you craned."
+ ],
+ "how": [
+  "Helicopter, high drone, or virtual camera on a rising, receding path. Keep a readable anchor as scale changes.",
+  "Horizon can stay level. Prompt an aerial pullback, camera rising and receding until the figure is a speck in geography, helicopter or high drone grammar."
+ ],
+ "when": [
+  "Use it to close a chapter when geography must win. Concrete beat: a rider on a ridge becoming a mark in a desert.",
+  "Do not pull back if the last frame is still a medium-full of the same person."
+ ],
+ "vs_text": [
+  "A Crane Up starts at human height on an arm and may only reveal a square. An Extreme Long Shot can be a still of that end frame.",
+  "An Aerial Push In is the reverse path, map to person. Aerial pullback is altitude plus retreat until land owns the picture."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Crane Up or a cut to an Extreme Long Shot . The tell is a jib-sized lift, or a jump in scale.",
+  "The fix: continuous rise and recede from altitude, figure remaining trackable, land dominating the end."
+ ],
+ "prompt_intro": [
+  "Aerial pullback from [Subject], camera rising and receding until the figure is a speck in geography, helicopter or high drone grammar, landscape taking the frame. For motion: the camera rises and pulls back from [Subject] until the surrounding landscape dominates."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot",
+   "blurb": "Scale is the emotion."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera rises and pulls back from [Subject] until the surrounding landscape dominates.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+rises+and+pulls+back+from+[Subject]+until+the+surrounding+landscape+dominates.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Lawrence of Arabia* lets desert scale erase and define a figure. *The Lord of the Rings* uses high pullbacks so companies become marks in ranges and plains.",
+  "Grammar of handing a scene to land, not a mountain to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Aerial Pullback in film?",
+   "a": "It is a high camera receding and rising until a person or building becomes small in a landscape, handing the scene to geography."
+  },
+  {
+   "q": "Aerial Pullback vs Crane Up",
+   "a": "Crane up is an arm on the ground, often ending on a city block or a square. Aerial pullback works from helicopter or high-drone height until the map wins."
+  },
+  {
+   "q": "When should I use Aerial Pullback?",
+   "a": "When a chapter should end on land, army, or city rather than on a face. Do not use it as a decorative drone hover."
+  },
+  {
+   "q": "How do I prompt Aerial Pullback for AI image or video?",
+   "a": "Write camera rises and pulls back from [Subject] until landscape dominates, helicopter or high drone, figure remains trackable, then becomes a speck."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/aerial-pullback-025-cosmic-scale-pull-back-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/aerial-pullback.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/aerial-pullback/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Aerial Pullback: Definition and Examples",
+  "description": "An aerial pullback rises and recedes until a person or building becomes a small mark in a landscape. The move hands the scene from a character to geography, f",
+  "og_title": "Aerial Pullback: Definition and Examples"
+ }
+}

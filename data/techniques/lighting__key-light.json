@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "key-light",
+ "path": "/cinematic-techniques/lighting/key-light",
+ "title": "Key Light",
+ "aliases": [],
+ "definition": "A key light in key light cinematography is the principal source that sets the subject's dominant direction, shape, and exposure. Shadows fall away from it; every other light is measured against it.",
+ "narrative": [
+  "Deciding the key is deciding where the world is lit from. A window, a bare bulb, the sun, or a hidden unit standing in for those things will tell the audience what time it is and who is exposed.",
+  "The rest of the plot of the lighting is contrast, color, and whether anyone else gets a face. It is the wrong tool to think of as a product.",
+  "You do not add a key on top of a finished picture. If two equally bright sources fight from opposite sides, you no longer have a key.",
+  "You have cross lighting or a flattened stand-off."
+ ],
+ "how": [
+  "Pick one source and one side. Typical portrait keys sit 30 to 45 degrees off camera and above eye line; a split key sits at 90 degrees; a butterfly key sits on axis and high.",
+  "Hardness follows apparent size: a small distant lamp or noon sun cuts a sharp nose shadow; a large silk or bounce wraps. Color follows the story source: daylight 5600K, tungsten around 3200K, flame nearer 1800K.",
+  "Prompt: Strong directional key light on [Subject] from a single defined source, the brightest light in the frame, shadows placed as composition."
+ ],
+ "when": [
+  "Use it the moment you must say which direction the scene is lit from, for example a don in an office keyed from a high practical. Do not add a second equally bright key on the other cheek."
+ ],
+ "vs_text": [
+  "Fill light only lifts what the key cannot reach. Hard light and soft light are qualities the key can have, not replacements for it.",
+  "Three-point lighting is a system that includes a key. Motivated lighting decides whether that key could exist in the room."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is fill bright enough to become a second key. The tell is two nose highlights and no clear shadow side.",
+  "Fix it by dimming or killing the fill until one direction owns exposure."
+ ],
+ "prompt_intro": [
+  "Name the source and the side before any style word. \" Add height (high, eye, table), hardness, and Kelvin.",
+  "If you only write dramatic lighting, the model invents two keys."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/fill-light",
+   "title": "Fill Light",
+   "blurb": "Control how much of the dark you can still read."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Strong directional key light on [Subject] from a single defined source, the brightest storyteller in the frame, shadows as composition.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Strong+directional+key+light+on+[Subject]+from+a+single+defined+source,+the+brightest+storyteller+in+the+frame,+shadows+as+composition.",
+ "in_film_text": [
+  "*The Godfather* often lets a high, underexposed key leave eyes in wells of shadow. *Apocalypse Now* uses a hard, small key on faces so the jungle night stays black.",
+  "Those films treat the key as the sentence, not as one of three equal lamps."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is key light in film?",
+   "a": "The principal light that defines the subject's dominant direction, shape, and exposure. Other lights are ratios against it."
+  },
+  {
+   "q": "Key light vs fill light",
+   "a": "The key creates the shadow pattern. Fill reduces that contrast without inventing a second dominant direction."
+  },
+  {
+   "q": "When should I use key light?",
+   "a": "Always, in the sense that every lit scene has a brightest story source. Name it first, then decide fill, back, and color."
+  },
+  {
+   "q": "How do I prompt key light for AI image or video?",
+   "a": "State one source, one side, hardness, and color. Example: hard tungsten key from camera left, 45 degrees off axis, no second key."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/fill-light",
+   "title": "Fill Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/key-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/key-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Key Light Cinematography: Definition and Examples",
+  "description": "A key light in key light cinematography is the principal source that sets the subject's dominant direction, shape, and exposure. Shadows fall away from it; ev",
+  "og_title": "Key Light Cinematography: Definition and Examples"
+ }
+}

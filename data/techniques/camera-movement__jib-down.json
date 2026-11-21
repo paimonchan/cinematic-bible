@@ -1,0 +1,128 @@
+{
+ "category": "camera-movement",
+ "slug": "jib-down",
+ "path": "/cinematic-techniques/camera-movement/jib-down",
+ "title": "Jib Down",
+ "aliases": [
+  "short crane down"
+ ],
+ "definition": "A jib down camera is a short descending arm, a few feet of boom, intimate arrival with nearby foreground sliding as the camera sits down. It is a small crane, not a city-scale drop.",
+ "narrative": [
+  "A full crane is too much city. Sit down into the talk: a table, a face, a huddle.",
+  "You drop from standing-eye or a little above into the scene like a guest sitting down. An aerial of a fortress wants a crane.",
+  "A tilt down from a locked tripod has no sliding foreground. Speed is polite unless you say otherwise.",
+  "Do not travel a city block."
+ ],
+ "how": [
+  "Short jib, remote or operator on the arm, start a little high, end at the subject. Nearby foreground (glasses, a lamp, a railing) should parallax.",
+  "Prompt: Jib down onto [Subject], a short descending arm, intimate arrival, nearby foreground sliding as the camera sits down."
+ ],
+ "when": [
+  "Use it to arrive at a table, a secret, a song starting. Do not use it when you need a city to drop away."
+ ],
+ "vs_text": [
+  "Crane Down is the big cousin, tens of feet, map becoming a person. Jib Up is the reverse small lift.",
+  "A Tilt Down only pitches from sticks. Jib down translates a short arm."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a tilt down. The tell: the support never moved, no foreground shear.",
+  "The fix: a short descending arm, nearby objects sliding, human-scale arrival."
+ ],
+ "prompt_intro": [
+  "Short arm, sit down. Still: Jib down onto [Subject], a short descending arm, intimate arrival, nearby foreground sliding as the camera sits down.",
+  "Video: A short jib down into [Subject], small crane, the room arriving rather than a city-scale drop. Demand foreground slide.",
+  "Forbid a tilt from sticks."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down",
+   "blurb": "Arrive from god-view into a person."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/jib-up",
+   "title": "Jib Up",
+   "blurb": "Leave the face, keep the architecture small."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A short jib down into [Subject], small crane, the room arriving rather than a city-scale drop.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+short+jib+down+into+[Subject],+small+crane,+the+room+arriving+rather+than+a+city-scale+drop.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Music videos and *small-set drama* are the grammar: intimate sit-downs, a guest arriving at a table. The still is the end of the sit-down, not a skyline."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Jib Down in film?",
+   "a": "A jib down is a short descending crane arm, a few feet of boom, arriving at a person with nearby foreground sliding. Intimate, not city-scale."
+  },
+  {
+   "q": "Jib Down vs Crane Down",
+   "a": "A crane down can drop from rooftops or hills. A jib down is a small arm sitting into a table, a face, or a huddle."
+  },
+  {
+   "q": "When should I use Jib Down?",
+   "a": "Use it to sit down into a talk or a song. Do not use it when a fortress or a skyline must fall away."
+  },
+  {
+   "q": "How do I prompt Jib Down for AI image or video?",
+   "a": "Write a short descending arm and sliding foreground. Example: Jib down onto [Subject], a short descending arm, intimate arrival, nearby foreground sliding as the camera sits down."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/jib-up",
+   "title": "Jib Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/jib-down-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/jib-down-jib-down-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/jib-down.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/jib-down/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/jib-down-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/jib-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Jib Down Camera: Definition and Examples",
+  "description": "A jib down camera is a short descending arm, a few feet of boom, intimate arrival with nearby foreground sliding as the camera sits down. It is a small crane,",
+  "og_title": "Jib Down Camera: Definition and Examples"
+ }
+}

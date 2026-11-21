@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "action-figure",
+ "path": "/cinematic-techniques/viral-looks/action-figure",
+ "title": "Action Figure",
+ "aliases": [],
+ "definition": "Action figure, the action figure look, turns a person into merchandise: plastic joints, painted-on costume, blister-card studio lighting, a toy of a hero. Scale and material are the look, and a real actor in a costume is not enough.",
+ "narrative": [
+  "Satire, kid myth, a hero reduced to product: one figure, diorama base, rivets, polymer skin. Mighty fighter is a living sprite.",
+  "This is the box. A sincere war story should not become a doll unless that is the point.",
+  "It is the wrong tool when you still see pores and cloth weave as fabric. You need plastic.",
+  "Joints. Toy scale in the light.",
+  "Do not render readable packaging type."
+ ],
+ "how": [
+  "Slightly high studio camera, 50mm, lock-off, as if the toy is on a card. Hard product keys, blister shine, visible joints, painted costume.",
+  "Diorama base allowed. No letters.",
+  "Prompt: Action-figure of [Subject], plastic joints, blister-card lighting, a toy of a person."
+ ],
+ "when": [
+  "Satire, kid myth, a hero as SKU. Do not use it on a sincere war story unless the reduction is the sentence."
+ ],
+ "vs_text": [
+  "Mighty Fighter is a living win pose. Diorama is the miniature world under them.",
+  "Action figure is polymer body and blister-card light. 3D Render is shader flesh, not toy plastic."
+ ],
+ "mistakes": [
+  "A real actor in a costume, or a slide into Mighty Fighter . The tell is cloth weave and no joints.",
+  "Fix it: plastic, rivets, blister shine, toy scale."
+ ],
+ "prompt_intro": [
+  "Plastic, joints, toy light. Action-figure of [Subject], plastic joints, blister-card lighting, a toy of a person.",
+  "Add studio keys, visible rivets, diorama base, no packaging type, polymer skin. Not a costumed actor."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/mighty-fighter",
+   "title": "Mighty Fighter",
+   "blurb": "They should look like a sprite that won."
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama",
+   "blurb": "Shrink the epic until it fits a shelf."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Action-figure of [Subject], plastic joints, blister-card lighting, a toy of a person.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Action-figure+of+[Subject],+plastic+joints,+blister-card+lighting,+a+toy+of+a+person.",
+ "in_film_text": [
+  "*Toy Story stills* treat plastic as matter with product light. *The Lego Movie* does the same with brick joints.",
+  "Matter is polymer. Not a package to copy, and no readable logos."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Action Figure in film?",
+   "a": "A merchandise recipe: plastic joints, blister-card lighting, a toy of a person. Material and scale, not a costume photograph."
+  },
+  {
+   "q": "Action Figure vs Mighty Fighter",
+   "a": "Mighty fighter is a living champion pose. Action figure is the doll of that champion. If the skin is flesh, you wanted mighty fighter. If you see joints, you are here."
+  },
+  {
+   "q": "When should I use Action Figure?",
+   "a": "Satire, kid myth, hero as product. Skip sincere war coverage unless the doll is the point."
+  },
+  {
+   "q": "How do I prompt Action Figure for AI image or video?",
+   "a": "Studio toy light, then: Action-figure of [Subject], plastic joints, blister-card lighting, a toy of a person. Demand polymer and joints. Forbid readable packaging type."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/mighty-fighter",
+   "title": "Mighty Fighter"
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/mighty-fighter-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/action-figure.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/action-figure/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mighty-fighter-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Action Figure Look: Definition and Examples",
+  "description": "Action figure, the action figure look, turns a person into merchandise: plastic joints, painted-on costume, blister-card studio lighting, a toy of a hero. Sca",
+  "og_title": "Action Figure Look: Definition and Examples"
+ }
+}

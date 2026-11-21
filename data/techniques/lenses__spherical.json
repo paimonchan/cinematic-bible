@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "spherical",
+ "path": "/cinematic-techniques/lenses/spherical",
+ "title": "Spherical",
+ "aliases": [],
+ "definition": "A spherical lens in spherical lens cinematography uses rotationally symmetric elements with no anamorphic squeeze, so the image is captured already in its display proportions. Bokeh from a round iris is round, and edges stay rectilinear aside from ordinary wide-angle stretch.",
+ "narrative": [
+  "This is default modern capture. You pick a focal length, you stand somewhere, and the optic does not ovalize lamps or streak headlights into bars.",
+  "Sharpness and control are easier to specify because you are not also managing squeeze, desqueeze, and cylindrical artifacts. It is the wrong tool only when those artifacts are the point.",
+  "If the beat needs oval highlights and horizontal flares, you wanted Anamorphic . 39:1 still exists: you crop or use a large sensor.",
+  "That is an aspect ratio on spherical glass, not a conversion."
+ ],
+ "how": [
+  "Choose a spherical prime or zoom and a stand. Perspective still comes from camera position; 24mm spherical is not 85mm spherical.",
+  "Keep the iris in mind if bokeh shape matters: a round iris yields round highlights; a many-bladed iris yields a polygon. No desqueeze in post.",
+  "Prompt: Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak."
+ ],
+ "when": [
+  "Use it when you want control and sharpness over squeeze romance: most coverage, VFX plates, anything that must stitch or track cleanly. Do not label spherical footage anamorphic because you added black bars."
+ ],
+ "vs_text": [
+  "Anamorphic squeezes and often ovalizes. 50mm Normal is a focal length you will often shoot spherical.",
+  "Vintage Cine Glass may be spherical glass with older coatings; vintage is not a squeeze. Fisheye is curvilinear spherical or a dedicated projection, still not anamorphic."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Anamorphic stickers on a round-bokeh image. The tell is letterbox plus circular lamps plus random streaks.",
+  "Fix: round bokeh, no squeeze, rectilinear edges, and a named spherical focal length."
+ ],
+ "prompt_intro": [
+  "Name the lack of squeeze. Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak.",
+  "Then name the actual focal length (35mm, 50mm, 85mm). Do not add oval highlights or blue horizontal flares."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic",
+   "blurb": "You want the frame to announce it is a movie."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal",
+   "blurb": "You do not want the glass to editorialize."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Spherical+prime+on+[Subject],+round+bokeh,+rectilinear+edges,+clean+modern+capture,+no+anamorphic+streak.",
+ "in_film_text": [
+  "Most *modern digital cinema* is spherical unless the production states otherwise. Use that as a reminder: round lamps, no horizontal streak from the taking lens, geometry that matches a prime's field.",
+  "The look is the stand and the length, not a flare pack."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is spherical in film?",
+   "a": "Spherical lenses capture an unsqueezed image with rotationally symmetric optics. Highlights through a round iris stay round, and there is no anamorphic desqueeze."
+  },
+  {
+   "q": "Spherical vs Anamorphic",
+   "a": "Spherical: no squeeze, typically round bokeh, rectilinear field. Anamorphic: squeeze at capture, oval bokeh, often directional flares. Cropping spherical footage to widescreen does not make it anamorphic."
+  },
+  {
+   "q": "When should I use spherical?",
+   "a": "Use it as default glass when you need control, sharpness, or clean plates. Skip it only when the squeeze artifacts themselves are the sentence."
+  },
+  {
+   "q": "How do I prompt spherical for AI image or video?",
+   "a": "Write: Spherical prime on [Subject], round bokeh, rectilinear edges, clean modern capture, no anamorphic streak. Add a real focal length. Forbid oval bokeh and horizontal flares."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/50mm-normal",
+   "title": "50mm Normal"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/spherical.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/spherical/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Spherical Lens Cinematography: Definition and Examples",
+  "description": "A spherical lens in spherical lens cinematography uses rotationally symmetric elements with no anamorphic squeeze, so the image is captured already in its dis",
+  "og_title": "Spherical Lens Cinematography: Definition and Examples"
+ }
+}

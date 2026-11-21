@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "parallax",
+ "path": "/cinematic-techniques/camera-movement/parallax",
+ "title": "Parallax",
+ "aliases": [],
+ "definition": "Parallax cinematography is the relative apparent motion between near and far objects as the camera translates. Near things race, far things crawl; that speed difference is how the image proves the world has layers.",
+ "narrative": [
+  "Prove the world has layers. A foreground railing, a mid-ground person, a far ridge: once the camera moves, their relative speeds cannot be faked by a zoom.",
+  "The shot is less a named rig than a test you apply to any travel. A zoom that claims depth will fail this test.",
+  "If you need a graphic flatten, zoom on purpose. If you need air and furniture, translate."
+ ],
+ "how": [
+  "Any real translation works: dolly, tracking, arc, handheld, aerial. Place a near object in frame (post, glass, leaves).",
+  "The near plane should slide faster than the subject, the subject faster than the horizon. Prompt: Parallax around [Subject], near things racing, far things crawling, depth proven by relative speed."
+ ],
+ "when": [
+  "Use it when the room or land must feel thick: a walk past columns, a car past trees. Do not add fake 2.5D wobble to a still and call it a dolly."
+ ],
+ "vs_text": [
+  "A Dolly is a wheeled translation that produces parallax. Tracking Shot produces it along a path.",
+  "A Zoom changes size without relative speed between planes. A Wiggle is a tiny stereo rock, parallax as a fidget, not a path."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a zoom. The tell: the whole picture enlarges as one card.",
+  "The fix: translate the camera and keep a near object in frame so it outruns the horizon."
+ ],
+ "prompt_intro": [
+  "Name near, mid, and far, and make them disagree in speed. Still: Parallax around [Subject], near things racing, far things crawling, depth proven by relative speed.",
+  "Video: Camera moves so foreground around [Subject] slides faster than the background. Forbid a zoom."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly",
+   "title": "Dolly",
+   "blurb": "Walk the camera. Change geography."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Camera moves so foreground around [Subject] slides faster than the background.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+moves+so+foreground+around+[Subject]+slides+faster+than+the+background.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Tree of Life* uses moving viewpoints so near nature shears against far sky. *Gravity* lets debris and faces disagree in speed as the camera translates.",
+  "Grammar: relative motion as proof of depth."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Parallax in film?",
+   "a": "Parallax is the relative apparent motion of near and far objects when the camera translates. Near planes slide faster; that difference proves depth."
+  },
+  {
+   "q": "Parallax vs Zoom",
+   "a": "A zoom scales the image from a locked body, so planes do not shear. Parallax needs the camera to move through space."
+  },
+  {
+   "q": "When should I use Parallax?",
+   "a": "Use it whenever travel should prove a thick world: columns, glass, trees. Do not fake it with a zoom."
+  },
+  {
+   "q": "How do I prompt Parallax for AI image or video?",
+   "a": "Write a translating camera and a near object that slides faster than the far plane. Example: Parallax around [Subject], near things racing, far things crawling, depth proven by relative speed."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly",
+   "title": "Dolly"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/parallax-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/parallax-parallax-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/parallax.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/parallax/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dolly-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/parallax-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Parallax Cinematography: Definition and Examples",
+  "description": "Parallax cinematography is the relative apparent motion between near and far objects as the camera translates. Near things race, far things crawl; that speed ",
+  "og_title": "Parallax Cinematography: Definition and Examples"
+ }
+}

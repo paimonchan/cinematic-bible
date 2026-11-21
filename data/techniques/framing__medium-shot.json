@@ -1,0 +1,126 @@
+{
+ "category": "framing",
+ "slug": "medium-shot",
+ "path": "/cinematic-techniques/framing/medium-shot",
+ "title": "Medium Shot (MS)",
+ "aliases": [
+  "MS",
+  "waist shot"
+ ],
+ "definition": "A medium shot frames a person from approximately the waist upward, so face and gesture share the rectangle. It is the workhorse size of coverage, sometimes called a waist shot.",
+ "narrative": [
+  "Most scenes live in the medium shot because people talk with their hands. A glass, a phone, a cigarette, a slammed notebook all happen between waist and face.",
+  "Geography is still a little present (a booth, a window, a doorway) without becoming the subject. It is the wrong tool when the story is a walk, a costume from head to toe, or a face that must be the only landscape.",
+  "If you never leave this size, blocking becomes a radio play with heads and belts. Change size when the waist line no longer contains the fact."
+ ],
+ "how": [
+  "Bottom frame at the waist or belt. Hands at rest should be in.",
+  "A 40mm to 50mm at conversational standing or sitting distance keeps perspective ordinary; the catalog 50mm is a default, not a law. Camera often at chest to eye height.",
+  "You should still read a bit of set, not a full room map. Prompt: Medium shot of [Subject] from the waist up, gesture and face in balance."
+ ],
+ "when": [
+  "Use it as workhorse coverage: overlapping dialogue, a booth conversation, someone waiting with a suitcase handle in frame. Do not use it when the information is a holster below the hip, the feet, or a micro-expression that needs a closer crop."
+ ],
+ "vs_text": [
+  "A Medium Close-Up starts at the chest and throws the waist away. A Cowboy Shot drops the bottom frame to mid-thigh so hands at the holster line stay in.",
+  "Medium is the waist sentence, not MCU and not cowboy. A Close-Up is a different sentence entirely: the face outranks gesture."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Cowboy Shot (knees or mid-thigh in) or a Medium Close-Up (belt gone). The tell is either a gunbelt or a floating chest.",
+  "Fix: crop at the waist. Another tell is calling every talky frame a medium shot when it is an MCU."
+ ],
+ "prompt_intro": [
+  "Say waist. Example: Medium shot of [Subject] from the waist up, conversational distance, 50mm, gesture and face in balance.",
+  "Do not write chest up, mid-thigh, or head and shoulders. For video, if the camera drifts down to the knees you have entered cowboy territory."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot",
+   "blurb": "Show hands, weapons, or stance without going full body."
+  },
+  {
+   "path": "/cinematic-techniques/framing/medium-close-up",
+   "title": "Medium Close-Up",
+   "blurb": "Talk without losing body language."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Medium shot of [Subject] from the waist up, conversational distance, 50mm, gesture and face in balance.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Medium+shot+of+[Subject]+from+the+waist+up,+conversational+distance,+50mm,+gesture+and+face+in+balance.",
+ "in_film_text": [
+  "*His Girl Friday* runs talk and gesture in this band so overlapping dialogue still has cigarettes, phones, and desks. *Lost in Translation* uses waist-up hotel and bar distance where two people can exist without becoming portraits or wide maps.",
+  "Grammar: conversation with hands."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Medium Shot in film?",
+   "a": "A medium shot usually frames a person from the waist up so face and gesture share the frame. It is a size, sometimes called a waist shot, and it is the default band for a lot of scene coverage."
+  },
+  {
+   "q": "Medium Shot vs Cowboy Shot",
+   "a": "A cowboy shot frames from mid-thigh or the knees up so hanging hands and a holster line remain. A medium shot cuts at the waist, so anything below the belt is out. If you can see thigh, you are not in a medium shot."
+  },
+  {
+   "q": "When should I use Medium Shot?",
+   "a": "Use it when talk and hand business are the scene: tables, phones, glasses, notes. Do not use it when you need feet, a gunbelt, a full costume, or a face with no torso."
+  },
+  {
+   "q": "How do I prompt Medium Shot for AI image or video?",
+   "a": "Write Medium shot of [Subject] from the waist up, conversational distance, 50mm. Keep hands in. Do not say cowboy, full body, or chest up."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/medium-close-up",
+   "title": "Medium Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/medium-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/medium-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Medium Shot: Definition and Examples",
+  "description": "A medium shot frames a person from approximately the waist upward, so face and gesture share the rectangle. It is the workhorse size of coverage, sometimes ca",
+  "og_title": "Medium Shot: Definition and Examples"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "category": "atmosphere",
+ "slug": "ocean",
+ "path": "/cinematic-techniques/atmosphere/ocean",
+ "title": "Ocean",
+ "aliases": [],
+ "definition": "Ocean cinematography treats the sea as the other actor: swell, a horizon, salt light, a person against water that does not care. The atmosphere is spray, haze over distance, and a moving floor; the camera is in air, on a hull, or on rocks, not yet in the lung of the sea.",
+ "narrative": [
+  "A mole, a boat, a body: small. The horizon is a line that can kill you.",
+  "Swell has a period. Salt in backlight is weather.",
+  "The sea is the other actor. Use it for exile, work, awe, war at the rail.",
+  "It is the wrong tool when you have left the surface ( Underwater ). It is the wrong tool when the water is a still lake used as silk behind a posed figure.",
+  "If there is no swell and no scale, it is not ocean. A bathtub, a pool, a harbor with no fetch: different jobs.",
+  "Name the swell."
+ ],
+ "how": [
+  "Shoot wide enough for scale. Put real swell in the frame (period, whitecaps or long rollers).",
+  "Backlight spray. Let far water go paler with Atmospheric Haze .",
+  "Keep the human or boat small unless the story is a face against a rail. Practical water on lens is allowed; fake silk water is not.",
+  "Prompt: ocean world of [Subject], swell, horizon, salt light, a person against water that does not care."
+ ],
+ "when": [
+  "Use it when the sea must act: a crossing, a lighthouse rock, a mole under fire, a diver's surface world. Do not use it as a backdrop for fashion on calm glass.",
+  "If the camera goes under, switch techniques."
+ ],
+ "vs_text": [
+  "Underwater submerges the lens. Atmospheric Haze is the aerial perspective over the water, a modifier, not the whole job.",
+  "Rain can lash a surface but is not swell. Ocean is surface gravity, horizon, and scale.",
+  "A wet street is not an ocean."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a calm stock seascape or Underwater caustics on a dry beach. The tell: no swell, a posed model large in frame, glass-smooth water, no spray.",
+  "The fix: scale the human down, give the sea a period, backlight salt, keep the horizon honest."
+ ],
+ "prompt_intro": [
+  "Ocean world of [Subject], swell, horizon, salt light, a person against water that does not care. Name sea state, scale (small figure or small boat), backlight on spray, and a hard horizon.",
+  "For video, real period in the swell, not a looping texture. Do not make the water a silk backdrop."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater",
+   "blurb": "Leave air."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Ocean world of [Subject], swell, horizon, salt light, a person against water that does not care.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Ocean+world+of+[Subject],+swell,+horizon,+salt+light,+a+person+against+water+that+does+not+care.",
+ "in_film_text": [
+  "*The Big Blue* treats the surface as a workplace and a temptation. *The Lighthouse* puts two men against water and rock with no kindness in the horizon.",
+  "*Dunkirk* uses mole, hull, and swell as hostile architecture. Show weight and weather, not a stock seascape."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Ocean in film?",
+   "a": "Ocean work puts a person or boat against real swell and a horizon, with salt light and spray in the air. The sea is an actor, not a backdrop."
+  },
+  {
+   "q": "Ocean vs Underwater",
+   "a": "Ocean is the surface world: sky, swell, horizon. Underwater submerges the camera and loses that horizon. One is weather and scale; the other is a different medium."
+  },
+  {
+   "q": "When should I use Ocean?",
+   "a": "Use it when the sea must act on a body, a boat, or a rock. Do not use a still lake or a pool, and do not stay in ocean grammar once the lens has left the air."
+  },
+  {
+   "q": "How do I prompt Ocean for AI image or video?",
+   "a": "Name swell, horizon, and scale. Example: ocean world of [Subject], swell, horizon, salt light, a person against water that does not care. Demand period in the waves and backlight on spray."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ocean-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/ocean-ocean-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/ocean.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/ocean/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ocean-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/underwater-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Ocean Cinematography: Definition and Examples",
+  "description": "Ocean cinematography treats the sea as the other actor: swell, a horizon, salt light, a person against water that does not care. The atmosphere is spray, haze",
+  "og_title": "Ocean Cinematography: Definition and Examples"
+ }
+}

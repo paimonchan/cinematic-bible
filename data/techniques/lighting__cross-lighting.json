@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "cross-lighting",
+ "path": "/cinematic-techniques/lighting/cross-lighting",
+ "title": "Cross Lighting",
+ "aliases": [],
+ "definition": "Cross lighting keys subjects from opposite side directions, so each person or each side of a body gets a key and a far rim. It is common in *dialogue coverage*, stage, and concert work.",
+ "narrative": [
+  "Two moral sources, or just two people who both need a face. Sweat on a drummer, a duet, a fight: edges appear on both sides because each lamp is someone else's key.",
+  "Theatrical energy comes from the dual rims, not from smoke alone. It is the wrong tool for a single-source room, a motivated night interior with one lamp, or a true split on one face.",
+  "If both keys are equally frontal you have flattened the pair. If only one side is keyed, you are back to side lighting ."
+ ],
+ "how": [
+  "Place two keys roughly opposite, each about 70 to 110 degrees off the camera-subject axis, often slightly back so they rim as well as key. Hardness is often hard for concerts, softer for dialogue.",
+  "Color may match, or each side can carry a different gel (warm versus cool) as two worlds. Flag them off the lens.",
+  "Prompt: Cross lighting on [Subject] from two opposing keys, dual rims, theatrical or concert edges on both sides."
+ ],
+ "when": [
+  "Use it for stage, sweat, or two people who each need a key from the other's side. Do not use it in a one-lamp apartment unless you want that apartment to feel like a concert."
+ ],
+ "vs_text": [
+  "Side lighting is one direction. Rim light is a thin rear edge, not a second key.",
+  "Kicker is a single far-side accent. Three-point lighting uses key, fill, and back, not two opposing keys.",
+  "Split is one face cut by one key."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is one side key or a frontal pair of fills. The tell is one rim only, or two flat cheeks.",
+  "Fix it by parking hard or medium keys opposite each other, slightly back, and letting each throw a far edge."
+ ],
+ "prompt_intro": [
+  "Name two opposing keys. \" Specify colors if they differ.",
+  "Forbid a single-side split."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light",
+   "blurb": "Graphic silhouette with just enough flesh."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/side-lighting",
+   "title": "Side Lighting",
+   "blurb": "Carve a face like sculpture."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Cross lighting on [Subject] from two opposing keys, dual rims, theatrical or concert energy, edges on both sides.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cross+lighting+on+[Subject]+from+two+opposing+keys,+dual+rims,+theatrical+or+concert+energy,+edges+on+both+sides.",
+ "in_film_text": [
+  "*Whiplash* cross-lights the band so rims and sweat read from both sides. Concert films and stage sequences in *A Star Is Born* use opposing keys as the grammar of performance.",
+  "Two sources, two edges."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is cross lighting in film?",
+   "a": "Lighting from opposite sides so a subject or a pair gets keys (and often rims) from both directions. Common in dialogue, stage, and concerts."
+  },
+  {
+   "q": "Cross lighting vs side lighting",
+   "a": "Side lighting is one 90-degree key. Cross lighting is two opposing keys, so both sides of the body or both people have an edge."
+  },
+  {
+   "q": "When should I use cross lighting?",
+   "a": "Use it for stage, concerts, or two-handed coverage that must key both faces. Skip it for a single motivated lamp."
+  },
+  {
+   "q": "How do I prompt cross lighting for AI image or video?",
+   "a": "Specify two opposing keys and dual rims. Name hardness and any color split. Not a single-side face cut."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/side-lighting",
+   "title": "Side Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cross-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cross-lighting/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Cross Lighting: Definition and Examples",
+  "description": "Cross lighting keys subjects from opposite side directions, so each person or each side of a body gets a key and a far rim. It is common in dialogue coverage,",
+  "og_title": "Cross Lighting: Definition and Examples"
+ }
+}

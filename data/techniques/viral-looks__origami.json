@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "origami",
+ "path": "/cinematic-techniques/viral-looks/origami",
+ "title": "Origami",
+ "aliases": [],
+ "definition": "Origami, in origami look cinematography, is paper as lawful sculpture: creases, planar color, a person or city becoming a fold. The world folds, and torn pulp without crease law is paper, not this.",
+ "narrative": [
+  "Myths, titles, a delicate threat: visible creases, hard studio or sun, edges sharp. A living figure can be paper or stand among folds.",
+  "A person holding a paper crane as a prop is a craft-table extra, not the look. It is the wrong tool for a muddy war still, and the wrong tool if the stock is torn fiber with no facets.",
+  "Crease as line."
+ ],
+ "how": [
+  "Eye height, 35mm to 50mm, lock-off. Hard studio or sun.",
+  "Visible creases, planar color, folded creature or city. Keep edges sharp.",
+  "No letters on the paper. Prompt: Origami world of [Subject], lawful creases, planar color, a person or city becoming a fold."
+ ],
+ "when": [
+  "Myths, titles, a delicate folded threat. Do not use it as a craft-table crane in a real room, and do not use torn pulp without folds."
+ ],
+ "vs_text": [
+  "Paper is torn stock and fibers. Diorama is miniature space.",
+  "Origami is crease law: planar facets, a world that folds. If you can see a tear and no facet, you wanted paper."
+ ],
+ "mistakes": [
+  "A person holding a paper crane, or a slide into Paper tears. The tell is a craft extra.",
+  "Fix it: the world is the fold, lawful creases, planar color."
+ ],
+ "prompt_intro": [
+  "Creases, planes, sharp edges. Origami world of [Subject], lawful creases, planar color, a person or city becoming a fold.",
+  "Add hard light, no torn-fiber paper look, no letters, the world folding, not a prop crane."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/paper",
+   "title": "Paper",
+   "blurb": "The world is pulp."
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama",
+   "blurb": "Shrink the epic until it fits a shelf."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Origami world of [Subject], lawful creases, planar color, a person or city becoming a fold.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Origami+world+of+[Subject],+lawful+creases,+planar+color,+a+person+or+city+becoming+a+fold.",
+ "in_film_text": [
+  "Kubo and the Two Strings treats folded paper as living matter. Stop-motion paper and *title design* are the well-known uses of crease as line.",
+  "Grammar of the fold, not a craft still to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Origami in film?",
+   "a": "Paper as sculpture: lawful creases, planar color, a person or city becoming a fold. The world folds. A prop crane is not the look."
+  },
+  {
+   "q": "Origami vs Paper",
+   "a": "Paper is pulp, tear, fiber, cut-out. Origami is crease and facet. Tear versus fold."
+  },
+  {
+   "q": "When should I use Origami?",
+   "a": "Myths, titles, delicate threat. Skip muddy war stills and craft-table extras."
+  },
+  {
+   "q": "How do I prompt Origami for AI image or video?",
+   "a": "Hard light, then: Origami world of [Subject], lawful creases, planar color, a person or city becoming a fold. Demand creases. Forbid a handheld crane as the only paper."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/paper",
+   "title": "Paper"
+  },
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/origami.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/origami/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Origami Look Cinematography: Definition and Examples",
+  "description": "Origami, in origami look cinematography, is paper as lawful sculpture: creases, planar color, a person or city becoming a fold. The world folds, and torn pulp",
+  "og_title": "Origami Look Cinematography: Definition and Examples"
+ }
+}

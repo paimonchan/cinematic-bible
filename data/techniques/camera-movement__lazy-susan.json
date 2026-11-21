@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "lazy-susan",
+ "path": "/cinematic-techniques/camera-movement/lazy-susan",
+ "title": "Lazy Susan",
+ "aliases": [],
+ "definition": "A lazy susan shot rotates the subject on a motorized turntable while the camera stays put, or the camera circles at a fixed product-hero radius. Distance holds, so scale does not change, and the far wall barely shears if the disc is what turns.",
+ "narrative": [
+  "Use it to inspect. A coat, a bottle, a weapon, a figure treated as merchandise: every azimuth is offered without a cut.",
+  "Light should stay consistent so the object, not the room, is what changes. It is the wrong tool when geography matters.",
+  "If walls, extras, and lamps must slide to prove a living space, you want an orbit. A conversation, a chase, a blocked room: those need the camera to travel."
+ ],
+ "how": [
+  "The classic rig is a motorized disc under the subject; the camera is locked on sticks at eye or product height, often 50 to 85mm so the silhouette stays clean. Alternate: a circular slider at constant radius with the subject locked.",
+  "Either way, nodal distance is constant. Prompt a slow turntable rotation or a camera circling at product-hero distance, one revolution or a 90-degree reveal, no zoom."
+ ],
+ "when": [
+  "Show an object or costume from every side: a dress on a dummy, a car on a cyc, a relic on glass. Do not use it for a talk; faces in dialogue do not need a spin."
+ ],
+ "vs_text": [
+  "360-Degree Orbit walks the camera around a living space so walls and extras shear. A lazy susan keeps radius and usually the room still.",
+  "3D Rotation treats the figure as a virtual sculpture in computed space. An Arc is a partial circle that still faces a person in a real room."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an orbit. The tell: background sliding, a lamp shearing, the room turning.",
+  "The fix: lock the camera or lock the subject to a disc, keep radius constant, let only the object rotate."
+ ],
+ "prompt_intro": [
+  "Quote the move, not a mood. Still: Lazy-Susan rotation of [Subject] on a turntable while the camera stays put, or the camera circles a static product, commercial 360 hero.",
+  "Video: [Subject] rotates slowly as if on a turntable, or the camera circles at product-hero distance. Name the object, keep distance constant, forbid a zoom."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out",
+   "blurb": "Reveal context, isolation, or a joke that was off-screen."
+  }
+ ],
+ "prompt_example": "[Subject] rotates slowly as if on a turntable, or the camera circles at product-hero distance.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+rotates+slowly+as+if+on+a+turntable,+or+the+camera+circles+at+product-hero+distance.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Product films and music-video costume spins are the grammar: perfume turntables, album-cover rotations, a hero prop shown as a specimen. These are inspection uses, not a narrative street orbit."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Lazy Susan in film?",
+   "a": "A lazy susan shot rotates the subject on a turntable with the camera locked, or circles the object at a fixed product-hero distance, so every side is shown without a change in scale."
+  },
+  {
+   "q": "Lazy Susan vs 360-Degree Orbit",
+   "a": "An orbit moves the camera through a real room so parallax of walls and extras is the proof. A lazy susan keeps the radius and usually the background still; the object turns like a specimen."
+  },
+  {
+   "q": "When should I use Lazy Susan?",
+   "a": "Use it to show a costume, product, or relic from every side. Skip it when the location has to act; then orbit or arc instead."
+  },
+  {
+   "q": "How do I prompt Lazy Susan for AI image or video?",
+   "a": "Write a turntable rotation or a camera circling at product-hero distance. Name the object, hold distance, and say no zoom. Example: Lazy-Susan rotation of [Subject] on a turntable while the camera stays put."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+   "title": "Slow Zoom Out"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/lazy-susan-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lazy-susan-lazy-susan-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/lazy-susan.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lazy-susan/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-slow-zoom-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/lazy-susan-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Lazy Susan Shot: Definition and Examples",
+  "description": "A lazy susan shot rotates the subject on a motorized turntable while the camera stays put, or the camera circles at a fixed product-hero radius. Distance hold",
+  "og_title": "Lazy Susan Shot: Definition and Examples"
+ }
+}

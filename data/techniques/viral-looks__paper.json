@@ -1,0 +1,121 @@
+{
+ "category": "viral-looks",
+ "slug": "paper",
+ "path": "/cinematic-techniques/viral-looks/paper",
+ "title": "Paper",
+ "aliases": [],
+ "definition": "Paper, in paper look cinematography, is the world as pulp: torn stock, visible fibers, a person as a cut-out on a page. The world is pulp, and creased lawful sculpture is origami, not this.",
+ "narrative": [
+  "Titles, *stop-motion paper*, a figure that has been scissored from stock: hard or window light that shows the edge of the sheet, fibers in the tear. Collage stacks pieces.",
+  "Paper is the material of the whole world. It is the wrong tool when the paper is neatly folded into facets, and the wrong tool when the person is simply standing in a library.",
+  "Show the cut and the fiber."
+ ],
+ "how": [
+  "Eye height, 35mm to 50mm, lock-off. Light that rakes the tooth of the stock.",
+  "Torn edges, visible fibers, cut-out person. Prompt: Paper world of [Subject], torn stock, visible fibers, a person as a cut-out on pulp."
+ ],
+ "when": [
+  "A title still, a cut-out figure, a world that is stock. Do not use it as origami, and do not use it as a person holding a sheet as a prop."
+ ],
+ "vs_text": [
+  "Origami is lawful creases and planar sculpture. Collage is assembled pieces.",
+  "Paper is torn pulp as the world, a cut-out on fibers. If the edges are folded, you wanted origami.",
+  "If they are glued fragments, collage."
+ ],
+ "mistakes": [
+  "A person holding paper as a prop, or a slide into Origami folds. The tell is no tear and no fiber.",
+  "Fix it: cut-out, pulp tooth, torn stock as the world."
+ ],
+ "prompt_intro": [
+  "Pulp, tear, cut-out. Paper world of [Subject], torn stock, visible fibers, a person as a cut-out on pulp.",
+  "Add raking light on fibers, torn edges, no lawful origami creases, no readable type."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/origami",
+   "title": "Origami",
+   "blurb": "The world folds."
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Paper world of [Subject], torn stock, visible fibers, a person as a cut-out on pulp.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Paper+world+of+[Subject],+torn+stock,+visible+fibers,+a+person+as+a+cut-out+on+pulp.",
+ "in_film_text": [
+  "*The Tale of the Princess Kaguya* treats paper and pencil as living stock. Stop-motion paper titles and cut-out shorts are the well-known use.",
+  "Fiber and tear as grammar, not a title to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Paper in film?",
+   "a": "A pulp-material look: torn stock, visible fibers, a person as a cut-out. The world is the sheet, not a prop in a hand."
+  },
+  {
+   "q": "Paper vs Origami",
+   "a": "Paper is tear and fiber. Origami is crease and facet. If the world folds on lawful lines, you wanted origami."
+  },
+  {
+   "q": "When should I use Paper?",
+   "a": "Titles, cut-out worlds, pulp as set. Skip neat folds and library portraits with a book as a prop."
+  },
+  {
+   "q": "How do I prompt Paper for AI image or video?",
+   "a": "Raking light, then: Paper world of [Subject], torn stock, visible fibers, a person as a cut-out on pulp. Demand fibers and a tear. Forbid origami creases."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/origami",
+   "title": "Origami"
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/paper.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/paper/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Paper Look Cinematography: Definition and Examples",
+  "description": "Paper, in paper look cinematography, is the world as pulp: torn stock, visible fibers, a person as a cut-out on a page. The world is pulp, and creased lawful ",
+  "og_title": "Paper Look Cinematography: Definition and Examples"
+ }
+}

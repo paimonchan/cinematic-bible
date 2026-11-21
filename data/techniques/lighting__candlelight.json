@@ -1,0 +1,136 @@
+{
+ "category": "lighting",
+ "slug": "candlelight",
+ "path": "/cinematic-techniques/lighting/candlelight",
+ "title": "Candlelight",
+ "aliases": [
+  "Low-light period interior"
+ ],
+ "definition": "Candlelight in candlelight cinematography is a small warm practical or a simulated flame with rapid falloff, often around 1800K, that carves faces near the flame and lets the rest of the room die. Flicker is part of the source, not a grade.",
+ "narrative": [
+  "Period night and ritual live on this physics: people lean in because the light does not travel. A card table, a vigil, a cabin: faces emerge from the room instead of being separately lit for the viewer.",
+  "Darkness stays as lived space. It is the wrong tool for a wide court that must stay evenly readable, or for a modern kitchen.",
+  "Not every period film used only candles; *Barry Lyndon*'s approach is specifically documented, often with fast lenses and sometimes hidden augmentation matched to the flame."
+ ],
+ "how": [
+  "Cluster real or LED candles close to faces. The apparent source is small, so shadows are fairly hard, but multiple flames wrap a little.",
+  "Falloff is steep (inverse square from a tiny source). Color is deep warm, well below tungsten.",
+  "If the cluster sits below the chin you will also get some underlighting ; if it sits at eye height it is a small frontal or three-quarter key. Prompt: Candlelight on [Subject], warm 1800K flicker, faces carved by flame, deep falloff."
+ ],
+ "when": [
+  "Use it for period night or ritual, a table of cards, a prayer. Do not claim a huge hall is only candles if you have even, modern fill."
+ ],
+ "vs_text": [
+  "Practical lighting is the broader class; candle is the small flame subset. Underlighting is direction, which a low candle can cause.",
+  "Motivated lighting may hide units that match 1800K along the same throw. Chiaroscuro is the contrast language this falloff often creates.",
+  "Glam will fight the falloff."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a tungsten wash or underlighting from a big movie lamp. The tell is even exposure ten feet from the candle, or a single huge orange gel.",
+  "Fix it by making falloff rapid and keeping color at flame Kelvin."
+ ],
+ "prompt_intro": [
+  "Keep the flame small and close. \" Cluster the candles, kill electric fill, and let corners go dark.",
+  "No orange wash on a bright room."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting",
+   "blurb": "Let the set light the face."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting",
+   "blurb": "The source is fire, a screen on the floor, or a monster."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "An eighteenth-century card game lit as if only by clustered candles on the table. Faces fade quickly into darkness with distance from the flames, warm uneven illumination, believable flame detail and subdued room corners. A slow restrained gesture, no bright modern fill or electric orange wash.",
+ "prompt_video_link": "/ai-video-generator?prompt=An+eighteenth-century+card+game+lit+as+if+only+by+clustered+candles+on+the+table.+Faces+fade+quickly+into+darkness+with+distance+from+the+flames,+warm+uneven+illumination,+believable+flame+detail+and+subdued+room+corners.+A+slow+restrained+gesture,+no+bright+modern+fill+or+electric+orange+wash.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Barry Lyndon* is the documented candlelit card-table and evening interior, with fast optics and credible falloff. *The Witch* keeps flame as the logic of night in a dark New England.",
+  "Faces fade with distance from the cluster."
+ ],
+ "scenes": [
+  {
+   "film": "Barry Lyndon",
+   "year": "1975",
+   "note": "Candlelit card-table and evening interiors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/candlelight/famous/00-barry-lyndon-1975.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is candlelight in film?",
+   "a": "A small warm flame source with rapid falloff and flicker. Faces near the flame are modeled; the rest of the room can go dark."
+  },
+  {
+   "q": "Candlelight vs underlighting",
+   "a": "Candlelight is the source type. Underlighting is a direction from below. A candle under the chin underlights; a candle at eye height keys from the front or side."
+  },
+  {
+   "q": "When should I use candlelight?",
+   "a": "Use it for period night, vigils, and tables where people must lean toward the flame. Skip it for even modern interiors."
+  },
+  {
+   "q": "How do I prompt candlelight for AI image or video?",
+   "a": "Specify warm 1800K flicker, faces carved by flame, deep falloff. Cluster candles close. No bright modern fill."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/candlelight-066-candlelit-naturalism-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/candlelight.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/candlelight/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/candlelight/famous/00-barry-lyndon-1975.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/066-candlelit-naturalism-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Candlelight Cinematography: Definition and Examples",
+  "description": "Candlelight in candlelight cinematography is a small warm practical or a simulated flame with rapid falloff, often around 1800K, that carves faces near the fl",
+  "og_title": "Candlelight Cinematography: Definition and Examples"
+ }
+}

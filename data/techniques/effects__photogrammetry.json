@@ -1,0 +1,136 @@
+{
+ "category": "effects",
+ "slug": "photogrammetry",
+ "path": "/cinematic-techniques/effects/photogrammetry",
+ "title": "Photogrammetry",
+ "aliases": [
+  "Gravitational lensing",
+  "Simulation-led imagery"
+ ],
+ "definition": "The photogrammetry look reconstructs 3D geometry and texture from overlapping photographs, so a real place is turned into a scanned mesh. Slightly wrong normals, stretched texture, and holes are the evidence of capture.",
+ "narrative": [
+  "The camera can orbit a courtyard that was photographed, not built. Faces of stone look photographed because they were, then wrapped onto geometry.",
+  "Use it when the scene should feel surveyed: a real site captured as a model. It is the wrong tool for a handmade miniature, and it is not proof of a physics simulation.",
+  "A black-hole visualization is simulation-led imagery, a cousin name in the catalog, not a scan."
+ ],
+ "how": [
+  "Shoot many overlapping stills around the subject, triangulate a mesh, project the photographs as texture. The look: texture stretching at grazing angles, missing undersides, a seam where coverage failed.",
+  "Light can be the captured light, or a new CG key on the mesh. The camera path is free because the space is geometry.",
+  "Prompt a photogrammetry look: scanned space, slightly wrong mesh, a real place turned into a model."
+ ],
+ "when": [
+  "Use it for the beat when a real location should be inspectable as a model, slightly too virtual. Do not use it to claim a scientific render is a scan."
+ ],
+ "vs_text": [
+  "Diorama is a built miniature with model lighting. Photogrammetry is photographed reality wrapped on a mesh.",
+  "Video Game uses engine lighting and authored assets. The photogrammetry look keeps photo texture and scan error."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are a Diorama and a clean engine render. The tell is painted miniature charm, or PBR plastic with no photo texture.",
+  "The fix is photographic skin on imperfect geometry, seams included."
+ ],
+ "prompt_intro": [
+  "Photogrammetry look of [Subject], scanned space, slightly wrong mesh, a real place turned into a model. Name overlapping-photo texture, a hole or stretch, and an orbit or inspection camera.",
+  "Ban a toy diorama and ban a perfect game render."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama",
+   "blurb": "Shrink the epic until it fits a shelf."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/video-game",
+   "title": "Video Game",
+   "blurb": "The world is playable."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Create a visualization concept for a spinning black hole with an accretion disk appearing lensed around the dark central region. Use a validated ray-traced simulation as the geometric reference and preserve its major contours. Label this as a cinematic visualization, not a newly computed scientific result.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+a+visualization+concept+for+a+spinning+black+hole+with+an+accretion+disk+appearing+lensed+around+the+dark+central+region.+Use+a+validated+ray-traced+simulation+as+the+geometric+reference+and+preserve+its+major+contours.+Label+this+as+a+cinematic+visualization,+not+a+newly+computed+scientific+result.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Experimental documentaries and game cutscenes orbit scanned spaces. *Interstellar* is listed beside them as simulation-led imagery (Gargantua's computed disk), a cousin of modeled pictures, not a photogrammetric mesh.",
+  "Use the scan look for places. Use simulation when the phenomenon was computed."
+ ],
+ "scenes": [
+  {
+   "film": "Interstellar",
+   "year": "2014",
+   "note": "Gargantua and its gravitationally lensed accretion-disk imagery.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is photogrammetry in film?",
+   "a": "Photogrammetry reconstructs 3D geometry and texture from overlapping photographs. The look is a real place turned into a scanned mesh, often with slight error."
+  },
+  {
+   "q": "Photogrammetry vs diorama",
+   "a": "A diorama is built at miniature scale. Photogrammetry starts from photographs of a real site and wraps them on computed geometry. One is a model you light. The other is a survey you inspect."
+  },
+  {
+   "q": "When should I use photogrammetry?",
+   "a": "Use it when a location should read as captured and then modeled, inspectable, slightly wrong. Skip it for handmade miniatures or for computed phenomena that were never photographed."
+  },
+  {
+   "q": "How do I prompt photogrammetry for AI image or video?",
+   "a": "Write Photogrammetry look of [Subject], scanned space, slightly wrong mesh. Demand photo texture, stretch or holes, and a camera that can orbit the model."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/diorama",
+   "title": "Diorama"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/video-game",
+   "title": "Video Game"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/photogrammetry-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/photogrammetry-photogrammetry-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/photogrammetry.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/photogrammetry/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/photogrammetry-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/video-game-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Photogrammetry Look: Definition and Examples",
+  "description": "The photogrammetry look reconstructs 3D geometry and texture from overlapping photographs, so a real place is turned into a scanned mesh. Slightly wrong norma",
+  "og_title": "Photogrammetry Look: Definition and Examples"
+ }
+}

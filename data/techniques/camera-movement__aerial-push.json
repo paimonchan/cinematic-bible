@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "aerial-push",
+ "path": "/cinematic-techniques/camera-movement/aerial-push",
+ "title": "Aerial Push In",
+ "aliases": [],
+ "definition": "An aerial push in starts high and descends or tightens until a single figure reads in the map. It picks one human out of a city, crowd, or terrain from altitude.",
+ "narrative": [
+  "A system is shown first, then a person is found inside it. The audience is not asked to care before they see the grid, the convoy, or the desert that contains the body.",
+  "It is the wrong tool when you are already at eye height, and the wrong tool if a crane-down from a rooftop would reach the face. Altitude is the point of origin."
+ ],
+ "how": [
+  "Begin in a true aerial, then descend and/or push while keeping orientation readable. Do not snap-zoom from a still map; translate.",
+  "Prompt an aerial push in from high altitude, descending and tightening from map to person."
+ ],
+ "when": [
+  "Use it to pick one human out of a system. Concrete beat: a border desert, then one unmarked police SUV, then a face in a window.",
+  "Do not start the move already on a close-up."
+ ],
+ "vs_text": [
+  "Aerial Pullback is the reverse, person to map. Crane Down starts on an arm, usually from building height, not from thousands of feet.",
+  "An Establishing Shot may be the still first frame. Aerial push is the ride from map to someone."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Crane Down or a Slow Zoom In on a wide still. The tell is jib height, or optical enlargement with no descent.",
+  "The fix: start at altitude, translate down and in, land on a readable person."
+ ],
+ "prompt_intro": [
+  "Aerial push in toward [Subject] from high altitude, descending and tightening from map to person, a high view finding a face. For motion: the camera descends and pushes in from a high aerial toward [Subject]."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down",
+   "blurb": "Arrive from god-view into a person."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera descends and pushes in from a high aerial toward [Subject].",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+descends+and+pushes+in+from+a+high+aerial+toward+[Subject].",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Sicario* finds figures inside desert and border infrastructure from the air. *Children of Men* uses high-to-ground pressure so a person is located inside a collapsing public space.",
+  "Use the find, not the politics as wallpaper."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Aerial Push In in film?",
+   "a": "It is a high camera that descends and/or advances until one person or vehicle becomes readable inside a landscape or city."
+  },
+  {
+   "q": "Aerial Push In vs Crane Down",
+   "a": "Crane down is an arm descent from local height. Aerial push in begins as true aerial, from helicopter or high drone, then finds a human."
+  },
+  {
+   "q": "When should I use Aerial Push In?",
+   "a": "When a system should be visible before a person is chosen. Do not use it if you are already in a street-level master."
+  },
+  {
+   "q": "How do I prompt Aerial Push In for AI image or video?",
+   "a": "Write high aerial start, camera descends and pushes in toward [Subject], from map to person, continuous, no snap zoom."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-down",
+   "title": "Crane Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/aerial-push-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/aerial-push-aerial-push-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/aerial-push.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/aerial-push/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/011-crane-down-detail-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/aerial-push-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Aerial Push In: Definition and Examples",
+  "description": "An aerial push in starts high and descends or tightens until a single figure reads in the map. It picks one human out of a city, crowd, or terrain from altitu",
+  "og_title": "Aerial Push In: Definition and Examples"
+ }
+}

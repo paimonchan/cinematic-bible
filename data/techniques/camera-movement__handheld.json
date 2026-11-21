@@ -1,0 +1,152 @@
+{
+ "category": "camera-movement",
+ "slug": "handheld",
+ "path": "/cinematic-techniques/camera-movement/handheld",
+ "title": "Handheld",
+ "aliases": [
+  "shaky cam",
+  "The Children of Men car ambush"
+ ],
+ "definition": "A handheld camera is operated from the body without a stabilizing vest or gimbal, so breathing, micro-shake, and mass stay in the frame. The image has the nerves of a person holding weight, not a track and not a motor.",
+ "narrative": [
+  "Urgency, documentary contract, or a mind that cannot sit still. The operator is a body in the room, which can make escape routes and vulnerability tangible.",
+  "Used well, the shake is a result of attention and movement, not a plugin. It is the wrong tool for a formal lock-off, and the wrong tool if you add random shake to a tripod clip.",
+  "Do not describe a car ambush as simply a person with a Steadicam inside an ordinary car when the original was a designed interior path."
+ ],
+ "how": [
+  "Hold the camera at the shoulder, chest, or under-slung. Let gait and breath exist; do not stabilize them out.",
+  "Exposure and focus are harder because the body is the head. Prompt handheld, breathing micro-shake, documentary immediacy, organic micro-tremors, no stabilization."
+ ],
+ "when": [
+  "Use it for urgency, documentary truth, or a mind that cannot sit still. Concrete beat: a raid through a crowd where the operator cannot get a clean view.",
+  "Do not handheld a still product on a table."
+ ],
+ "vs_text": [
+  "Steadicam isolates footfall mechanically. A Gimbal Shot kills roll and high-frequency shake with motors.",
+  "Handheld keeps the operator's body in the frame's nerves. A Follow Shot can be handheld, but follow is a station, not a support."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a shake preset on a Gimbal Shot or Static Locked-Off clip. The tell is wobble without mass, or a perfectly level horizon with fake jitter.",
+  "The fix: operator-held weight, breath, attention, no electronic lock."
+ ],
+ "prompt_intro": [
+  "Handheld camera on [Subject], breathing micro-shake, documentary immediacy, Super 16 grain feel, the operator's body in the frame's nerves. For motion: handheld camera with natural operator shake holding [Subject] in frame.",
+  "Organic micro-tremors, no stabilization."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/gimbal",
+   "title": "Gimbal Shot",
+   "blurb": "Run-and-gun smoothness without a Steadicam vest."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Inside a moving minibus, a compact camera pivots from two chatting passengers to the windscreen as a fallen tree blocks the road, then to the driver’s reaction and the rear window. One continuous-looking viewpoint, consistent seats, believable window parallax, restrained panic. Build separate interior and exterior plates when necessary.",
+ "prompt_video_link": "/ai-video-generator?prompt=Inside+a+moving+minibus,+a+compact+camera+pivots+from+two+chatting+passengers+to+the+windscreen+as+a+fallen+tree+blocks+the+road,+then+to+the+driver%E2%80%99s+reaction+and+the+rear+window.+One+continuous-looking+viewpoint,+consistent+seats,+believable+window+parallax,+restrained+panic.+Build+separate+interior+and+exterior+plates+when+necessary.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Battle of Algiers* presents street raids with newsreel-like immediacy. *Rosetta* and *The Hurt Locker* keep bodies and breath in the operating.",
+  "*The Bourne Ultimatum* uses aggressive handheld as fight grammar. *Children of Men*'s car ambush is a designed interior path among occupants, not a casual shake preset."
+ ],
+ "scenes": [
+  {
+   "film": "Children of Men",
+   "year": "2006",
+   "note": "The road ambush is seen from a moving viewpoint among the car’s occupants.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/handheld/famous/00-children-of-men-2006.jpg"
+  },
+  {
+   "film": "Children of Men",
+   "year": "2006",
+   "note": "The camera accompanies Theo through the uprising.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/handheld/famous/01-children-of-men-2006.jpg"
+  },
+  {
+   "film": "The Battle of Algiers",
+   "year": "1966",
+   "note": "Street raids and crowds presented with newsreel-like immediacy.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/handheld/famous/01-the-battle-of-algiers-1966.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Handheld in film?",
+   "a": "It is a camera operated from the body without a stabilizer, so the operator's mass, breath, and micro-tremor remain in the image."
+  },
+  {
+   "q": "Handheld vs Steadicam",
+   "a": "Steadicam walks smoothly by isolating the camera from footfall. Handheld lets that footfall and breath into the frame as part of the contract."
+  },
+  {
+   "q": "When should I use Handheld?",
+   "a": "When immediacy, documentary ethics, or panic should be visible in the operating. Do not add shake to a shot that wanted a lock-off."
+  },
+  {
+   "q": "How do I prompt Handheld for AI image or video?",
+   "a": "Write handheld, natural operator shake, breathing micro-tremors, no stabilization, no gimbal. Name who is held in frame and the space."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/gimbal",
+   "title": "Gimbal Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/handheld-017-handheld-witness-camera-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/handheld.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/handheld/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/handheld/famous/00-children-of-men-2006.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/handheld/famous/01-children-of-men-2006.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/handheld/famous/01-the-battle-of-algiers-1966.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/gimbal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Handheld Camera: Definition and Examples",
+  "description": "A handheld camera is operated from the body without a stabilizing vest or gimbal, so breathing, micro-shake, and mass stay in the frame. The image has the ner",
+  "og_title": "Handheld Camera: Definition and Examples"
+ }
+}

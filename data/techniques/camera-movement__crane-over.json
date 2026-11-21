@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "crane-over",
+ "path": "/cinematic-techniques/camera-movement/crane-over",
+ "title": "Crane Over",
+ "aliases": [],
+ "definition": "A crane-over lifts and arcs the camera on a jib or crane until it looks down on the scene from above. Height and angle change together in one move, turning the floor into a map.",
+ "narrative": [
+  "The shot turns a scene into a diagram without cutting. Bodies, tables, and streets become plan view because the arm has climbed and pitched over them.",
+  "It is not a still overhead: the audience rides the change of rank. It is the wrong tool when you already want a locked top-down, or when a simple crane-up should keep looking forward at a skyline.",
+  "If you never reach a downward angle, you only craned up."
+ ],
+ "how": [
+  "Boom up and arc forward, remote head tilting down as the arm passes over the subject. End nearly nadir or at a steep high angle.",
+  "Watch for the subject being covered by the arm's shadow and for changing key as you face new windows. Prompt a crane over, arm rising and arcing forward until the camera looks nearly straight down."
+ ],
+ "when": [
+  "Use it to turn a scene into a map without cutting. Concrete beat: a dinner argument, then the table as a chessboard.",
+  "Do not crane over if the last frame is still a forward wide."
+ ],
+ "vs_text": [
+  "A Crane Up typically keeps a forward look as it rises and eases back. An Overhead Top-Down can be a locked top-down with no ride.",
+  "A Jib Shot can do a small version of this arc over a table. Crane over is the continuous climb into downward view."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Crane Up that never looks down, or a cut to Overhead Top-Down . The tell is a forward skyline at the end, or a jump to top-down.",
+  "The fix: one arm path that finishes steeply downward, subject still readable as a map."
+ ],
+ "prompt_intro": [
+  "Crane over [Subject], the arm rising and arcing forward until the camera looks nearly straight down, a continuous climb into overhead. For motion: the camera cranes up and over [Subject], finishing in a high downward angle."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down",
+   "blurb": "Table, crime scene, or dance formation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up",
+   "blurb": "End a scene, reveal a city, or turn a person into landscape."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera cranes up and over [Subject], finishing in a high downward angle.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+cranes+up+and+over+[Subject],+finishing+in+a+high+downward+angle.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Untouchables* uses crane height over the Union Station staircase so the action becomes a diagram of steps and bodies. *Birdman* rides theater space until floor plans and faces share one path.",
+  "Use the arc-into-down, not the period costumes."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Crane Over in film?",
+   "a": "It is a crane move that rises and arcs until the camera looks down, combining a height change with a change of angle in one path."
+  },
+  {
+   "q": "Crane Over vs Crane Up",
+   "a": "Crane up usually eases back while still looking across the world. Crane over continues until the view is downward and the floor becomes the picture."
+  },
+  {
+   "q": "When should I use Crane Over?",
+   "a": "When blocking should become a map without a cut. Do not use it if you wanted a skyline or a still overhead lock-off."
+  },
+  {
+   "q": "How do I prompt Crane Over for AI image or video?",
+   "a": "Write crane up and over [Subject], finishing nearly straight down. One continuous arm move. Ban a cut to top-down."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/overhead",
+   "title": "Overhead Top-Down"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-up",
+   "title": "Crane Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/crane-over-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crane-over-crane-over-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crane-over.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crane-over/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/010-crane-up-scale-reveal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/crane-over-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/overhead-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crane Over Shot: Definition and Examples",
+  "description": "A crane-over lifts and arcs the camera on a jib or crane until it looks down on the scene from above. Height and angle change together in one move, turning th",
+  "og_title": "Crane Over Shot: Definition and Examples"
+ }
+}

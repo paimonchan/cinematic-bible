@@ -1,0 +1,125 @@
+{
+ "category": "genre-looks",
+ "slug": "wuxia-look",
+ "path": "/cinematic-techniques/genre-looks/wuxia-look",
+ "title": "Wuxia",
+ "aliases": [],
+ "definition": "Wuxia cinematography stages martial chivalry in landscape: misted bamboo or desert silk, long-shot geography, and wire-assisted paths that read as weightless rather than as street punching. Color is costume and fog, not a gelled murder window.",
+ "narrative": [
+  "The fight is a poem in a real (or studio-built) landscape. A body travels a wire path through Mist .",
+  "A Long Shot keeps honor readable as choreography, not as a blur of impacts. Silk and banners carry hue.",
+  "The camera cranes or holds wide so the land remains the other actor. It is the wrong tool for a grit street fight or a dusty gun standoff.",
+  "Hong Kong urban kung fu wants handheld wides and hits. Spaghetti Western wants hard sun and eyes.",
+  "Wuxia wants weather, fabric, and a path through air."
+ ],
+ "how": [
+  "35 spherical or anamorphic. 24mm to 40mm for wire wides, 50mm to 75mm to compress bamboo.",
+  "Mist or smoke as diffusion, not as a night-club haze. Crane, jib, or wire-rig the performer so the path has a rise and a float.",
+  "Slow the strike, not the walk. Palette: silk dyes, forest green, desert gold, color-coded armies if the story needs them.",
+  "Prompt misted bamboo, wire-fu weightlessness implied, silk color, heroic wides, *Crouching Tiger* air as weather, not as a slogan."
+ ],
+ "when": [
+  "Use it when martial myth needs landscape and a weightless path. Do not use it for a bar brawl, a gun standoff, or a handheld hit sequence."
+ ],
+ "vs_text": [
+  "Wuxia is mist, silk, wire, and Long Shot geography. Spaghetti Western is ochre, hard sun, and eye close-ups.",
+  "Mist is the atmosphere only. Long Shot is the size only.",
+  "A street kung-fu look is the opposite: wide, close, dirty, and weighted. Do not swap them."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a grit martial film or Spaghetti Western : sweat, ochre, and punches, or a noon standoff. The tell is no mist, no wire path, and a camera in the fighters' faces.",
+  "Fix: widen up, add mist, show the path through air, and let costume carry color."
+ ],
+ "prompt_intro": [
+  "Wuxia look on [Subject], misted bamboo or silk banners, wire-fu weightlessness implied, long-shot landscape, designed costume color, crane or wide hold. Name the weather and the path through air.",
+  "Do not prompt a dusty gunfight or a handheld alley brawl."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist",
+   "blurb": "Softer mystery than fog. Lyric, not monster."
+  },
+  {
+   "path": "/cinematic-techniques/framing/long-shot",
+   "title": "Long Shot",
+   "blurb": "Place a human in a world that could ignore them."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Wuxia look on [Subject], misted bamboo, wire-fu weightlessness implied, silk color, heroic wides, Crouching Tiger air.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Wuxia+look+on+[Subject],+misted+bamboo,+wire-fu+weightlessness+implied,+silk+color,+heroic+wides,+Crouching+Tiger+air.",
+ "in_film_text": [
+  "*Crouching Tiger, Hidden Dragon* (bamboo canopy, rooftop paths, wire as flight). Hero (color-coded armies, desert and lake as moral spaces).",
+  "*House of Flying Daggers* (forest, silk, and a fight that is also a dance). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Wuxia in film?",
+   "a": "A martial-chivalry look: landscape wides, mist or silk weather, wire-assisted weightless movement, and color as costume rather than as a gelled threat. The fight is staged as myth, not as a street beating."
+  },
+  {
+   "q": "Wuxia vs Spaghetti Western",
+   "a": "Both mythologize landscape. Wuxia uses mist, silk, and wire paths. Spaghetti western uses hard sun, dust, and telephoto eyes. Different weather, different combat, different close-up."
+  },
+  {
+   "q": "When should I use Wuxia?",
+   "a": "When a martial beat needs land, weather, and a floating path. Skip it for gun standoffs, for urban handheld fights, or for horror gels."
+  },
+  {
+   "q": "How do I prompt Wuxia for AI image or video?",
+   "a": "Write: Wuxia look on [Subject], misted bamboo, wire-fu weightlessness implied, silk color, long-shot landscape. Name the path through air. Do not ask for a dusty standoff or a street brawl."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist"
+  },
+  {
+   "path": "/cinematic-techniques/framing/long-shot",
+   "title": "Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/wuxia-look.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/wuxia-look/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Wuxia Cinematography: Definition and Examples",
+  "description": "Wuxia cinematography stages martial chivalry in landscape: misted bamboo or desert silk, long-shot geography, and wire-assisted paths that read as weightless ",
+  "og_title": "Wuxia Cinematography: Definition and Examples"
+ }
+}

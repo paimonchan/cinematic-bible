@@ -1,0 +1,125 @@
+{
+ "category": "genre-looks",
+ "slug": "dystopian",
+ "path": "/cinematic-techniques/genre-looks/dystopian",
+ "title": "Dystopian",
+ "aliases": [],
+ "definition": "Dystopian cinematography makes the civic system the antagonist: used architecture, haze, rank, and signage at a scale that already feels worn. The future is not shiny. It is bureaucratic, polluted, or monumental and cold, often in daylight as well as night.",
+ "narrative": [
+  "A checkpoint. A tower.",
+  "A crowd compressed by a long lens, or a handheld walk through trash and concrete. The sky is rarely clean.",
+  "The person is ranked by clothing, by queue, by a logo on a wall. It is not automatically Tech Noir .",
+  "Tech noir is wet guilty night and investigation, screens as keys. Dystopia can be a grey afternoon, a refugee camp, an orange industrial fog, with no detective.",
+  "Bleach Bypass can drain the silver. It is a process, not the whole civic design."
+ ],
+ "how": [
+  "Two common modes: dirty handheld 35mm with available mixed light and lens dirt (civic collapse), or monumental wides with haze, fog, and controlled orange or grey (state scale). Keep surfaces used: stains, signage, rank.",
+  "Avoid heroic rims unless the regime would light itself that way. Prompt civic scale gone cold, haze, signage, and rank, a future that already feels used."
+ ],
+ "when": [
+  "Use it when the system, not a single villain, has to be visible in the streets. Do not use it as generic grey sci-fi, or as neon crime with no civic rank."
+ ],
+ "vs_text": [
+  "Dystopian is used civic future. Tech Noir is noir crime inside a machine night.",
+  "Bleach Bypass is a desaturated silver process. Blockbuster Gloss polishes adventure.",
+  "If the city is wet, neon, and investigative, check whether you actually want tech noir. If the sky is clean and rim-lit, you have left dystopia."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Tech Noir or Blockbuster Gloss : neon rain investigation, or a poster-clean future. The tell is a hard noir cheek with no civic rank, or a rim-lit sky.",
+  "Fix: dirty the surfaces, add signage and haze, and decide handheld-civic versus monumental-fog."
+ ],
+ "prompt_intro": [
+  "Dystopian view of [Subject], civic scale gone cold, haze, signage, and rank, used surfaces, a future that already feels worn. Name the checkpoint, queue, or tower.",
+  "Do not add a clean heroic rim or a detective fedora unless the story has one."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/tech-noir",
+   "title": "Tech Noir",
+   "blurb": "The future is wet and guilty."
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Dystopian view of [Subject], civic scale gone cold, haze, signage, and rank, a future that already feels used.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dystopian+view+of+[Subject],+civic+scale+gone+cold,+haze,+signage,+and+rank,+a+future+that+already+feels+used.",
+ "in_film_text": [
+  "*Children of Men* (handheld civic dirt, 35mm, long-take streets, a used near-future). *Blade Runner 2049* (monumental fog, orange, rank, and scale).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dystopian in film?",
+   "a": "A look in which civic scale, used surfaces, haze, signage, and rank make the system the antagonist. The future already looks worn. Daylight bureaucracy counts as much as night rain."
+  },
+  {
+   "q": "Dystopian vs Tech Noir",
+   "a": "Tech noir is crime grammar plus future screens at night. Dystopian is the used state: queues, towers, pollution, rank, often in day. Overlap exists. They are not the same lighting plot."
+  },
+  {
+   "q": "When should I use Dystopian?",
+   "a": "When the system must be visible as the threat. Skip it for silver 1940s crime, for pastel vaporwave, for glossy adventure, or for a neon detective story with no civic rank."
+  },
+  {
+   "q": "How do I prompt Dystopian for AI image or video?",
+   "a": "Write: Dystopian view of [Subject], civic scale gone cold, haze, signage, and rank, used surfaces. Name the queue or tower. Do not default to neon detective rain."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/tech-noir",
+   "title": "Tech Noir"
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dystopian.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dystopian/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dystopian Cinematography: Definition and Examples",
+  "description": "Dystopian cinematography makes the civic system the antagonist: used architecture, haze, rank, and signage at a scale that already feels worn. The future is n",
+  "og_title": "Dystopian Cinematography: Definition and Examples"
+ }
+}

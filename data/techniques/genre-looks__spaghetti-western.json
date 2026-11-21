@@ -1,0 +1,126 @@
+{
+ "category": "genre-looks",
+ "slug": "spaghetti-western",
+ "path": "/cinematic-techniques/genre-looks/spaghetti-western",
+ "title": "Spaghetti Western",
+ "aliases": [],
+ "definition": "Spaghetti western cinematography restages western iconography on Techniscope 2.35: dusty ochre landscapes, hard sun as the only key, and cuts from a 24mm plaza wide to a telephoto extreme close-up of eyes. Moral ambiguity sits in the hold on a face before anyone draws.",
+ "narrative": [
+  "Myth is dirt, sweat, and a horizon that refuses shade. The sun is a weapon.",
+  "A Cowboy Shot shows the holster. An Extreme Close-Up of the eyes shows the decision.",
+  "The land is wide. The soul is a few millimeters of iris.",
+  "It is the wrong tool for a clean studio western or a misted martial landscape. American A-westerns often fill the faces and keep the sky polite.",
+  "Wuxia uses silk, mist, and wire, not ochre and hard noon."
+ ],
+ "how": [
+  "35 spherical. Pair a 24mm or 28mm for the town and ridge with a 75mm to 135mm (historically much longer) for the eye.",
+  "Hard sun as key, little or no fill, dust as diffusion. Grade: burnt umber, bleached sky, dry highlights.",
+  "Blocking: hip-level cowboy size for guns, then the operatic hold on the face. Prompt Techniscope grit, dusty ochre, extreme close-ups of eyes, sun as a weapon."
+ ],
+ "when": [
+  "Use it when a standoff needs dirt, a hard sun, and a cut from landscape to iris. Do not use it for a polished sunset ride or for martial-arts mist."
+ ],
+ "vs_text": [
+  "Spaghetti Western is hard sun, ochre, Techniscope, and eye ECUs. Cowboy Shot is only the size (mid-thigh).",
+  "Extreme Close-Up is only the size of the eye. Hard Light is the source.",
+  "The look is those tools in a dusty, morally dirty western, not a filled Hollywood campfire. Wuxia is the cousin in landscape myth with the opposite weather."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a glossy adventure western or Wuxia : rim-lit horses, polite skies, or bamboo mist. The tell is filled faces, teal-orange grade, and no eye ECU.",
+  "Fix: kill the fill, bleach the sky, add dust, and jump from a wide plaza to the eyes."
+ ],
+ "prompt_intro": [
+  "35, dusty ochre, hard noon sun, no fill, extreme close-up of eyes cut against a 24mm ridge. Name the dust and the holster height.",
+  "Do not prompt a clean golden-hour poster western."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot",
+   "blurb": "Show hands, weapons, or stance without going full body."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  }
+ ],
+ "prompt_example": "Spaghetti-western frame of [Subject], Techniscope grit, dusty ochre, extreme close-ups of eyes, sun as a weapon.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Spaghetti-western+frame+of+[Subject],+Techniscope+grit,+dusty+ochre,+extreme+close-ups+of+eyes,+sun+as+a+weapon.",
+ "in_film_text": [
+  "*The Good, the Bad and the Ugly* (plaza wides against eye close-ups, bleached sun). *Once Upon a Time in the West* (operatic holds, Harmonica's face as a landscape).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Spaghetti Western in film?",
+   "a": "A western look built in Italy and Spain: Techniscope wides, hard sun, ochre dust, cowboy-size gun coverage, and telephoto eyes. The rhythm is operatic. The morals are dirty."
+  },
+  {
+   "q": "Spaghetti Western vs Wuxia",
+   "a": "Both use landscape as myth. Spaghetti western is dry, hard, and ochre, with eye close-ups. Wuxia is mist, silk, and wire-assisted paths. Different weather, different lens pair."
+  },
+  {
+   "q": "When should I use Spaghetti Western?",
+   "a": "When a standoff or a ridge arrival needs dirt and an unfilled sun. Skip it for martial mist, for IMAX-clean adventure gloss, or for night neon crime."
+  },
+  {
+   "q": "How do I prompt Spaghetti Western for AI image or video?",
+   "a": "Write: Spaghetti-western frame of [Subject], Techniscope grit, dusty ochre, hard sun, no fill, extreme close-up of eyes, cowboy-shot holster. Do not ask for a clean sunset poster."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/cowboy-shot",
+   "title": "Cowboy Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/spaghetti-western.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/spaghetti-western/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Spaghetti Western Cinematography: Definition and Examples",
+  "description": "Spaghetti western cinematography restages western iconography on Techniscope 2.35: dusty ochre landscapes, hard sun as the only key, and cuts from a 24mm plaz",
+  "og_title": "Spaghetti Western Cinematography: Definition and Examples"
+ }
+}

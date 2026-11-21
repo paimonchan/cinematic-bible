@@ -1,0 +1,130 @@
+{
+ "category": "camera-angles",
+ "slug": "eye-level",
+ "path": "/cinematic-techniques/camera-angles/eye-level",
+ "title": "Eye Level",
+ "aliases": [],
+ "definition": "An eye-level shot places the camera at the subject's eye height with a horizontal sightline and a level horizon. It is the default equal relationship: height and tilt assign no rank until you leave this setup.",
+ "narrative": [
+  "Rank in a frame comes from where the lens sits and how it is pitched. Eye-level refuses that assignment.",
+  "Two people at matching eye height read as peers; the room does not look down on them, and they do not loom. Sit when they sit.",
+  "Stand when they stand. The judgment, if any, has to come from performance, costume, or light, not from geometry.",
+  "It is the wrong tool when the beat is surveillance, monument, or a map. A few degrees of pitch and you have already cut to a High Angle or a Low Angle .",
+  "A few inches down and you are in Shoulder Level , which is a companion, not a peer."
+ ],
+ "how": [
+  "Match the nodal point to the subject's eyes. Keep roll at zero so verticals stay vertical.",
+  "A 35mm to 50mm keeps perspective close to human vision; a wide from the same height will still stretch the room without changing rank. Height and tilt are independent: a camera at eye height that looks down is no longer an eye-level shot, it is a high angle from eye height.",
+  "Prompt it as camera at their eye height, horizon level, no tilt up or down."
+ ],
+ "when": [
+  "Use it for a conversation that should not take sides, or for a face you want believed without the camera lobbying. Concrete beat: two adults at a kitchen table, seated eyes matched, no ceiling grab.",
+  "Do not look down or up unless you mean it."
+ ],
+ "vs_text": [
+  "High Angle pitches down and shrinks the figure. Low Angle pitches up and grows it.",
+  "Shoulder Level sits a few inches below the eyes, like a walking companion. Point of View is what the character sees, not a camera beside them at the same height.",
+  "Over-the-Shoulder Coverage keeps a near body in the foreground; eye-level can be a clean Single ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a mild Low Angle , because generators treat a portrait as a poster. Tell: ceiling in frame, chin from below, verticals converging.",
+  "Fix: camera at eye height, horizon level, no tilt. If the subject is seated, sit the camera; standing eye-level on a seated person is already looking down."
+ ],
+ "prompt_intro": [
+  "Lead with height and pitch. Quote: Eye-level shot of [Subject], camera at their eye height, horizontal sightline, equal relationship, no power tilt.",
+  "Name that the horizon is level. Add a 35mm or 50mm if you want human perspective.",
+  "Do not write mood words in place of the height."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  }
+ ],
+ "prompt_example": "Eye-level shot of [Subject], camera at their eye height, horizontal sightline, equal relationship, no power tilt.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Eye-level+shot+of+[Subject],+camera+at+their+eye+height,+horizontal+sightline,+equal+relationship,+no+power+tilt.",
+ "in_film_text": [
+  "*Tokyo Story* holds domestic talk at human height so posture, not a power tilt, does the judging. *Rosetta* stays with her at her own eye line as she moves, refusing a look down.",
+  "Use those as grammar: match height to the person in the scene, keep the horizon honest."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is eye level in film?",
+   "a": "An eye-level shot places the camera at the subject's eye height with a level horizon. The sightline is horizontal, so the frame does not assign power by looking up or down."
+  },
+  {
+   "q": "Eye level vs high angle",
+   "a": "Eye level matches the subject's eyes and stays level. A high-angle shot raises the camera and pitches it down, so more floor enters and the figure occupies less of the rectangle."
+  },
+  {
+   "q": "When should I use eye level?",
+   "a": "Use it when the relationship should read as equal: talk, witness, default coverage. Skip it when the beat needs vulnerability from above or monument from below."
+  },
+  {
+   "q": "How do I prompt eye level for AI image or video?",
+   "a": "Write: Eye-level shot of [Subject], camera at their eye height, horizon level, no tilt up or down. Name sit versus stand so the model does not look down on a seated body."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/eye-level.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/eye-level/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Eye Level Shot: Definition and Examples",
+  "description": "An eye-level shot places the camera at the subject's eye height with a horizontal sightline and a level horizon. It is the default equal relationship: height ",
+  "og_title": "Eye Level Shot: Definition and Examples"
+ }
+}

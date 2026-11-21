@@ -1,0 +1,124 @@
+{
+ "category": "color",
+ "slug": "split-tone",
+ "path": "/cinematic-techniques/color/split-tone",
+ "title": "Split Toning",
+ "aliases": [],
+ "definition": "Split toning in split toning cinematography assigns one hue to highlights and another to shadows, so the tone curve becomes a two-color world. Any pair is legal; teal-and-orange is only one famous instance.",
+ "narrative": [
+  "Shadows and lights belong to different gods. Gold over teal, magenta over green, steel over amber: the split is a law for the whole image, not a pair of gels in the room.",
+  "*Drive*'s night can feel like candy highlights over cool dark. A future city can put warm sun on one side of the curve and cyan smog on the other.",
+  "It is the wrong tool when the split should come from real lamps (a 3200K room and a cold window). That is Tungsten Balance or mixed Practical Lighting , including Neon Practicals .",
+  "It is the wrong tool if you only wanted overall steel or overall honey. And it is not bleach-bypass, which is density, not a two-hue curve."
+ ],
+ "how": [
+  "In the grade, map the toe to hue A and the shoulder to hue B, with a crossover in the mids you actually like on skin. Keep the pair limited; more hues are not a stronger split.",
+  "Test faces at the crossover. Prompt: Split-toned grade on [Subject], highlights one hue, shadows another, for example gold over teal, a two-color world."
+ ],
+ "when": [
+  "Use it when highlights and shadows should belong to different hues as a law: a night drive, a future city. Do not use it as a substitute for mixed practicals, and do not assume the pair must be teal and orange."
+ ],
+ "vs_text": [
+  "Teal and Orange is a specific complementary split that also isolates skin. Split-tone is the general method and can be gold/teal, magenta/green, or something else.",
+  "Neon Practicals is colored light in the room. Cross Process skews primaries chemically rather than splitting the curve cleanly.",
+  "Palette restricts production design hues; split-tone paints the tone curve."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Teal and Orange used as the only imaginable split, or mixed lamps called split tone. The tell is peach skin plus cyan streets with no other pair allowed, or colored neon in the set with a neutral grade.",
+  "Fix: declare highlight hue and shadow hue, apply them on the curve, keep the law consistent."
+ ],
+ "prompt_intro": [
+  "Name both hues and which owns shadows. Split-toned grade on [Subject], highlights one hue, shadows another, for example gold over teal, a two-color world.",
+  "State the pair. Do not write bleach-bypass, and do not require teal-orange unless that is the pair."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals",
+   "blurb": "The city is the lighting department."
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  }
+ ],
+ "prompt_example": "Split-toned grade on [Subject], highlights one hue, shadows another, for example gold over teal, a two-color world.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Split-toned+grade+on+[Subject],+highlights+one+hue,+shadows+another,+for+example+gold+over+teal,+a+two-color+world.",
+ "in_film_text": [
+  "Drive often lets night highlights and shadows sit in different hue families. *Blade Runner 2049* grades future light so sun, smog, and interior color occupy different parts of the curve.",
+  "Grammar of two-hue curves, not a still of a car."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is split toning in film?",
+   "a": "It is a grade that gives highlights one hue and shadows another. The tone curve becomes a two-color world. The pair can be any two hues, not only teal and orange."
+  },
+  {
+   "q": "Split Toning vs Teal and Orange",
+   "a": "Teal-orange is one complementary split, usually with protected skin. Split toning is the general tool. Gold over teal, magenta over green, or steel over amber are also split tones."
+  },
+  {
+   "q": "When should I use split toning?",
+   "a": "Use it when shadows and highlights should obey different hues as a law. Skip it when mixed practicals already tell the color story, or when you wanted a single overall wash."
+  },
+  {
+   "q": "How do I prompt split toning for AI image or video?",
+   "a": "Write: Split-toned grade on [Subject], highlights one hue, shadows another, a two-color world. Name both hues. Forbid assuming teal-orange, and forbid calling set neon a split-tone grade."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals"
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/split-tone.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/split-tone/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Split Toning Cinematography: Definition and Examples",
+  "description": "Split toning in split toning cinematography assigns one hue to highlights and another to shadows, so the tone curve becomes a two-color world. Any pair is leg",
+  "og_title": "Split Toning Cinematography: Definition and Examples"
+ }
+}

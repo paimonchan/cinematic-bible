@@ -1,0 +1,125 @@
+{
+ "category": "camera-angles",
+ "slug": "worms-eye",
+ "path": "/cinematic-techniques/camera-angles/worms-eye",
+ "title": "Worm's-Eye View",
+ "aliases": [],
+ "definition": "A worm's-eye view looks sharply upward from ground level or below the subject, an extreme low pitch that collapses verticals inward. The subject is a tower and the camera is dust.",
+ "narrative": [
+  "This is not a slightly taller portrait. The lens is on or under the floor plane and the look is nearly straight up: nostrils, cornices, the belly of a ship, a ceiling that has become the whole sky.",
+  "Wonder and terror share the same geometry because scale has nowhere to go but over you. Use a Low Angle when you still need a face that can speak.",
+  "Use Ground Level when the dirt, the boots, and the trailing hem are the actors and the look may travel along the ground rather than up the body. Worm's-eye is the vanishing point in the zenith."
+ ],
+ "how": [
+  "Put the lens on the floor, in a pit, or at ground grade. Tilt up hard, often past 60 degrees, until architecture converges to a point above the frame.",
+  "Ultra-wide glass increases the collapse; keep anatomy plausible (one head, two feet). Foreground may include earth, a curb, or a grating.",
+  "Prompt: worm's-eye from ground level looking straight up, extreme low, verticals collapsing inward."
+ ],
+ "when": [
+  "Use it when the subject should erase you: a spacecraft hull, a courthouse, a giant. Concrete beat: looking straight up the wall of a ship or a tower so the person is architecture.",
+  "Do not use it for a simple power two-shot; that is a Low Angle ."
+ ],
+ "vs_text": [
+  "Low Angle looks up from below the eyes and still delivers a portrait. Ground Level names the height of the lens on the floor; it can look along boots instead of straight up.",
+  "Trunk Shot looks up from inside a container with a rim. High Angle and Bird's-Eye View are the opposing downward family."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Low Angle . Tell: a readable standing portrait from belt height, a little ceiling, no collapse.",
+  "Fix: camera on the ground, looking straight up, verticals rushing inward. The other cousin is Ground Level along the street: you see a row of boots and a horizon.",
+  "Worm's-eye has almost no horizon; it has a zenith."
+ ],
+ "prompt_intro": [
+  "Say straight up, not merely low. Quote: Worm's-eye view from ground level looking straight up at [Subject], extreme low, verticals collapsing inward, awe or terror.",
+  "Add: lens on the dirt or in a pit, architecture towering, face foreshortened from below. Not a waist-height power tilt."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level",
+   "blurb": "Start from the dirt."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Worm's-eye view from ground level looking straight up at [Subject], extreme low, verticals collapsing inward, awe or terror.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Worm's-eye+view+from+ground+level+looking+straight+up+at+[Subject],+extreme+low,+verticals+collapsing+inward,+awe+or+terror.",
+ "in_film_text": [
+  "*Citizen Kane* pushes some interiors past a working low angle into a pit look, ceilings crushing the figure. *Arrival* stages the shell so humans look up from grass and become small against a hull.",
+  "Borrow the extreme upward pitch and the collapse of verticals."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is worm's-eye view in film?",
+   "a": "A worm's-eye view looks sharply up from ground level or below the subject. Verticals collapse inward and the figure or building reads as a tower over the lens."
+  },
+  {
+   "q": "Worm's-eye view vs low angle",
+   "a": "A low angle is a moderate look-up from below the eyes. Worm's-eye is extreme: floor or pit, looking straight up, almost no standing horizon, scale as threat or wonder."
+  },
+  {
+   "q": "When should I use worm's-eye view?",
+   "a": "Use it when the subject should be a tower and the audience should be dust. Do not use it for ordinary dialogue power; use a low angle there."
+  },
+  {
+   "q": "How do I prompt worm's-eye view for AI image or video?",
+   "a": "Write: Worm's-eye view from ground level looking straight up at [Subject], extreme low, verticals collapsing inward. Specify lens on the floor or in a pit, not waist height."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/worms-eye.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/worms-eye/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Worms Eye View: Definition and Examples",
+  "description": "A worm's-eye view looks sharply upward from ground level or below the subject, an extreme low pitch that collapses verticals inward. The subject is a tower an",
+  "og_title": "Worms Eye View: Definition and Examples"
+ }
+}

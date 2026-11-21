@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "monet-muse",
+ "path": "/cinematic-techniques/viral-looks/monet-muse",
+ "title": "Monet Muse",
+ "aliases": [],
+ "definition": "Monet muse, the monet look, dissolves a photographic scene into broken color: garden dabs, water as strokes, optical mix in the eye. Light is the subject, and defocus is not the same thing.",
+ "narrative": [
+  "Idylls, memory, a picnic that should feel painted: a high sun, a garden or a river, a face that can almost dissolve and still be a shot of someone. Canvas shows bristle and tooth.",
+  "This shows optical mix. Hard ink edges belong to comic.",
+  "It is the wrong tool at night neon unless you want a fight, and the wrong tool if you only blur a photo. You need dabs, not a soft filter."
+ ],
+ "how": [
+  "Eye height in a garden or at water, 35mm to 85mm, lock-off. High sun or Golden Hour as the true subject.",
+  "Ask for broken color, strokes that mix at viewing distance, enough drawing that it is still a person. Prompt: Monet-muse image of [Subject], broken color, garden light, water as dabs, impression as grade."
+ ],
+ "when": [
+  "A garden idyll, a memory in broken color, water as strokes. Do not use it as blur, and do not use it as night neon unless the fight is the point."
+ ],
+ "vs_text": [
+  "Canvas is oil as object, weave and bristle. Monet muse is optical mix, light as subject.",
+  "Golden Hour is the sun without the dabs. Sketch is line.",
+  "No hard ink (that is Comic )."
+ ],
+ "mistakes": [
+  "A blurry photo with a painterly slider, or hard comic ink. The tell is defocus with no dabs.",
+  "Fix it: broken color, garden or water, mix in the eye, drawing underneath."
+ ],
+ "prompt_intro": [
+  "Dabs, not blur. Monet-muse image of [Subject], broken color, garden light, water as dabs, impression as grade.",
+  "Add garden or water, high sun, optical mix, enough drawing to keep a person. No hard ink edges.",
+  "No defocus-as-paint."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas",
+   "blurb": "The stock is paint."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour",
+   "blurb": "You have twenty minutes of truth."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Monet-muse image of [Subject], broken color, garden light, water as dabs, impression as grade.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Monet-muse+image+of+[Subject],+broken+color,+garden+light,+water+as+dabs,+impression+as+grade.",
+ "in_film_text": [
+  "*Mr. Turner* watches light as labor on water and sky.",
+  "*The Impressionists* (as a well-known period recreation) treats broken color as the point of looking. Light, not varnish.",
+  "Not a painting to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Monet Muse in film?",
+   "a": "A broken-color recipe: garden or water as dabs, light as the subject, a photographic scene mixed in the eye. Blur is not enough."
+  },
+  {
+   "q": "Monet Muse vs Canvas",
+   "a": "Canvas shows bristle and tooth as the stock. Monet muse dissolves form into optical dabs. Weave versus mix."
+  },
+  {
+   "q": "When should I use Monet Muse?",
+   "a": "Idylls, memory, painted picnics. Skip night neon and any blur-only filter."
+  },
+  {
+   "q": "How do I prompt Monet Muse for AI image or video?",
+   "a": "Garden or water, high sun, then: Monet-muse image of [Subject], broken color, garden light, water as dabs, impression as grade. Demand dabs, not defocus."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/golden-hour",
+   "title": "Golden Hour"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/monet-muse.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/monet-muse/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Monet Look: Definition and Examples",
+  "description": "Monet muse, the monet look, dissolves a photographic scene into broken color: garden dabs, water as strokes, optical mix in the eye. Light is the subject, and",
+  "og_title": "Monet Look: Definition and Examples"
+ }
+}

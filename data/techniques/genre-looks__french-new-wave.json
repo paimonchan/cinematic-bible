@@ -1,0 +1,127 @@
+{
+ "category": "genre-looks",
+ "slug": "french-new-wave",
+ "path": "/cinematic-techniques/genre-looks/french-new-wave",
+ "title": "French New Wave",
+ "aliases": [],
+ "definition": "French New Wave cinematography shoots fiction on locations with street light, handheld 16mm or 35mm, and an edit that will jump-cut rather than cover. The frame jumps into walking life: cafes, sidewalks, apartments with mixed practicals, and a camera that admits it is a camera.",
+ "narrative": [
+  "Youth and impatience with studio polish. A character talks to the lens.",
+  "A walk is a burst of handheld, then a jump cut skips the boring meters. Paris oxygen, or any city's equivalent, is the lighting plot: windows, cafes, overcast streets.",
+  "It is not cinéma vérité . Vérité is documentary presence.",
+  "New Wave is authored fiction using documentary tools plus cinephile grammar ( Jump Cut , freeze, iris, a look at the camera). It is also not found footage: there is no recovered tape, only a director in the street."
+ ],
+ "how": [
+  "Location interiors, available or small practicals, 35mm or 50mm on a Cameflex-class body, handheld or a light tripod. Shoot the walk, then jump-cut in the edit.",
+  "Reflexive beats: eyeline to camera, a sudden insert. Street daylight, cafe tungsten, no matching backlight.",
+  "Prompt jump cuts implied, street light, jump-into-life framing, handheld Paris oxygen as location air, not as a mood word."
+ ],
+ "when": [
+  "Use it when a young, restless fiction needs streets, jump cuts, and impatience with coverage. Do not use it for studio three-point polish or for a camcorder-horror premise."
+ ],
+ "vs_text": [
+  "French New Wave is fiction plus location plus Jump Cut . Cinéma Vérité is documentary catalysis.",
+  "Handheld is the body only. Documentary may interview.",
+  "New Wave characters still act a story. Arthouse may be slower, emptier, and less cinephile-playful.",
+  "The New Wave camera is in a hurry."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Cinéma Vérité or Found Footage : a documentary claim, or a tape. The tell is a news timestamp, a horror shake, or glossy three-point.",
+  "Fix: keep it fiction, keep it location, handheld or light tripod, and let the edit jump."
+ ],
+ "prompt_intro": [
+  "French New Wave energy on [Subject], location street light, handheld 35mm, jump cuts implied, jump-into-life framing, mixed cafe practicals. Name the sidewalk or apartment.",
+  "Do not add a rim, a timestamp, or studio flags."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut",
+   "blurb": "Do not soothe. Show the skip."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld",
+   "blurb": "Urgency, documentary truth, or a mind that cannot sit still."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "French New Wave energy on [Subject], jump cuts implied, street light, jump-into-life framing, handheld Paris oxygen.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=French+New+Wave+energy+on+[Subject],+jump+cuts+implied,+street+light,+jump-into-life+framing,+handheld+Paris+oxygen.",
+ "in_film_text": [
+  "*Breathless* (jump cuts on the street and in the room, a look to camera). *The 400 Blows* (location childhood, available light, a final run).",
+  "*Cléo from 5 to 7* (real-time Paris, streets and interiors as a clock). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is French New Wave in film?",
+   "a": "A fiction look from late-1950s France and its heirs: location shooting, street and practical light, handheld cameras, jump cuts, and reflexive cinephile grammar. Studio polish is the enemy."
+  },
+  {
+   "q": "French New Wave vs Cinéma Vérité",
+   "a": "Vérité documents real people and lets the filmmaker provoke. New Wave stages a story with the same cameras and streets, then jump-cuts and looks back at the lens. One is documentary method. The other is fiction with documentary tools."
+  },
+  {
+   "q": "When should I use French New Wave?",
+   "a": "When a restless fiction belongs on a sidewalk or in a cheap apartment, and coverage would feel like a studio. Skip it for recovered-tape horror, for vérité documentary, or for billboard gloss."
+  },
+  {
+   "q": "How do I prompt French New Wave for AI image or video?",
+   "a": "Write: French New Wave energy on [Subject], location street light, handheld 35mm, jump cuts implied, jump-into-life framing. Name the cafe or sidewalk. Do not add studio rims or a camcorder timestamp."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/119-jump-cut-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/french-new-wave.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/french-new-wave/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/119-jump-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "French New Wave Cinematography: Definition and Examples",
+  "description": "French New Wave cinematography shoots fiction on locations with street light, handheld 16mm or 35mm, and an edit that will jump-cut rather than cover. The fra",
+  "og_title": "French New Wave Cinematography: Definition and Examples"
+ }
+}

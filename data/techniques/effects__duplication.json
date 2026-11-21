@@ -1,0 +1,127 @@
+{
+ "category": "effects",
+ "slug": "duplication",
+ "path": "/cinematic-techniques/effects/duplication",
+ "title": "Duplication",
+ "aliases": [],
+ "definition": "A duplicate subject effect puts the same performer in a frame more than once as solid bodies: twins, a self across a table, copies in one room. It is usually a split matte, motion control, or a locked-camera composite, not a translucent double exposure.",
+ "narrative": [
+  "One person is not a single self. Two performances share a kitchen.",
+  "They argue, pass a look, fail to occupy the same chair. *Contact* shadows, eyelines, and any exchanged object are the hard problems.",
+  "Two similar-looking people are not automatically this effect. Use it when identity splits in space: twins, a writer and his brother, a man meeting himself.",
+  "The encounter should feel physically ordinary. It is the wrong tool when the second self is a ghost (double exposure), when the frame is simply divided (split-screen as the visible device), or when one body melts into another (morph).",
+  "If they cannot sit in depth and occlude, you have the wrong cousin."
+ ],
+ "how": [
+  "Lock the camera or repeat the move with motion control. Record a clean plate.",
+  "Shoot each performance with matched light. Use a split matte where bodies stay apart, or tracked masks where they overlap.",
+  "Plan contact and handed objects as separate shots or as later help. Prompt: the same figure twice in one frame, solid bodies, matched lighting, not a ghost overlay, not a visible split line unless you want split-screen."
+ ],
+ "when": [
+  "Two versions of one woman across a kitchen table, distinct posture and clothing, shared shadows, locked camera. Do not stack them as translucent densities, and do not leave a vertical join down the table."
+ ],
+ "vs_text": [
+  "Double Exposure is additive overlay. Ghosts, not two sitters.",
+  "Split Screen shows two pictures with a designed border, which can be how duplication is done if the join is visible. Seamless duplication hides the join.",
+  "Morph turns one form into another over time. Duplication keeps both."
+ ],
+ "mistakes": [
+  "Wrong cousin: double exposure, split-screen with a hard line, or two lookalikes who are not the same face. Tell: translucent stack, a seam down the set, mismatched grain or key, hovering hands.",
+  "Fix: locked or motion-controlled plates, identical identity, shared shadows, planned occlusion."
+ ],
+ "prompt_intro": [
+  "Two solid performances, one space. Example: Duplication of [Subject], the same figure twice in one frame, twins of identity, solid bodies with matched light and contact shadows, not a double-exposure ghost, not a visible split-screen line."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure",
+   "blurb": "Two times or two selves occupy one frame."
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen",
+   "blurb": "Two rooms, one moment."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Duplication of [Subject], the same figure twice or more in one frame, twins of time or identity.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Duplication+of+[Subject],+the+same+figure+twice+or+more+in+one+frame,+twins+of+time+or+identity.",
+ "in_film_text": [
+  "*The Parent Trap* seats one performer as both twins in shared compositions. *Adaptation* puts Charlie and Donald in the same scenes.",
+  "Enemy multiplies a man as encounter. *The Social Network* uses similar motion-control doubling for the Winklevoss pair."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is duplication in film?",
+   "a": "The same performer appearing more than once in a shot as solid bodies, usually via split mattes or motion control. It is a spatial double, not a ghost overlay."
+  },
+  {
+   "q": "Duplication vs double exposure",
+   "a": "Double exposure stacks densities so both images show through. Duplication composites two performances so each body can occlude, sit, and cast shadow."
+  },
+  {
+   "q": "When should I use duplication?",
+   "a": "When one person must meet themselves as a physical other. Do not use it for a memory ghost or for a morph from one face into another."
+  },
+  {
+   "q": "How do I prompt duplication for AI image or video?",
+   "a": "Ask for the same face twice, distinct poses, matched lighting, contact shadows, locked camera. Forbid translucent overlay and a visible split line unless split-screen is the point."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/double-exposure",
+   "title": "Double Exposure"
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/duplication-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/duplication-duplication-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/duplication.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/duplication/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/duplication-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Duplicate Subject Effect: Definition and Examples",
+  "description": "A duplicate subject effect puts the same performer in a frame more than once as solid bodies: twins, a self across a table, copies in one room. It is usually ",
+  "og_title": "Duplicate Subject Effect: Definition and Examples"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "category": "camera-angles",
+ "slug": "ground-level",
+ "path": "/cinematic-techniques/camera-angles/ground-level",
+ "title": "Ground Level",
+ "aliases": [],
+ "definition": "A ground-level shot puts the lens almost on the floor, so boots, hems, wheels, and the dirt become actors. Height is the fact: the camera starts from the ground plane, whether it looks along the street or steeply up.",
+ "narrative": [
+  "From the dirt, a walk is a sequence of soles. A coat trailing, a wheel, a dropped gun, a snake's view of a street: the floor is the foreground and architecture goes large above it.",
+  "Westerns and car films live here because the ground is where decisions land. Worm's-Eye View is the cousin that looks straight up until there is no street, only a zenith.",
+  "Low Angle can be shot from the waist and never touch the floor. Hip Level still belongs to hands and holsters.",
+  "Ground-level is the pedestal on the boards."
+ ],
+ "how": [
+  "Set the camera on a low plate, a sandbag, or a hole so the sensor is centimeters from the ground. A wide lens exaggerates the near boots and the far horizon.",
+  "You may look along the floor (track, tire, hem) or tilt up (a coat filling the sky). Keep grit, wet, or dust in the near field; that is how the height reads.",
+  "Prompt: ground-level camera, lens nearly on the floor, boots and trailing coat, horizon very low."
+ ],
+ "when": [
+  "Use it when the story starts from the dirt: an arrival on foot, a car, a body on the road. Concrete beat: boots stepping onto a dusty street, coat hem in the near field, town rising beyond.",
+  "Do not use it as the default for a walking conversation; that is Shoulder Level or Eye Level ."
+ ],
+ "vs_text": [
+  "Worm's-Eye View looks sharply up from this height until verticals collapse and the horizon dies. Low Angle is a pitch from below the eyes, not a requirement that the lens kiss the floor.",
+  "Hip Level sits at belt height so hands stay in the plane of focus. Overhead Top-Down is the opposite pole: the floor as a plan, not as a foreground."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Low Angle from kneeling height with a clean floor and a full face. Tell: no near-ground texture, no boots, camera clearly at knee-plus.",
+  "Fix: lens nearly on the floor, grit or pavement sharp in the foreground. If the shot is only nostrils and sky, you drifted into Worm's-Eye View ."
+ ],
+ "prompt_intro": [
+  "Name the floor as foreground. Quote: Ground-level camera looking steeply up at [Subject], lens nearly on the floor, boots and trailing coat monumental.",
+  "If you want the along-the-dirt variant, say looking along the ground, boots in the near field, horizon low, not straight up at the sky."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View",
+   "blurb": "The subject is a tower. You are dust."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Ground-level camera looking steeply up at [Subject], lens nearly on the floor, boots and trailing coat monumental.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Ground-level+camera+looking+steeply+up+at+[Subject],+lens+nearly+on+the+floor,+boots+and+trailing+coat+monumental.",
+ "in_film_text": [
+  "*Once Upon a Time in the West* lets the station boards, tracks, and boots own the opening; the ground is duration. *Drive* keeps cars, asphalt, and shoes in the near field so the street is the world.",
+  "Borrow the low pedestal and the near-ground texture."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is ground level in film?",
+   "a": "A ground-level shot places the lens almost on the floor. Boots, hems, wheels, and pavement become the near subject; the world rises from the dirt."
+  },
+  {
+   "q": "Ground level vs worm's-eye view",
+   "a": "Ground level is a height: camera on the floor, often looking along boots or steeply up a coat. Worm's-eye view is an extreme upward pitch from that height, verticals collapsing, almost no street horizon."
+  },
+  {
+   "q": "When should I use ground level?",
+   "a": "Use it when the ground is part of the beat: a walk, a car, a dropped object, a Western arrival. Do not use it for ordinary seated talk."
+  },
+  {
+   "q": "How do I prompt ground level for AI image or video?",
+   "a": "Write: Ground-level camera, lens nearly on the floor, boots and trailing coat in the near field, horizon low. Say whether it looks along the dirt or steeply up."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/ground-level.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/ground-level/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Ground Level Shot: Definition and Examples",
+  "description": "A ground-level shot puts the lens almost on the floor, so boots, hems, wheels, and the dirt become actors. Height is the fact: the camera starts from the grou",
+  "og_title": "Ground Level Shot: Definition and Examples"
+ }
+}

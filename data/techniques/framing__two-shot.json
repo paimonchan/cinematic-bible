@@ -1,0 +1,147 @@
+{
+ "category": "framing",
+ "slug": "two-shot",
+ "path": "/cinematic-techniques/framing/two-shot",
+ "title": "Two-Shot",
+ "aliases": [
+  "profile two-shot",
+  "walking two-shot",
+  "layered two-shot",
+  "Shared frame instead of isolated faces"
+ ],
+ "definition": "A two-shot, or two shot, frames two principal subjects together so their distance and posture can be compared in one composition. The space between them is part of the sentence.",
+ "narrative": [
+  "When the relationship is the shot, cutting to singles too soon steals the audience's ability to watch both people at once. A two-shot lets the viewer choose which face to read, and it makes a lean, a flinch, or a widening gap visible without an edit.",
+  "It is the wrong tool when one person must own the frame, or when a third body is politically in the scene. It is also the wrong tool as a timid wide that hides both performances.",
+  "Keep head sizes readable. Profile, 50-50, walking, or layered (one nearer) are variants of the same job: two people, one picture."
+ ],
+ "how": [
+  "Balance or deliberately unbalance head sizes. Set a readable axis.",
+  "40mm to 50mm at table or walking distance is common. Decide whether one face is privileged by focus or light.",
+  "Small changes in distance are the acting. Prompt: Two-shot of [Subject] with a second figure, the space between them doing narrative work, 50mm, shared frame as relationship."
+ ],
+ "when": [
+  "Use it when the relationship is the shot: two people at a diner table, a walk, a shared silence. Do not hide both faces in an unnecessarily empty wide, and do not use a two-shot if the scene has become a trio."
+ ],
+ "vs_text": [
+  "Over-the-shoulder coverage puts one face in focus and the partner as a foreground shoulder; it is not a shared two-person portrait. A Single removes the partner.",
+  "A Three-Shot adds a third principal and a new politics. Two-shot means both people author the frame.",
+  "Shot/reverse is an editing pattern, not this size."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Over-the-Shoulder Coverage (one face plus a shoulder) or two singles cut together. The tell is one sharp face and a blur of coat, or both people so small the relation dies.",
+  "Fix: two principals, comparable scale, the gap visible."
+ ],
+ "prompt_intro": [
+  "Demand two people and the gap. Example: Two-shot of [Subject] with a second figure, the space between them doing narrative work, 50mm.",
+  "Specify profile, facing, or layered. Keep both faces readable unless you are hiding one on purpose.",
+  "For video, let distance change; do not cut to singles inside the prompt if you want the shared frame to hold."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot",
+   "blurb": "A trio has politics."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot",
+   "blurb": "Emotion with nowhere to hide."
+  }
+ ],
+ "prompt_example": "Hold a medium profile two-shot of two former business partners seated across a narrow café table. Both faces remain readable at once. One leans forward while the other slowly leans back. No cutting to singles, no focus change, tension expressed through changing distance.",
+ "prompt_video_link": "/ai-video-generator?prompt=Hold+a+medium+profile+two-shot+of+two+former+business+partners+seated+across+a+narrow+caf%C3%A9+table.+Both+faces+remain+readable+at+once.+One+leans+forward+while+the+other+slowly+leans+back.+No+cutting+to+singles,+no+focus+change,+tension+expressed+through+changing+distance.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Heat plants two opponents across one diner table before and between singles, so the gap is visible. *Persona* juxtaposes faces inside severe shared compositions.",
+  "*Before Sunrise* and *The Apartment* keep pairs in one frame so walking and apartment air are the relation. Grammar: two bodies, one sentence."
+ ],
+ "scenes": [
+  {
+   "film": "Persona",
+   "year": "1966",
+   "note": "Faces are juxtaposed and related within severe shared compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/two-shot/famous/00-persona-1966.jpg"
+  },
+  {
+   "film": "Heat",
+   "year": "1995",
+   "note": "The diner encounter establishes two opponents across one table before and between singles.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/two-shot/famous/01-heat-1995.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Two-Shot in film?",
+   "a": "A two-shot frames two principal subjects together so their relationship, distance, and posture are visible in one composition. The space between them is part of the shot, not only the faces."
+  },
+  {
+   "q": "Two-Shot vs Over-the-Shoulder Coverage",
+   "a": "A two-shot gives both people authorship of the frame. Over-the-shoulder coverage uses a near shoulder as a foreground fragment while the far face is the subject. If you only see one face clearly, you are in OTS, not a two-shot."
+  },
+  {
+   "q": "When should I use Two-Shot?",
+   "a": "Use it when the relationship is the event and the audience should watch both people at once. Do not use it as a timid wide that hides acting, and do not use it for a three-person politics problem."
+  },
+  {
+   "q": "How do I prompt Two-Shot for AI image or video?",
+   "a": "Write Two-shot of [Subject] with a second figure, the space between them doing narrative work. Name whether they are in profile, facing, or layered. Keep both faces readable."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/two-shot-048-profile-two-shot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/two-shot.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/two-shot/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/two-shot/famous/00-persona-1966.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/two-shot/famous/01-heat-1995.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Two Shot: Definition and Examples",
+  "description": "A two-shot, or two shot, frames two principal subjects together so their distance and posture can be compared in one composition. The space between them is pa",
+  "og_title": "Two Shot: Definition and Examples"
+ }
+}

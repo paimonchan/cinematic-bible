@@ -1,0 +1,126 @@
+{
+ "category": "genre-looks",
+ "slug": "german-expressionism",
+ "path": "/cinematic-techniques/genre-looks/german-expressionism",
+ "title": "German Expressionism",
+ "aliases": [],
+ "definition": "German Expressionism cinematography treats the set as a mind: forced-perspective corridors, painted shadows, and jagged hard light replace natural architecture. The camera is often locked and slightly dutch, so the actor walks a geometry that already looks illegal.",
+ "narrative": [
+  "Psychology is built, not implied. A staircase leans.",
+  "A shadow is bigger than the body that casts it, and sometimes the shadow is paint. The face is lit like a mask because the room is already a diagnosis.",
+  "It is the wrong tool for a real wet street or a fashion interior. Noir keeps plausible cities and lets Hard Light do the violence.",
+  "Giallo bends color, not carpentry. If the walls are square and only the grade is moody, you do not have expressionism."
+ ],
+ "how": [
+  "Build or paint impossible architecture: converging walls, oversized windows, stairs that refuse the horizon. Light with hard, unfilled sources so shadows are graphic edges, not soft falloff.",
+  "Dutch the camera a few degrees as a default, not a sting. Orthochromatic or high-contrast black-and-white, 35mm spherical, theatrical blocking, often locked-off.",
+  "Prompt painted shadows, impossible architecture, jagged light, and Caligari psychology as set."
+ ],
+ "when": [
+  "Use it when the location must be a mental state, not a real address. Do not use it as a dutch-angle garnish on a square contemporary room."
+ ],
+ "vs_text": [
+  "German Expressionism distorts carpentry. Film Noir distorts with light on real streets.",
+  "Dutch Angle is one tilted horizon; expressionism is the whole set. Hard Light is the source quality.",
+  "Chiaroscuro is the ratio. You need the bent architecture, not only the contrast."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Film Noir or a lone Dutch Angle : a wet alley, or a tilted camera in an ordinary room. The tell is square architecture with only contrast added.",
+  "Fix: cant the set or the perspective, paint or project graphic shadows, and lock the camera on that geometry."
+ ],
+ "prompt_intro": [
+  "German expressionist treatment of [Subject], painted shadows, impossible architecture, jagged hard light, dutch horizon, theatrical blocking. Name which wall or stair is illegally angled.",
+  "Do not ask for a normal street with a moody grade."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle",
+   "blurb": "The world is off its axis. Do not use as decoration."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "German expressionist treatment of [Subject], painted shadows, impossible architecture, jagged light, Caligari psychology as set.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=German+expressionist+treatment+of+[Subject],+painted+shadows,+impossible+architecture,+jagged+light,+Caligari+psychology+as+set.",
+ "in_film_text": [
+  "*The Cabinet of Dr. Caligari* (painted shadows, canted town as a mind).",
+  "*Metropolis* (shafts, scale, and machine geometry as social diagram). *Nosferatu* (a body that is also a shadow on a wall).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is German Expressionism in film?",
+   "a": "A look in which distorted sets, painted or graphic shadows, hard unfilled light, and stylized blocking make the location a psychological diagram rather than a real street."
+  },
+  {
+   "q": "German Expressionism vs Film Noir",
+   "a": "Noir keeps plausible cities and cuts them with gobos. Expressionism rebuilds the city as a bent mind. Both love hard light. Only one makes the staircase illegal."
+  },
+  {
+   "q": "When should I use German Expressionism?",
+   "a": "When a character's inner state has to be walked through as architecture. Skip it for crime on real wet streets, for gelled fashion-horror, or for a dutch angle with nothing else changed."
+  },
+  {
+   "q": "How do I prompt German Expressionism for AI image or video?",
+   "a": "Write: German expressionist treatment of [Subject], painted shadows, impossible architecture, jagged hard light, dutch horizon. Specify the illegal wall or stair. Do not prompt a normal room plus contrast."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/german-expressionism.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/german-expressionism/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "German Expressionism Cinematography: Definition and Examples",
+  "description": "German Expressionism cinematography treats the set as a mind: forced-perspective corridors, painted shadows, and jagged hard light replace natural architectur",
+  "og_title": "German Expressionism Cinematography: Definition and Examples"
+ }
+}

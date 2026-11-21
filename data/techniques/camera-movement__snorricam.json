@@ -1,0 +1,147 @@
+{
+ "category": "camera-movement",
+ "slug": "snorricam",
+ "path": "/cinematic-techniques/camera-movement/snorricam",
+ "title": "SnorriCam",
+ "aliases": [
+  "body cam mount",
+  "chest rig",
+  "body rig",
+  "Body-cam facing the actor"
+ ],
+ "definition": "A SnorriCam fixes the camera to the performer's body so the body remains stable relative to frame while the world moves. A rig points back at the wearer: the face stays pinned, the environment pitches around it.",
+ "narrative": [
+  "Trap the audience in a body that cannot get out. Panic, intoxication, or dissociation becomes spatial because the person is locked to the image and the street will not sit still.",
+  "It is the wrong tool for a first-person view of what they see. A SnorriCam faces the wearer.",
+  "It is not a body-cam showing the world, and it is not a follow from behind."
+ ],
+ "how": [
+  "Use a safely fitted lightweight body rig, or reproduce the relative motion in a virtual scene. Preserve tiny bodily movements without letting the face float independently of the torso.",
+  "Prompt a SnorriCam body-mounted on the subject, camera locked to the torso, face pinned, world sloshing behind."
+ ],
+ "when": [
+  "Use it to trap the audience in a body that cannot get out. Concrete beat: a panicked walk down a sidewalk, pupils steady in frame, storefronts shearing.",
+  "Do not use it as POV of the sidewalk."
+ ],
+ "vs_text": [
+  "Point of View shows what they look at, from beside or as them. Handheld is an operator nearby, not bolted to the chest.",
+  "Locked-On glues the camera to a subject that may not be the wearer, often from outside a vehicle or a fall. SnorriCam is body-mounted and facing the actor."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Point of View or a Follow Shot from behind. The tell is seeing the street as the actor would, or seeing their back.",
+  "The fix: camera on the body, pointed at the face, background shearing."
+ ],
+ "prompt_intro": [
+  "SnorriCam body-mounted on [Subject], camera locked to the torso so the face stays pinned while the world sloshes behind, subjective intoxication or panic. For motion: body-mounted camera locked to [Subject]'s torso.",
+  "The face stays centered while the background slides wildly."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View",
+   "blurb": "Force identification. The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld",
+   "blurb": "Urgency, documentary truth, or a mind that cannot sit still."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A frightened commuter walks quickly through a tiled tunnel. Body-mounted camera facing him: face and shoulders stay locked in the center while the corridor tilts and bobs with every step. Wide-angle proximity, natural strain, no free camera orbit and no normal handheld tracking.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+frightened+commuter+walks+quickly+through+a+tiled+tunnel.+Body-mounted+camera+facing+him:+face+and+shoulders+stay+locked+in+the+center+while+the+corridor+tilts+and+bobs+with+every+step.+Wide-angle+proximity,+natural+strain,+no+free+camera+orbit+and+no+normal+handheld+tracking.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Requiem for a Dream* uses body-mounted shots during panic and disorientation. Pi destabilizes Max's movement through the city with a pinned face.",
+  "*Mean Streets* is part of the same body-rig family. Face stable, world not: that is the grammar."
+ ],
+ "scenes": [
+  {
+   "film": "Requiem for a Dream",
+   "year": "2000",
+   "note": "Body-mounted shots during panic and disorientation.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/snorricam/famous/00-requiem-for-a-dream-2000.jpg"
+  },
+  {
+   "film": "Pi",
+   "year": "1998",
+   "note": "Max’s destabilized movement through the city.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/snorricam/famous/01-pi-1998.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is SnorriCam in film?",
+   "a": "It is a camera rigged to the performer and aimed at them, so their face stays oddly stable while the environment moves around it."
+  },
+  {
+   "q": "SnorriCam vs Point of View",
+   "a": "POV shows what the person sees. SnorriCam shows the person, locked to their torso, with the world unmoored behind them."
+  },
+  {
+   "q": "When should I use SnorriCam?",
+   "a": "When panic, drugs, or dissociation should trap us in a body. Do not use it as a helmet-cam of the street."
+  },
+  {
+   "q": "How do I prompt SnorriCam for AI image or video?",
+   "a": "Write body-mounted camera locked to the torso, face centered and pinned, background sliding wildly. Ban POV of the environment."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/018-body-mounted-face-camera-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/snorricam-018-body-mounted-face-camera-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/snorricam.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/snorricam/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/snorricam/famous/00-requiem-for-a-dream-2000.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/snorricam/famous/01-pi-1998.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/018-body-mounted-face-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/090-subjective-optical-pov-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Snorricam: Definition and Examples",
+  "description": "A SnorriCam fixes the camera to the performer's body so the body remains stable relative to frame while the world moves. A rig points back at the wearer: the ",
+  "og_title": "Snorricam: Definition and Examples"
+ }
+}

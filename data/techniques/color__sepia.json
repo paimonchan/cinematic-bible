@@ -1,0 +1,122 @@
+{
+ "category": "color",
+ "slug": "sepia",
+ "path": "/cinematic-techniques/color/sepia",
+ "title": "Sepia",
+ "aliases": [],
+ "definition": "Sepia tone in sepia tone film maps the grey scale onto brown-gold instead of neutral silver, so whites go toward faded paper and blacks toward umber. It is a color of the past as chemistry, not a warm grade on a full-hue world.",
+ "narrative": [
+  "A story that already happened often arrives in this brown. Photographs, memory inserts, and period chapters use it because the audience has been trained by albumen and toned prints.",
+  "Faded whites, tobacco mids, no true cyan sky. It is the wrong tool when the present should still have a full palette that happens to be warm.",
+  "That is Warm Amber or a Filmic Faded print with hues intact. It is also the wrong tool for true Monochrome silver.",
+  "If the whole movie is a dusty yellow-brown but still has distinct reds and greens, you are in a restricted Palette or a period DI, not sepia toning."
+ ],
+ "how": [
+  "Start from a monochrome or low-chroma image and tone highlights toward paper-gold, mids toward brown, shadows toward umber. Keep cyan and clean white out.",
+  "Grain can sit in the mids as in a print. Do not overlay a brown sticker on a saturated modern grade and call it sepia.",
+  "Prompt: Sepia tonality on [Subject], brown-gold memory, faded whites, the past as a color, not a filter sticker."
+ ],
+ "when": [
+  "Use it for a chapter that already happened: a memory, a found photograph, a prologue. Do not use it as a synonym for any warm movie, and do not leave full modern chroma under the brown."
+ ],
+ "vs_text": [
+  "Monochrome is neutral silver. Warm Amber keeps full color in a honey world.",
+  "Filmic Faded lifts blacks and rolls highlights while usually retaining hues. Vintage is a broader period chemistry look that may include sepia but also dye fade and Halation ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Warm Amber (full hue, honey mids) or a Instagram brown on a color image. The tell is green trees and blue jeans still speaking as themselves under a wash.",
+  "Fix: brown-gold scale, faded whites, almost no leftover modern hue."
+ ],
+ "prompt_intro": [
+  "Map the scale to brown-gold. Sepia tonality on [Subject], brown-gold memory, faded whites, the past as a color, not a filter sticker.",
+  "Ban cyan skies and saturated reds. Do not write warm amber full color."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/filmic-faded",
+   "title": "Filmic Faded",
+   "blurb": "Not HDR. A print."
+  },
+  {
+   "path": "/cinematic-techniques/color/warm-amber",
+   "title": "Warm Amber",
+   "blurb": "Home, memory, or invitation."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Sepia tonality on [Subject], brown-gold memory, faded whites, the past as a color, not a filter sticker.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Sepia+tonality+on+[Subject],+brown-gold+memory,+faded+whites,+the+past+as+a+color,+not+a+filter+sticker.",
+ "in_film_text": [
+  "*The Godfather* Part II uses warmer, aged memory color for earlier time. O Brother, Where Art Thou?",
+  "is a digital period finish in dusty yellow-brown, a cousin often cited when people say sepia. Treat those as grammar for past-as-tone, not as frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is sepia in film?",
+   "a": "It is a toning of the grey scale into brown-gold, like a chemical print. The past reads as a color. It is not simply a warm grade on a modern palette."
+  },
+  {
+   "q": "Sepia vs Warm Amber",
+   "a": "Warm amber keeps reds, skin, and lamps as full color in a honey world. Sepia replaces the grey scale with brown-gold and drops modern chroma. One is a grade of a color image. The other is a toned print."
+  },
+  {
+   "q": "When should I use sepia?",
+   "a": "Use it when a story already happened and should look like a toned photograph or memory chapter. Skip it for present-tense warm interiors."
+  },
+  {
+   "q": "How do I prompt sepia for AI image or video?",
+   "a": "Write: Sepia tonality on [Subject], brown-gold memory, faded whites, the past as a color, not a filter sticker. Forbid cyan, saturated primaries, and a full-color amber grade."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/filmic-faded",
+   "title": "Filmic Faded"
+  },
+  {
+   "path": "/cinematic-techniques/color/warm-amber",
+   "title": "Warm Amber"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/sepia.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/sepia/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Sepia Tone Film: Definition and Examples",
+  "description": "Sepia tone in sepia tone film maps the grey scale onto brown-gold instead of neutral silver, so whites go toward faded paper and blacks toward umber. It is a ",
+  "og_title": "Sepia Tone Film: Definition and Examples"
+ }
+}

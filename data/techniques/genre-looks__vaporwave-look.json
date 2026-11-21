@@ -1,0 +1,124 @@
+{
+ "category": "genre-looks",
+ "slug": "vaporwave-look",
+ "path": "/cinematic-techniques/genre-looks/vaporwave-look",
+ "title": "Vaporwave",
+ "aliases": [],
+ "definition": "The vaporwave aesthetic is a pastel, low-contrast look: pink-cyan gradients, marble and palms, mall fluorescents, and VHS chroma bleed, as if a 1980s future never shipped. The camera is often centered and still. There is no crime geometry unless you add it.",
+ "narrative": [
+  "Nostalgia for a catalog that closed. A bust, a grid floor, Japanese retail signage, a sunset that is a gradient more than a sun.",
+  "Highlights bloom like consumer tape. The mood is mall-at-closing, not investigation.",
+  "It is easy to confuse with Neo-Noir because both like cyan and magenta. Noir still wants a hard key, rain guilt, and a face in shadow.",
+  "Vaporwave wants even pastel fill, sculpture, and tape artifacts. Cross Process can supply the hue shift.",
+  "It is not the whole look."
+ ],
+ "how": [
+  "Soft, even sources: fluorescent mall, plus a pink or cyan gel as a wash, not a hard key. Center the subject.",
+  "35mm spherical, moderate depth. Add VHS: chroma bleed, slight tracking error, soft resolution.",
+  "Set dressing: marble, palms, Greek busts, grid, sunset gradient. Prompt pink-cyan gradient, marble and palms, VHS bleed, mall-at-closing melancholy as empty retail air, not as a slogan."
+ ],
+ "when": [
+  "Use it when the image should feel like a unused future on worn tape. Do not use it as a crime night or as a hard neon-noir alley."
+ ],
+ "vs_text": [
+  "Vaporwave is pastel, centered, and tape-soft. Neo-Noir is hard, rainy, and guilty.",
+  "Neon Practicals is the tube. Cross Process is a chemical hue shift.",
+  "Tech Noir still investigates. If the face is unfilled and the street is wet, you have left the mall."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Neo-Noir : rain, hard key, raincoat. The tell is an unfilled cheek and wet asphalt.",
+  "Fix: flatten the contrast, center the frame, add marble or palms, and let VHS chroma bleed the edges."
+ ],
+ "prompt_intro": [
+  "Vaporwave treatment of [Subject], pink-cyan gradient, marble and palms, VHS bleed, centered 35mm, mall fluorescent fill, no hard unfilled cheek. Name the bust or the grid.",
+  "Do not prompt a wet detective alley."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process",
+   "blurb": "Wrong chemistry on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals",
+   "blurb": "The city is the lighting department."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Vaporwave treatment of [Subject], pink-cyan gradient, marble and palms, VHS bleed, mall-at-closing melancholy.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Vaporwave+treatment+of+[Subject],+pink-cyan+gradient,+marble+and+palms,+VHS+bleed,+mall-at-closing+melancholy.",
+ "in_film_text": [
+  "Drive supplies adjacent night grammar (pink-cyan practicals) but remains neo-noir in blocking. The look itself is more native to music video and internet stills than to a single film cycle.",
+  "Use Drive only as a cousin for hue, not as a crime template."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Vaporwave in film?",
+   "a": "A pastel look of pink-cyan wash, marble, palms, mall light, and VHS bleed. It nostalgizes a retail future that never arrived. It is not a crime lighting plot unless you force one."
+  },
+  {
+   "q": "Vaporwave vs Neo-Noir",
+   "a": "Both may use cyan and magenta. Neo-noir keeps hard keys, rain, and isolation. Vaporwave keeps even fill, sculpture, and tape softness. Hue overlap is not the same look."
+  },
+  {
+   "q": "When should I use Vaporwave?",
+   "a": "When the beat is unused-future nostalgia on consumer tape. Skip it for investigation, for hard rain, or for early-web horror (that is Weirdcore )."
+  },
+  {
+   "q": "How do I prompt Vaporwave for AI image or video?",
+   "a": "Write: Vaporwave treatment of [Subject], pink-cyan gradient, marble and palms, VHS bleed, centered 35mm, mall fluorescent fill. Do not add a hard unfilled noir cheek."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/cross-process",
+   "title": "Cross Process"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/neon-practical",
+   "title": "Neon Practicals"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/vaporwave-look.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/vaporwave-look/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Vaporwave Aesthetic: Definition and Examples",
+  "description": "The vaporwave aesthetic is a pastel, low-contrast look: pink-cyan gradients, marble and palms, mall fluorescents, and VHS chroma bleed, as if a 1980s future n",
+  "og_title": "Vaporwave Aesthetic: Definition and Examples"
+ }
+}

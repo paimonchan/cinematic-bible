@@ -1,0 +1,125 @@
+{
+ "category": "genre-looks",
+ "slug": "giallo-look",
+ "path": "/cinematic-techniques/genre-looks/giallo-look",
+ "title": "Giallo",
+ "aliases": [],
+ "definition": "Giallo cinematography is Italian thriller grammar: hyper-saturated primaries from gelled windows and glass, fashion interiors, and a camera that often zooms rather than dollies toward threat. Beauty lighting sits on the victim. The violence is styled, not silver.",
+ "narrative": [
+  "Horror here is also wardrobe. A cobalt window, a red hallway, black leather in the foreground.",
+  "The frame is chic until the glove enters. Subjective threat is a color, a zoom, and a Dutch Angle , not a wet black alley.",
+  "It is the wrong tool for low-key crime or for density-as-ornament. Film Noir withholds with black.",
+  "Maximalism fills every zone with pattern for pleasure. Giallo uses primaries as a weapon inside relatively designed, often sparse, interiors."
+ ],
+ "how": [
+  "Gel the keys: red, green, cobalt through windows or colored glass, so the palette is primary, not pastel. Keep contrast high but chroma higher.",
+  "35 Techniscope wides for interiors. Dutch a few degrees on the kill or the stare.",
+  "Foreground a black glove, a blade, or a fashion object. Prompt hyper-saturated primaries, implied black leather, Argento color crime, and beauty as the lighting on the face, not a slogan."
+ ],
+ "when": [
+  "Use it when a stylish interior has to turn hostile through color, a zoom, and a gloved hand. Do not use it as generic saturated horror or as noir with a red grade."
+ ],
+ "vs_text": [
+  "Giallo is gelled primaries and fashion-threat. Film Noir is unfilled silver.",
+  "Hyper-Saturation is a grade; giallo is that grade plus zoom, dutch, and leather-glove blocking. Maximalism packs ornament; giallo often leaves chic negative space and stains it with one violent hue.",
+  "Dutch Angle is a tilt. Giallo uses the tilt as one tool among gels and zooms."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Film Noir or plain Hyper-Saturation : a fedora night, or a loud grade with no glove, no gelled window, and no zoom. The tell is teal-orange rain or even, pretty color with no threat axis.",
+  "Fix: pick one primary as the key, dutch or zoom toward the threat, and put a dark fashion object in the foreground."
+ ],
+ "prompt_intro": [
+  "Giallo look on [Subject], hyper-saturated primaries, gelled window key, black leather implied in the foreground, 35mm zoom threat, Argento color crime. Name the red, green, or cobalt source.",
+  "Do not prompt a black-and-white alley."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/hyper-saturation",
+   "title": "Hyper-Saturation",
+   "blurb": "Feeling is louder than fact."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle",
+   "blurb": "The world is off its axis. Do not use as decoration."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Giallo look on [Subject], hyper-saturated primaries, black leather gloves implied, Argento color crime, beauty as threat.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Giallo+look+on+[Subject],+hyper-saturated+primaries,+black+leather+gloves+implied,+Argento+color+crime,+beauty+as+threat.",
+ "in_film_text": [
+  "*Suspiria* (1977): colored glass as motivated key, dance-school architecture as a trap. *Deep Red*: zoomed inserts, primary interiors, investigation as fashion-horror.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Giallo in film?",
+   "a": "An Italian mystery-horror look: gelled primary color, fashion interiors, zooms, dutch angles, and stylized violence. The lighting is often glamorous. The threat arrives as a color and a glove."
+  },
+  {
+   "q": "Giallo vs Film Noir",
+   "a": "Noir withholds with black and wet silver streets. Giallo attacks with red, green, and cobalt in designed interiors. Both can dutch the camera. Only giallo treats a window gel as the murder weapon."
+  },
+  {
+   "q": "When should I use Giallo?",
+   "a": "When horror has to look like a fashion spread until the glove enters. Skip it for silver crime, for future neon investigation, or for busy ornament that is not a threat."
+  },
+  {
+   "q": "How do I prompt Giallo for AI image or video?",
+   "a": "Write: Giallo look on [Subject], hyper-saturated primaries, gelled window key, black leather in the foreground, 35mm zoom implied. Name the primary. Do not ask for noir silver or a generic saturated grade."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/hyper-saturation",
+   "title": "Hyper-Saturation"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/giallo-look.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/giallo-look/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Giallo Cinematography: Definition and Examples",
+  "description": "Giallo cinematography is Italian thriller grammar: hyper-saturated primaries from gelled windows and glass, fashion interiors, and a camera that often zooms r",
+  "og_title": "Giallo Cinematography: Definition and Examples"
+ }
+}

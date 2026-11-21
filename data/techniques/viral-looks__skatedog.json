@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "skatedog",
+ "path": "/cinematic-techniques/viral-looks/skatedog",
+ "title": "Skatedog",
+ "aliases": [],
+ "definition": "Skatedog, as a skatedog preset, is pavement grammar: camera near the deck or the paws, wide lens, asphalt in the foreground, a creature or rider in street sport as a joke. Keep it stupid and low, because standing height is the failure.",
+ "narrative": [
+  "Street comedy, animals in human sports, youth: hard sun or sodium night, motion implied, dirty wheels or dirty paws. The gag is the rider who should not be that good at this.",
+  "Hero rim turns it into mighty fighter and kills the joke. It is the wrong tool in a court drama, a beauty still, or any shot from adult standing height.",
+  "If you cannot smell the pavement, you are too high."
+ ],
+ "how": [
+  "Camera 15 to 40 cm off the ground, 14mm to 24mm, looking along the asphalt. Ground Level axis, lock-off or a short chase that stays low.",
+  "Hard noon or street sodium. Subject is rider or animal with the board or the run in frame.",
+  "Prompt: Skatedog energy around [Subject], low wide, pavement, a creature or rider in street grammar, joke as sport."
+ ],
+ "when": [
+  "A street gag, an animal in human sport, youth on dirty ground. Do not use it from standing height, and do not heroic-rim it."
+ ],
+ "vs_text": [
+  "Ground Level is the height. FPV Drone is the rushing axis.",
+  "Skatedog is those optics plus the joke of the rider. Mighty Fighter is the opposite stance: low but monumental.",
+  "Stay on the pavement."
+ ],
+ "mistakes": [
+  "A cute animal on a board from standing height, or a slide into Mighty Fighter . The tell is sky and no asphalt grain.",
+  "Fix it: camera on the ground, wide, pavement, joke as sport."
+ ],
+ "prompt_intro": [
+  "Get on the ground. Skatedog energy around [Subject], low wide, pavement, a creature or rider in street grammar, joke as sport.",
+  "Add 14-24mm, camera near deck or paws, hard sun or sodium, dirty wheels or paws, no hero rim."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level",
+   "blurb": "Start from the dirt."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone",
+   "blurb": "Impossible proximity and speed. Not a cinematic crane; a missile with a lens."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Skatedog energy around [Subject], low wide, pavement, a creature or rider in street grammar, joke as sport.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Skatedog+energy+around+[Subject],+low+wide,+pavement,+a+creature+or+rider+in+street+grammar,+joke+as+sport.",
+ "in_film_text": [
+  "*Kids* (1995) and *skate videos* put the lens on dirty ground with bodies that do not look directed. Borrow the low wide and the asphalt, not a copied trick."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Skatedog in film?",
+   "a": "A low-wide street recipe: camera near pavement, a rider or creature in sport grammar, joke played straight. Height is the look."
+  },
+  {
+   "q": "Skatedog vs Ground Level",
+   "a": "Ground level is the axis. Skatedog is that axis plus street sport as a gag, often an animal or a stupid-low rider. If there is no pavement joke, you only had the height."
+  },
+  {
+   "q": "When should I use Skatedog?",
+   "a": "Street comedy, youth, animals in human sports. Skip courtrooms and hero rims."
+  },
+  {
+   "q": "How do I prompt Skatedog for AI image or video?",
+   "a": "Name camera height in centimeters off asphalt, wide lens, then: Skatedog energy around [Subject], low wide, pavement, a creature or rider in street grammar, joke as sport. Show wheels or paws."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/skatedog-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/skatedog-skatedog-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/skatedog.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/skatedog/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/skatedog-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Skatedog Preset: Definition and Examples",
+  "description": "Skatedog, as a skatedog preset, is pavement grammar: camera near the deck or the paws, wide lens, asphalt in the foreground, a creature or rider in street spo",
+  "og_title": "Skatedog Preset: Definition and Examples"
+ }
+}

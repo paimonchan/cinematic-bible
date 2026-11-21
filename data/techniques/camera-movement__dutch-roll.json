@@ -1,0 +1,128 @@
+{
+ "category": "camera-movement",
+ "slug": "dutch-roll",
+ "path": "/cinematic-techniques/camera-movement/dutch-roll",
+ "title": "Dutch Roll",
+ "aliases": [
+  "continuous roll",
+  "horizon roll"
+ ],
+ "definition": "A Dutch roll rotates the camera around the lens axis over time, so a level horizon becomes a canted one. Unease arrives as a move, not as a frozen Dutch still.",
+ "narrative": [
+  "The world itself tilts while we watch. Rank, gravity, and architecture go off their contract in duration rather than in a single locked cant.",
+  "You can stop on a Dutch angle, but the technique is the roll that got you there. It is the wrong tool when the floor is already the story (a listing ship), and the wrong tool if you needed a full continuous spin until up is gone.",
+  "A slow roll into a cant is not a revolving corridor."
+ ],
+ "how": [
+  "Rotate around the optical axis (roll), usually from a locked nodal point. Keep pan and tilt still unless you combine on purpose.",
+  "End on a readable Dutch or return to level when the character finds the floor. Prompt a slow roll on the lens axis, horizon rotating from level into a Dutch angle."
+ ],
+ "when": [
+  "Use it for unease that arrives in time, not as a still cant. Concrete beat: a level street, then the horizon slowly dies as a fever starts.",
+  "Do not start already tilted if the arrival is the point."
+ ],
+ "vs_text": [
+  "A Dutch Angle is a still cant. A Camera Roll continues until gravity is optional, or uses a rotating set.",
+  "Dutch roll is the timed transition on the roll axis into (or out of) a Dutch. Do not confuse it with terrain incline."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a locked Dutch Angle or a full Camera Roll . The tell is a still tilt from frame one, or a continuous spin past 45 degrees with no stop.",
+  "The fix: start level, roll on axis over time, end on a chosen cant."
+ ],
+ "prompt_intro": [
+  "Slow roll of the camera on its lens axis around [Subject], horizon rotating from level into a Dutch angle, the world itself tilting. For motion: the camera slowly rolls, tilting the horizon around [Subject] into a Dutch angle."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle",
+   "blurb": "The world is off its axis. Do not use as decoration."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/camera-roll",
+   "title": "Camera Roll",
+   "blurb": "Gravity is optional."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera slowly rolls, tilting the horizon around [Subject] into a Dutch angle.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+slowly+rolls,+tilting+the+horizon+around+[Subject]+into+a+Dutch+angle.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Third Man* is the still-cant grammar this move can arrive at: Vienna off its axis. *Do the Right Thing* lets living camera attitude, including roll and cant, sit in a hot street.",
+  "Use the moving horizon, not a postcard of a tilted doorway."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dutch Roll in film?",
+   "a": "It is a camera roll around the lens axis over time, turning a level horizon into a Dutch angle (or the reverse) as a move."
+  },
+  {
+   "q": "Dutch Roll vs Dutch Angle",
+   "a": "A Dutch angle is a still canted frame. Dutch roll is the motion that creates or releases that cant."
+  },
+  {
+   "q": "When should I use Dutch Roll?",
+   "a": "When unease should arrive in duration. Do not use it if you only needed a locked cant, or a full gravity-free spin."
+  },
+  {
+   "q": "How do I prompt Dutch Roll for AI image or video?",
+   "a": "Write camera slowly rolls on its lens axis, horizon from level into a Dutch angle around [Subject]. No pan, no full 360 roll unless you change technique."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/camera-roll",
+   "title": "Camera Roll"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/dutch-roll-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dutch-roll-dutch-roll-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dutch-roll.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dutch-roll/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/016-camera-roll-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dutch-roll-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dutch Roll Camera: Definition and Examples",
+  "description": "A Dutch roll rotates the camera around the lens axis over time, so a level horizon becomes a canted one. Unease arrives as a move, not as a frozen Dutch still",
+  "og_title": "Dutch Roll Camera: Definition and Examples"
+ }
+}

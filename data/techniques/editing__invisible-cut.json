@@ -1,0 +1,188 @@
+{
+ "category": "editing",
+ "slug": "invisible-cut",
+ "path": "/cinematic-techniques/editing/invisible-cut",
+ "title": "Invisible Cut",
+ "aliases": [
+  "Substitution splice",
+  "Stop trick"
+ ],
+ "definition": "An invisible cut hides an edit through motion, darkness, occlusion, blur, matching geometry, or digital stitching. One side of the join and the other are meant to feel like a single take; the splice is a seam the audience should not find.",
+ "narrative": [
+  "A coat fills the lens. When it leaves, the room is later, or the body is gone, or the street has changed.",
+  "You needed a cut the audience must not feel. Stop-trick cinema did this with a locked camera and a substitution.",
+  "Contemporary oners do it with whips, walls, and stitches. Use it to simulate a long take, to vanish a person, or to change time inside an apparently continuous walk.",
+  "It is the wrong tool when the cut should be a sentence: a Match Cut , a Smash Cut , a Wipe . If you want the join seen, do not hide it.",
+  "The trick depends on spatial continuity around the substitution. A wandering unmatched camera exposes an unintended jump."
+ ],
+ "how": [
+  "Plan a hiding place: a passing body, a dark wall, a whip-pan blur, a matched doorway, a digital stitch on a texture. Lock exposure and lighting across plates if you are substituting.",
+  "For a stop trick, lock the camera, hold actors, change the object, splice on the occlusion. For an oner illusion, match motion blur and grain at the whip.",
+  "Prompt: invisible cut hidden in [Subject]'s whip, a dark wall, or a passing body, the oner illusion."
+ ],
+ "when": [
+  "Use it to extend a take through a theatre, a trench, a street, or to make a woman vanish from a chair. Do not use it to avoid writing a scene change.",
+  "If the geography actually transforms as you watch, that may be a Set Transition instead of a hidden splice."
+ ],
+ "vs_text": [
+  "A Oner is the long take you are faking or actually shooting. A Whip Pan can be the bandage over the splice.",
+  "Match on Action hides a cut in a readable gesture but still changes the view on purpose. Set Transition lets the location rewrite itself.",
+  "Morph is a visible interpolation, the opposite of invisible."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a visible Whip Pan that never hides a join, or a morph . The tell: a pop in grain, a jump in crowd, a morphing wall.",
+  "The fix: a true occluder or blur that fills the frame, matched lighting, a hard splice inside that fill, continuous motion on both sides."
+ ],
+ "prompt_intro": [
+  "Invisible cut hidden in [Subject]'s whip, a dark wall, or a passing body, the oner illusion. Name the hiding action, the before plate, the after plate, and that the camera path should appear continuous.",
+  "For video, two plates joined at occlusion or blur; locked lighting; no liquid morph."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner",
+   "blurb": "The scene is a ride."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "A stage magician drops a cloth over an empty chair. At the instant the cloth fills the chair silhouette, cut to an identically framed plate with a bouquet beneath it. The magician lifts the cloth. Locked camera, matching hands and shadows, no liquid morph or camera move. Generate two plates and join them at the occlusion.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+stage+magician+drops+a+cloth+over+an+empty+chair.+At+the+instant+the+cloth+fills+the+chair+silhouette,+cut+to+an+identically+framed+plate+with+a+bouquet+beneath+it.+The+magician+lifts+the+cloth.+Locked+camera,+matching+hands+and+shadows,+no+liquid+morph+or+camera+move.+Generate+two+plates+and+join+them+at+the+occlusion.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Vanishing Lady* substitutes a seated woman between frames. *A Trip to the Moon* pops Selenites out of existence.",
+  "Rope hides joins in dark foregrounds. *1917* and *Birdman* stitch walks so trenches and theatres feel continuous.",
+  "*Spectre*'s opening presents multiple spaces as one shot. Grammar of concealment, not a take to clone."
+ ],
+ "scenes": [
+  {
+   "film": "The Vanishing Lady",
+   "year": "1896",
+   "note": "A seated woman apparently disappears and is replaced.",
+   "image": ""
+  },
+  {
+   "film": "A Trip to the Moon",
+   "year": "1902",
+   "note": "Selenites disappear in bursts when struck.",
+   "image": ""
+  },
+  {
+   "film": "1917",
+   "year": "2019",
+   "note": "Long continuous-looking stretches through trenches, ruins and open ground.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/00-1917-2019.jpg"
+  },
+  {
+   "film": "Birdman",
+   "year": "2014",
+   "note": "The theatre and city passages appear to flow continuously despite time shifts.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/01-birdman-2014.jpg"
+  },
+  {
+   "film": "Rope",
+   "year": "1948",
+   "note": "Dark foreground surfaces conceal some joins between long takes.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/02-rope-1948.jpg"
+  },
+  {
+   "film": "Spectre",
+   "year": "2015",
+   "note": "The opening Day of the Dead passage presents multiple spaces as an apparently continuous shot.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/03-spectre-2015.jpg"
+  },
+  {
+   "film": "Rope",
+   "year": "1948",
+   "note": "Dark foreground bodies help conceal selected joins.",
+   "image": ""
+  },
+  {
+   "film": "1917",
+   "year": "2019",
+   "note": "Objects, darkness and motion help maintain continuous-looking travel.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Invisible Cut in film?",
+   "a": "An invisible cut hides the edit in motion, darkness, occlusion, blur, matching geometry, or stitching. Both sides of the join are meant to play as one continuous shot."
+  },
+  {
+   "q": "Invisible Cut vs Oner",
+   "a": "A oner is a long take. An invisible cut is how you fake or extend one: the splice sits inside a whip, a wall, or a passing body. One is the apparent shot; the other is the seam."
+  },
+  {
+   "q": "When should I use Invisible Cut?",
+   "a": "Use it when the audience must not feel the edit: a vanishing act, a stitched walk, a time jump inside a continuous-looking path. Do not use it when the join should speak."
+  },
+  {
+   "q": "How do I prompt Invisible Cut for AI image or video?",
+   "a": "Name the hiding place and both plates. Example: Invisible cut hidden in [Subject]'s whip, a dark wall, or a passing body. Demand matched lighting and no morph."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/107-occlusion-hidden-cut-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/invisible-cut-107-occlusion-hidden-cut-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/invisible-cut.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/invisible-cut/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/00-1917-2019.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/01-birdman-2014.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/02-rope-1948.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/invisible-cut/famous/03-spectre-2015.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/026-social-access-tracking-oner-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/107-occlusion-hidden-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Invisible Cut: Definition and Examples",
+  "description": "An invisible cut hides an edit through motion, darkness, occlusion, blur, matching geometry, or digital stitching. One side of the join and the other are mean",
+  "og_title": "Invisible Cut: Definition and Examples"
+ }
+}

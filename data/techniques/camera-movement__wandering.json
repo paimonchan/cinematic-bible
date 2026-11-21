@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "wandering",
+ "path": "/cinematic-techniques/camera-movement/wandering",
+ "title": "Wandering",
+ "aliases": [],
+ "definition": "A wandering camera drifts near the subject as curiosity, a search without a target yet. The move is not a motivated reframe to a known fact; looking itself is the action until something is found.",
+ "narrative": [
+  "Looking is the action. Openings, parties, streets: the lens behaves like a guest who has not decided what matters.",
+  "Discovery is the point, not a pre-aimed hero. Once the camera knows the target and drives at it, the wandering is over.",
+  "A hunt is a track. A tour that never finds anything is also empty: curiosity still needs a world worth searching."
+ ],
+ "how": [
+  "Steadicam or handheld, human height, no locked axis. Speed is uneven on purpose.",
+  "Let the frame glance off extras, corners, and unfinished business, then arrive. Prompt: Wandering camera near [Subject], unmotivated drift that becomes curiosity, a search without a target yet."
+ ],
+ "when": [
+  "Use it when the scene is a search: an opening that discovers a location, a camera that has not chosen a side. Do not wander through a scene whose power geography is already known."
+ ],
+ "vs_text": [
+  "Handheld is a body and a shake; it can still be aimed. Steadicam is a float that can wander or can be a laser.",
+  "Wandering is the motive: discovery, not targeting. A Pan from sticks surveys from one point; wandering translates."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a hero-cam walk or a clean track. The tell: the subject is already centered and inevitable.",
+  "The fix: drift, miss, then find; let the space exist before the aim."
+ ],
+ "prompt_intro": [
+  "Write discovery, not a target lock. Still: Wandering camera near [Subject], unmotivated drift that becomes curiosity, a search without a target yet.",
+  "Video: The camera wanders through the space around [Subject], discovering rather than targeting. Forbid a straight push to a close-up as the first idea."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld",
+   "blurb": "Urgency, documentary truth, or a mind that cannot sit still."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera wanders through the space around [Subject], discovering rather than targeting.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+wanders+through+the+space+around+[Subject],+discovering+rather+than+targeting.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Children of Men openings* let the camera discover a street before the event lands. *The Player*'s start wanders a lot as a search that becomes a sentence.",
+  "Grammar: looking before knowing."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Wandering in film?",
+   "a": "A wandering camera searches a space without a chosen target yet. Looking is the action; discovery comes after the drift."
+  },
+  {
+   "q": "Wandering vs Handheld",
+   "a": "Handheld is a mounting and a shake. Wandering is a motive: curiosity rather than a pre-aimed subject. A wander can be smooth on a vest."
+  },
+  {
+   "q": "When should I use Wandering?",
+   "a": "Use it for openings and searches, when the camera has not chosen a side. Do not wander a scene whose blocking is already the point."
+  },
+  {
+   "q": "How do I prompt Wandering for AI image or video?",
+   "a": "Write a drift that discovers rather than targets. Example: Wandering camera near [Subject], unmotivated drift that becomes curiosity, a search without a target yet."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/wandering-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/wandering-wandering-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/wandering.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/wandering/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/wandering-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Wandering Camera: Definition and Examples",
+  "description": "A wandering camera drifts near the subject as curiosity, a search without a target yet. The move is not a motivated reframe to a known fact; looking itself is",
+  "og_title": "Wandering Camera: Definition and Examples"
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "category": "camera-angles",
+ "slug": "object-pov",
+ "path": "/cinematic-techniques/camera-angles/object-pov",
+ "title": "Object POV",
+ "aliases": [
+  "Vehicle-mounted perspective",
+  "Rigid object attachment"
+ ],
+ "definition": "An object-POV shot is the viewpoint of a tool, a ball, a bullet, a phone, or a vehicle: the prop has eyes. The camera is parented to that object, so the object stays stable in the frame while the world moves relative to it.",
+ "narrative": [
+  "Agency leaves the invisible observer and goes to a machine or a thing. A fork of a bicycle stays in the corner while cobbles rush.",
+  "A car body is fixed and the desert tears past. A phone slides across a table toward a face.",
+  "Sports broadcasts have lived here for decades (puck, stump, helmet). The motion is tactile because the mount cannot independently decide to drift.",
+  "It is not First-Person , which is a human body with hands and breath. It is not a free drone that happens to start near a prop.",
+  "If the anchor object wanders inside the frame, the parent is broken."
+ ],
+ "how": [
+  "Use a professionally secured mount or a rigid virtual parent transform on the named object. Include a visible part of the anchor (barrel, rubber, chrome, glass edge).",
+  "Preserve vibration that belongs to the object; do not add a second operator path. Lens choice is often wide because the mount is close.",
+  "Prompt: object POV as if [Subject] were seen from a tool, a ball, a bullet, a phone: the thing looking."
+ ],
+ "when": [
+  "Use it when the prop has eyes: a weapon, a vehicle, a thrown thing, a camera that is diegetic. Concrete beat: viewpoint from a phone sliding toward a face, the phone's bezel fixed at the frame edge.",
+  "Do not use it as a pretty fly-around that ignores the object."
+ ],
+ "vs_text": [
+  "First-Person is a human body owning the lens. Point of View is a character's optical insert, usually without a gadget rim.",
+  "Locked-On glues a subject in frame while the world streams; object-POV is looking from the object, often with the object as foreground. Trunk Shot is a pit people open, not a tool in flight.",
+  "FPV Drone is a flying body of its own."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is First-Person (human hands) or a free-flying camera. Tell: breath and fingers, or the phone drifting around inside the shot.",
+  "Fix: parent the camera to the named prop, show the prop's edge, keep that edge locked. If people open a lid and look in, you wanted Trunk Shot ."
+ ],
+ "prompt_intro": [
+  "Name the object and keep it fixed in frame. Quote: Object POV as if [Subject] were seen from a tool, a ball, a bullet, a phone: the thing looking.",
+  "Video: Viewpoint of an object moving toward or around [Subject]. Add: a visible piece of the anchor object locked in the foreground, rigid mount, world moving, no detached drone path."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person",
+   "blurb": "The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View",
+   "blurb": "Force identification. The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Camera rigidly attached beside the front fork of an old bicycle, looking ahead. The fork stays fixed in the lower-left frame while cobblestones rush beneath and street corners swing with the steering. Real wheel rotation and restrained mechanical vibration; no detached drone movement.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+rigidly+attached+beside+the+front+fork+of+an+old+bicycle,+looking+ahead.+The+fork+stays+fixed+in+the+lower-left+frame+while+cobblestones+rush+beneath+and+street+corners+swing+with+the+steering.+Real+wheel+rotation+and+restrained+mechanical+vibration;+no+detached+drone+movement.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Mad Max: Fury Road* keeps parts of pursuing machines fixed while the desert tears past. *Leviathan* (2012) mounts cameras on fishing equipment and bodies at sea so the work, not an observer, sees.",
+  "Sports broadcasts use puck and vehicle mounts as the same grammar. *Hardcore Henry inserts* gadget viewpoints inside an otherwise human first-person film."
+ ],
+ "scenes": [
+  {
+   "film": "Mad Max: Fury Road",
+   "year": "2015",
+   "note": "Vehicle-mounted views keep parts of the pursuing machines fixed while the desert tears past.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/object-pov/famous/00-mad-max-fury-road-2015.jpg"
+  },
+  {
+   "film": "Leviathan",
+   "year": "2012",
+   "note": "Cameras move with fishing equipment and bodies at sea.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/object-pov/famous/01-leviathan-2012.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is object POV in film?",
+   "a": "Object POV is the viewpoint of a prop or vehicle. The camera is attached to that thing, so the thing stays put in the frame while the world moves."
+  },
+  {
+   "q": "Object POV vs first-person",
+   "a": "First-person is a human body: hands, breath, eye height of a person. Object POV is a tool, ball, bullet, phone, or machine looking, with the object as the mount."
+  },
+  {
+   "q": "When should I use object POV?",
+   "a": "Use it when a prop should see: a vehicle chase from the machine, a thrown camera, a diegetic gadget. Do not use it for a person's glance; that is POV or first-person."
+  },
+  {
+   "q": "How do I prompt object POV for AI image or video?",
+   "a": "Write: Object POV from [named prop], a piece of the object locked in the foreground, [Subject] seen from that mount, world moving around a rigid camera. For video, the object travels; the camera does not detach."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/object-pov-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/object-pov-object-pov-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/object-pov.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/object-pov/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/object-pov/famous/00-mad-max-fury-road-2015.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/object-pov/famous/01-leviathan-2012.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/090-subjective-optical-pov-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/first-person-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/object-pov-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Object Pov Shot: Definition and Examples",
+  "description": "An object-POV shot is the viewpoint of a tool, a ball, a bullet, a phone, or a vehicle: the prop has eyes. The camera is parented to that object, so the objec",
+  "og_title": "Object Pov Shot: Definition and Examples"
+ }
+}

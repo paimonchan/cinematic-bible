@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "glam",
+ "path": "/cinematic-techniques/lighting/glam",
+ "title": "Glam",
+ "aliases": [],
+ "definition": "Glam lighting, in glam lighting terms, is a large beauty key with catchlights in the eyes and a little diffusion on skin, built to sell the face. It is a package of size, frontal or near-frontal placement, and skin treatment, not a single nose-shadow pattern.",
+ "narrative": [
+  "Fashion, stardom, a singer at a mirror: pores calm down, eyes live, the face is a product the camera can love. The key is large, often slightly high, and fill is generous enough that neither cheek dies.",
+  "It is the wrong tool for grit, illness, or a liar in a dark bar. Glam is not butterfly by default (butterfly is the Paramount nose shadow; glam can be loop or almost frontal).",
+  "It is not high-key unless the whole set is also bright. It is not generic soft light ; a large side key can be soft and still un-glamorous."
+ ],
+ "how": [
+  "Use a large source near camera, slightly above the lens, with optional bounce below so sockets do not hole. Hardness is soft.",
+  "Color is beauty-neutral or slightly warm (tungsten or daylight, not sick green). Add a weak hair edge if the set is dark.",
+  "Diffusion on the lens or source keeps speculars kind. Catchlights should sit in the irises as lamps, not grids projected on the face.",
+  "Prompt: Soft beauty key on [Subject], large source, catchlights inside the eyes, a little diffusion on skin. No projected squares or grids on the face."
+ ],
+ "when": [
+  "Use it to sell the face, a star close-up, a beauty still, a romantic hero the story wants us to want. Do not use it on a corpse, a boxing cut, or a documentary interview that should look found."
+ ],
+ "vs_text": [
+  "Butterfly lighting is a specific high on-axis nose shadow often used inside glam. Soft light is only hardness.",
+  "High-key lighting is frame contrast. Eye light is the catchlight subset.",
+  "Three-point lighting can be glamorous if the key is large and frontal enough, but three-point includes a back that glam may skip. Naturalistic ambient hides this package on purpose."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is butterfly with a small hard source, or a grid of catchlights printed on the skin. The tell is a razor nose shadow, hollow sockets, or square projections on the cheeks.",
+  "Fix it by enlarging the key, moving it near the lens, and keeping catchlights inside the irises only."
+ ],
+ "prompt_intro": [
+  "Sell the face with physics, not a mood word. Use: \"Soft beauty key on [Subject], large source, catchlights inside the eyes, a little diffusion on skin.",
+  "\" Keep the key near camera. Forbid hard splits and overhead skulls."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/butterfly-lighting",
+   "title": "Butterfly Lighting",
+   "blurb": "Beauty lighting with structure."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Soft beauty key on [Subject], large source, catchlights inside the eyes, a little diffusion on skin. No projected squares or grids on the face.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Soft+beauty+key+on+[Subject],+large+source,+catchlights+inside+the+eyes,+a+little+diffusion+on+skin.+No+projected+squares+or+grids+on+the+face.",
+ "in_film_text": [
+  "*A Star Is Born* (both the concert close-ups and the makeover grammar) uses large beauty keys when stardom is the product. Fashion films and work in the neighborhood of Carol or *Phantom Thread* sell faces with size, catchlights, and controlled skin, then withdraw the package when the story turns ugly."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is glam in film?",
+   "a": "A large beauty key with catchlights and slight diffusion, designed to sell the face. It is a package of source size and placement, not a mood word."
+  },
+  {
+   "q": "Glam vs butterfly lighting",
+   "a": "Butterfly is a high, on-axis key that makes a small shadow under the nose. Glam often uses that pattern but can be a large near-frontal key without a strict butterfly. Glam also includes catchlights and skin diffusion."
+  },
+  {
+   "q": "When should I use glam lighting?",
+   "a": "Use it when the face is the product: fashion, stardom, romance the story wants to sell. Skip it for grit, horror, and found documentary."
+  },
+  {
+   "q": "How do I prompt glam for AI image or video?",
+   "a": "Specify a large soft beauty key, catchlights inside the eyes, a little diffusion on skin, no projected grids on the face. Keep the key near camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/butterfly-lighting",
+   "title": "Butterfly Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/glam.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/glam/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Glam Lighting: Definition and Examples",
+  "description": "Glam lighting, in glam lighting terms, is a large beauty key with catchlights in the eyes and a little diffusion on skin, built to sell the face. It is a pack",
+  "og_title": "Glam Lighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "genre-looks",
+ "slug": "bts",
+ "path": "/cinematic-techniques/genre-looks/bts",
+ "title": "BTS",
+ "aliases": [],
+ "definition": "Behind the scenes cinematography shows the making: C-stands, flags, the set wall, and crew in the same frame as the fiction, so the constructed world leaks. Documentary light (worklamps, mixed Kinos) sits beside the scene's key.",
+ "narrative": [
+  "The shot admits the apparatus. An actor holds a mark.",
+  "A boom dips. The apartment has no fourth wall.",
+  "You came for the scene and got the factory that makes it. That leak can be comic, tender, or cruel.",
+  "It is not Cinéma Vérité of real life, and not a sit-down Interview unless you plant one on the set. It is documentary rhetoric aimed at a film set.",
+  "Documentary of a non-film subject will not show stands and flags."
+ ],
+ "how": [
+  "Two lighting worlds: the scene's motivated key on the actor, and unstyled worklight on crew and the studio. Include a stand, a flag, a slate, or the unfinished set edge.",
+  "Camera: observational handheld or a wider locked shot that keeps crew readable. Do not pretty the crew with the movie rim.",
+  "Prompt crew, stands, and the set edge visible, the fiction leaking, documentary light on a constructed world."
+ ],
+ "when": [
+  "Use it when the making must be visible, not only the make-believe. Do not use it as a vérité street look with no set, and do not hide every stand if you claimed BTS."
+ ],
+ "vs_text": [
+  "BTS is a set with its crew visible. Cinéma Vérité is real life with a filmmaker.",
+  "Documentary is evidence rhetoric at large. Interview may appear inside BTS (a director talk) but is not the leak of the set.",
+  "If there is no apparatus in frame, it is not behind the scenes."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Cinéma Vérité or a clean production still: street vérité, or the scene with no crew. The tell is a finished fourth wall and no stands.",
+  "Fix: show the wall missing, a flag, a person with a boom, and mixed worklight."
+ ],
+ "prompt_intro": [
+  "Behind-the-scenes look at [Subject], crew, C-stands, and the set edge visible, the fiction leaking, worklight mixed with the scene key. Name a stand or a flag.",
+  "Do not hide the apparatus."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité",
+   "blurb": "Style would be propaganda."
+  },
+  {
+   "path": "/cinematic-techniques/framing/interview",
+   "title": "Interview",
+   "blurb": "Someone is answering a question we did not hear."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Behind-the-scenes look at [Subject], crew, stands, and the set edge visible, the fiction leaking, documentary light on a constructed world.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Behind-the-scenes+look+at+[Subject],+crew,+stands,+and+the+set+edge+visible,+the+fiction+leaking,+documentary+light+on+a+constructed+world.",
+ "in_film_text": [
+  "*Day for Night* (a production as the subject, the set as a factory). *Living in Oblivion* (independent-set chaos as comedy).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is BTS in film?",
+   "a": "Behind-the-scenes coverage: crew, stands, and the unfinished set visible in the same frame as the fiction. Documentary light on a constructed world, so the making leaks."
+  },
+  {
+   "q": "BTS vs Cinéma Vérité",
+   "a": "Vérité watches unstaged life. BTS watches a set. Both may be handheld and mixed-color. Only BTS needs C-stands, flags, and a missing fourth wall as the subject."
+  },
+  {
+   "q": "When should I use BTS?",
+   "a": "When the story or the still must show the making. Skip it for recovered-tape horror, for street vérité with no set, or for a finished scene with the apparatus hidden."
+  },
+  {
+   "q": "How do I prompt BTS for AI image or video?",
+   "a": "Write: Behind-the-scenes look at [Subject], crew, C-stands, and the set edge visible, worklight mixed with the scene key. Name a flag or boom. Do not hide the apparatus."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité"
+  },
+  {
+   "path": "/cinematic-techniques/framing/interview",
+   "title": "Interview"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bts.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bts/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Behind The Scenes Cinematography: Definition and Examples",
+  "description": "Behind the scenes cinematography shows the making: C-stands, flags, the set wall, and crew in the same frame as the fiction, so the constructed world leaks. D",
+  "og_title": "Behind The Scenes Cinematography: Definition and Examples"
+ }
+}

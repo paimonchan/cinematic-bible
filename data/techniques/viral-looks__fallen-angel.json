@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "fallen-angel",
+ "path": "/cinematic-techniques/viral-looks/fallen-angel",
+ "title": "Fallen Angel",
+ "aliases": [],
+ "definition": "Fallen angel, the fallen angel look, is holy light after the drop: a shaft of dirty church air, low-key flesh, wrecked wings implied by cloth, shadow, or light. The face is the altar, and costume is optional.",
+ "narrative": [
+  "The fall already happened. You are photographing the minute after: a nave, a cliff, a rooftop, a person in wrecked pale fabric with the head slightly bowed.",
+  "The camera stays still enough that the shaft of light can judge. Wings can be a coat, a shadow on stone, or nothing.",
+  "Literal feathers often cheapen the theology. It is the wrong tool for *Halloween*, superhero sheen, or a romance that still believes in rescue.",
+  "If the light is pretty and the wings are stock white, you shot a carnival float."
+ ],
+ "how": [
+  "Eye height or slightly low in a nave or on a cliff. 35mm to 50mm.",
+  "Key is a high dirty window or a hard shaft camera-left, pews or rock falling to black. Low-Key Lighting contrast.",
+  "Skin like painted wood, not beauty oil. Cloth that can read as ruined wings without a feather store.",
+  "Prompt: Fallen-angel image of [Subject], wrecked wings implied, church light, a holy fall, beauty after the drop."
+ ],
+ "when": [
+  "Grief, blasphemy, a portrait that should feel judged: the person in the aisle, head bowed, dust in the shaft. Do not use it as a costume still with white wings and a clean key."
+ ],
+ "vs_text": [
+  "Epiphany is revelation light that arrives as knowledge. Fallen angel is the same sacred air after failure.",
+  "Low-Key Lighting is the contrast without the theology. Silhouette deletes the face.",
+  "Here the face stays, half-lit, already fallen."
+ ],
+ "mistakes": [
+  "The usual cousin is a stock angel with white wings, or a generic Low-Key Lighting beauty. The tell is carnival feathers and a clean key.",
+  "Fix it: cut the feathers, keep the shaft, wreck the cloth, hold the face."
+ ],
+ "prompt_intro": [
+  "Place the body, the shaft, and the dark. Fallen-angel image of [Subject], wrecked wings implied, church light, a holy fall, beauty after the drop.",
+  "Add nave or cliff, high dirty window camera-left, low-key, no superhero sheen, feathers optional and wrecked. Lock the camera."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/epiphany",
+   "title": "Epiphany",
+   "blurb": "Understanding should be visible."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Fallen-angel image of [Subject], wrecked wings implied, church light, a holy fall, beauty after the drop.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Fallen-angel+image+of+[Subject],+wrecked+wings+implied,+church+light,+a+holy+fall,+beauty+after+the+drop.",
+ "in_film_text": [
+  "*Wings of Desire* treats angels as watchers in real air and coats. *The Prophecy* treats the holy as violent and tired.",
+  "Light is the theology. You are not copying a still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Fallen Angel in film?",
+   "a": "A sacred low-key portrait after a fall: church or cliff light, wrecked wings implied, the face as altar. It is a lighting and costume recipe, not a camera move."
+  },
+  {
+   "q": "Fallen Angel vs Epiphany",
+   "a": "Epiphany is light as knowledge arriving. Fallen angel is holy air after the drop, grace already ruined. Same shaft, different tense."
+  },
+  {
+   "q": "When should I use Fallen Angel?",
+   "a": "On grief, blasphemy, or a judged portrait. Skip *Halloween* wings, superhero posters, and any beat that still wants rescue lighting."
+  },
+  {
+   "q": "How do I prompt Fallen Angel for AI image or video?",
+   "a": "Name nave or cliff, a dirty high window, low-key skin, then: Fallen-angel image of [Subject], wrecked wings implied, church light, a holy fall, beauty after the drop. Do not lead with costume feathers."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/epiphany",
+   "title": "Epiphany"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/epiphany-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fallen-angel.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fallen-angel/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/epiphany-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fallen Angel Look: Definition and Examples",
+  "description": "Fallen angel, the fallen angel look, is holy light after the drop: a shaft of dirty church air, low-key flesh, wrecked wings implied by cloth, shadow, or ligh",
+  "og_title": "Fallen Angel Look: Definition and Examples"
+ }
+}

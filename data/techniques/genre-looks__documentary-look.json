@@ -1,0 +1,144 @@
+{
+ "category": "genre-looks",
+ "slug": "documentary-look",
+ "path": "/cinematic-techniques/genre-looks/documentary-look",
+ "title": "Documentary",
+ "aliases": [
+  "Fictional documentary",
+  "Documentary parody"
+ ],
+ "definition": "Documentary cinematography mixes observational coverage with interview and archive rhetoric: unstyled wardrobe light, mixed color temperatures, a zoom finding focus, and respect without a glamour rim. Fictional films may borrow the same grammar as mockumentary. That is still documentary rhetoric, not a recovered camcorder tape.",
+ "narrative": [
+  "The camera claims evidence. A sit-down by a window.",
+  "A wide of work being done. A cutaway that pretends to prove the sentence.",
+  "Comedy and unease both live in the gap between what people say and what the camera appears to witness. It is broader than Cinéma Vérité .",
+  "Vérité hunts with a zoom and admits the filmmaker as catalyst. Documentary may also plant a stable interview, use archive, or build a fictional crew ( Interview style, observational B-roll).",
+  "It is not Found Footage : there is usually an implied production, not a lost tape."
+ ],
+ "how": [
+  "Leave mixed color. Window key for interviews, 35mm to 50mm, eye level, interviewer often offscreen.",
+  "Observational wides on a zoom, focus hunting is allowed if the implied crew would hunt. No hair light unless the real room has one.",
+  "Imperfect coverage only when it fits that production. Prompt mixed color, unstyled wardrobe light, zoom finding focus, respect without glamour."
+ ],
+ "when": [
+  "Use it when pretty would be a lie, or when a fiction wants interview-versus-observation irony. Do not use it as random shake, and do not swap it for a recovered-camera story."
+ ],
+ "vs_text": [
+  "Documentary is a rhetoric (interview, observation, archive). Cinéma Vérité is a method (available light, presence, zoom-to-find).",
+  "Found Footage is a diegetic recorder. Available Light is the source only.",
+  "BTS shows a film set's crew. Mockumentary uses documentary rhetoric on invented people.",
+  "Quality check: those are not interchangeable."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Found Footage or glossy interview: a horror camcorder, or a keyed talk show. The tell is a timestamp, or a Hollywood hair light on a 'documentary' subject.",
+  "Fix: pick a crew style, mix the color, and let the zoom or the window be the only flattery."
+ ],
+ "prompt_intro": [
+  "Documentary look on [Subject], mixed color, unstyled wardrobe light, zoom finding focus, interview or observational coverage, respect without glamour. Name whether this is a sit-down or a follow.",
+  "Do not add a timestamp or a rim."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité",
+   "blurb": "Style would be propaganda."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light",
+   "blurb": "Commit to the hour you have."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Create a short mockumentary about a municipal committee preparing the world’s smallest parade. Intercut confident seated interviews with observational footage of tiny practical setbacks. Keep interview framing consistent, interviewer mostly offscreen and comedy grounded in sincere behavior rather than broad reaction faces.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+a+short+mockumentary+about+a+municipal+committee+preparing+the+world%E2%80%99s+smallest+parade.+Intercut+confident+seated+interviews+with+observational+footage+of+tiny+practical+setbacks.+Keep+interview+framing+consistent,+interviewer+mostly+offscreen+and+comedy+grounded+in+sincere+behavior+rather+than+broad+reaction+faces.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Act of Killing* (reenactment and interview as evidence). *Honeyland* (observational patience, mixed natural light).",
+  "Won't You Be My Neighbor? (archive plus sit-down).",
+  "*This Is Spinal Tap* and *Best in Show* (fictional crews using interview and observation). Grammar, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "This Is Spinal Tap",
+   "year": "1984",
+   "note": "Interviews, backstage observation and performance footage construct the fictional band’s story.",
+   "image": ""
+  },
+  {
+   "film": "Best in Show",
+   "year": "2000",
+   "note": "Interviews and observational scenes build the dog-show ensemble.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Documentary in film?",
+   "a": "A look and a rhetoric: observational wides, sit-down interviews, archive, mixed color, and unstyled light. Fiction can wear the same clothes (mockumentary) without becoming found footage."
+  },
+  {
+   "q": "Documentary vs Cinéma Vérité",
+   "a": "Vérité is one documentary method: presence, available light, zoom-to-find. Documentary as a look also includes stable interviews and archive. A window-keyed sit-down can be documentary and still not be vérité."
+  },
+  {
+   "q": "When should I use Documentary?",
+   "a": "When the image must look like evidence, or when a fiction needs the gap between testimony and observation. Skip it for recovered-tape horror, for vérité-only catalysis, or for glamour rims."
+  },
+  {
+   "q": "How do I prompt Documentary for AI image or video?",
+   "a": "Write: Documentary look on [Subject], mixed color, unstyled wardrobe light, zoom finding focus, interview or observational coverage. Name the crew position. Do not add a camcorder timestamp or a hair light."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/168-mockumentary-construction-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/documentary-look-168-mockumentary-construction-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/documentary-look.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/documentary-look/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/168-mockumentary-construction-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Documentary Cinematography: Definition and Examples",
+  "description": "Documentary cinematography mixes observational coverage with interview and archive rhetoric: unstyled wardrobe light, mixed color temperatures, a zoom finding",
+  "og_title": "Documentary Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "category": "editing",
+ "slug": "match-action",
+ "path": "/cinematic-techniques/editing/match-action",
+ "title": "Match on Action",
+ "aliases": [
+  "Cut on movement",
+  "Raccord mouvement"
+ ],
+ "definition": "Match on action cuts during one continuous action so the movement itself bridges two camera positions. The outgoing shot starts the gesture; the incoming shot finishes it, which is why the edit can change size or angle without feeling interrupted.",
+ "narrative": [
+  "A hand reaches for a handle in a wide. In the close shot the same hand, same speed, same sleeve, finishes the turn.",
+  "The viewer follows the reach instead of inspecting the splice. That is the job: hide the cut in a movement.",
+  "It is the wrong tool when the action is not continuous, or when you want the skip to be seen. Skipping time inside a similar frame is a Jump Cut .",
+  "Jumping closer on the same axis without a bridging gesture is an Axial Cut . If hands swap, travel reverses, or too much of the motion is repeated on both sides, the glue fails and the cut becomes visible for the wrong reason."
+ ],
+ "how": [
+  "Repeat the action with matching speed, hand, object position, and body orientation. Cut at a readable phase of motion, usually the acceleration or the midpoint, not after the gesture has already landed.",
+  "Check screen direction and sound continuity across the join. The two sides are the same event, different views.",
+  "Prompt: the motion started in one shot and finished in the next, same hand, same object, two framings."
+ ],
+ "when": [
+  "Use it to change shot size or angle on a door, a punch, a sit-down, a pour. Do not use it to leap to another day or another room.",
+  "If the world changes while the vector continues, that is Match Motion , not match on action."
+ ],
+ "vs_text": [
+  "A Match Cut rhymes two different images. Match on action is one action, two views.",
+  "An Axial Cut jumps distance on the same axis and does not need a bridging gesture. Match Motion can carry a body into another location or reality if direction and speed match.",
+  "Invisible Cut hides the splice in occlusion or blur, not in a readable gesture."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Jump Cut (time skipped, similar frame) or an Axial Cut (scale jump, no bridging move). The tell: the close shot uses the other hand, the walk flips screen direction, or the gesture completes twice.",
+  "The fix: match hand, speed, object, orientation; cut during the move, not after."
+ ],
+ "prompt_intro": [
+  "Match on action through [Subject]'s gesture, the motion started in one shot and finished in the next. Name the wide and the close, the hand, the object, the direction of travel, and that the cut happens during the move.",
+  "For video, generate A and B of the same reach or step, then cut mid-motion. Do not reverse the hand or the walk."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  },
+  {
+   "path": "/cinematic-techniques/editing/axial-cut",
+   "title": "Axial Cut",
+   "blurb": "Change shot size without changing angle."
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match",
+   "blurb": "Form carries you across time."
+  }
+ ],
+ "prompt_example": "Generate A: wide view of a courier reaching for a door handle with the right hand. Generate B: close view from the same side of the action axis, continuing that exact reach and turning the handle. Cut during the reach, preserving hand, speed, sleeve and handle position.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+A:+wide+view+of+a+courier+reaching+for+a+door+handle+with+the+right+hand.+Generate+B:+close+view+from+the+same+side+of+the+action+axis,+continuing+that+exact+reach+and+turning+the+handle.+Cut+during+the+reach,+preserving+hand,+speed,+sleeve+and+handle+position.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Buster Keaton's Neighbors connects courtyard movement across changing views so the body remains the through-line. *The Matrix* links action across changing shot sizes and viewpoints while the gesture continues.",
+  "Classical continuity comedy and action both depend on this glue. Use the principle, not a copied punch."
+ ],
+ "scenes": [
+  {
+   "film": "Neighbors",
+   "year": "1920",
+   "note": "Keaton’s courtyard movement is connected across shots.",
+   "image": ""
+  },
+  {
+   "film": "The Matrix",
+   "year": "1999",
+   "note": "Action is linked across changing shot sizes and viewpoints.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Match on Action in film?",
+   "a": "Match on action is a cut made during one continuous gesture so movement bridges two camera positions. One side starts the action; the other side finishes it."
+  },
+  {
+   "q": "Match on Action vs Match Cut",
+   "a": "Match on action stays inside one event and hides a change of view. A match cut joins two different images that correspond in form, space, sound, or idea."
+  },
+  {
+   "q": "When should I use Match on Action?",
+   "a": "Use it when you need a new size or angle on the same ongoing move: a door, a hit, a sit. Do not use it to skip time or change location."
+  },
+  {
+   "q": "How do I prompt Match on Action for AI image or video?",
+   "a": "Describe a gesture started in one framing and finished in the next. Name the hand, the object, and the cut during motion. Example: Match on action through [Subject]'s gesture, continuity glue."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/axial-cut",
+   "title": "Axial Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/091-match-on-action-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/match-action-091-match-on-action-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/match-action.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/match-action/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/091-match-on-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/099-graphic-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/177-axial-cut-and-punch-in-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Match On Action: Definition and Examples",
+  "description": "Match on action cuts during one continuous action so the movement itself bridges two camera positions. The outgoing shot starts the gesture; the incoming shot",
+  "og_title": "Match On Action: Definition and Examples"
+ }
+}

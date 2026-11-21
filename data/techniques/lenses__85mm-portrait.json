@@ -1,0 +1,126 @@
+{
+ "category": "lenses",
+ "slug": "85mm-portrait",
+ "path": "/cinematic-techniques/lenses/85mm-portrait",
+ "title": "85mm Portrait",
+ "aliases": [],
+ "definition": "An 85mm portrait in 85mm cinematography is a short telephoto used from a farther stand so a head-and-shoulders stays large while the background enlarges and recedes in importance. The person becomes the landscape; the room becomes stacked color and shape behind them.",
+ "narrative": [
+  "Walk back until an 85mm fills the frame with a face. Noses stop dominating.",
+  "Ears sit in proportion. The wall behind them comes forward as a soft plane rather than a readable room.",
+  "Isolation is the job: a person is the country, and everyone else is weather. It is the wrong tool for geography.",
+  "You cannot hold a kitchen two-shot honestly at 85mm in a small room because you cannot get far enough, and if you could, the space would flatten into wallpaper. If the beat is person plus place, go to 35mm Moderate Wide or 24mm Wide .",
+  "If the beat is surveillance from across a street, you wanted 135mm Telephoto ."
+ ],
+ "how": [
+  "Stand first, farther than conversation. Restore subject size with 85mm.",
+  "That distant viewpoint is what compresses facial features and enlarges background objects; the 85mm only chooses the crop. Open the aperture if you want rapid falloff, but shallow focus is a separate choice from the length.",
+  "Keep the camera at eye height unless you mean a power tilt. Prompt: 85mm portrait of [Subject], compressed background, rapid falloff, isolation, the face as the only country."
+ ],
+ "when": [
+  "Use it when a person is the landscape: a close-up of thought, a romantic single, a face that should not share billing with the room. Do not use it for masters, group geography, or any beat that still needs architecture as a partner."
+ ],
+ "vs_text": [
+  "50mm Normal from closer keeps the room honest. 135mm Telephoto stacks even harder and feels like eavesdropping.",
+  "Shallow Focus can happen on many lengths; 85mm is a stand plus a crop, not a synonym for blur. Macro is close-focusing on a tiny object, not a portrait length."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 50mm Normal or a wide close-up that balloons the nose. The tell is a large room still readable behind a close face, or a stretched forehead from standing too close with short glass.",
+  "Fix: walk back, 85mm, face large, background stacked and secondary."
+ ],
+ "prompt_intro": [
+  "Name the farther stand and the isolation. 85mm portrait of [Subject], compressed background, rapid falloff, isolation, the face as the only country.",
+  "Say head-and-shoulders, background as a soft plane, not a readable room. Do not write 24mm, and do not ask for environmental architecture in focus."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/135mm-telephoto",
+   "title": "135mm Telephoto",
+   "blurb": "Surveillance, sports, or stacked city."
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "85mm portrait of [Subject], compressed background, beautiful falloff, isolation, the face as the only country.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=85mm+portrait+of+[Subject],+compressed+background,+beautiful+falloff,+isolation,+the+face+as+the+only+country.",
+ "in_film_text": [
+  "Her often isolates faces against a soft city so the person is the only country in the frame. Portrait cinema in general uses short telephotos this way: farther stand, larger face, background as a plane.",
+  "Borrow the distance and the isolation, not a still of Joaquin Phoenix."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 85mm portrait in film?",
+   "a": "It is a short telephoto used from a farther stand so a face stays large while the background enlarges and loses importance. The person reads as the landscape."
+  },
+  {
+   "q": "85mm Portrait vs 50mm Normal",
+   "a": "50mm at talking distance still shows a honest room. 85mm from farther back compresses that room into a plane and isolates the face. Same crop size, different stand, different space."
+  },
+  {
+   "q": "When should I use 85mm portrait?",
+   "a": "Use it when the face is the scene and the room should not compete. Skip it for geography, two-shots in small rooms, and environmental portraits."
+  },
+  {
+   "q": "How do I prompt 85mm portrait for AI image or video?",
+   "a": "Write: 85mm portrait of [Subject], compressed background, rapid falloff, isolation, the face as the only country. Specify head-and-shoulders. Forbid wide stretch and readable architecture."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/135mm-telephoto",
+   "title": "135mm Telephoto"
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/85mm-portrait.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/85mm-portrait/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "85mm Cinematography: Definition and Examples",
+  "description": "An 85mm portrait in 85mm cinematography is a short telephoto used from a farther stand so a head-and-shoulders stays large while the background enlarges and r",
+  "og_title": "85mm Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "category": "time-and-motion",
+ "slug": "moonwalk",
+ "path": "/cinematic-techniques/time-and-motion/moonwalk",
+ "title": "Moonwalk",
+ "aliases": [],
+ "definition": "A moonwalk effect is a backward glide that reads as a forward myth: the torso stays upright, one foot slides, the other pushes, and the heel does not lift like a walk. It is a locomotion lie in living time, not reversed footage.",
+ "narrative": [
+  "Use it when gait itself is the spectacle: dance, a villain who does not obey floors, a sidewalk that should feel like ice. Wet asphalt or a stage helps the read.",
+  "Coat tails should trail the slide, not bounce like steps. It is the wrong tool for a chase on gravel, a grief undo, or a toy loop.",
+  "Reverse motion would rewind the whole world. A boomerang would come and go.",
+  "A double dolly puts subject and camera on one platform so the world slides while the walk may be ordinary. Moonwalk is the body's lie.",
+  "Do not also spin or levitate."
+ ],
+ "how": [
+  "Write a backward slide, upright torso, one foot gliding, the other pushing. Camera can lock or track laterally.",
+  "Keep contact with the floor. Prompt: Moonwalk of [Subject], backward glide that reads as forward myth, slide as dance grammar."
+ ],
+ "when": [
+  "Use it when the walk is the trick, such as a backward glide on wet night asphalt. Do not use it as reversed footage of an ordinary walk."
+ ],
+ "vs_text": [
+  "A moonwalk is not Reverse Motion of a forward walk (that inverts the whole street). It is not a Boomerang loop.",
+  "A Double Dolly can fake a similar float by moving person and camera together, world sliding, feet possibly still walking. Moonwalk deletes the heel-lift.",
+  "Infinite Loop may sew a glide but is a join, not a gait."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is walking backward normally, or Reverse Motion . The tell is a heel lift, swinging arms of a walk, or rain rising.",
+  "Fix: flat glide, upright torso, floor contact, world still running forward."
+ ],
+ "prompt_intro": [
+  "Write the slide, not a reverse clip. Still: mid-glide, one foot flat, torso upright, coat trailing.",
+  "Video: [Subject] glides backward as if the floor were ice, a moonwalk path. Heel does not lift like a walk.",
+  "No spin, no float off the ground, no world rewind."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/double-dolly",
+   "title": "Double Dolly",
+   "blurb": "Interior state made external: the person is carried by an idea."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/boomerang",
+   "title": "Boomerang",
+   "blurb": "Turn a gesture into a toy."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "[Subject] glides backward as if the floor were ice, a moonwalk path.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+glides+backward+as+if+the+floor+were+ice,+a+moonwalk+path.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Moonwalker* and Jackson's *music videos* are the grammar: the still is the middle of the glide, not a pose at rest. Later videos quote the slide.",
+  "Spike Lee's double-dolly is the camera-platform cousin, a different physical cause for a similar dream of locomotion."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Moonwalk in film?",
+   "a": "A moonwalk is a backward slide performed as dance grammar: the body glides, the heel does not walk, the world keeps its forward clock."
+  },
+  {
+   "q": "Moonwalk vs Double Dolly",
+   "a": "Double dolly moves performer and camera together so the world slides. Moonwalk is the feet lying: a glide that can be shot with a locked or laterally tracking camera."
+  },
+  {
+   "q": "When should I use Moonwalk?",
+   "a": "When gait is the spectacle and the floor should feel like ice. Skip it on terrain that cannot sell a slide."
+  },
+  {
+   "q": "How do I prompt Moonwalk for AI image or video?",
+   "a": "Write a backward glide, upright torso, one foot sliding, heel not lifting. Keep the world running forward. Ban reverse footage and levitation."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/double-dolly",
+   "title": "Double Dolly"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/boomerang",
+   "title": "Boomerang"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/07-moonwalk-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/moonwalk-07-moonwalk-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/moonwalk.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/moonwalk/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/019-double-dolly-floating-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-boomerang-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/07-moonwalk-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Moonwalk Effect: Definition and Examples",
+  "description": "A moonwalk effect is a backward glide that reads as a forward myth: the torso stays upright, one foot slides, the other pushes, and the heel does not lift lik",
+  "og_title": "Moonwalk Effect: Definition and Examples"
+ }
+}

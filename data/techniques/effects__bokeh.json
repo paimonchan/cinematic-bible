@@ -1,0 +1,132 @@
+{
+ "category": "effects",
+ "slug": "bokeh",
+ "path": "/cinematic-techniques/effects/bokeh",
+ "title": "Bokeh",
+ "aliases": [
+  "round bokeh",
+  "oval bokeh",
+  "cat-eye bokeh",
+  "swirly bokeh",
+  "onion-ring bokeh"
+ ],
+ "definition": "Bokeh in bokeh cinematography is the aesthetic character of out-of-focus rendering: the disc shape, edge, and smoothness of blurred points, not the mere fact of a thin depth of field. The glass, not a blur slider, decides whether those discs are round, oval, outlined, or swirling.",
+ "narrative": [
+  "A city, a string of practicals, or a wet street becomes a field of discs. Circular blades make circles.",
+  "Anamorphic squeeze makes ovals. Mechanical vignetting cats-eyes the discs at the frame edge.",
+  "Nervous, outlined, or onion-ring discs are also bokeh. They are just unkind bokeh.",
+  "Use it when the world behind or in front of a face should become light rather than information. One plane stays true.",
+  "The rest is the optic's handwriting. It is the wrong tool when you need the room.",
+  "If background signs, eyelines, or geography still have to read, creamy discs are hiding the scene. It is also the wrong word for a masked cutout with no optical discs at all."
+ ],
+ "how": [
+  "Open the aperture, separate subject from background, and choose glass: spherical circles, anamorphic ovals, Petzval swirl, cat-eye at the edges. Point sources (practicals, speculars, rain catches) make the discs visible.",
+  "Distance and focal length set disc size. Prompt the disc shape and the source of the highlights, not blurry background alone."
+ ],
+ "when": [
+  "A close portrait in a cramped apartment, amber lamps and a magenta neon turning into circular or oval discs while the near eye stays sharp. Do not melt a wide master that still has blocking to read."
+ ],
+ "vs_text": [
+  "Shallow Focus is the thin sharp plane. Bokeh is the look of whatever is off that plane.",
+  "Anamorphic turns those discs into ovals and often adds streaks. Rack Focus moves the sharp plane during the shot.",
+  "Bokeh can change as focus moves, but the pull is a different verb."
+ ],
+ "mistakes": [
+  "Wrong cousin: a cutout mask or generic shallow focus with no disc structure. Tell: hair cut out like a sticker, no specular discs, background replaced rather than optically soft.",
+  "Fix: keep optical discs, cat-eye at edges if wide open, and a real distance between planes."
+ ],
+ "prompt_intro": [
+  "Name disc shape and highlight sources. Example: Creamy bokeh field behind [Subject], circular or oval highlight discs from practicals, subject sharp, background as light not as a masked blur."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic",
+   "blurb": "You want the frame to announce it is a movie."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Creamy bokeh field behind [Subject], circular or oval highlights, the world melted to light, subject isolated by glass.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Creamy+bokeh+field+behind+[Subject],+circular+or+oval+highlights,+the+world+melted+to+light,+subject+isolated+by+glass.",
+ "in_film_text": [
+  "*In the Mood for Love* turns crowded Hong Kong lamps into soft discs around faces. Her isolates Theodore against city lights whose character is the glass, not a painted smear."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is bokeh in film?",
+   "a": "The character of out-of-focus rendering: circles, ovals, cat-eyes, swirl, onion rings. It describes how blur looks, not merely that something is soft."
+  },
+  {
+   "q": "Bokeh vs shallow focus",
+   "a": "Shallow focus is a narrow depth of field. Bokeh is the optical handwriting of that blur. You can have shallow focus with ugly bokeh."
+  },
+  {
+   "q": "When should I use bokeh?",
+   "a": "When only one plane may be true and the rest should become light. Do not use it when the background still has to carry information."
+  },
+  {
+   "q": "How do I prompt bokeh for AI image or video?",
+   "a": "Specify circular or oval discs, name the highlight sources, keep the subject sharp, and forbid cutout edges or a smeared backdrop."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bokeh.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bokeh/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Bokeh Cinematography: Definition and Examples",
+  "description": "Bokeh in bokeh cinematography is the aesthetic character of out-of-focus rendering: the disc shape, edge, and smoothness of blurred points, not the mere fact ",
+  "og_title": "Bokeh Cinematography: Definition and Examples"
+ }
+}

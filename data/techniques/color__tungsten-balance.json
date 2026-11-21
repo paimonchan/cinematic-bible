@@ -1,0 +1,144 @@
+{
+ "category": "color",
+ "slug": "tungsten-balance",
+ "path": "/cinematic-techniques/color/tungsten-balance",
+ "title": "Tungsten Balance",
+ "aliases": [
+  "Warm interior versus cool exterior"
+ ],
+ "definition": "Tungsten balance in tungsten color temperature work sets the camera or stock for about 3200K so tungsten practicals render near-neutral or gently warm while daylight and cooler sources go blue. Different source colors remain visibly distinct rather than being normalized to one white.",
+ "narrative": [
+  "The room is warm; the world is not. A hotel corridor, a Christmas party, a snowed-in hotel: 3200K lamps own the interior, and the windows go cold.",
+  "Mixed sources tell inside versus out without a caption. Safety and exposure can split across a pane of glass.",
+  "It is the wrong tool when the whole image should be honey with no cold leftover. That is Warm Amber as a grade.",
+  "It is the wrong tool if you paint opposite halves of a face teal and orange without sources to justify it. Do not treat this as a LUT named mixed lighting; it is a white-balance relationship among real lamps."
+ ],
+ "how": [
+  "Set white balance near 3200K, or use tungsten stock. Let 5600K windows, moonlight, or cool LEDs go blue.",
+  "Keep 3200K practicals as the interior key ( Practical Lighting ). Gels exist to convert sources toward or away from that balance.",
+  "Colored light should hit nearby surfaces consistently. Prompt: Tungsten-balanced interior on [Subject], 3200K warmth, windows going cold blue, mixed sources telling inside versus out."
+ ],
+ "when": [
+  "Use it when the room is warm and the world is not: a night interior with cold windows, a party against snow. Do not use it to fake a complementary grade without sources, and do not neutralize every lamp to the same white."
+ ],
+ "vs_text": [
+  "Warm Amber is an overall honey grade, not necessarily mixed. Cool Blue chills the whole frame.",
+  "Practical Lighting supplies the lamps this balance photographs. Moonlight Gel is a cool key you hang, which will go even colder if the camera is tungsten-balanced.",
+  "Split Toning paints highlights and shadows in grade; this is source color at capture."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Warm Amber (no cold leftover) or Teal and Orange painted on a face. The tell is a uniformly honey room, or a split face with no window or lamp to cause it.",
+  "Fix: 3200K balance, visible warm practicals, daylight or night windows going blue, consistent spill."
+ ],
+ "prompt_intro": [
+  "Name 3200K and the cold window. Tungsten-balanced interior on [Subject], 3200K warmth, windows going cold blue, mixed sources telling inside versus out.",
+  "Put real lamps in the shot. Do not paint a face in two unmotivated halves, and do not neutralize the windows."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting",
+   "blurb": "Let the set light the face."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  }
+ ],
+ "prompt_example": "A woman sits at a kitchen table lit by a warm tungsten pendant while cold blue predawn light enters from a window behind her. Both colors stay distinct, natural skin transitions, readable shadows. She turns toward the window and moves from warmth into cooler light.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+woman+sits+at+a+kitchen+table+lit+by+a+warm+tungsten+pendant+while+cold+blue+predawn+light+enters+from+a+window+behind+her.+Both+colors+stay+distinct,+natural+skin+transitions,+readable+shadows.+She+turns+toward+the+window+and+moves+from+warmth+into+cooler+light.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* lets warm interior sources contrast with cold blue window light. *Eyes Wide Shut* keeps warm practicals and cool night illumination in the same rooms.",
+  "*Heat* and Her also live in mixed-temperature interiors. Grammar of 3200K versus daylight, not a copied wallpaper."
+ ],
+ "scenes": [
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "Warm interior sources contrast with cold blue window light.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tungsten-balance/famous/00-the-shining-1980.jpg"
+  },
+  {
+   "film": "Eyes Wide Shut",
+   "year": "1999",
+   "note": "Warm practicals and cool night illumination coexist.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tungsten-balance/famous/01-eyes-wide-shut-1999.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is tungsten balance in film?",
+   "a": "It is white balance (or stock) set for about 3200K. Tungsten lamps look near-white or gently warm, and cooler sources such as daylight windows go blue. Mixed color is kept as information."
+  },
+  {
+   "q": "Tungsten Balance vs Warm Amber",
+   "a": "Warm amber is a grade that honeys the whole image. Tungsten balance is a capture setting that makes 3200K sources normal and colder sources blue. You can have mixed interiors that are not an overall amber look."
+  },
+  {
+   "q": "When should I use tungsten balance?",
+   "a": "Use it when inside should be warm and outside cold, or when practicals must stay true while windows go blue. Skip it if every source should match one white."
+  },
+  {
+   "q": "How do I prompt tungsten balance for AI image or video?",
+   "a": "Write: Tungsten-balanced interior on [Subject], 3200K warmth, windows going cold blue, mixed sources telling inside versus out. Demand real lamps. Forbid an unmotivated two-tone face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tungsten-balance.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tungsten-balance/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/tungsten-balance/famous/00-the-shining-1980.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tungsten-balance/famous/01-eyes-wide-shut-1999.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tungsten Color Temperature: Definition and Examples",
+  "description": "Tungsten balance in tungsten color temperature work sets the camera or stock for about 3200K so tungsten practicals render near-neutral or gently warm while d",
+  "og_title": "Tungsten Color Temperature: Definition and Examples"
+ }
+}

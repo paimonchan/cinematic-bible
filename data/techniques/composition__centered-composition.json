@@ -1,0 +1,127 @@
+{
+ "category": "composition",
+ "slug": "centered-composition",
+ "path": "/cinematic-techniques/composition/centered-composition",
+ "title": "Centered Composition",
+ "aliases": [],
+ "definition": "Centered composition places the dominant subject on or near the central vertical axis and organizes the rest of the picture around that axis. The frame reads as a frontal tableau: walls, furniture, and attendants arranged so the subject is an altar, not an accident of blocking.",
+ "narrative": [
+  "Control, ritual, comedy, and fate all like this diagram. The person does not borrow space from a third.",
+  "The room reports to them, or pretends to. Who owns space is settled in advance by the architecture.",
+  "It is the wrong tool for eavesdropping, pursuit, and most dialogue that needs a look-off. If the sides are busy with unequal life, you have an offset picture with a centered head, which is a different sentence.",
+  "Wes Anderson made the grammar famous, which is a reason to be precise. Formality is the instrument.",
+  "Pastel luggage is not."
+ ],
+ "how": [
+  "Square the camera to the back wall. Match left and right masses, or let a planned mismatch be the only joke.",
+  "Keep the lens on the centerline of the set, not a casual handheld approximation. A 27mm to 40mm will show the room's obedience.",
+  "Longer glass will crop the salute and leave you with mere central framing. Prompt: Dead-center composition of [Subject], bilateral symmetry or frontal tableau, Wes Anderson formality, the subject as altar."
+ ],
+ "when": [
+  "Use it for a ritual entrance, a desk of power, a dollhouse comedy, or a fate that feels designed. Do not use it on a chase or a whispered aside that should feel stolen."
+ ],
+ "vs_text": [
+  "Central Framing only demands the body on the crosshairs. Centered composition demands the field.",
+  "Symmetry is the stronger claim that left mirrors right. You can center a subject in a room that is not a mirror.",
+  "One-Point Perspective adds a vanishing point on the same axis, a tunnel instead of a flat altar. Tableau holds the arrangement in time."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a centered head in an uncomposed room. The tell is a bullseye face with a plant on one side and a door on the other.",
+  "The fix is to square the camera, match the masses, or switch to Central Framing and let the mess be honest."
+ ],
+ "prompt_intro": [
+  "Ask for the whole altar. Dead-center composition of [Subject], bilateral symmetry or frontal tableau, Wes Anderson formality, the subject as altar.",
+  "Name the back wall, matching lamps or windows, camera square to architecture. Do not stop at face in the middle."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/symmetry",
+   "title": "Symmetry",
+   "blurb": "The world is designed. Or pretending to be."
+  },
+  {
+   "path": "/cinematic-techniques/composition/one-point-perspective",
+   "title": "One-Point Perspective",
+   "blurb": "Destiny has a vanishing point."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Dead-center composition of [Subject], bilateral symmetry or frontal tableau, Wes Anderson formality, the subject as altar.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dead-center+composition+of+[Subject],+bilateral+symmetry+or+frontal+tableau,+Wes+Anderson+formality,+the+subject+as+altar.",
+ "in_film_text": [
+  "*The Grand Budapest Hotel* builds hotel interiors as frontal altars. *Moonrise Kingdom* presents tents, churches, and children as arranged diagrams.",
+  "Both films let a small human deviation read loudly because the axis was so clean. Grammar, not a production-design costume."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is centered composition in film?",
+   "a": "The dominant subject sits on the central axis, and the rest of the picture is organized around that axis. The frame becomes a frontal tableau. The person is an altar. Leftover space does not belong to a look-off."
+  },
+  {
+   "q": "Centered Composition vs Symmetry",
+   "a": "Centered composition puts the subject on the axis. Symmetry mirrors masses across that axis. A centered desk in a lopsided office is centered without being symmetrical. A mirrored hall with nobody in the middle is symmetrical without a centered hero."
+  },
+  {
+   "q": "When should I use centered composition?",
+   "a": "Use it for control, ritual, comedy, or fate: someone presented by a room that obeys. Do not use it when the character should be hunting through space or hiding in someone else's diagram."
+  },
+  {
+   "q": "How do I prompt centered composition for AI image or video?",
+   "a": "Demand the axis and the room. Example: Dead-center composition of [Subject], bilateral symmetry or frontal tableau, Wes Anderson formality, the subject as altar. Say camera square to the back wall. If you only say centered face, you will get a portrait crop."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/symmetry",
+   "title": "Symmetry"
+  },
+  {
+   "path": "/cinematic-techniques/composition/one-point-perspective",
+   "title": "One-Point Perspective"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/centered-composition-038-tableau-staging-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/centered-composition.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/centered-composition/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/037-symmetry-and-one-point-perspective-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Centered Composition: Definition and Examples",
+  "description": "Centered composition places the dominant subject on or near the central vertical axis and organizes the rest of the picture around that axis. The frame reads ",
+  "og_title": "Centered Composition: Definition and Examples"
+ }
+}

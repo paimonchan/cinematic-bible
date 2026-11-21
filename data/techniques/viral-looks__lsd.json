@@ -1,0 +1,127 @@
+{
+ "category": "viral-looks",
+ "slug": "lsd",
+ "path": "/cinematic-techniques/viral-looks/lsd",
+ "title": "LSD",
+ "aliases": [],
+ "definition": "LSD, the lsd visual look, is an optical state: light trails, slight double edges, oversaturated practicals, walls on a slow inhale. Perception is the set, not a scene of drug use and not a rainbow LUT.",
+ "narrative": [
+  "Altered nights, music, a breakdown: one street or one room that will not stay put, a readable human so it remains a shot. Architecture breathes.",
+  "Lamps trail. Acid is the burned-print cousin.",
+  "This one is still wet. It is the wrong tool in a courtroom, a procedural, or any beat that needs carpenter-straight walls.",
+  "If the lamps do not trail and the room is still, you shot neon-noir."
+ ],
+ "how": [
+  "Lock off or a slow drift, eye height, 35mm. Keep one geography.",
+  "Prompt light trails, slight Double Exposure , oversaturated practicals, walls that breathe. No paraphernalia.",
+  "No kaleidoscope pack. Prompt: LSD look on [Subject], trails, breathing walls, too much chroma, a room that will not stay put."
+ ],
+ "when": [
+  "A night that will not stay still, a music still, a breakdown. Do not use it on a courtroom, and do not add drug props."
+ ],
+ "vs_text": [
+  "Acid is a ruined print: melted dyes, sun-damaged edges. LSD is wet perception in a room that still has a body in it.",
+  "Altered State is the wider optical family. Color Shift moves hues without breathing architecture."
+ ],
+ "mistakes": [
+  "A rainbow LUT, or a mash with Acid melt and a kaleidoscope pack. The tell is straight architecture and lamps that do not trail.",
+  "Fix it: one room, trails, breathing walls, hold the face."
+ ],
+ "prompt_intro": [
+  "One room, a readable human, then the optics. LSD look on [Subject], trails, breathing walls, too much chroma, a room that will not stay put.",
+  "Add lock-off or slow drift, practicals that trail, no paraphernalia. Motion: walls inhale, trails persist, identity holds."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/acid",
+   "title": "Acid",
+   "blurb": "The dyes should misbehave."
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State",
+   "blurb": "The mind is the location."
+  },
+  {
+   "path": "/cinematic-techniques/color/color-shift",
+   "title": "Color Shift",
+   "blurb": "Color is the event."
+  }
+ ],
+ "prompt_example": "LSD look on [Subject], trails, breathing walls, too much chroma, a room that will not stay put.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=LSD+look+on+[Subject],+trails,+breathing+walls,+too+much+chroma,+a+room+that+will+not+stay+put.",
+ "in_film_text": [
+  "*Enter the Void* turns streets into trailing, oversaturated perception. *The Trip* (1967) treats rooms as unstable optics.",
+  "Borrow the optics, not a poster."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is LSD in film?",
+   "a": "An optical recipe: trails, breathing walls, too much chroma, a room that will not stay put. It is perception as set, not a scene of use."
+  },
+  {
+   "q": "LSD vs Acid",
+   "a": "LSD is wet, trailing, architectural inhale. Acid is a print left in the sun: burned chroma, melting edges. Pick one. Trails belong to LSD. Damage belongs to acid."
+  },
+  {
+   "q": "When should I use LSD?",
+   "a": "Altered nights, music, breakdowns. Skip courtrooms and any coverage that needs stable walls."
+  },
+  {
+   "q": "How do I prompt LSD for AI image or video?",
+   "a": "One street or room, readable [Subject], then: LSD look on [Subject], trails, breathing walls, too much chroma, a room that will not stay put. No paraphernalia. No extra media packs."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/acid",
+   "title": "Acid"
+  },
+  {
+   "path": "/cinematic-techniques/effects/altered-state",
+   "title": "Altered State"
+  },
+  {
+   "path": "/cinematic-techniques/color/color-shift",
+   "title": "Color Shift"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/lsd-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lsd-lsd-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/lsd.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lsd/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/075-monochrome-to-color-revelation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/acid-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/altered-state-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/lsd-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Lsd Visual Look: Definition and Examples",
+  "description": "LSD, the lsd visual look, is an optical state: light trails, slight double edges, oversaturated practicals, walls on a slow inhale. Perception is the set, not",
+  "og_title": "Lsd Visual Look: Definition and Examples"
+ }
+}

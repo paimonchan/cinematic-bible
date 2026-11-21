@@ -1,0 +1,137 @@
+{
+ "category": "effects",
+ "slug": "slit-scan",
+ "path": "/cinematic-techniques/effects/slit-scan",
+ "title": "Slit-Scan",
+ "aliases": [
+  "Star Gate effect",
+  "Temporal slit photography"
+ ],
+ "definition": "Slit-scan exposes moving artwork or a moving camera through a narrow slit over time, stretching space into streaks and corridors with time laid along one axis. The result is structured geometry, not a random particle tunnel.",
+ "narrative": [
+  "A slit is the only open part of the gate. Artwork or a light source moves relative to that slit.",
+  "Each frame or pass accumulates a thin slice. The stack becomes a corridor of color with a vanishing point.",
+  "Travel is not through a photographed street. It is through exposure.",
+  "Use it for passage that is not ordinary space: a stargate, a mind unspooling, a title that is time smeared into architecture. It is the wrong tool if you mean a kaleidoscope of mirrors, a time-lapse of a real street, or a nebula of sparks.",
+  "Random neon particles do not reproduce slit-scan geometry."
+ ],
+ "how": [
+  "Classic optical method: slit mask, illuminated artwork on a track, camera or art in controlled relative motion, long accumulation. Digital: procedural streaks with a stable vanishing point, ordered planes, long-exposure character along one axis.",
+  "Prompt: slit-scan streaking, time smeared along one axis, a corridor of light, ordered perspective, no random sparks."
+ ],
+ "when": [
+  "A sustained passage through layered luminous planes that converge on a center, like the Star Gate. Do not fill the frame with unstructured particles and call it slit-scan."
+ ],
+ "vs_text": [
+  "Time-Lapse samples a real scene at intervals. The world stays a world.",
+  "Slit-scan rebuilds space from a slit. Kaleidoscope repeats a fragment with mirrors.",
+  "That is spatial symmetry, not temporal smear. Motion Blur streaks moving objects inside a normal photograph.",
+  "Slit-scan is the photograph of the slit."
+ ],
+ "mistakes": [
+  "Wrong cousin: kaleidoscope, starfield, or generic long-exposure sparks. Tell: chaotic particles, no slit axis, no vanishing point, or a mirrored flower.",
+  "Fix: one smear axis, repeating planes, controlled convergence."
+ ],
+ "prompt_intro": [
+  "Ask for ordered temporal geometry. Example: Slit-scan streaking around [Subject], time smeared along one axis, structured corridor of light with a stable vanishing point, Star Gate language, no random neon particles."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse",
+   "blurb": "Show weather, construction, or a night becoming morning."
+  },
+  {
+   "path": "/cinematic-techniques/effects/kaleidoscope",
+   "title": "Kaleidoscope",
+   "blurb": "Ornament, drugs, or chorus girls."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A sustained voyage through abstract planes of luminous geometry. Long parallel light streaks converge toward a stable central vanishing point, evolving through layered spatial corridors. Procedural slit-scan character, controlled acceleration, no literal starfield, random sparks or kaleidoscope cuts.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+sustained+voyage+through+abstract+planes+of+luminous+geometry.+Long+parallel+light+streaks+converge+toward+a+stable+central+vanishing+point,+evolving+through+layered+spatial+corridors.+Procedural+slit-scan+character,+controlled+acceleration,+no+literal+starfield,+random+sparks+or+kaleidoscope+cuts.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*2001: A Space Odyssey* is the grammar: Douglas Trumbull's Star Gate, slit-scan corridors of light. Later films quote that structured tunnel.",
+  "They are not a license to generate fireworks."
+ ],
+ "scenes": [
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "The Star Gate passage.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is slit-scan in film?",
+   "a": "An optical process that exposes through a narrow slit while art or camera moves, accumulating streaks and corridors. Time becomes a spatial axis."
+  },
+  {
+   "q": "Slit-scan vs kaleidoscope",
+   "a": "Kaleidoscope mirrors a fragment into radial symmetry. Slit-scan smears time through a slit into streaks. One is reflection. The other is temporal accumulation."
+  },
+  {
+   "q": "When should I use slit-scan?",
+   "a": "When travel should not look like a photographed location. Do not use it as a stand-in for sparks, nebulas, or mirrored patterns."
+  },
+  {
+   "q": "How do I prompt slit-scan for AI image or video?",
+   "a": "Request a structured light corridor, smear along one axis, a stable vanishing point, and no random particles or kaleidoscope cuts."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/time-lapse",
+   "title": "Time-Lapse"
+  },
+  {
+   "path": "/cinematic-techniques/effects/kaleidoscope",
+   "title": "Kaleidoscope"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/146-slit-scan-and-light-tunnel-imagery-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/slit-scan-146-slit-scan-and-light-tunnel-imagery-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/slit-scan.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/slit-scan/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/084-time-lapse-and-accelerated-systems-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/146-slit-scan-and-light-tunnel-imagery-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Slit Scan: Definition and Examples",
+  "description": "Slit-scan exposes moving artwork or a moving camera through a narrow slit over time, stretching space into streaks and corridors with time laid along one axis",
+  "og_title": "Slit Scan: Definition and Examples"
+ }
+}

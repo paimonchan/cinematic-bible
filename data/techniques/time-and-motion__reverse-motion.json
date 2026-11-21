@@ -1,0 +1,157 @@
+{
+ "category": "time-and-motion",
+ "slug": "reverse-motion",
+ "path": "/cinematic-techniques/time-and-motion/reverse-motion",
+ "title": "Reverse Motion",
+ "aliases": [
+  "Consequences before causes"
+ ],
+ "definition": "Reverse motion plays recorded action backward so causes arrive after their effects inside the shot: rain rises, smoke inhales, a shattered object reassembles. This is reversed playback, not a story told in reverse scene order.",
+ "narrative": [
+  "Use it for trick photography, grief that wants an undo, or a world whose physics run the other way. The audience reads inverted inertia: water, cloth, sparks, and footsteps all lie.",
+  "A single reversed gesture can feel like a spell. A whole reversed fight can feel like entropy running downhill in the wrong direction.",
+  "It is the wrong tool when you only need a toy loop, or when the plot itself is told from consequence to cause without reversing the footage. A boomerang goes forward then back on the same path.",
+  "*Memento*-style chronology reorders scenes at normal playback. Do not mix those machines in one prompt."
+ ],
+ "how": [
+  "Shoot the action forward with readable contacts, then reverse the clip. *Gravity*, fluids, and cloth are the proof.",
+  "A person putting on a coat forward will look like an impossible undressing in reverse only if the fabric was honest on the way in. Prompt: Reverse motion of [Subject], time running backward, rain rising, a broken thing assembling."
+ ],
+ "when": [
+  "Use it when a broken object should reassemble, or rain should rise, as a visible undo. Do not use it to mean reverse story order with ordinary-speed scenes."
+ ],
+ "vs_text": [
+  "Reverse playback is not reverse chronology. Boomerang runs the same action forward then back as a loop.",
+  "Slow Motion only changes rate, not direction. An Infinite Loop sews last frame to first and may stay forward.",
+  "Tenet mixes inverted world-lines with true reversed footage. *Memento* and *Irréversible* mostly reorder scenes."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is reverse chronology or a Boomerang . The tell is a normal-speed scene shuffle, or a clip that goes forward then snaps back.",
+  "Fix: reverse one recorded action and show fluids, cloth, or debris traveling the wrong way along a single path."
+ ],
+ "prompt_intro": [
+  "Name inverted physics, not a shuffled outline. Still: a tell such as rain hanging upward, glass mid-reassembly, smoke drawing in.",
+  "Video: The action around [Subject] plays in reverse: rain rising, smoke inhaling, motion undone. Ordinary-speed scenes in reverse order is a different brief."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+   "title": "Speed Ramp",
+   "blurb": "Mark one instant inside a fight or a look."
+  }
+ ],
+ "prompt_example": "Create four ordinary-speed scenes about a broken friendship: an unopened apology, a public argument, a misunderstood message and an earlier act of trust. Present them in reverse chronological order. At each transition, reveal a cause that changes the previous scene’s meaning. Do not run the footage backward.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+four+ordinary-speed+scenes+about+a+broken+friendship:+an+unopened+apology,+a+public+argument,+a+misunderstood+message+and+an+earlier+act+of+trust.+Present+them+in+reverse+chronological+order.+At+each+transition,+reveal+a+cause+that+changes+the+previous+scene%E2%80%99s+meaning.+Do+not+run+the+footage+backward.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Tenet* lets objects and people move through events against the local clock, including true reversed photography. Cocteau's Orphée and related trick shots reverse ordinary gestures so they read as rites.",
+  "*Memento* opens with a Polaroid and a violent action running backward, then tells much of the rest by reverse scene order. *Irréversible* presents major sections from later to earlier without reversing every shot."
+ ],
+ "scenes": [
+  {
+   "film": "Memento",
+   "year": "2000",
+   "note": "The color sequences move backward in story order, interwoven with forward-moving monochrome material.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/reverse-motion/famous/00-memento-2000.jpg"
+  },
+  {
+   "film": "Irréversible",
+   "year": "2002",
+   "note": "The story’s major sections are presented in reverse order.",
+   "image": ""
+  },
+  {
+   "film": "Memento",
+   "year": "2000",
+   "note": "The opening Polaroid and violent action run backward.",
+   "image": ""
+  },
+  {
+   "film": "Tenet",
+   "year": "2020",
+   "note": "Objects and people can move through events in reverse temporal direction.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/reverse-motion/famous/01-tenet-2020.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Reverse Motion in film?",
+   "a": "Reverse motion is recorded action played backward, so inertia, fluids, and contacts run from effect toward cause inside the shot."
+  },
+  {
+   "q": "Reverse Motion vs Reverse Chronology",
+   "a": "Reverse motion rewinds the footage. Reverse chronology (*Memento*, *Irréversible*) reorders ordinary-speed scenes from consequence to cause."
+  },
+  {
+   "q": "When should I use Reverse Motion?",
+   "a": "When the picture itself must undo physics: rising rain, assembling wreckage, a gesture that should feel like a reversed rite."
+  },
+  {
+   "q": "How do I prompt Reverse Motion for AI image or video?",
+   "a": "Write time running backward with rain rising and smoke inhaling. Say the clip is reversed. Do not ask for shuffled scene order unless that is the job."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+   "title": "Speed Ramp"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/085-reverse-motion-image-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/reverse-motion-085-reverse-motion-image-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/reverse-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/reverse-motion/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/reverse-motion/famous/00-memento-2000.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/reverse-motion/famous/01-tenet-2020.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/079-speed-ramp-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/085-reverse-motion-image-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Reverse Motion: Definition and Examples",
+  "description": "Reverse motion plays recorded action backward so causes arrive after their effects inside the shot: rain rises, smoke inhales, a shattered object reassembles.",
+  "og_title": "Reverse Motion: Definition and Examples"
+ }
+}

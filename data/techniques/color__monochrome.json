@@ -1,0 +1,127 @@
+{
+ "category": "color",
+ "slug": "monochrome",
+ "path": "/cinematic-techniques/color/monochrome",
+ "title": "Monochrome",
+ "aliases": [
+  "black and white"
+ ],
+ "definition": "Monochrome, including black and white cinematography, removes or does not record chromatic information so the image is value, texture, and shape. Hue is gone; contrast, grain, and outline do the talking.",
+ "narrative": [
+  "Strip to drawing. A lighthouse, a boxing ring, a list of names: without hue, costume and light have to carry rank.",
+  "Skin becomes a grey. Blood becomes a density.",
+  "The audience reads edges and tones the way they read a print. It is the wrong tool when leftover color is the point.",
+  "Desaturation still lets a red coat or a yellow lamp speak. Bleach Bypass keeps a little chroma under silver.",
+  "Sepia is not black and white; it is a brown-gold world. If a single object must arrive in hue inside a grey film, that is a Color Shift or a selective hold-out, not this technique used honestly."
+ ],
+ "how": [
+  "Capture in color or in a panchromatic/orthochromatic black-and-white workflow, then discard chroma or never record it. Expose for a full grey scale: hats, skies, and faces need separation that hue is no longer providing.",
+  "Orthochromatic stocks darken lips and skies differently than panchromatic; if you specify a stock era, keep that physics. Prompt: Monochrome treatment of [Subject], silver highlights, deep blacks, no chroma, shape and light only."
+ ],
+ "when": [
+  "Use it when the scene should be a drawing: a confession in a tower, a fight, a historical record. Do not use it if a leftover color accent is doing the emotional work, and do not confuse it with a brown memory tone."
+ ],
+ "vs_text": [
+  "Desaturation keeps hue at a lower intensity. Bleach Bypass drains and densifies but is not fully grey.",
+  "Sepia tints the whole scale brown-gold. Tonal Contrast is how blacks and whites are placed; monochrome is the missing chroma."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Desaturation or Sepia . The tell is leftover blue in shadows, or a brown wash calling itself black and white.",
+  "Fix: zero chroma, a real grey scale, texture carrying the image."
+ ],
+ "prompt_intro": [
+  "Ban hue explicitly. Monochrome treatment of [Subject], silver highlights, deep blacks, no chroma, shape and light only.",
+  "Name the grey scale (deep blacks, silver highlights). Do not write sepia, and do not leave a teal wash."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  },
+  {
+   "path": "/cinematic-techniques/composition/contrast-composition",
+   "title": "Tonal Contrast",
+   "blurb": "Make a poster out of a frame."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Monochrome treatment of [Subject], silver highlights, deep blacks, no chroma, shape and light only.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Monochrome+treatment+of+[Subject],+silver+highlights,+deep+blacks,+no+chroma,+shape+and+light+only.",
+ "in_film_text": [
+  "*The Lighthouse* commits to a hard black-and-white world of texture and rank. *Raging Bull* uses monochrome so boxing becomes tone and impact.",
+  "*Schindler's List* is largely black and white, with controlled exceptions that are a different technique. Grammar of value, not a poster."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is monochrome in film?",
+   "a": "It is an image with no hue: black and white or another single-scale treatment where value, texture, and shape replace color. Chromatic information is removed or never recorded."
+  },
+  {
+   "q": "Monochrome vs Bleach Bypass",
+   "a": "Bleach bypass crushes color and adds silver density but usually leaves some hue. Monochrome has no chroma. If you can still name a leftover green or brown as a color in the world, you are not fully mono."
+  },
+  {
+   "q": "When should I use monochrome?",
+   "a": "Use it when the picture should be a drawing of light and shape. Skip it when leftover color, a brown memory, or a complementary split is the sentence."
+  },
+  {
+   "q": "How do I prompt monochrome for AI image or video?",
+   "a": "Write: Monochrome treatment of [Subject], silver highlights, deep blacks, no chroma, shape and light only. Forbid sepia, teal, and residual color accents unless you want a different technique."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  },
+  {
+   "path": "/cinematic-techniques/composition/contrast-composition",
+   "title": "Tonal Contrast"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/monochrome-073-selective-color-in-monochrome-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/monochrome.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/monochrome/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Black And White Cinematography: Definition and Examples",
+  "description": "Monochrome, including black and white cinematography, removes or does not record chromatic information so the image is value, texture, and shape. Hue is gone;",
+  "og_title": "Black And White Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "category": "lenses",
+ "slug": "split-diopter",
+ "path": "/cinematic-techniques/lenses/split-diopter",
+ "title": "Split Diopter",
+ "aliases": [
+  "Split-field diopter",
+  "Double plan de netteté"
+ ],
+ "definition": "A split diopter is a partial close-focus element that keeps different distance zones sharp in one frame. One region focuses very near while another remains focused farther away; it is not two focal lengths, and it is not ordinary deep focus.",
+ "narrative": [
+  "A telephone in the foreground and a doorway across the room can both be tack-sharp, with a narrow blur band where the half-lens ends. The construction is often hidden on a door edge, a lamp, or a dark seam.",
+  "The coexistence is the sentence: a face and a distant threat are equally true at once. It is the wrong tool when a small aperture and careful staging would hold both planes without a seam.",
+  "That is Deep Focus . It is also the wrong tool if you meant to throw attention from one plane to the other over time: that is Rack Focus .",
+  "Do not describe this as a split-screen or a ghost overlay."
+ ],
+ "how": [
+  "Mount a split-field diopter in front of the taking lens so half the field is a close-up filter. Focus the naked side on the far subject; the diopter side will bring a near object into focus.",
+  "Hide the boundary against a vertical edge or a soft region. A two-focus composite can recreate the look with more control.",
+  "Prompt: One continuous room: a near object on the left tack-sharp and [Subject] far on the right also tack-sharp, a narrow blur band between them. Not a split-screen, not a ghost overlay."
+ ],
+ "when": [
+  "Use it when two distances must both be true at once: a listener and a far figure, a glass and a door. Do not use it as a substitute for deep focus, and do not split the frame into two movies."
+ ],
+ "vs_text": [
+  "Deep Focus holds near and far by stopping down and staging, with no diopter seam. Rack Focus changes which plane is sharp over time.",
+  "Split Screen cuts the frame into separate images. A split diopter is one take, two focus regions, a possible tell at the join."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Deep Focus (no seam, everything held by aperture) or Split Screen (two images). The tell is a hard vertical cut, a double-exposed ghost, or uniform focus with no join.",
+  "Fix: two distance zones, both sharp, a narrow optical blur band, one continuous space."
+ ],
+ "prompt_intro": [
+  "Name one room and two sharp zones. One continuous room: a near object on the left tack-sharp and [Subject] far on the right also tack-sharp, a narrow blur band between them.",
+  "Not a split-screen, not a ghost overlay. Hide the join on a door or pole.",
+  "Do not write deep focus or two shots side by side."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus",
+   "blurb": "Let the audience find the story in the whole room."
+  },
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus",
+   "blurb": "Change who owns the shot without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "A listening device fills the near-left foreground; a suspicious figure stands far back on the right. Both are tack sharp, with a narrow soft transition aligned to a dark door jamb between them. Locked camera, deliberate split-diopter look, not uniformly sharp depth throughout the room.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+listening+device+fills+the+near-left+foreground;+a+suspicious+figure+stands+far+back+on+the+right.+Both+are+tack+sharp,+with+a+narrow+soft+transition+aligned+to+a+dark+door+jamb+between+them.+Locked+camera,+deliberate+split-diopter+look,+not+uniformly+sharp+depth+throughout+the+room.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Blow Out* holds near listening equipment or faces with distant action in the same composition. *Jaws* keeps near and far figures simultaneously sharp in selected setups.",
+  "*The Conversation* and *Mission: Impossible* have used the same charged coexistence. Grammar of two distances at once, not a copied still."
+ ],
+ "scenes": [
+  {
+   "film": "Blow Out",
+   "year": "1981",
+   "note": "Near listening equipment or faces share the frame with distant action.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/split-diopter/famous/00-blow-out-1981.jpg"
+  },
+  {
+   "film": "Jaws",
+   "year": "1975",
+   "note": "Near and far figures are held simultaneously in focus in selected compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/split-diopter/famous/01-jaws-1975.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a split diopter in film?",
+   "a": "It is a partial close-up lens that lets one part of the frame focus very near while another part stays focused far away. The join often shows as a thin blur band."
+  },
+  {
+   "q": "Split Diopter vs Deep Focus",
+   "a": "Deep focus uses a small aperture and staging so a single focus field covers near and far. A split diopter creates two different focus regions with an optical join. It is not two focal lengths and not a split-screen."
+  },
+  {
+   "q": "When should I use a split diopter?",
+   "a": "Use it when a near object and a far figure must both be sharp at once and ordinary depth of field cannot hold them. Skip it if deep focus or a rack would tell the truth better."
+  },
+  {
+   "q": "How do I prompt a split diopter for AI image or video?",
+   "a": "Write one continuous room with a near object and a far subject both tack-sharp and a narrow blur band between them. Forbid split-screen, ghost overlay, and ordinary deep focus."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/054-split-diopter-focus-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/split-diopter-054-split-diopter-focus-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/split-diopter.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/split-diopter/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/split-diopter/famous/00-blow-out-1981.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/split-diopter/famous/01-jaws-1975.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/053-rack-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/054-split-diopter-focus-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Split Diopter: Definition and Examples",
+  "description": "A split diopter is a partial close-focus element that keeps different distance zones sharp in one frame. One region focuses very near while another remains fo",
+  "og_title": "Split Diopter: Definition and Examples"
+ }
+}

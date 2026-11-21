@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "flying-cam-transition",
+ "path": "/cinematic-techniques/camera-movement/flying-cam-transition",
+ "title": "Flying Cam Transition",
+ "aliases": [],
+ "definition": "A flying cam transition is one continuous flight that punches a wall or window and lands in a new room. Architecture becomes a tunnel; the join is travel, not a hidden cut.",
+ "narrative": [
+  "Change rooms without a cut. Virtuoso intros, dreams, a house that is a mind: the camera flies a readable path through a named threshold and arrives.",
+  "A cut hidden by a passing truck is not this. Through-object uses a prop; this uses the building.",
+  "Geography has to stay readable or the stunt is only noise."
+ ],
+ "how": [
+  "FPV energy on a planned 3D or practical path: window, hole, door, then a settle in the second space. Subject waiting on the other side or carried with us.",
+  "One move. Prompt: Flying-cam transition through [Subject]'s world, one continuous flight that punches a wall or window and lands in a new room."
+ ],
+ "when": [
+  "Use it to change rooms in one flight. Do not use it between every scene."
+ ],
+ "vs_text": [
+  "Pass Through may ignore matter as a straight architectural cheat. FPV Drone is the flight platform; the transition is the designed join into a new space.",
+  "Set Transition is the broader idea of a designed join. Through-object uses a cup or keyhole, not a wall as tunnel."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an invisible cut on a dark frame. The tell: a pop into a new room with no travel through a hole.",
+  "The fix: fly through a named threshold and land; keep geography readable."
+ ],
+ "prompt_intro": [
+  "Name the threshold and the landing. Still: Flying-cam transition through [Subject]'s world, one continuous flight that punches a wall or window and lands in a new room.",
+  "Video: The camera flies through architecture around [Subject], passing a threshold into a new space. Show the hole.",
+  "One move."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pass-through",
+   "title": "Pass Through",
+   "blurb": "Cut the building, not the film."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone",
+   "blurb": "Impossible proximity and speed. Not a cinematic crane; a missile with a lens."
+  },
+  {
+   "path": "/cinematic-techniques/editing/set-transition",
+   "title": "Set Transition",
+   "blurb": "Geography itself edits."
+  }
+ ],
+ "prompt_example": "The camera flies through architecture around [Subject], passing a threshold into a new space.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+flies+through+architecture+around+[Subject],+passing+a+threshold+into+a+new+space.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Enter the Void* flies through walls and windows as continuous travel. *Birdman* treats continuity of space as a stunt, punching thresholds without a cut.",
+  "Grammar: flight plus a hole plus a landing."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Flying Cam Transition in film?",
+   "a": "A flying cam transition is one continuous flight that punches a wall or window and lands in a new room, changing spaces without a cut."
+  },
+  {
+   "q": "Flying Cam Transition vs Pass Through",
+   "a": "Pass-through is the matter-optional path. Flying cam transition is specifically a flight that uses architecture as a tunnel and lands as a designed join."
+  },
+  {
+   "q": "When should I use Flying Cam Transition?",
+   "a": "Use it to change rooms in one flight, for intros or dream geography. Do not use it as a default scene join."
+  },
+  {
+   "q": "How do I prompt Flying Cam Transition for AI image or video?",
+   "a": "Write one flight through a named threshold into a new space. Example: Flying-cam transition through [Subject]'s world, one continuous flight that punches a wall or window and lands in a new room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pass-through",
+   "title": "Pass Through"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone"
+  },
+  {
+   "path": "/cinematic-techniques/editing/set-transition",
+   "title": "Set Transition"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/flying-cam-transition-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/flying-cam-transition-flying-cam-transition-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/flying-cam-transition.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/flying-cam-transition/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/07-set-transition-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/flying-cam-transition-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pass-through-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Flying Cam Transition: Definition and Examples",
+  "description": "A flying cam transition is one continuous flight that punches a wall or window and lands in a new room. Architecture becomes a tunnel; the join is travel, not",
+  "og_title": "Flying Cam Transition: Definition and Examples"
+ }
+}

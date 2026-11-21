@@ -1,0 +1,143 @@
+{
+ "category": "effects",
+ "slug": "halation",
+ "path": "/cinematic-techniques/effects/halation",
+ "title": "Halation",
+ "aliases": [
+  "Soft filtration",
+  "Highlight bloom"
+ ],
+ "definition": "Halation in film is a reddish or warm glow around bright highlights caused by light passing through the emulsion, reflecting off the base, and scattering back into the image. It is a stock behavior, not a diffusion filter and not flare inside the lens.",
+ "narrative": [
+  "A lamp, a window, or a candle does not clip to a hard video edge. The highlight breathes.",
+  "A thin red or amber ring forms where the bright tone meets darker density. Fine contrast softens while faces and rooms stay readable.",
+  "Use it when the picture should feel developed on film: tungsten practicals, Super 8 lamps, a window in a small apartment. Tie the bloom to a point of view, not to every specular in the grade.",
+  "It is the wrong tool when you blur the whole frame equally and call it analog. If eyes go milky and there is no extra glow at highlight edges, you applied diffusion or defocus, not halation."
+ ],
+ "how": [
+  "On film, skip or weaken the anti-halation layer, or use stocks and formats that show base scatter (some Super 8 and 16mm). In camera, keep highlights luminous but not clipped, and do not confuse this with a Promist on the lens.",
+  "Digital recreation should bloom only the brightest edges, often with a warm or red fringe, while preserving grain structure and eye texture. Prompt red-edge bloom around lamps, not a fog filter over the set."
+ ],
+ "when": [
+  "A woman beside a rain window, amber practicals breathing, the neon sign outside gaining a warm halo while her eyes stay sharp. Do not frost the entire frame and destroy highlight information."
+ ],
+ "vs_text": [
+  "Lens Flare is scatter inside the glass, ghosts and veils that track a source into the optic. Halation is scatter in the film layers around a highlight already in the image.",
+  "Film Grain is the random silver or dye texture, not the glow. Vintage Cine Glass can add both bloom and falloff, but the physical cause of halation is the emulsion, not old coatings alone."
+ ],
+ "mistakes": [
+  "Wrong cousin: Promist, bloom filter, or shallow-focus mush. Tell: even blur, no red-edge, highlights crushed to white with no density.",
+  "Fix: confine the glow to bright edges, keep a warm fringe, and hold texture in faces."
+ ],
+ "prompt_intro": [
+  "Bloom the highlight edge, not the whole room. Example: Halation glow around highlights on [Subject], red-edge bloom of film stock, lamps breathing, eyes and fabric texture preserved, not a global fog."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain",
+   "blurb": "The image should feel developed, not rendered."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass",
+   "blurb": "Memory, period, or beauty over resolution."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A woman reads beside a bright summer window. Fine facial detail stays readable while window highlights bloom gently into the surrounding air. Subtle soft filtration, luminous skin without smoothing away texture, no fog overlay or global defocus.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+woman+reads+beside+a+bright+summer+window.+Fine+facial+detail+stays+readable+while+window+highlights+bloom+gently+into+the+surrounding+air.+Subtle+soft+filtration,+luminous+skin+without+smoothing+away+texture,+no+fog+overlay+or+global+defocus.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Master* lets 65mm highlights bloom without turning faces to vapor. *Barry Lyndon* is grammar for candlelit tones that stay luminous instead of clipping.",
+  "*Atonement* uses soft summer windows around the country house. Those are highlight behaviors, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Barry Lyndon",
+   "year": "1975",
+   "note": "Soft pictorial light and luminous candlelit interiors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/halation/famous/00-barry-lyndon-1975.jpg"
+  },
+  {
+   "film": "Atonement",
+   "year": "2007",
+   "note": "Soft, luminous summer imagery around the country house.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/halation/famous/01-atonement-2007.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is halation in film?",
+   "a": "A warm or reddish glow around highlights from light scattering in the film layers after bouncing off the base. It is emulsion physics, not a lens filter."
+  },
+  {
+   "q": "Halation vs lens flare",
+   "a": "Flare is stray light inside the optic. Halation is a halo on the stock around a bright tone already photographed. One lives in glass, the other in the film."
+  },
+  {
+   "q": "When should I use halation?",
+   "a": "When lamps and windows should bleed like film instead of clipping like video. Do not use it as a dream filter on every frame."
+  },
+  {
+   "q": "How do I prompt halation for AI image or video?",
+   "a": "Ask for red-edge or warm bloom around specific highlights, preserved eyes, and film-stock behavior. Ban global defocus and fog overlays."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/halation-061-diffusion-and-halation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/halation.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/halation/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/halation/famous/00-barry-lyndon-1975.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/halation/famous/01-atonement-2007.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Halation Film: Definition and Examples",
+  "description": "Halation in film is a reddish or warm glow around bright highlights caused by light passing through the emulsion, reflecting off the base, and scattering back",
+  "og_title": "Halation Film: Definition and Examples"
+ }
+}

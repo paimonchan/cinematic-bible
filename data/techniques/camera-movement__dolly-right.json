@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-right",
+ "path": "/cinematic-techniques/camera-movement/dolly-right",
+ "title": "Dolly Right",
+ "aliases": [
+  "truck right"
+ ],
+ "definition": "A dolly right, or truck right, moves the camera body sideways to the right without panning. New space enters from one side of the frame while the other side exits, and layered parallax proves the translation.",
+ "narrative": [
+  "Direction is a reveal order. Trucking right can disclose a listener, a door, or a threat that was legally off-screen to camera right.",
+  "The horizon stays level; only the world slides. It is the wrong tool when the camera should yaw to glance, or when a few centimeters of slider would be enough.",
+  "Pick the side that produces information, not a decorative glide."
+ ],
+ "how": [
+  "Track parallel, height and tilt constant, no compensatory pan unless you are combining moves on purpose. Keep the horizon locked.",
+  "Prompt a lateral dolly right, smooth sideways travel, layered parallax, locked horizon."
+ ],
+ "when": [
+  "Use the opposite of dolly left: pick the direction that reveals new information. Concrete beat: sliding right along a car's profile until a second passenger appears.",
+  "Do not truck both ways in one clip without a reason."
+ ],
+ "vs_text": [
+  "Dolly Left is the same physics mirrored. A Pan Right only rotates.",
+  "Tracking Shot uses this lateral axis when the subject is also moving; dolly right can scan a still lineup. A Slider Shot is a short version of the same linear idea."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Pan Right or an 360-Degree Orbit that starts to curve. The tell is yaw, a dipping horizon, or a changing camera-to-subject distance.",
+  "The fix: straight track, rightward translation, constant radius to the subject if you are holding them."
+ ],
+ "prompt_intro": [
+  "Lateral dolly right across [Subject], smooth sideways travel, layered parallax, locked horizon. For motion: the camera slides right on a dolly, keeping [Subject] framed, smooth lateral parallax."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-left",
+   "title": "Dolly Left",
+   "blurb": "Survey a space or stay with a walker without turning the camera."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera slides right on a dolly, keeping [Subject] framed, smooth lateral parallax.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+slides+right+on+a+dolly,+keeping+[Subject]+framed,+smooth+lateral+parallax.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Children of Men* often relocates the camera through real streets rather than glancing from a locked head. *The Player*'s studio-lot sentence includes lateral travel as part of a longer choreography.",
+  "Take the side-slip as grammar, not the whole oner."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolly Right in film?",
+   "a": "It is a sideways translation of the camera to the right on wheels or track, with the lens holding its aim and the background peeling in parallax."
+  },
+  {
+   "q": "Dolly Right vs Pan Right",
+   "a": "Pan right is rotation from a fixed support. Dolly right relocates the support, so near objects pass faster than distant ones."
+  },
+  {
+   "q": "When should I use Dolly Right?",
+   "a": "When the story fact you need is to camera right and should be reached by travel. Do not use it as a default polish on a lock-off."
+  },
+  {
+   "q": "How do I prompt Dolly Right for AI image or video?",
+   "a": "Write dolly right on track, no pan, locked horizon, layered parallax, subject kept in frame. State what enters from the right."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-left",
+   "title": "Dolly Left"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/004-lateral-tracking-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-right-004-lateral-tracking-shot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-right.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-right/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/004-lateral-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/05-dolly-left-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Right: Definition and Examples",
+  "description": "A dolly right, or truck right, moves the camera body sideways to the right without panning. New space enters from one side of the frame while the other side e",
+  "og_title": "Dolly Right: Definition and Examples"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "marble",
+ "path": "/cinematic-techniques/viral-looks/marble",
+ "title": "Marble",
+ "aliases": [],
+ "definition": "Marble, in marble look cinematography, is stone as flesh: veined whites, cold polish, a statue that still breathes. They should look quarried: pale beauty skin without veins is not mineral.",
+ "narrative": [
+  "Myths, fashion, a character already monumentalized: museum cold, a body that could be sculpture, architecture sharing the same mineral. 3D render is plastic-computer.",
+  "Marble is geology. It is the wrong tool as a desaturated beauty still, and the wrong tool if the surface is shader-perfect without veins.",
+  "You need veins, polish, and cold."
+ ],
+ "how": [
+  "Eye height, 50mm to 85mm, lock-off. Soft north light or a gallery skylight.",
+  "Veined stone, polish, cold. Prompt: Marble look on [Subject], veined stone as flesh, cold polish, a statue that still breathes."
+ ],
+ "when": [
+  "Myth, fashion, a person already turned into a monument. Do not use it as pale beauty without veins."
+ ],
+ "vs_text": [
+  "3D Render is shader GI and a cyc. Marble is mineral: veins, polish, gallery cold.",
+  "Diorama is toy scale. If the skin is computed plastic, you wanted 3D render.",
+  "If it is quarried, you are here."
+ ],
+ "mistakes": [
+  "A pale beauty still, or a slide into 3D Render plastic. The tell is no veins and no cold.",
+  "Fix it: veined stone, polish, museum light, a body that could be sculpture."
+ ],
+ "prompt_intro": [
+  "Veins, polish, cold skylight. Marble look on [Subject], veined stone as flesh, cold polish, a statue that still breathes.",
+  "Add gallery north light, mineral flesh, no shader cyc, no graffiti type."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/3d-render",
+   "title": "3D Render",
+   "blurb": "They should look computed."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot",
+   "blurb": "The image should spill."
+  }
+ ],
+ "prompt_example": "Marble look on [Subject], veined stone as flesh, cold polish, a statue that still breathes.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Marble+look+on+[Subject],+veined+stone+as+flesh,+cold+polish,+a+statue+that+still+breathes.",
+ "in_film_text": [
+  "The Great Beauty uses Roman stone as moral weather around bodies. The Belly of an Architect treats marble as both building and obsession.",
+  "Gallery sculpture is the well-known still grammar. Mineral as makeup, not a statue to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Marble in film?",
+   "a": "A mineral-flesh look: veined stone, cold polish, a statue that still breathes. Geology as skin, not a pale LUT."
+  },
+  {
+   "q": "Marble vs 3D Render",
+   "a": "3D render is computed GI and too-perfect shader skin. Marble is quarried: veins, polish, museum cold. Plastic versus stone."
+  },
+  {
+   "q": "When should I use Marble?",
+   "a": "Myths, fashion, monumental characters. Skip pale beauty with no veins."
+  },
+  {
+   "q": "How do I prompt Marble for AI image or video?",
+   "a": "Gallery skylight, then: Marble look on [Subject], veined stone as flesh, cold polish, a statue that still breathes. Demand veins. Keep a breath of life in the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/3d-render",
+   "title": "3D Render"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/marble.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/marble/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Marble Look Cinematography: Definition and Examples",
+  "description": "Marble, in marble look cinematography, is stone as flesh: veined whites, cold polish, a statue that still breathes. They should look quarried: pale beauty ski",
+  "og_title": "Marble Look Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "slow-zoom-out",
+ "path": "/cinematic-techniques/camera-movement/slow-zoom-out",
+ "title": "Slow Zoom Out",
+ "aliases": [],
+ "definition": "A slow zoom out widens the frame by decreasing focal length while the support stays put. More architecture and negative space enter the picture, yet the camera never travels, so true parallax does not appear.",
+ "narrative": [
+  "The joke, the trap, or the social system was already around the person. The lens simply admits it.",
+  "Because the station point is unchanged, the reveal feels observational: we were always this far away, we only chose to see more. It is the wrong tool when the camera must retreat through a doorway, lose a foreground, or leave someone behind in real space.",
+  "Optical widening cannot walk out of a room."
+ ],
+ "how": [
+  "Lock the tripod and reverse the zoom. Start on a composed tight frame and pre-compose the wide end so heads, signs, and negative space land.",
+  "Focus will deepen as focal length shortens. Prompt a tripod-locked optical zoom out, no camera body travel, and name what architecture must appear by the last frame."
+ ],
+ "when": [
+  "Use it to reveal context, isolation, or an off-screen joke that was already in the location. Concrete beat: a tight face opening onto a dinner table that has been watching.",
+  "Do not use it to exit a location: that is a physical pull."
+ ],
+ "vs_text": [
+  "A Pull Out and a Dolly Out move the camera backward, so foreground objects leave the frame with parallax. A slow zoom out only changes the lens angle of view.",
+  "If you also need a Slow Zoom In cousin in the same scene, keep both bodies locked so the pair stays optical."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Out . The tell is a sliding foreground: plants, shoulders, or door jambs changing their overlap.",
+  "The fix is to freeze the support and drive only focal length, then hold the wide."
+ ],
+ "prompt_intro": [
+  "Slow optical zoom out from [Subject], tripod locked, the frame breathing open to reveal surrounding architecture and negative space, no camera body travel. For motion: the lens slowly zooms out for 6 seconds from a tight frame on [Subject] into a wider environment.",
+  "Camera body stays still."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out",
+   "blurb": "Leave someone behind, or show how small they are in the system."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The lens slowly zooms out for 6 seconds from a tight frame on [Subject] into a wider environment. Camera body stays still.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+lens+slowly+zooms+out+for+6+seconds+from+a+tight+frame+on+[Subject]+into+a+wider+environment.+Camera+body+stays+still.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Barry Lyndon* widens into painterly social tableaux without walking the camera into the party. *The Social Network*, Her, and *Lost in Translation* use slow optical opening to place a person inside a system they cannot leave.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Slow Zoom Out in film?",
+   "a": "It is a gradual decrease of focal length from a locked camera, so the frame widens while the camera's position stays the same."
+  },
+  {
+   "q": "Slow Zoom Out vs Dolly Out",
+   "a": "Dolly out retreats through space and creates parallax. Slow zoom out stays on the sticks and only widens the lens, so planes keep their original perspective relation."
+  },
+  {
+   "q": "When should I use Slow Zoom Out?",
+   "a": "When the surrounding situation is the punchline or the prison, and you want to disclose it without relocating the camera. Do not use it as a substitute for leaving the room."
+  },
+  {
+   "q": "How do I prompt Slow Zoom Out for AI image or video?",
+   "a": "State locked tripod, optical zoom out, and what must be revealed. Example: tripod locked, lens slowly zooming out for 6 seconds, architecture entering, no body travel."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-out",
+   "title": "Dolly Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/02-slow-zoom-out-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/slow-zoom-out-02-slow-zoom-out-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/slow-zoom-out-02-slow-zoom-out-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/slow-zoom-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-slow-zoom-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/04-dolly-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Slow Zoom Out: Definition and Examples",
+  "description": "A slow zoom out widens the frame by decreasing focal length while the support stays put. More architecture and negative space enter the picture, yet the camer",
+  "og_title": "Slow Zoom Out: Definition and Examples"
+ }
+}

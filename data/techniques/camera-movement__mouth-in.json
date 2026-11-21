@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "mouth-in",
+ "path": "/cinematic-techniques/camera-movement/mouth-in",
+ "title": "Mouth In",
+ "aliases": [],
+ "definition": "A mouth in camera move enters speech or appetite until lips and teeth become the set. The camera travels past the portrait into the orifice as landscape.",
+ "narrative": [
+  "Speech or hunger is the scene. A threat spoken, a kiss that should feel like a location, a bite that is architecture: the mouth is not a detail in a portrait.",
+  "Eating zoom is the comic, food-first version of the same aggression. A random gore insert is not this shot unless the film has already made the mouth a room.",
+  "Keep the rest of the body out."
+ ],
+ "how": [
+  "Prompt a push into the mouth, lips as foreground, interior as arrival. One move.",
+  "Light the teeth like architecture. Do not also rack focus or whip-pan.",
+  "Prompt: Mouth-in move on [Subject], the camera entering speech or appetite, lips as landscape."
+ ],
+ "when": [
+  "Use it for appetite, a spoken threat, a kiss as a location. Avoid it as unmotivated body horror unless that is the film."
+ ],
+ "vs_text": [
+  "Eyes In goes to the iris. Eating Zoom is an optical crash whose last foreground is food meeting mouth.",
+  "Extreme Close-Up can be a locked mouth; mouth-in travels until lips and teeth are the set."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a face with an open mouth. The tell: a portrait, teeth visible, camera never arriving inside.",
+  "The fix: end past the lips, teeth as architecture, no leftover MCU."
+ ],
+ "prompt_intro": [
+  "Demand the camera end past the lips. Still: Mouth-in move on [Subject], the camera entering speech or appetite, lips as landscape.",
+  "Video: The camera pushes into [Subject]'s mouth until lips and teeth become the set. Keep the rest of the body out.",
+  "One move."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/eyes-in",
+   "title": "Eyes In",
+   "blurb": "The thought is in the eye. Go there."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/eating-zoom",
+   "title": "Eating Zoom",
+   "blurb": "The bite is the cut."
+  }
+ ],
+ "prompt_example": "The camera pushes into [Subject]'s mouth until lips and teeth become the set.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+pushes+into+[Subject]'s+mouth+until+lips+and+teeth+become+the+set.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Cook, the Thief*, His Wife & Her Lover treats orifices and appetite as rooms. *Requiem for a Dream* uses close oral imagery as locations of need.",
+  "Grammar: the mouth as landscape."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Mouth In in film?",
+   "a": "Mouth in is a camera move that enters the mouth until lips and teeth become the set. Speech or appetite is treated as a location."
+  },
+  {
+   "q": "Mouth In vs Eating Zoom",
+   "a": "Mouth in travels into the orifice as landscape. Eating zoom is a snap into the bite, with food or a utensil as the last foreground."
+  },
+  {
+   "q": "When should I use Mouth In?",
+   "a": "Use it when speech, hunger, or a kiss should feel like a place. Do not use it as a random shock insert."
+  },
+  {
+   "q": "How do I prompt Mouth In for AI image or video?",
+   "a": "Write a push that ends past the lips. Example: Mouth-in move on [Subject], the camera entering speech or appetite, lips as landscape."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/eyes-in",
+   "title": "Eyes In"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/eating-zoom",
+   "title": "Eating Zoom"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/mouth-in-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/mouth-in-mouth-in-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/mouth-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/mouth-in/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/eating-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/eyes-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mouth-in-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Mouth In Camera: Definition and Examples",
+  "description": "A mouth in camera move enters speech or appetite until lips and teeth become the set. The camera travels past the portrait into the orifice as landscape. Spee",
+  "og_title": "Mouth In Camera: Definition and Examples"
+ }
+}

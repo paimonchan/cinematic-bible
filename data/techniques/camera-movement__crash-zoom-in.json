@@ -1,0 +1,150 @@
+{
+ "category": "camera-movement",
+ "slug": "crash-zoom-in",
+ "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+ "title": "Crash Zoom In",
+ "aliases": [
+  "whip zoom",
+  "snap zoom",
+  "zoom in",
+  "zoom out",
+  "slow zoom",
+  "Zoom coup de poing"
+ ],
+ "definition": "A crash zoom is a rapid focal-length snap from a wider frame into a detail, usually without moving the camera. The punch is optical and conspicuous: size changes faster than a body can walk.",
+ "narrative": [
+  "The shot punctuates a hit, a name, a weapon, or a comic sting. Artificiality is the point.",
+  "The audience is not invited to approach; they are struck by a lens. It is the wrong tool for a thought that should land over several seconds, and the wrong tool for geography.",
+  "After the snap, hold. If you keep zooming or add shake, the sting becomes noise."
+ ],
+ "how": [
+  "Keep the subject on the zoom center. Use a controlled fast zoom or, in post, a high-resolution crop that still behaves like optics, not a warp.",
+  "Expect radial motion blur during the snap, then a hard hold on the tight frame. Avoid autofocus hunting.",
+  "Prompt an aggressive optical punch-in under one second, zoom blur, then a locked tight hold, and ban a physical dolly."
+ ],
+ "when": [
+  "Use it to punctuate a hit, a realization, or a comic sting. Concrete beat: a name is spoken and the face slams into close-up.",
+  "Do not use it as a substitute for walking closer through a room."
+ ],
+ "vs_text": [
+  "A Slow Zoom In is the same optical family at patience speed. A Dolly In has parallax and feels like a person stepping in.",
+  "A Whip Pan blurs by rotating the head, not by changing focal length. Crash zoom in is a snap of the lens, then a hold."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a fast Dolly In or a Whip Pan . The tell is parallax or horizontal streaking instead of radial zoom blur.",
+  "The fix: camera body still, subject on center, snap, then freeze the tight frame. Do not add unrelated camera shake."
+ ],
+ "prompt_intro": [
+  "Aggressive crash zoom into [Subject], snap optical punch-in under one second, radial motion blur, Shaw Brothers energy, then a hard hold on the tight frame. For motion: sudden crash zoom into [Subject] in under a second, then hold.",
+  "Heavy zoom blur during the snap."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+   "title": "Crash Zoom Out",
+   "blurb": "Shock-reveal scale or undercut a close moment."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A solemn auctioneer lifts a plain wooden box. Snap-zoom instantly from a medium shot to the tiny blinking light hidden under its lid. Fixed camera position, strong punchy zoom, immediate sharp landing, no forward dolly and no slow-motion.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+solemn+auctioneer+lifts+a+plain+wooden+box.+Snap-zoom+instantly+from+a+medium+shot+to+the+tiny+blinking+light+hidden+under+its+lid.+Fixed+camera+position,+strong+punchy+zoom,+immediate+sharp+landing,+no+forward+dolly+and+no+slow-motion.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Django Unchained* uses abrupt zooms as Western punctuation. *The Grand Budapest Hotel* snaps to comic information.",
+  "*Kill Bill* and *Hot Fuzz* treat the crash zoom as genre grammar rather than invisibility. Use the speed and the hold, not the costumes."
+ ],
+ "scenes": [
+  {
+   "film": "Django Unchained",
+   "year": "2012",
+   "note": "Abrupt zooms punctuate reactions and Western-style confrontations.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crash-zoom-in/famous/00-django-unchained-2012.jpg"
+  },
+  {
+   "film": "The Grand Budapest Hotel",
+   "year": "2014",
+   "note": "Sudden reframings emphasize comic information.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/crash-zoom-in/famous/01-the-grand-budapest-hotel-2014.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Crash Zoom In in film?",
+   "a": "It is a very fast increase of focal length that slams from a wider shot into a detail, usually from a locked camera, then holds."
+  },
+  {
+   "q": "Crash Zoom In vs Dolly In",
+   "a": "Dolly in moves the camera through space. Crash zoom in changes only the lens, often with radial blur, and reads as a punctuation mark rather than an approach."
+  },
+  {
+   "q": "When should I use Crash Zoom In?",
+   "a": "When a fact must hit: a face, a gun, a title, a joke. Use it once per beat and hold. Do not use it to tour a location."
+  },
+  {
+   "q": "How do I prompt Crash Zoom In for AI image or video?",
+   "a": "Demand a snap optical zoom in under one second, radial zoom blur, a still camera body, and a hard hold. Ban dolly and extra shake."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+   "title": "Crash Zoom Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crash-zoom-in-014-crash-zoom-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crash-zoom-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crash-zoom-in/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/crash-zoom-in/famous/00-django-unchained-2012.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/crash-zoom-in/famous/01-the-grand-budapest-hotel-2014.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/03-crash-zoom-out-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crash Zoom: Definition and Examples",
+  "description": "A crash zoom is a rapid focal-length snap from a wider frame into a detail, usually without moving the camera. The punch is optical and conspicuous: size chan",
+  "og_title": "Crash Zoom: Definition and Examples"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "category": "viral-looks",
+ "slug": "akrill",
+ "path": "/cinematic-techniques/viral-looks/akrill",
+ "title": "Akrill",
+ "aliases": [],
+ "definition": "Akrill, the acrylic paint look, is pigment as a plastic skin on the world: thick ridges, poster edges, high chroma, paint that still looks wet. Color sits on top: if it soaked in, you shot a wash.",
+ "narrative": [
+  "Pop, a kids' myth, a poster that came alive: graphic shapes, a face still modeled, wet highlights on the paint itself. Canvas is gallery oil.",
+  "Ink riot is airborne liquid. Akrill is toy and poster matter.",
+  "It is the wrong tool for a period oil portrait, and the wrong tool if the color went watercolor-thin. Acrylic should look like plastic paint."
+ ],
+ "how": [
+  "Eye height, 35mm to 50mm, lock-off. Hard or hard-soft studio key so ridges catch a wet highlight.",
+  "Ask for thick acrylic, high chroma, graphic shapes, modeled face. Prompt: Acrylic look on [Subject], thick plastic color, poster edges, paint that still looks wet."
+ ],
+ "when": [
+  "Pop, poster-come-alive, a toy myth. Do not use it for soaked-in watercolor or a period oil."
+ ],
+ "vs_text": [
+  "Canvas is gallery oil, bristle and tooth. Ink Riot is liquid in air.",
+  "Akrill is thick plastic color sitting on the subject. Comic adds halftone.",
+  "Here the tell is ridges and candy chroma."
+ ],
+ "mistakes": [
+  "Thin watercolor, or a mash with Canvas oil. The tell is soaked-in color and no ridges.",
+  "Fix it: thick acrylic, poster edges, wet plastic highlights."
+ ],
+ "prompt_intro": [
+  "Pigment on top, wet ridges. Acrylic look on [Subject], thick plastic color, poster edges, paint that still looks wet.",
+  "Add hard key, high chroma, modeled face, wet highlights on the paint, no thin wash."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas",
+   "blurb": "The stock is paint."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot",
+   "blurb": "The image should spill."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Acrylic look on [Subject], thick plastic color, poster edges, paint that still looks wet.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Acrylic+look+on+[Subject],+thick+plastic+color,+poster+edges,+paint+that+still+looks+wet.",
+ "in_film_text": [
+  "*Dick Tracy*'s spot color and makeup sit on faces like poster pigment. Pop-art cinema treats paint as candy.",
+  "Borrow the plastic color, not a frame."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Akrill in film?",
+   "a": "An acrylic-matter look: thick plastic color, poster edges, wet pigment sitting on the world. It is paint as object, not a wash."
+  },
+  {
+   "q": "Akrill vs Canvas",
+   "a": "Canvas is oil and tooth, gallery stock. Akrill is acrylic ridges and poster chroma. If it looks like candy plastic, you are on akrill. If you see canvas weave, you wanted canvas."
+  },
+  {
+   "q": "When should I use Akrill?",
+   "a": "Pop, toys, posters that come alive. Skip period oil and thin watercolor."
+  },
+  {
+   "q": "How do I prompt Akrill for AI image or video?",
+   "a": "Hard key, then: Acrylic look on [Subject], thick plastic color, poster edges, paint that still looks wet. Demand ridges and wet highlights. Keep the face modeled."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/canvas",
+   "title": "Canvas"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/akrill.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/akrill/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Acrylic Paint Look: Definition and Examples",
+  "description": "Akrill, the acrylic paint look, is pigment as a plastic skin on the world: thick ridges, poster edges, high chroma, paint that still looks wet. Color sits on ",
+  "og_title": "Acrylic Paint Look: Definition and Examples"
+ }
+}

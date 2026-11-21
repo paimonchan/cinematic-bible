@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "film-grain",
+ "path": "/cinematic-techniques/effects/film-grain",
+ "title": "Film Grain",
+ "aliases": [],
+ "definition": "Film grain in film grain cinematography is the random texture of silver halide crystals or color dye clouds in the emulsion, or a digital simulation of that structure. It is a developed surface, not a PNG overlay sitting on top of a clean render.",
+ "narrative": [
+  "The image is made of particles that change every frame. Shadows crawl.",
+  "Midtones have a living grain. Highlights are not a separate smooth plate.",
+  "Format and stock speed set the size: 16mm reads coarser in the frame than 35mm or 65mm. Use it when the picture should feel exposed and processed, not drawn.",
+  "A rooftop at blue hour, a winter platform, a handheld interior. Grain should scale with density, not stamp the same speckle on sky and coat alike.",
+  "It is the wrong tool as a default film look on a sharp digital plate. If the grain is identical on every frame, or floats above motion blur, it is a layer, not an emulsion."
+ ],
+ "how": [
+  "On film, choose stock and format: faster stocks and smaller negatives show more grain. Push processing increases it.",
+  "Digitally, generate monochromatic grain that is denser in midtones and shadows, temporally unstable, and finer on larger implied formats. Do not sharpen after.",
+  "Prompt 16mm or 35mm texture, living grain, no overlay."
+ ],
+ "when": [
+  "A charcoal coat on wet slate at blue hour, 35mm grain in the dusk, chimney smoke breaking into particles. Do not paste coarse grain on an already sharp product still and call it developed."
+ ],
+ "vs_text": [
+  "Halation is highlight bloom in the layers, not the particle field. Filmic Faded is a contrast and color decision (lifted blacks, reduced saturation), which can sit with grain but is not grain.",
+  "Light Leak fogs from the edge with unfiltered light. Grain is the stock's texture everywhere the image has density."
+ ],
+ "mistakes": [
+  "Wrong cousin: a repeating overlay, digital noise, or halation bloom. Tell: identical grain on every frame, speckle in clipped whites, or a wallpaper that ignores motion.",
+  "Fix: per-frame grain, format-sized particles, density-weighted, no overlay."
+ ],
+ "prompt_intro": [
+  "Specify format and that the grain is in the image, not on it. Example: Visible film grain over [Subject], 35mm or 16mm dye-cloud texture, temporally unstable, denser in shadows, not a cheap overlay."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation",
+   "blurb": "Highlights should bleed like film, not clip like video."
+  },
+  {
+   "path": "/cinematic-techniques/color/filmic-faded",
+   "title": "Filmic Faded",
+   "blurb": "Not HDR. A print."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Visible film grain over [Subject], 35mm or 16mm texture, living silver, not a cheap overlay.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Visible+film+grain+over+[Subject],+35mm+or+16mm+texture,+living+silver,+not+a+cheap+overlay.",
+ "in_film_text": [
+  "*The Revenant* lets natural-light textures read as a developed image rather than a clean sensor. *Roma* is large-format stillness with a photochemical finish, not a grain storm.",
+  "*Saving Private Ryan* uses a harsher, tighter grain as combat stock language."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is film grain in film?",
+   "a": "Random texture from silver crystals or dye clouds in the emulsion. Size follows stock speed and negative area. It changes every frame."
+  },
+  {
+   "q": "Film grain vs halation",
+   "a": "Grain is the particle structure of the image. Halation is a warm glow around bright highlights from light bouncing in the film layers."
+  },
+  {
+   "q": "When should I use film grain?",
+   "a": "When the image should feel developed rather than rendered. Match grain size to format. Do not stamp one overlay on every shot."
+  },
+  {
+   "q": "How do I prompt film grain for AI image or video?",
+   "a": "Name 16mm or 35mm, ask for living per-frame texture in shadows and midtones, and forbid a repeating overlay."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation"
+  },
+  {
+   "path": "/cinematic-techniques/color/filmic-faded",
+   "title": "Filmic Faded"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/film-grain-076-archival-or-damaged-medium-texture-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/film-grain.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/film-grain/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Film Grain Cinematography: Definition and Examples",
+  "description": "Film grain in film grain cinematography is the random texture of silver halide crystals or color dye clouds in the emulsion, or a digital simulation of that s",
+  "og_title": "Film Grain Cinematography: Definition and Examples"
+ }
+}

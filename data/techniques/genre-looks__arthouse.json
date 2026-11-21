@@ -1,0 +1,128 @@
+{
+ "category": "genre-looks",
+ "slug": "arthouse",
+ "path": "/cinematic-techniques/genre-looks/arthouse",
+ "title": "Arthouse",
+ "aliases": [],
+ "definition": "Arthouse cinematography leaves space for thought: a Static Locked-Off camera, odd Headroom , natural or window light, and a frame willing to be empty. Duration is implied even in a still. The picture does not sell itself as a poster.",
+ "narrative": [
+  "Someone sits. The room keeps being a room.",
+  "Headroom is a little wrong. The light is a window, not a rim.",
+  "You are allowed to get bored, which is how thought enters. Negative space is not a mistake.",
+  "It is the wrong tool when the shot must play on a billboard or when the camera should hunt. Blockbuster Gloss shapes every edge.",
+  "French New Wave is impatient and jump-cut. Photography may also hold still, but as a print: posed, decisive, often centered.",
+  "Arthouse can be off-center, slightly ugly, and long."
+ ],
+ "how": [
+  "Lock the tripod. 35mm or 50mm spherical, modest stop, available or window key, little or no fill.",
+  "Allow odd headroom and Negative Space . Do not add a backlight rim unless the room has one.",
+  "Color stays mixed or quietly naturalistic. Prompt patience, odd headroom, natural light, the frame willing to be empty, duration implied."
+ ],
+ "when": [
+  "Use it when a beat needs time and air more than emphasis. Do not use it on an action geography pass, and do not confuse it with a centered stills-like tableau."
+ ],
+ "vs_text": [
+  "Arthouse is empty, patient, and often slightly mis-framed. Blockbuster Gloss is the opposite finish.",
+  "Negative Space is a composition tool. Static Locked-Off is the locked camera.",
+  "Photography pretends to be a print: posed light, decisive moment. Arthouse may refuse the decisive moment and keep running."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Blockbuster Gloss or Photography : a rim-lit poster, or a perfectly posed print. The tell is a hair light, centered beauty, and no empty duration.",
+  "Fix: lock off, raise the headroom, kill the rim, and let the room stay a room."
+ ],
+ "prompt_intro": [
+  "Arthouse still of [Subject], patience, odd headroom, natural window light, the frame willing to be empty, static camera, duration implied. Name the unused air in the frame.",
+  "Do not add a heroic rim or clean poster skies."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space",
+   "blurb": "Loneliness needs room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off",
+   "blurb": "Trust blocking and duration. Movement would be noise."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Arthouse still of [Subject], patience, odd headroom, natural light, the frame willing to be empty, duration implied.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Arthouse+still+of+[Subject],+patience,+odd+headroom,+natural+light,+the+frame+willing+to+be+empty,+duration+implied.",
+ "in_film_text": [
+  "*Toni Erdmann* (plain light, social duration, frames that do not flatter). Roma (65mm black-and-white patience, even when the set is full).",
+  "*Drive My Car* (holds on cars, rooms, and grief). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Arthouse in film?",
+   "a": "A patient look: locked camera, odd headroom, natural light, and a willingness to be empty. The frame leaves time for thought instead of selling a poster."
+  },
+  {
+   "q": "Arthouse vs Blockbuster Gloss",
+   "a": "Arthouse withholds polish and fills the frame with air. Blockbuster gloss rims, contrasts, and designs the sky so the still could sell tickets. Choose based on whether emptiness is allowed."
+  },
+  {
+   "q": "When should I use Arthouse?",
+   "a": "When a scene needs space and duration more than emphasis. Skip it for action posters, for vérité hunting zooms, or for a posed photographic tableau that wants to be a print."
+  },
+  {
+   "q": "How do I prompt Arthouse for AI image or video?",
+   "a": "Write: Arthouse still of [Subject], patience, odd headroom, natural light, the frame willing to be empty, static camera. Name the unused air. Do not add a heroic rim."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/arthouse.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/arthouse/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/022-locked-off-duration-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Arthouse Cinematography: Definition and Examples",
+  "description": "Arthouse cinematography leaves space for thought: a [[static]] camera, odd [[headroom]], natural or window light, and a frame willing to be empty. Duration is",
+  "og_title": "Arthouse Cinematography: Definition and Examples"
+ }
+}

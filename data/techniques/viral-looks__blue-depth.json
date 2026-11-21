@@ -1,0 +1,125 @@
+{
+ "category": "viral-looks",
+ "slug": "blue-depth",
+ "path": "/cinematic-techniques/viral-looks/blue-depth",
+ "title": "Blue Depth",
+ "aliases": [],
+ "definition": "Blue depth, the blue depth look, stacks cyan planes so distance is a blue gradient: underwater, night glass, or air thick enough that the far plane goes deeper than the near. Depth is a color, not a cool white-balance wash.",
+ "narrative": [
+  "Isolation, awe, a swim, a skyline: a body, a pier, a tower that proves scale. Foreground can be warmer or paler.",
+  "Receding planes go deeper cyan. Comedy usually dies in this water.",
+  "It is the wrong tool when near and far are the same teal. That is a wash, or a Teal and Orange blockbuster grade.",
+  "If the z-axis is not a hue change, you missed the recipe."
+ ],
+ "how": [
+  "Telephoto helps the planes (85mm to 135mm), or a wide underwater with haze. Lock off.",
+  "Describe stacked haze, glass, or water. Keep a subject that proves scale.",
+  "Prompt: Blue-depth world of [Subject], stacked cyan planes, underwater or night glass, distance as a blue gradient."
+ ],
+ "when": [
+  "A swim into dark water, a night city receding, a figure isolated in thick air. Do not use it as teal-and-orange on a daylight street."
+ ],
+ "vs_text": [
+  "Cool Blue is overall color temperature. Blue depth is a gradient along z.",
+  "Underwater is the medium that often produces this, not the only legal set. If the near plane is as blue as the far, you have a wash."
+ ],
+ "mistakes": [
+  "A teal-orange grade, or a flat blue wash. The tell is the same hue on face and horizon.",
+  "Fix it: stacked planes, deeper cyan in the distance, a body or tower to prove scale."
+ ],
+ "prompt_intro": [
+  "Name near and far as different blues. Blue-depth world of [Subject], stacked cyan planes, underwater or night glass, distance as a blue gradient.",
+  "Add a scale subject, haze, telephoto or underwater wide, near plane paler or warmer than the far."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue",
+   "blurb": "Cold institutions, night, or alienation."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater",
+   "blurb": "Leave air."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Blue-depth world of [Subject], stacked cyan planes, underwater or night glass, distance as a blue gradient.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Blue-depth+world+of+[Subject],+stacked+cyan+planes,+underwater+or+night+glass,+distance+as+a+blue+gradient.",
+ "in_film_text": [
+  "*The Abyss* uses water as stacked blue distance. *Blade Runner 2049* uses cyan receding planes against warmer near objects.",
+  "Color is the z-axis. Grammar, not a still to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Blue Depth in film?",
+   "a": "A spatial grade: receding planes go deeper cyan, so distance is a blue gradient. Underwater, night glass, or thick air. Not a cool LUT."
+  },
+  {
+   "q": "Blue Depth vs Cool Blue",
+   "a": "Cool blue tints the whole frame. Blue depth changes with distance. If the foreground is as blue as the background, you wanted the cousin, or you failed this look."
+  },
+  {
+   "q": "When should I use Blue Depth?",
+   "a": "Isolation, awe, swims, skylines. Skip comedy and any teal-orange street grade."
+  },
+  {
+   "q": "How do I prompt Blue Depth for AI image or video?",
+   "a": "Name a scale subject and stacked haze, then: Blue-depth world of [Subject], stacked cyan planes, underwater or night glass, distance as a blue gradient. Keep the near plane less blue than the far."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/underwater",
+   "title": "Underwater"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/blue-depth-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/blue-depth-blue-depth-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/blue-depth.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/blue-depth/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/blue-depth-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/underwater-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Blue Depth Look: Definition and Examples",
+  "description": "Blue depth, the blue depth look, stacks cyan planes so distance is a blue gradient: underwater, night glass, or air thick enough that the far plane goes deepe",
+  "og_title": "Blue Depth Look: Definition and Examples"
+ }
+}

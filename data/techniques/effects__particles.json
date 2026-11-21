@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "particles",
+ "path": "/cinematic-techniques/effects/particles",
+ "title": "Particles",
+ "aliases": [],
+ "definition": "Particle effects cinematography fills the air with countable bits: dust, sparks, pollen, a weather of motes, each one catching light. Atmosphere you can inventory, not a blanket of fog.",
+ "narrative": [
+  "A shaft becomes a census. Embers drift.",
+  "Flour hangs. Use it when the air should be a substance the eye can number, and when a beam is the reason we see it.",
+  "It is the wrong tool when the air should vanish, or when you only need a shaft of scatter with no specks. If the bits are soap films with refraction, you want bubbles.",
+  "If the picture is only the beam, you want volumetric light. If the bits are only dust in a church, dust motes may be enough."
+ ],
+ "how": [
+  "Backlight the bits. Place a hard source so each mote has a specular tick.",
+  "Name the species: dust, embers, pollen, ash. Keep the subject readable through the cloud.",
+  "Volume is a shaft, not a filter over the whole frame. The camera can be locked.",
+  "The motes move. Prompt particles around the subject: dust, sparks, pollen, a weather of bits, light catching each one."
+ ],
+ "when": [
+  "Use it for holy rooms, barns, battle aftercare, a kitchen with flour. Do not use it when the air should be invisible."
+ ],
+ "vs_text": [
+  "Dust Motes are specifically dust in a beam. Particles is the broader countable weather, including sparks and pollen.",
+  "Volumetric Light is the shaft made visible by scatter. Particles are the scatterers as objects you could count."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Fog or a mist overlay. The tell is a blanket with no individual specks.",
+  "The fix is backlight, a named species, and motes you could count."
+ ],
+ "prompt_intro": [
+  "Particles around [Subject], dust, sparks, pollen, a weather of bits, light catching each one. Name the species, a backlight, and that the bits are discrete.",
+  "Ban a fog wash with no specks."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/dust-motes",
+   "title": "Dust Motes",
+   "blurb": "Stillness that is still alive."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light",
+   "blurb": "Air has to be photographed, not just the subject."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Particles around [Subject], dust, sparks, pollen, a weather of bits, light catching each one.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Particles+around+[Subject],+dust,+sparks,+pollen,+a+weather+of+bits,+light+catching+each+one.",
+ "in_film_text": [
+  "*Blade Runner 2049* rakes motes and droplets until the air is inventory. *The Assassination of Jesse James* lets backlight turn dust into weather.",
+  "Grammar of countable air, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is particles in film?",
+   "a": "Particles make weather out of bits: dust, sparks, pollen, each catching light. The air is countable, not a fog blanket."
+  },
+  {
+   "q": "Particles vs volumetric light",
+   "a": "Volumetric light is the beam. Particles are the bits that make the beam visible and that can exist as sparks or pollen even outside a single shaft. One is the volume. The other is the inventory."
+  },
+  {
+   "q": "When should I use particles?",
+   "a": "Use it when the air should be a substance you can number. Skip it when the air should disappear, or when you only need a clean shaft."
+  },
+  {
+   "q": "How do I prompt particles for AI image or video?",
+   "a": "Write Particles around [Subject], dust, sparks, pollen, light catching each one. Name the species and a backlight. Demand discrete motes, not a mist filter."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/dust-motes",
+   "title": "Dust Motes"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/particles-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/particles-particles-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/particles.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/particles/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/particles-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Particle Effects Cinematography: Definition and Examples",
+  "description": "Particle effects cinematography fills the air with countable bits: dust, sparks, pollen, a weather of motes, each one catching light. Atmosphere you can inven",
+  "og_title": "Particle Effects Cinematography: Definition and Examples"
+ }
+}

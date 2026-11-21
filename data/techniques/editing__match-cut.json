@@ -1,0 +1,175 @@
+{
+ "category": "editing",
+ "slug": "match-cut",
+ "path": "/cinematic-techniques/editing/match-cut",
+ "title": "Match Cut",
+ "aliases": [
+  "Plant and payoff",
+  "Chekhov’s gun"
+ ],
+ "definition": "A match cut joins two shots through a visual, spatial, sonic, or conceptual correspondence the viewer can read at the splice. The outgoing frame and the incoming frame share a shape, motion, object class, or idea, so the cut argues a relationship instead of only changing the view.",
+ "narrative": [
+  "One side of the join is complete. The other side is complete.",
+  "What they share is the point: a bone leaving a hand, then a craft in the same screen path; a match blown out, then a sun the same size in the frame. The splice is the sentence.",
+  "Use it when two images are the same idea and you want that idea to land in one frame of time. It is the wrong tool when you only need a new camera position on the same gesture: that job belongs to match on action , and forcing a rhyme will feel like decoration.",
+  "If the second image does not change what the first one meant, skip the trick. A contour rhyme with no conceptual load is a graphic match wearing a bigger name."
+ ],
+ "how": [
+  "Design both frames as a pair before either is shot. Match the dominant contour, screen position, motion vector, or sonic envelope, then cut hard.",
+  "There is no optical mix: A is 100 percent, then B is 100 percent, and the correspondence is what the viewer supplies in the gap. Keep the shared property honest.",
+  "A door that sticks in the first shot must stick for the same mechanical reason later. Prompt both sides: name the outgoing object, the incoming object, the shared geometry or motion, and a hard cut, not a morph."
+ ],
+ "when": [
+  "Use it at the leap: tool to tool, flame to sun, a planted object returning with a new meaning. Do not use it as a pretty way to leave a room.",
+  "If the next shot is only the next room, a straight cut or a Dissolve is cleaner."
+ ],
+ "vs_text": [
+  "A graphic match rhymes form (shape, line, color, placement) even when the idea is thin. A match cut can use that rhyme, but it needs a correspondence of meaning, space, or sound as well.",
+  "Match on action stays inside one continuous gesture and hides the camera change. Match Motion rides a vector into another place or time.",
+  "Morph interpolates pixels; a match cut does not."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a morph or a graphic match with nothing to say. The tell is identical subject identity with no shared geometry, or a liquid melt from A into B.",
+  "The fix: lock the shared contour, placement, or motion; keep the two objects distinct; cut hard."
+ ],
+ "prompt_intro": [
+  "Write both sides of the join. Example: Match cut from [Subject] to a rhyming shape or motion in another time, graphic continuity across a hard cut, bone to station.",
+  "Name the shared contour or vector, name what changes (place, era, scale), and forbid a morph or dissolve. For video, generate A and B as separate shots with matched screen position, then cut; do not ask the model to blend them."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match",
+   "blurb": "Form carries you across time."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-action",
+   "title": "Match on Action",
+   "blurb": "Hide the cut in a movement."
+  },
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut",
+   "blurb": "Do not soothe. Show the skip."
+  }
+ ],
+ "prompt_example": "In an early workshop scene, casually show a door that sticks unless lifted slightly. Later, during an urgent evacuation, a visitor fails to open it until the apprentice remembers the trick. Generate the same door hardware and motion in both scenes. Avoid a conspicuous explanatory close-up in the setup.",
+ "prompt_video_link": "/ai-video-generator?prompt=In+an+early+workshop+scene,+casually+show+a+door+that+sticks+unless+lifted+slightly.+Later,+during+an+urgent+evacuation,+a+visitor+fails+to+open+it+until+the+apprentice+remembers+the+trick.+Generate+the+same+door+hardware+and+motion+in+both+scenes.+Avoid+a+conspicuous+explanatory+close-up+in+the+setup.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "In *2001: A Space Odyssey* the thrown bone is followed by an orbiting craft on a related path, tool to tool across eras. In *Lawrence of Arabia* a blown match is followed by the desert sun at matching scale.",
+  "*Apocalypse Now* binds ceiling fan and helicopter so the two rotors share a thought. Use those joins as grammar, not as frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Back to the Future",
+   "year": "1985",
+   "note": "The clock-tower information becomes crucial to the climax.",
+   "image": ""
+  },
+  {
+   "film": "Shaun of the Dead",
+   "year": "2004",
+   "note": "Ordinary objects and earlier remarks become survival tools and jokes.",
+   "image": ""
+  },
+  {
+   "film": "Parasite",
+   "year": "2019",
+   "note": "Objects and architectural details accumulate later significance.",
+   "image": ""
+  },
+  {
+   "film": "Lawrence of Arabia",
+   "year": "1962",
+   "note": "A match being extinguished is followed by the desert sunrise.",
+   "image": ""
+  },
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Bone and spacecraft associate different technological eras.",
+   "image": ""
+  },
+  {
+   "film": "Pulp Fiction",
+   "year": "1994",
+   "note": "Interlocking episodes are presented outside chronological order.",
+   "image": ""
+  },
+  {
+   "film": "Once Upon a Time in America",
+   "year": "1984",
+   "note": "Different periods of life are woven together.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Match Cut in film?",
+   "a": "A match cut is an edit that connects two complete shots through a visual, spatial, sonic, or conceptual correspondence. Both sides of the join are readable on their own; the splice is what claims they belong together."
+  },
+  {
+   "q": "Match Cut vs Graphic Match",
+   "a": "A graphic match is a form rhyme: silhouette, circle, line, or color in the same screen place. A match cut may use that rhyme, but it also carries an idea, a space, or a sound from one side of the join to the other."
+  },
+  {
+   "q": "When should I use Match Cut?",
+   "a": "Use it when two images are the same thought and the cut should make that thought visible. Do not use it to paper over a missing camera position on one action."
+  },
+  {
+   "q": "How do I prompt Match Cut for AI image or video?",
+   "a": "Describe shot A, shot B, the shared shape or motion, and a hard cut. Example: Match cut from [Subject] to a rhyming shape in another time, bone to station. Say no morph and no dissolve."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-action",
+   "title": "Match on Action"
+  },
+  {
+   "path": "/cinematic-techniques/editing/jump-cut",
+   "title": "Jump Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/match-cut-01-match-cut-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/match-cut.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/match-cut/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/091-match-on-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/099-graphic-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/119-jump-cut-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Match Cut: Definition and Examples",
+  "description": "A match cut joins two shots through a visual, spatial, sonic, or conceptual correspondence the viewer can read at the splice. The outgoing frame and the incom",
+  "og_title": "Match Cut: Definition and Examples"
+ }
+}

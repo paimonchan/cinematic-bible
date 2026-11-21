@@ -1,0 +1,129 @@
+{
+ "category": "effects",
+ "slug": "smash-and-grab",
+ "path": "/cinematic-techniques/effects/smash-and-grab",
+ "title": "Smash and Grab",
+ "aliases": [],
+ "definition": "Smash-and-grab video is impact as coverage: glass, snatch, handheld chaos, a theft of a moment. The camera is inside the crime, too close and too late.",
+ "narrative": [
+  "A pane goes. A hand already leaves.",
+  "Flash or streetlight strobes the shards. Use it when the scene is a robbery of time: heist, paparazzi, panic, joining at the worst second.",
+  "It is the wrong tool for a planned fight with clear axes, and for documentary breathing on a still interview. If the smash is only in the edit, you want a crash cut.",
+  "If the operator is simply present in a quiet room, you want handheld."
+ ],
+ "how": [
+  "Put the camera in the way: handheld, short lens, glass as foreground flying toward the taking glass. One impact, then escape.",
+  "Motion smear is allowed. Pretty centering is not.",
+  "A hard flash or a practical strobe can freeze a shard. Keep the snatched object or the broken pane in frame.",
+  "Prompt smash-and-grab energy: glass, impact, snatch, handheld chaos. For video, violent handheld smash, impact, grab, escape."
+ ],
+ "when": [
+  "Use it when the story is already running and we join at the theft. Do not use it for a martial-arts exchange that needs readable geography."
+ ],
+ "vs_text": [
+  "Handheld is the operator's body in the nerves of a scene that can still be quiet. Smash-and-grab is the robbery: impact, shards, exit.",
+  "Crash Cut smashes in the edit. This look smashes in the taking."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a posed action still or polite Handheld . The tell is a wide shop, a centered fighter, no glass toward camera.",
+  "The fix is dirty edges, shards at the lens, a hand already leaving."
+ ],
+ "prompt_intro": [
+  "Smash-and-grab energy on [Subject], glass, impact, snatch, handheld chaos, a theft of a moment. Video: Violent handheld smash around [Subject], impact, grab, escape.",
+  "Force shards toward the lens. Name the object taken.",
+  "Ban a posed hero in front of a tidy broken window."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld",
+   "blurb": "Urgency, documentary truth, or a mind that cannot sit still."
+  },
+  {
+   "path": "/cinematic-techniques/editing/crash-cut",
+   "title": "Crash Cut",
+   "blurb": "The next image must hurt."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Violent handheld smash around [Subject], impact, grab, escape.",
+ "prompt_video_link": "/ai-video-generator?prompt=Violent+handheld+smash+around+[Subject],+impact,+grab,+escape.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Uncut Gems* lives in this nervous system: too close, too late, glare. *The Town* stages actual smash-and-grab coverage, glass and snatch as the beat.",
+  "Grammar of theft, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is smash and grab in film?",
+   "a": "Smash and grab is coverage as a robbery: glass, impact, snatch, handheld chaos. The camera is inside the crime, a theft of a moment."
+  },
+  {
+   "q": "Smash and grab vs handheld",
+   "a": "Handheld can be a breathing hold on a still scene. Smash and grab is impact: shards, a snatch, an escape. One is presence. The other is a theft."
+  },
+  {
+   "q": "When should I use smash and grab?",
+   "a": "Use it when we join at the worst second: heist, panic, paparazzi. Skip it for a clean fight or a quiet interview."
+  },
+  {
+   "q": "How do I prompt smash and grab for AI image or video?",
+   "a": "Write Smash-and-grab energy on [Subject], glass, impact, snatch, handheld chaos. For video, violent handheld smash, grab, escape. Put shards toward the lens and name what is taken."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/handheld",
+   "title": "Handheld"
+  },
+  {
+   "path": "/cinematic-techniques/editing/crash-cut",
+   "title": "Crash Cut"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/smash-and-grab-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/smash-and-grab-smash-and-grab-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/smash-and-grab.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/smash-and-grab/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/017-handheld-witness-camera-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/02-crash-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/smash-and-grab-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Smash And Grab Video: Definition and Examples",
+  "description": "Smash-and-grab video is impact as coverage: glass, snatch, handheld chaos, a theft of a moment. The camera is inside the crime, too close and too late. The sc",
+  "og_title": "Smash And Grab Video: Definition and Examples"
+ }
+}

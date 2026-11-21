@@ -1,0 +1,167 @@
+{
+ "category": "camera-movement",
+ "slug": "pan",
+ "path": "/cinematic-techniques/camera-movement/pan",
+ "title": "Pan",
+ "aliases": [
+  "Pan shot",
+  "slow pan",
+  "reveal pan",
+  "anticipatory pan",
+  "reactive pan",
+  "delayed pan",
+  "Follow-and-settle",
+  "Internal reframing"
+ ],
+ "definition": "A pan shot rotates the camera horizontally around a fixed position, yaw on the vertical axis, feet planted. The support does not travel; the horizon should stay level as the frame sweeps the world.",
+ "narrative": [
+  "Connect two facts without moving the feet. A look, a landscape, a second person: the pan can reveal, follow, anticipate, or delay.",
+  "Small pans also reframe blocking so the camera stays almost invisible while power changes inside the frame. Unmotivated constant drifting weakens that change.",
+  "If nothing new is being connected, the pan is fidget. A truck or a dolly is the tool when you need parallax, not a swing."
+ ],
+ "how": [
+  "Tripod or a locked remote head. Rotate on the vertical axis; keep the bubble level unless you mean a Dutch.",
+  "Speed is a choice: crawl, follow, or whip. Near objects smear at the edges on a fast pan; they do not shear as they would on a dolly.",
+  "Prompt: Pan across [Subject], camera rotating on its vertical axis from a fixed point, a horizontal sweep of the world."
+ ],
+ "when": [
+  "Use it to join two facts from one stance: a gun and a face, a window and a street, a speaker and a listener. Do not pan as a substitute for laying track."
+ ],
+ "vs_text": [
+  "Pan Left and Pan Right name direction. A Whip Pan is the same axis at a speed that blurs the join.",
+  "A Tilt pitches on the other axis. A Dolly moves the body, so parallax appears."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a trucking shot. The tell: foreground shearing as if the camera walked.",
+  "The fix: lock the position, yaw only, keep the horizon level, and let the join be angular, not spatial."
+ ],
+ "prompt_intro": [
+  "Plant the feet. Still: Pan across [Subject], camera rotating on its vertical axis from a fixed point, a horizontal sweep of the world.",
+  "Video: The camera pans across [Subject] from a tripod, horizon level, no body travel. Name start and end facts.",
+  "Forbid a dolly."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-left",
+   "title": "Pan Left",
+   "blurb": "Connect two things in one geography without moving the support."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-right",
+   "title": "Pan Right",
+   "blurb": "Same as pan left, other direction. End on the story beat."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  }
+ ],
+ "prompt_example": "Two siblings argue quietly at a kitchen table. Hold a two-shot; when one stands, gently tilt and pan to include her without cutting. As she leans back toward the seated brother, settle into a tighter shared composition. No arbitrary camera movement.",
+ "prompt_video_link": "/ai-video-generator?prompt=Two+siblings+argue+quietly+at+a+kitchen+table.+Hold+a+two-shot;+when+one+stands,+gently+tilt+and+pan+to+include+her+without+cutting.+As+she+leans+back+toward+the+seated+brother,+settle+into+a+tighter+shared+composition.+No+arbitrary+camera+movement.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Searchers* and *There Will Be Blood* sweep land from a planted stance. *Eyes Wide Shut* adjusts framing as dance partners move.",
+  "*12 Angry Men* reframes as the jury's alliances shift. *Rear Window* surveys a courtyard.",
+  "*The Stendhal Syndrome* uses a museum pan as a survey."
+ ],
+ "scenes": [
+  {
+   "film": "Eyes Wide Shut",
+   "year": "1999",
+   "note": "The ballroom dance adjusts framing as the partners move.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/pan/famous/00-eyes-wide-shut-1999.jpg"
+  },
+  {
+   "film": "12 Angry Men",
+   "year": "1957",
+   "note": "Group positions change as the jury’s alliances shift.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/pan/famous/01-12-angry-men-1957.jpg"
+  },
+  {
+   "film": "Rear Window",
+   "year": "1954",
+   "note": "The opening exploration of the courtyard and apartment.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/pan/famous/00-rear-window-1954.jpg"
+  },
+  {
+   "film": "The Stendhal Syndrome",
+   "year": "1996",
+   "note": "A panoramic museum survey.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/pan/famous/01-the-stendhal-syndrome-1996.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Pan in film?",
+   "a": "A pan rotates the camera horizontally from a fixed position. The feet stay put; the frame sweeps left or right to connect two facts."
+  },
+  {
+   "q": "Pan vs Dolly",
+   "a": "A pan yaws on sticks, so distances do not change by travel. A dolly moves the camera through space and produces parallax."
+  },
+  {
+   "q": "When should I use Pan?",
+   "a": "Use it to connect two facts without walking, or to reframe blocking. Do not use it as fake geography."
+  },
+  {
+   "q": "How do I prompt Pan for AI image or video?",
+   "a": "Write a tripod, a level horizon, and no body travel. Example: Pan across [Subject], camera rotating on its vertical axis from a fixed point, a horizontal sweep of the world."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-left",
+   "title": "Pan Left"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-right",
+   "title": "Pan Right"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pan-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pan-pan-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pan.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pan/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/pan/famous/00-eyes-wide-shut-1999.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/pan/famous/01-12-angry-men-1957.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/pan/famous/00-rear-window-1954.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/pan/famous/01-the-stendhal-syndrome-1996.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/008-pan-and-discovery-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pan-left-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pan-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pan Shot: Definition and Examples",
+  "description": "A pan shot rotates the camera horizontally around a fixed position, yaw on the vertical axis, feet planted. The support does not travel; the horizon should st",
+  "og_title": "Pan Shot: Definition and Examples"
+ }
+}

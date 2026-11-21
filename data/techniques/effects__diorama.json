@@ -1,0 +1,143 @@
+{
+ "category": "effects",
+ "slug": "diorama",
+ "path": "/cinematic-techniques/effects/diorama",
+ "title": "Diorama",
+ "aliases": [
+  "Scale-model effects",
+  "Model photography"
+ ],
+ "definition": "Diorama cinematography photographs a physical scale model so that it stands in for a much larger object or environment, with real light hitting real miniature surfaces. Scale is sold by texture, camera speed, depth of field, and movement, not by a toy-like tilt of focus.",
+ "narrative": [
+  "A city, a ship, a hotel wing sits on a table or a stage, built at an inch to the foot or another ratio. The camera treats it as full size: enough stop for deep focus, a slow pass, fine windows, hard distant key.",
+  "Water, fire, and smoke are the hard parts, because fluids do not scale. Use it when a world should be tactile and built: a spacecraft, an industrial skyline, a storybook hotel.",
+  "The pleasure is that light is true on small surfaces. It is the wrong tool when you point a tilt-shift lens at a real city to make it look like a model, or when you align two live actors at different distances to lie about size.",
+  "Those are cousins. If depth of field is a thin band, the miniature will look like a miniature."
+ ],
+ "how": [
+  "Build surface scale (panel lines, dirt, tiny lights). Light with a hard, distant key as if the sun were far.",
+  "Stop down. Move slowly.",
+  "For water and fire, high-speed capture can help scale. Prompt: miniature world photographed as full size, deep enough focus, tactile model surfaces, not tilt-shift toy blur."
+ ],
+ "when": [
+  "An orbital freighter as a detailed model, slow camera pass, tiny windows, deep focus against a black field. Do not add a thin horizontal band of focus that announces tabletop scale."
+ ],
+ "vs_text": [
+  "Tilt-Shift tilts the plane of focus to make a real landscape look like a toy. Diorama is an actual model, usually shot deep to hide scale.",
+  "Forced Perspective uses live people and scaled set pieces from one viewpoint. Macro is close focus on small things as small things.",
+  "Diorama wants the small thing to read as large."
+ ],
+ "mistakes": [
+  "Wrong cousin: tilt-shift, or a digital city with shallow tabletop focus. Tell: a thin focus band, fast toy-like motion, coarse textures, fluids that look like pouring on a desk.",
+  "Fix: finer detail, deeper stop, slower move, scale-aware effects."
+ ],
+ "prompt_intro": [
+  "Photograph a model as a world. Example: Diorama view of [Subject], physical miniature, tactile surfaces, deep enough focus for full-size scale, slow camera, not tilt-shift toy blur."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/tilt-shift",
+   "title": "Tilt-Shift",
+   "blurb": "Make a city a model, or slice focus through a crowd."
+  },
+  {
+   "path": "/cinematic-techniques/effects/forced-perspective",
+   "title": "Forced Perspective",
+   "blurb": "Change size without VFX."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Photograph a practical-looking miniature orbital freighter as if it were enormous. Slow precise camera pass, deep enough focus for convincing scale, hard distant key light, tiny windows and layered surface detail. No shallow tabletop focus or fast toy-like acceleration.",
+ "prompt_video_link": "/ai-video-generator?prompt=Photograph+a+practical-looking+miniature+orbital+freighter+as+if+it+were+enormous.+Slow+precise+camera+pass,+deep+enough+focus+for+convincing+scale,+hard+distant+key+light,+tiny+windows+and+layered+surface+detail.+No+shallow+tabletop+focus+or+fast+toy-like+acceleration.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Blade Runner* uses industrial miniatures for city and architecture. *2001: A Space Odyssey* photographs spacecraft and stations as models.",
+  "*The Grand Budapest Hotel* uses storybook miniatures as a designed world. Those are model stages, not tilt-shift streets."
+ ],
+ "scenes": [
+  {
+   "film": "Blade Runner",
+   "year": "1982",
+   "note": "The industrial cityscape and large architectural exteriors.",
+   "image": ""
+  },
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Spacecraft and space-station imagery.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is diorama in film?",
+   "a": "Photography of scale models standing in for large objects or places. Real light on real miniature surfaces, sold as full size by focus, speed, and texture."
+  },
+  {
+   "q": "Diorama vs tilt-shift",
+   "a": "Diorama is a real model, usually shot with enough depth of field to look large. Tilt-shift is a focus trick that makes a real full-size scene look small."
+  },
+  {
+   "q": "When should I use diorama?",
+   "a": "When a world should be a built, tactile miniature. Do not use it if you only want a toy look on a real city, or a live-action size lie between two actors."
+  },
+  {
+   "q": "How do I prompt diorama for AI image or video?",
+   "a": "Specify a physical miniature, fine surface scale, deep focus, slow camera. Forbid tilt-shift shallow bands and fast toy acceleration."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/tilt-shift",
+   "title": "Tilt-Shift"
+  },
+  {
+   "path": "/cinematic-techniques/effects/forced-perspective",
+   "title": "Forced Perspective"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/diorama-diorama-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/diorama.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/diorama/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/062-miniature-look-selective-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/143-forced-perspective-and-scale-illusion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/diorama-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Diorama Cinematography: Definition and Examples",
+  "description": "Diorama cinematography photographs a physical scale model so that it stands in for a much larger object or environment, with real light hitting real miniature",
+  "og_title": "Diorama Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "magnification",
+ "path": "/cinematic-techniques/lenses/magnification",
+ "title": "Magnification",
+ "aliases": [],
+ "definition": "Magnification in magnification cinematography is the ratio of the subject's image size on the sensor to its real size. High magnification makes a centimeter of the world fill the frame; it is a scale number, not a shot-size name and not automatically a macro lens.",
+ "narrative": [
+  "Scale is lost on purpose. A tick, a spark, a cell of fabric becomes geography.",
+  "*Powers of Ten* is a ladder of magnification: each step changes what counts as a place. Going closer than a close-up is the beat, but closer optically, not only by cropping a 4K face.",
+  "It is the wrong tool when you meant a Close-Up of an actor from a meter away. That face may fill the frame at low magnification.",
+  "It is also the wrong tool if the path through a tiny space is the point: Probe Lens delivers that path. Macro is the usual optic that reaches 1:1; magnification is the measurement you are after."
+ ],
+ "how": [
+  "Decide the reproduction ratio (1:2, 1:1, 2:1) and pick optics that can hold it: macro, bellows, probe, or microscope. Light for the new scale; apparent motion and camera shake scale up with magnification.",
+  "Depth of field collapses. Do not confuse digital punch-in with optical magnification: extra pixels are not extra scale.",
+  "Prompt: Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose."
+ ],
+ "when": [
+  "Use it when you must go closer than a close-up in true scale: a world inside a centimeter. Do not use it as a synonym for a tight portrait or a cropped still."
+ ],
+ "vs_text": [
+  "Macro is close-focusing optics that commonly reach these ratios. Probe Lens adds a barrel that can enter the small world.",
+  "Extreme Close-Up is a framing of a feature, which may be low magnification. Magnification is the scale, not the cutaway name Insert Shot ."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Extreme Close-Up or a punched-in Close-Up . The tell is a whole eye from portrait distance with moderate depth of field.",
+  "Fix: object scale on the sensor near life-size or greater, razor focus, centimeter geography."
+ ],
+ "prompt_intro": [
+  "Name the lost scale. Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose.",
+  "State a ratio if you can (1:1). Forbid ordinary close-up of a face, and forbid a simple crop of a wider shot."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro",
+   "blurb": "The plot is microscopic."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/probe-lens",
+   "title": "Probe Lens",
+   "blurb": "Go where a camera body cannot."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Extreme+magnification+of+[Subject],+a+world+inside+a+centimeter,+scale+lost+on+purpose.",
+ "in_film_text": [
+  "*Microcosmos* treats insect scale as full drama, true high magnification. *Powers of Ten* makes magnification itself the structure, stepping in and out of orders of size.",
+  "Use those as grammar for scale, not as frames to duplicate."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is magnification in film?",
+   "a": "It is the ratio of image size on the sensor to the object's real size. High magnification fills the frame with a tiny piece of the world. Shot-size names like close-up do not guarantee that ratio."
+  },
+  {
+   "q": "Magnification vs Macro",
+   "a": "Macro is a class of close-focusing lens, often able to reach 1:1. Magnification is the number you get. A probe or a microscope can magnify too. A portrait close-up of a face is usually low magnification."
+  },
+  {
+   "q": "When should I use magnification?",
+   "a": "Use it when true scale must collapse to a centimeter or less. Skip it when you only needed a tight crop of a person."
+  },
+  {
+   "q": "How do I prompt magnification for AI image or video?",
+   "a": "Write: Extreme magnification of [Subject], a world inside a centimeter, scale lost on purpose. Name the object and, if possible, 1:1. Forbid ordinary close-ups and simple punch-ins."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/probe-lens",
+   "title": "Probe Lens"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/magnification.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/magnification/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Magnification Cinematography: Definition and Examples",
+  "description": "Magnification in magnification cinematography is the ratio of the subject's image size on the sensor to its real size. High magnification makes a centimeter o",
+  "og_title": "Magnification Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "category": "camera-movement",
+ "slug": "earth-zoom",
+ "path": "/cinematic-techniques/camera-movement/earth-zoom",
+ "title": "Earth Zoom",
+ "aliases": [
+  "Powers-of-ten journey",
+  "Micro-to-macro transition"
+ ],
+ "definition": "An earth zoom is a continuous or apparently continuous rush from satellite scale down to a face, continent to street to person. Nested geography collapses along one axis; a smooth zoom is not proof of real travel speed.",
+ "narrative": [
+  "Start from the planet. Introduce a person as a point on Earth, or punch a joke from cosmos to porch.",
+  "Landmarks should shrink in order: cloud, coast, grid, roof, face. Once per film is plenty.",
+  "A conversation does not need the planet. A generic aerial that never reaches the person is not this.",
+  "A crash zoom that starts on a rooftop is not this. Keep identity stable from wide to tight or the face at the end is a stranger."
+ ],
+ "how": [
+  "Design nested environments and scale transitions in 3D or compositing. Preserve direction and visual anchors.",
+  "Name the start as satellite or stratosphere, the end as eyes or feet, the path as one continuous zoom. Do not add a pan or an orbit on the way down.",
+  "Prompt: Earth zoom into [Subject], satellite to street in one rush, the planet collapsing into a face."
+ ],
+ "when": [
+  "Use it to place a person on Earth in one rush, or as a scale gag. Do not use it to open a dialogue scene."
+ ],
+ "vs_text": [
+  "Aerial Push In approaches from the air inside one place-scale. Crash Zoom In is an optical punch from a locked camera, usually starting in a room or a street.",
+  "Earth zoom starts at orbit and nested scales."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic aerial or a rooftop crash zoom. The tell: you cannot feel continents, or the face at the end is a new person.",
+  "The fix: start at orbit, collapse nested scales in order, keep identity."
+ ],
+ "prompt_intro": [
+  "Satellite to face, one axis. Still: Earth zoom into [Subject], satellite to street in one rush, the planet collapsing into a face.",
+  "Video: A zoom from orbit down onto [Subject], continent to street to face. Ordered landmarks.",
+  "No pan. Identity held."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-push",
+   "title": "Aerial Push In",
+   "blurb": "Pick one human out of a system."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Begin on a dew drop on one leaf. Pull backward continuously through the garden, neighborhood, coastline and cloud layer, ending above the planet. Keep one coherent outward axis, smooth logarithmic-feeling changes in scale and consistent daylight. Build as matched scale segments with composited handoffs; no random galaxy substitutions.",
+ "prompt_video_link": "/ai-video-generator?prompt=Begin+on+a+dew+drop+on+one+leaf.+Pull+backward+continuously+through+the+garden,+neighborhood,+coastline+and+cloud+layer,+ending+above+the+planet.+Keep+one+coherent+outward+axis,+smooth+logarithmic-feeling+changes+in+scale+and+consistent+daylight.+Build+as+matched+scale+segments+with+composited+handoffs;+no+random+galaxy+substitutions.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Contact*'s opening withdraws from Earth into larger cosmic scales (the reverse direction of the same grammar). *Powers of Ten* runs outward and inward from a picnic.",
+  "*The Simpsons couch* gags punch from cosmos to porch. Reverence and joke are the same funnel."
+ ],
+ "scenes": [
+  {
+   "film": "Contact",
+   "year": "1997",
+   "note": "The opening withdraws from Earth into progressively larger cosmic scales.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/earth-zoom/famous/00-contact-1997.jpg"
+  },
+  {
+   "film": "Powers of Ten",
+   "year": "1977",
+   "note": "The outward and inward scale journey from a picnic scene.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/earth-zoom/famous/01-powers-of-ten-1977.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Earth Zoom in film?",
+   "a": "An earth zoom is a continuous scale rush from satellite or orbit down to a person, continent to street to face, along one axis."
+  },
+  {
+   "q": "Earth Zoom vs Aerial Push In",
+   "a": "An aerial push approaches from the air inside a location. Earth zoom starts at planetary scale and collapses nested geographies until a face is the map."
+  },
+  {
+   "q": "When should I use Earth Zoom?",
+   "a": "Use it to place a person on Earth, or as a scale gag. Do not use it for a conversation."
+  },
+  {
+   "q": "How do I prompt Earth Zoom for AI image or video?",
+   "a": "Write orbit to street to face on one axis. Example: Earth zoom into [Subject], satellite to street in one rush, the planet collapsing into a face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-push",
+   "title": "Aerial Push In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/earth-zoom-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/earth-zoom-earth-zoom-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/earth-zoom.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/earth-zoom/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/earth-zoom/famous/00-contact-1997.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/earth-zoom/famous/01-powers-of-ten-1977.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/aerial-push-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/earth-zoom-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Earth Zoom: Definition and Examples",
+  "description": "An earth zoom is a continuous or apparently continuous rush from satellite scale down to a face, continent to street to person. Nested geography collapses alo",
+  "og_title": "Earth Zoom: Definition and Examples"
+ }
+}

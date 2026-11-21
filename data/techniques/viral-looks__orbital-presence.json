@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "orbital-presence",
+ "path": "/cinematic-techniques/viral-looks/orbital-presence",
+ "title": "Orbital Presence",
+ "aliases": [],
+ "definition": "Orbital presence hangs a body in vacuum over a planet: hard unfiltered sun, no air fill, a sharp planetary limb, the person as a satellite. Put them in orbit: a studio globe behind an actor is not the recipe.",
+ "narrative": [
+  "Awe, exile, a god complex: the body is small on purpose, black air, planet occupying the lower or background third. Earth zoom arrives from space.",
+  "This one stays there. A street scene cannot fake it with a globe prop.",
+  "It is the wrong tool when you need continents collapsing into a face, and the wrong tool when atmosphere wraps the body. Helmet is optional.",
+  "HUD text is not: letters garble."
+ ],
+ "how": [
+  "Wide enough to read the planet's limb, 24mm to 35mm, lock-off. Hard sun, deep black, no atmospheric wrap on the figure.",
+  "Planet sharp. Figure small.",
+  "Prompt: Orbital presence of [Subject], a body hanging over a planet, scale of prayer or threat, the person as a satellite."
+ ],
+ "when": [
+  "Exile in vacuum, a god complex, a prayer over a world. Do not use it as a studio backdrop of Earth, and do not turn it into a zoom to the street."
+ ],
+ "vs_text": [
+  "Earth Zoom is the rush from orbit to a face. Orbital presence stays in orbit.",
+  "Aerial still has air and a ground under the camera. Here there is vacuum, a limb of planet, and a body that does not get a sky wrap."
+ ],
+ "mistakes": [
+  "A person in a studio with an Earth backdrop, or a slide into Earth Zoom . The tell is air wrap and a large figure.",
+  "Fix it: vacuum, hard sun, small body, real limb of planet."
+ ],
+ "prompt_intro": [
+  "Vacuum, limb, small body. Orbital presence of [Subject], a body hanging over a planet, scale of prayer or threat, the person as a satellite.",
+  "Add hard sun, no atmosphere on the figure, sharp planet, 24-35mm lock-off, no HUD text."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/earth-zoom",
+   "title": "Earth Zoom",
+   "blurb": "Start from the planet."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial",
+   "title": "Aerial",
+   "blurb": "Open a world. Make the place bigger than the person."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Orbital presence of [Subject], a body hanging over a planet, scale of prayer or threat, the person as a satellite.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Orbital+presence+of+[Subject],+a+body+hanging+over+a+planet,+scale+of+prayer+or+threat,+the+person+as+a+satellite.",
+ "in_film_text": [
+  "*Gravity* puts bodies in hard sun against a planetary limb. *Ad Astra* hangs a person in black air over worlds.",
+  "The still should make the body small on purpose. Grammar, not a copied EVA."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Orbital Presence in film?",
+   "a": "A vacuum recipe: a body hanging over a planet, hard sun, no air fill, the person as a satellite. It is scale and lighting, not a zoom."
+  },
+  {
+   "q": "Orbital Presence vs Earth Zoom",
+   "a": "Earth zoom collapses planet to street to face. Orbital presence stays in orbit. If continents rush toward the lens, you wanted the cousin."
+  },
+  {
+   "q": "When should I use Orbital Presence?",
+   "a": "Awe, exile, a god complex. Skip street scenes and studio globes."
+  },
+  {
+   "q": "How do I prompt Orbital Presence for AI image or video?",
+   "a": "Small [Subject], planetary limb, hard sun, then: Orbital presence of [Subject], a body hanging over a planet, scale of prayer or threat, the person as a satellite. No HUD. No air wrap."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/earth-zoom",
+   "title": "Earth Zoom"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial",
+   "title": "Aerial"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/orbital-presence-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/orbital-presence-orbital-presence-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/orbital-presence.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/orbital-presence/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/012-aerial-pursuit-and-landscape-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/earth-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/orbital-presence-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Orbital Presence: Definition and Examples",
+  "description": "Orbital presence hangs a body in vacuum over a planet: hard unfiltered sun, no air fill, a sharp planetary limb, the person as a satellite. Put them in orbit:",
+  "og_title": "Orbital Presence: Definition and Examples"
+ }
+}

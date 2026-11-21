@@ -1,0 +1,123 @@
+{
+ "category": "lighting",
+ "slug": "cameo-lighting",
+ "path": "/cinematic-techniques/lighting/cameo-lighting",
+ "title": "Cameo Lighting",
+ "aliases": [],
+ "definition": "Cameo lighting isolates a lit subject against a predominantly dark environment, so the figure sits in a pool and the world falls to black. The person remains modeled; the set is withheld.",
+ "narrative": [
+  "Erase the world, keep the person. Theatre-to-screen work, interrogation, and some comic-book night use a pool that does not describe architecture.",
+  "The audience gets a bust or a full figure as if cut from a void. It is the wrong tool when geography is the plot, or when you still want rain, furniture, and city in the frame.",
+  "If the figure is also unmodeled and the ground is bright, you have a silhouette , the inverse. If a hard circle with a visible edge is the point, prefer spotlight ."
+ ],
+ "how": [
+  "Key the subject (any portrait pattern) and kill all ambient and bounce with black wrap, distance, and flags. The background goes underexposed to black, not to a dimly readable room ( low-key can still imply walls).",
+  "Hardness and color are free; isolation is the job. Prompt: Cameo lighting on [Subject], figure isolated in a pool against a black void, theatrical isolation, no environment."
+ ],
+ "when": [
+  "Use it when the world should vanish and the person remain, a confession, a stage aside. Do not use it for a chase that needs corridors."
+ ],
+ "vs_text": [
+  "Spotlight is a hard-edged theatrical pool from a focused instrument. Cameo is the isolation result, which can use a softer key.",
+  "Low-key lighting still allows a dark room to exist. High-key lighting is the opposite field.",
+  "Epiphany is a change of light timed to thought, not a static void. Silhouette puts a dark figure on a bright field."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is low-key with a still-visible room, or silhouette . The tell is furniture in the dark, or an unlit figure on a bright ground.",
+  "Fix it by exposing the person and letting the background go truly black."
+ ],
+ "prompt_intro": [
+  "Kill the room. \" Keep the face modeled.",
+  "Forbid a readable set and a bright sky."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting",
+   "blurb": "Comedy, heaven, hospital, or candy."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Cameo lighting on [Subject], figure isolated in a pool against a black void, theatrical spotlight, no environment.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cameo+lighting+on+[Subject],+figure+isolated+in+a+pool+against+a+black+void,+theatrical+spotlight,+no+environment.",
+ "in_film_text": [
+  "*The Batman* isolates figures in pools against withheld environments. Stage-to-screen work, including dark-stage passages in *Birdman*, treats the actor as a cutout in black.",
+  "The *Elephant* Man also parks bodies in isolated pools. The set is missing on purpose."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is cameo lighting in film?",
+   "a": "A lit, modeled subject isolated against a predominantly dark or black environment. The world is withheld; the figure remains."
+  },
+  {
+   "q": "Cameo lighting vs spotlight",
+   "a": "Cameo is the isolation: figure on void. A spotlight is a focused hard pool with a visible circle, one way of making a cameo, not the only way."
+  },
+  {
+   "q": "When should I use cameo lighting?",
+   "a": "Use it when the person is the only geography that matters. Skip it when the room, street, or weather must remain."
+  },
+  {
+   "q": "How do I prompt cameo lighting for AI image or video?",
+   "a": "Isolate the figure in a pool against a black void, no environment, face still modeled. Not a silhouette and not a dim but readable room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cameo-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cameo-lighting/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cameo Lighting: Definition and Examples",
+  "description": "Cameo lighting isolates a lit subject against a predominantly dark environment, so the figure sits in a pool and the world falls to black. The person remains ",
+  "og_title": "Cameo Lighting: Definition and Examples"
+ }
+}

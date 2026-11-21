@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-left",
+ "path": "/cinematic-techniques/camera-movement/dolly-left",
+ "title": "Dolly Left",
+ "aliases": [
+  "truck left"
+ ],
+ "definition": "A dolly left, also called a truck left, slides the whole camera sideways to the left on wheels or track. The lens stays aimed with the subject while background planes peel past in parallax.",
+ "narrative": [
+  "The shot surveys a space or stays with a walker without yawing the head. New information enters from the left as the right side of the room exits.",
+  "Because the camera translates, pillars and furniture change their overlap instead of merely sweeping. It is the wrong tool when you only need to look left from a locked tripod.",
+  "A pan would rotate; this move relocates."
+ ],
+ "how": [
+  "Lay track parallel to the action, horizon locked, height constant. Do not pan to invent the move: the body slides, the lens holds its relative aim.",
+  "Subject may stay framed while the world peels, or the camera may discover a new person as it trucks. Prompt a lateral dolly left on track, background planes peeling, subject tracked in frame."
+ ],
+ "when": [
+  "Use it to survey a space or stay with a walker without turning the camera. Concrete beat: sliding along a diner counter so each stool and face arrives in order.",
+  "Do not pan from sticks and label it a truck."
+ ],
+ "vs_text": [
+  "A Pan Left rotates on a fixed vertical axis with no body travel. A Dolly Right is the same translation the other way: pick the direction that reveals new information.",
+  "Tracking Shot often trucks like this while matching a mover's pace; dolly left can also survey a still line of objects."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Pan Left . The tell is a rotating horizon of objects with no change of station point, and no peeling of near columns against far walls.",
+  "The fix is a true sideways translation, level horizon, fixed height."
+ ],
+ "prompt_intro": [
+  "Lateral dolly left across [Subject], camera sliding sideways on track, background planes peeling in parallax, subject tracked in frame. For motion: the camera slides left on a dolly, keeping [Subject] in frame, background parallax visible."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-right",
+   "title": "Dolly Right",
+   "blurb": "Opposite of dolly left; pick the direction that reveals new information."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot",
+   "blurb": "Accompany a walker. The shot is a journey, not a picture."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera slides left on a dolly, keeping [Subject] in frame, background parallax visible.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+slides+left+on+a+dolly,+keeping+[Subject]+in+frame,+background+parallax+visible.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*There Will Be Blood* uses lateral travel to read rooms and landscapes as systems. *In the Mood for Love* slides along corridors and walls so delay and gossip live in the peeling planes.",
+  "Use the side-slip, not the color grade."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolly Left in film?",
+   "a": "It is a lateral truck of the camera body to the left on wheels or track, keeping the lens aimed while space peels in parallax."
+  },
+  {
+   "q": "Dolly Left vs Pan Left",
+   "a": "Pan left turns the head on a locked tripod. Dolly left moves the support sideways, so foreground and background slide at different speeds."
+  },
+  {
+   "q": "When should I use Dolly Left?",
+   "a": "When the next fact is to the left in real space and you want to arrive there by traveling, not by looking. Do not use it if a simple pan connects the two facts."
+  },
+  {
+   "q": "How do I prompt Dolly Left for AI image or video?",
+   "a": "Specify lateral dolly left on track, no pan, locked horizon, visible parallax, subject held in frame. Name what new architecture enters from the left."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-right",
+   "title": "Dolly Right"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/tracking",
+   "title": "Tracking Shot"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/05-dolly-left-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-left-05-dolly-left-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-left-05-dolly-left-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-left/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/004-lateral-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/006-leading-tracking-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/05-dolly-left-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Left: Definition and Examples",
+  "description": "A dolly left, also called a truck left, slides the whole camera sideways to the left on wheels or track. The lens stays aimed with the subject while backgroun",
+  "og_title": "Dolly Left: Definition and Examples"
+ }
+}

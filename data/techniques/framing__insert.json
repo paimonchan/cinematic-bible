@@ -1,0 +1,164 @@
+{
+ "category": "framing",
+ "slug": "insert",
+ "path": "/cinematic-techniques/framing/insert",
+ "title": "Insert Shot",
+ "aliases": [
+  "Pursued object",
+  "Plot-driving objective"
+ ],
+ "definition": "An insert shot is a close view of a story-relevant detail: an object, a hand action, a screen, or text. It points at the thing that will matter, at real scale.",
+ "narrative": [
+  "An insert is not a pretty prop break. It is a fact the wider coverage cannot prove: the handwriting, the latch, the cup of water beginning to tremble, the key in a palm.",
+  "Hands should be human-sized. The object should cut with the same key as the scene.",
+  "It is the wrong tool when you are leaving the action for a clock on the wall or a listener in another room: that is a cutaway. It is also the wrong tool as a glowing product hero.",
+  "If the object's specific mechanism never pays off, you may only have a MacGuffin in the plot, but the insert still has to be a readable picture of a thing."
+ ],
+ "how": [
+  "Size to the object. Match the scene's key side and color so the cut belongs.",
+  "Macro only if the detail is small; a letter can be a close crop on a 50mm. Keep hands at real scale, no giant fingers.",
+  "Prompt: Tight close-up of an object that carries the plot near [Subject]: a glass, a letter, a latch. Hands at real scale.",
+  "No glowing skin."
+ ],
+ "when": [
+  "Use it to point at the thing that will matter later: a key, a letter, a latch, a trembling glass. Do not insert a decorative object that never returns, and do not light it like a catalog hero if it lives in a messy room."
+ ],
+ "vs_text": [
+  "A Cutaway leaves the primary action for context, a clock, or an observer. An Extreme Close-Up is a size; an insert is a job and may be that tight.",
+  "A cut-in tightens on something already proven in the wider shot, often on the same axis. A Gesture covers a body movement rather than an object.",
+  "Product lighting treats the object as a *commercial portrait*, which is a different job."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Cutaway (leaving the action) or a Product hero (catalog glamour). The tell is a clock in another room, or black-sweep reflections on a plot letter.",
+  "Fix: same scene, same light, object at real scale, story reason to look."
+ ],
+ "prompt_intro": [
+  "Name the object and the scale. Example: Tight close-up of an object that carries the plot near [Subject]: a glass, a letter, a latch.",
+  "Hands at real scale. No glowing skin.",
+  "Match the room's key. For video, a small physical change (a tremor, a thumb on a latch) is the motion; do not orbit the prop."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/cutaway",
+   "title": "Cutaway",
+   "blurb": "Hide a cut, show a clock, or let the room comment."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot",
+   "blurb": "Emotion with nowhere to hide."
+  }
+ ],
+ "prompt_example": "Outline a short caper around an unopened blue envelope sought by three strangers. Never reveal its contents. Build the scenes around shifting trust, mistaken possession and one character choosing a friend over the envelope. Generate a consistent, easily trackable prop for every shot.",
+ "prompt_video_link": "/ai-video-generator?prompt=Outline+a+short+caper+around+an+unopened+blue+envelope+sought+by+three+strangers.+Never+reveal+its+contents.+Build+the+scenes+around+shifting+trust,+mistaken+possession+and+one+character+choosing+a+friend+over+the+envelope.+Generate+a+consistent,+easily+trackable+prop+for+every+shot.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Rear Window* uses optical details as plot facts. *Zodiac* lives in handwriting and paper.",
+  "*Notorious* makes a concealed key a crucial object. *Jurassic Park* lets water in a cup reveal an approaching vibration.",
+  "*The Maltese Falcon* and *North by Northwest* organize pursuit around objects; those are story engines, while the insert is the picture of the thing. Grammar: show the fact."
+ ],
+ "scenes": [
+  {
+   "film": "The Maltese Falcon",
+   "year": "1941",
+   "note": "The sought-after statuette organizes competing loyalties.",
+   "image": ""
+  },
+  {
+   "film": "North by Northwest",
+   "year": "1959",
+   "note": "The espionage material matters chiefly through the pursuit surrounding it.",
+   "image": ""
+  },
+  {
+   "film": "Notorious",
+   "year": "1946",
+   "note": "The concealed key becomes a crucial object.",
+   "image": ""
+  },
+  {
+   "film": "Citizen Kane",
+   "year": "1941",
+   "note": "The sled and its inscription matter at the ending.",
+   "image": ""
+  },
+  {
+   "film": "Jurassic Park",
+   "year": "1993",
+   "note": "Water in the cup reveals an approaching vibration.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Insert Shot in film?",
+   "a": "An insert shot is a close view of a story-relevant detail, object, hand action, screen, or text. It is coverage of a plot fact, usually cut into a wider scene, with hands and objects at real scale."
+  },
+  {
+   "q": "Insert Shot vs Cutaway",
+   "a": "An insert stays on a detail that belongs to the primary action: the letter in the hands, the latch, the glass. A cutaway leaves that action for a related piece of the world, such as a clock, a street, or a listener. If you have left the actor's beat, you are probably in a cutaway."
+  },
+  {
+   "q": "When should I use Insert Shot?",
+   "a": "Use it when a detail will matter and the wide cannot prove it. Do not use it as decoration, and do not use it when you meant to leave the scene for context."
+  },
+  {
+   "q": "How do I prompt Insert Shot for AI image or video?",
+   "a": "Write Tight close-up of an object that carries the plot near [Subject], name the object, and specify hands at real scale. Match the scene light. No catalog glow."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/cutaway",
+   "title": "Cutaway"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/choker",
+   "title": "Choker Shot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/insert-095-narrative-insert-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/insert.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/insert/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/094-cutaway-for-meaning-or-continuity-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Insert Shot: Definition and Examples",
+  "description": "An insert shot is a close view of a story-relevant detail: an object, a hand action, a screen, or text. It points at the thing that will matter, at real scale",
+  "og_title": "Insert Shot: Definition and Examples"
+ }
+}

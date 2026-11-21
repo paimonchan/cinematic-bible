@@ -1,0 +1,148 @@
+{
+ "category": "time-and-motion",
+ "slug": "slow-motion",
+ "path": "/cinematic-techniques/time-and-motion/slow-motion",
+ "title": "Slow Motion",
+ "aliases": [
+  "Overcranking",
+  "Ralenti"
+ ],
+ "definition": "Slow motion cinematography plays action over more screen time than the event occupied during capture, usually by overcranking (recording 120 to 240 fps and playing at 24). The extra samples reveal fabric delay, particle hang, and impact mechanics that a 24 fps shutter would compress into a few smeared frames.",
+ "narrative": [
+  "Use it when a second already contains a scene: a fall, a look that decides, a hit whose mechanics matter. Stretching the instant can turn it into dread, grief, or inspection.",
+  "Sound is half the meaning. Stretched diegetic noise makes the world heavy.",
+  "Real-time audio against slow picture can feel like a memory or a lie. It is the wrong tool when the beat needs speed, comic timing, or spatial inspection of a frozen pose.",
+  "If the camera orbits a nearly stopped body, you wanted bullet time. If frames are duplicated and smeared, you wanted step printing.",
+  "Do not slow every punch or the rate stops meaning anything."
+ ],
+ "how": [
+  "Capture at a higher frame rate than playback and keep a planned shutter (often 180 degrees, so 120 fps is about 1/240 s per frame). You need more light because each exposure is shorter.",
+  "Keep gravity, contacts, and anatomy continuous through the extra samples. For generated footage, ask for real intermediate motion, not interpolated mush.",
+  "Prompt: Slow motion of [Subject] at 120 to 240 fps playback, dust hanging, fabric delayed, continuous gravity."
+ ],
+ "when": [
+  "Use it on a decisive instant a normal rate would hide, such as a glass leaving a waiter's hand. Do not use it as a default look for an entire fight."
+ ],
+ "vs_text": [
+  "Constant slow motion is not a Speed Ramp , which changes rate inside the shot and then recovers. It is not Step Printing , which duplicates low-rate, long-exposure frames into a stuttered lyric smear.",
+  "It is not Bullet Time , which decouples a traveling viewpoint from near-frozen action. Freeze Frame stops sampling altogether.",
+  "Fast Motion and Time-Lapse crush duration instead of stretching it."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bullet Time or a freeze. The tell is a stopped body with a moving camera, or a still with no new frames of motion.",
+  "Fix: keep the subject traveling through the action, keep anatomy and gravity continuous, and specify 120 to 240 fps playback rather than an orbit around a sculpture."
+ ],
+ "prompt_intro": [
+  "Name the fps feel and what the extra time reveals. Still: a physically plausible mid-action pose with hanging dust, delayed fabric, and readable contacts, not a statue.",
+  "Video: Slow-motion 6-second shot of [Subject], time stretched, particles hanging in light, 120fps feel, locked or simple camera, no frozen background orbit."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+   "title": "Speed Ramp",
+   "blurb": "Mark one instant inside a fight or a look."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing",
+   "blurb": "Longing that cannot move at normal speed."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  }
+ ],
+ "prompt_example": "A glass slips from a waiter’s hand and falls in elegant slow motion. Fingers release naturally, the glass rotates coherently and fabric moves with plausible inertia. Locked close shot, smooth temporal detail, no frozen background or bullet-time orbit.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+glass+slips+from+a+waiter%E2%80%99s+hand+and+falls+in+elegant+slow+motion.+Fingers+release+naturally,+the+glass+rotates+coherently+and+fabric+moves+with+plausible+inertia.+Locked+close+shot,+smooth+temporal+detail,+no+frozen+background+or+bullet-time+orbit.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Seven Samurai* stretches the kidnapper's fall so the death occupies more than its wall-clock instant. *The Wild Bunch* fragments gunfights through varied slow-motion views so violence becomes duration.",
+  "*The Matrix* is often filed here, but the rooftop lean is closer to bullet time. *In the Mood for Love* belongs with step printing more than with clean overcranked silk."
+ ],
+ "scenes": [
+  {
+   "film": "Seven Samurai",
+   "year": "1954",
+   "note": "The rescued child’s kidnapper falls in slowed motion.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/slow-motion/famous/00-seven-samurai-1954.jpg"
+  },
+  {
+   "film": "The Wild Bunch",
+   "year": "1969",
+   "note": "Violence is fragmented and expanded through varied slow-motion views.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/slow-motion/famous/01-the-wild-bunch-1969.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Slow Motion in film?",
+   "a": "Slow motion is overcranked or retimed footage that occupies more screen time than the event took to happen, so small physical details become readable."
+  },
+  {
+   "q": "Slow Motion vs Bullet Time",
+   "a": "Slow motion stretches the subject's action while the camera may stay simple. Bullet time nearly freezes the action while the viewpoint travels around it."
+  },
+  {
+   "q": "When should I use Slow Motion?",
+   "a": "When one second already contains the scene: a fall, a look, or an impact whose mechanics or grief need extra duration."
+  },
+  {
+   "q": "How do I prompt Slow Motion for AI image or video?",
+   "a": "Write 120 to 240 fps playback, delayed fabric, hanging particles, and continuous anatomy. Forbid a frozen subject with an orbiting camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+   "title": "Speed Ramp"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/step-printing",
+   "title": "Step Printing"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/slow-motion-077-slow-motion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/slow-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/slow-motion/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/slow-motion/famous/00-seven-samurai-1954.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/slow-motion/famous/01-the-wild-bunch-1969.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/079-speed-ramp-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Slow Motion Cinematography: Definition and Examples",
+  "description": "Slow motion cinematography plays action over more screen time than the event occupied during capture, usually by overcranking (recording 120 to 240 fps and pl",
+  "og_title": "Slow Motion Cinematography: Definition and Examples"
+ }
+}

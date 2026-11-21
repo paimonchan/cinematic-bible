@@ -1,0 +1,126 @@
+{
+ "category": "time-and-motion",
+ "slug": "boomerang",
+ "path": "/cinematic-techniques/time-and-motion/boomerang",
+ "title": "Boomerang",
+ "aliases": [],
+ "definition": "A boomerang video effect plays a short action forward, then snaps it backward along the same samples, often looping. The gesture comes and goes on one path: reversed playback used as a round trip rather than a one-way undo.",
+ "narrative": [
+  "Use it to weaponize a small motion: hair toss, splash, a jump's peak, a door that never finishes closing. Both directions must read.",
+  "If the forward pass is ugly, the reverse will not save it. Loops work when the end of the reverse meets the start of the forward without a bump.",
+  "It is the wrong tool for grief, inverted physics as story, or a seamless forward-only cycle (a pendulum designed to sew). Reverse motion one way is a spell.",
+  "An infinite loop may never reverse. Do not boomerang a line of dialogue whose words cannot run backward."
+ ],
+ "how": [
+  "Record a short, readable gesture with clean contacts, play it forward, then reverse the same frames. Trim so the join is at a still-ish peak or a matched pose.",
+  "Camera usually locked. Prompt: Boomerang of [Subject], action running forward then snapping backward on the same path, a loop of coming and going."
+ ],
+ "when": [
+  "Use it to turn a splash, a jump, or a hair toss into a toy loop. Do not use it for a one-way undo of a crash."
+ ],
+ "vs_text": [
+  "A boomerang is not one-way Reverse Motion . It is not an Infinite Loop that sews last frame to first while staying forward.",
+  "A Moonwalk is a body's lie in living time. A Cinemagraph freezes most of a still and loops one element."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Reverse Motion or a forward Infinite Loop . The tell is rain that only rises, or a loop that never rewinds.",
+  "Fix: specify forward then back on the same samples, and a join that matches."
+ ],
+ "prompt_intro": [
+  "Write the round trip. Still: the mid-gesture peak, because a still cannot boomerang.",
+  "Video: [Subject] plays forward then reverses along the same motion, a seamless boomerang loop. Same path, no new action on the way back, no one-way reverse."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/infinite-loop",
+   "title": "Infinite Loop",
+   "blurb": "Duration without progress."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/reverse-motion",
+   "title": "Reverse Motion",
+   "blurb": "Magic, grief, or a world with inverted physics."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "[Subject] plays forward then reverses along the same motion, a seamless boomerang loop.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+plays+forward+then+reverses+along+the+same+motion,+a+seamless+boomerang+loop.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Instagram and Vine made the round-trip native. Music videos use it as a hook on a single gesture.",
+  "Feature grammar rarely needs it except as a quoted phone-screen or a title-card gag."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Boomerang in film?",
+   "a": "A boomerang plays a short action forward and then backward on the same path, often as a loop, so the gesture comes and goes."
+  },
+  {
+   "q": "Boomerang vs Reverse Motion",
+   "a": "Reverse motion rewinds once and stays in that direction. A boomerang is a round trip: forward, then back, usually repeating."
+  },
+  {
+   "q": "When should I use Boomerang?",
+   "a": "When a small physical gesture should become a toy: splash, jump, toss. Both directions must remain readable."
+  },
+  {
+   "q": "How do I prompt Boomerang for AI image or video?",
+   "a": "Write that [Subject] plays forward then reverses along the same motion as a seamless loop. Forbid a one-way reverse and a forward-only sew."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/infinite-loop",
+   "title": "Infinite Loop"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/reverse-motion",
+   "title": "Reverse Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/02-boomerang-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/boomerang-02-boomerang-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/boomerang.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/boomerang/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/02-boomerang-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/085-reverse-motion-image-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/126-time-loop-with-evolving-behavior-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Boomerang Video Effect: Definition and Examples",
+  "description": "A boomerang video effect plays a short action forward, then snaps it backward along the same samples, often looping. The gesture comes and goes on one path: r",
+  "og_title": "Boomerang Video Effect: Definition and Examples"
+ }
+}

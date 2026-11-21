@@ -1,0 +1,133 @@
+{
+ "category": "effects",
+ "slug": "focal-shift",
+ "path": "/cinematic-techniques/effects/focal-shift",
+ "title": "Focal Shift",
+ "aliases": [
+  "focus pull",
+  "slow rack",
+  "snap rack",
+  "multiple rack"
+ ],
+ "definition": "A focal shift moves the plane of sharpness from one subject or distance to another during the shot, so attention travels as a pull. The camera body can stay put, and only the focus mechanism walks the depth.",
+ "narrative": [
+  "Someone in the foreground owns the frame, then the helix turns and a face in the room takes over. No cut.",
+  "The blur itself is the sentence. Use it when who matters changes while geography stays.",
+  "It is the wrong tool if both planes must stay readable at once, or if you only need a static shallow portrait. If nothing is sharp at either end, you did not shift focus.",
+  "You lost it."
+ ],
+ "how": [
+  "Mark two distances. Keep depth of field shallow enough that only one plane is crisp, often a 50mm to 85mm near T2.",
+  "A follow-focus or remote motor walks the helical from A to B. The camera is usually locked or slow so the pull is the only event.",
+  "Lens breathing may thicken the image slightly as glass moves. Prompt a focal shift: the plane of sharpness traveling from one fact to another.",
+  "For video, pull from a foreground object onto the subject, or the reverse."
+ ],
+ "when": [
+  "Use it for the beat when a glass, a gun, or a listener in the foreground yields to the person who must answer. Do not use it as decoration on a single face with no second plane."
+ ],
+ "vs_text": [
+  "Rack Focus is the standard two-mark transfer, often about two seconds, composition held. Focal shift is the traveling plane as the event, including a slow rack, a snap rack, or several racks in a row.",
+  "Shallow Focus is a state: one plane already sharp. A shift is the move between states."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a cut, or a morph of detail during the pull. The tell is both planes sharp, or the face warping as focus moves.",
+  "The fix is two marked distances, shallow field, and a clean travel of the plane."
+ ],
+ "prompt_intro": [
+  "Focal shift on [Subject], the plane of sharpness traveling from one fact to another, attention as a pull. Video: Focus pulls from a foreground object onto [Subject], or the reverse.",
+  "Name both planes, the lens, and that the camera body stays put."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus",
+   "blurb": "Change who owns the shot without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus",
+   "blurb": "Nothing else is invited."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Focus pulls from a foreground object onto [Subject], or the reverse.",
+ "prompt_video_link": "/ai-video-generator?prompt=Focus+pulls+from+a+foreground+object+onto+[Subject],+or+the+reverse.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Graduate* organizes attention between Benjamin and the figures around him by selective focus. *There Will Be Blood* uses the same grammar in hard interiors: who is true in the room changes without a cut.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is focal shift in film?",
+   "a": "A focal shift moves the plane of sharpness from one subject or distance to another during a shot. Attention changes without cutting, as a pull through depth."
+  },
+  {
+   "q": "Focal shift vs rack focus",
+   "a": "Rack focus is the textbook two-mark pull with the composition held. Focal shift is the same physics treated as the event itself, including slow, snap, or multiple racks. One is the procedure. The other is the traveling plane."
+  },
+  {
+   "q": "When should I use focal shift?",
+   "a": "Use it when a foreground fact must hand the shot to a face, or the reverse, inside one take. Skip it if you need both planes sharp, or if there is no second subject."
+  },
+  {
+   "q": "How do I prompt focal shift for AI image or video?",
+   "a": "Name both planes. Say the plane of sharpness travels from one fact to another while the camera body stays. For video, pull from a foreground object onto the subject, or the reverse."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/rack-focus",
+   "title": "Rack Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/shallow-focus",
+   "title": "Shallow Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/focal-shift-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/focal-shift-focal-shift-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/focal-shift.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/focal-shift/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/053-rack-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/focal-shift-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Focal Shift: Definition and Examples",
+  "description": "A focal shift moves the plane of sharpness from one subject or distance to another during the shot, so attention travels as a pull. The camera body can stay p",
+  "og_title": "Focal Shift: Definition and Examples"
+ }
+}

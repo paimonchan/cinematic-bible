@@ -1,0 +1,125 @@
+{
+ "category": "composition",
+ "slug": "leading-lines",
+ "path": "/cinematic-techniques/composition/leading-lines",
+ "title": "Leading Lines",
+ "aliases": [],
+ "definition": "Leading lines in leading lines cinematography are edges, rails, roads, corridors, shadows, or gestures that steer the eye toward or through the image. The lines are vectors in the diagram, not decoration around a centered face.",
+ "narrative": [
+  "If a corridor, a rail, or a carpet chevron aims at a person, that person owns the destination and the building owns the path. If the lines aim past them, the person is a gate and infinity owns the rest.",
+  "It is the wrong tool when the location has no honest vector. Drawing implied arrows in a bland room is a graphic lie.",
+  "A close-up that needs only a face does not need a railroad. Lines can be one-point, two-point, or even a curve.",
+  "The job is the same: decide where the eye is forced to land, and whether that landing is a face, a door, or a vanishing field."
+ ],
+ "how": [
+  "Find real edges in the set: baseboards, rails, a road, a shadow from a hard source. Place the camera so those edges converge on the intended mass.",
+  "A wider lens (24mm to 35mm) strengthens convergence. A long lens flattens lines into stacks, which is compression, not pointing.",
+  "Keep the horizon level unless the line itself is a dutch. Prompt: Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure."
+ ],
+ "when": [
+  "Use it when a location can aim: station, hotel hall, highway, trench, church nave. Do not invent converging furniture in a set that is actually a box of leftovers."
+ ],
+ "vs_text": [
+  "Vanishing Point is where parallel lines appear to meet. Leading lines may never meet in frame.",
+  "One-Point Perspective is a full axial construction with one dominant vanishing point. Leading lines can be a single railing cutting a messy room.",
+  "Diagonal Composition uses bias energy even when nothing converges. Architexture fills the frame with material until pointing is secondary."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a centered portrait with random architecture. The tell is a face in the middle and walls that do not aim.",
+  "The fix is to move the camera until an edge actually hits the subject, or to drop the claim and shoot a clean portrait."
+ ],
+ "prompt_intro": [
+  "Name the vector and the landing. Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure.",
+  "Say what the lines are made of. If they should miss the person and continue, say the figure is a gate, lines continuing to a distant point."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/vanishing-point",
+   "title": "Vanishing Point",
+   "blurb": "There is a long way still to go."
+  },
+  {
+   "path": "/cinematic-techniques/composition/one-point-perspective",
+   "title": "One-Point Perspective",
+   "blurb": "Destiny has a vanishing point."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Leading+lines+driving+the+eye+to+[Subject],+rails,+corridors,+roads,+or+shadows+converging+on+the+figure.",
+ "in_film_text": [
+  "*The Shining* aims carpets, halls, and a tricycle path at whatever waits. *The Deer Hunter* uses steel, roads, and industrial edges to shove attention through working space.",
+  "The lines are geography, not stickers. Grammar, not a maze to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is leading lines in film?",
+   "a": "They are real edges in the picture (rails, roads, corridors, shadows, gestures) that steer the eye toward a mass or through the frame. The architecture points. The landing is a choice: face, door, or empty distance."
+  },
+  {
+   "q": "Leading Lines vs One-Point Perspective",
+   "a": "One-point perspective is a camera squared to a plane with a single vanishing point, often on axis. Leading lines are any vectors that aim. A diagonal railing in a messy street can lead without being a Kubrick hall."
+  },
+  {
+   "q": "When should I use leading lines?",
+   "a": "Use them when the set can honestly point: a hall, a track, a road, a nave. Skip them in a close-up that only needs a face, and skip them in a room with no true edge toward the subject."
+  },
+  {
+   "q": "How do I prompt leading lines for AI image or video?",
+   "a": "Name the lines and the target. Example: Leading lines driving the eye to [Subject], rails, corridors, roads, or shadows converging on the figure. Specify material. If the lines should continue past the person, say so."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/vanishing-point",
+   "title": "Vanishing Point"
+  },
+  {
+   "path": "/cinematic-techniques/composition/one-point-perspective",
+   "title": "One-Point Perspective"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/037-symmetry-and-one-point-perspective-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/leading-lines.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/leading-lines/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/037-symmetry-and-one-point-perspective-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Leading Lines Cinematography: Definition and Examples",
+  "description": "Leading lines in leading lines cinematography are edges, rails, roads, corridors, shadows, or gestures that steer the eye toward or through the image. The lin",
+  "og_title": "Leading Lines Cinematography: Definition and Examples"
+ }
+}

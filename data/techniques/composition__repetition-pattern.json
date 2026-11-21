@@ -1,0 +1,147 @@
+{
+ "category": "composition",
+ "slug": "repetition-pattern",
+ "path": "/cinematic-techniques/composition/repetition-pattern",
+ "title": "Repetition and Pattern",
+ "aliases": [
+  "Repeated staging",
+  "Structural echo"
+ ],
+ "definition": "Repetition and pattern composition repeats shapes, colors, lines, positions, or actions so the eye reads a system of columns, windows, soldiers, or hotel doors. A break in that pattern is often the story, because the grid had already set the expectation.",
+ "narrative": [
+  "Systems, armies, hotels, and factories love this diagram. Who owns space is the grid.",
+  "A person is a unit until they fail to match. That failure (an empty desk, a red coat, a late soldier) becomes the subject without a closer lens.",
+  "It is the wrong tool when the location is unique and irregular. Forcing a pattern onto a messy apartment is a graphic lie unless the character is trying to impose one.",
+  "Pattern can also return in time: the same blocking on a different day. That is structural echo.",
+  "Compositionally it still needs a recognizable spatial rhyme so the audience can measure change."
+ ],
+ "how": [
+  "Find a repeating unit and put the camera where the unit tiles: elevation of a facade, a long lens compressing a row, an overhead of desks. Align so the repeat is countable.",
+  "Place the break on a power position (a missing unit, a different color, a still figure in a marching line). Prompt: Repeating pattern around [Subject], columns, windows, soldiers, a break in the pattern as the story."
+ ],
+ "when": [
+  "Use it for institutions and copies: hotels, offices, armies, data centers, choruses. Do not use it as wallpaper if nothing can break."
+ ],
+ "vs_text": [
+  "Symmetry is a mirror, which is one kind of repeat. Pattern can run in a line or a field without mirroring.",
+  "Bird's-Eye View often reveals pattern by removing horizon. Architexture treats material and facade as texture until the person is a detail.",
+  "Pattern is the countable grid inside that texture. One-Point Perspective can aim the repeat into a tunnel."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is busy production design. The tell is lots of stuff and no countable unit.",
+  "The fix is to pick one motif, align the camera to tile it, and isolate the one mismatch."
+ ],
+ "prompt_intro": [
+  "Name the unit and the break. Repeating pattern around [Subject], columns, windows, soldiers, a break in the pattern as the story.",
+  "Say what repeats, how many units are visible, and which unit is different. Do not write patterned as a mood."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/symmetry",
+   "title": "Symmetry",
+   "blurb": "The world is designed. Or pretending to be."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Create two versions of a woman’s morning walk through the same apartment courtyard. First, she ignores three neighbors while checking her phone. Later, repeat the camera positions and route, but she greets each neighbor and notices a repaired fountain. Keep the environment consistent so changed attention, not a new location, carries the meaning.",
+ "prompt_video_link": "/ai-video-generator?prompt=Create+two+versions+of+a+woman%E2%80%99s+morning+walk+through+the+same+apartment+courtyard.+First,+she+ignores+three+neighbors+while+checking+her+phone.+Later,+repeat+the+camera+positions+and+route,+but+she+greets+each+neighbor+and+notices+a+repaired+fountain.+Keep+the+environment+consistent+so+changed+attention,+not+a+new+location,+carries+the+meaning.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Grand Budapest Hotel* tiles uniforms, doors, and pastry boxes so a scuff reads. *The Matrix* uses copies as a philosophical pattern.",
+  "*Shaun of the Dead* rhymes a trip to the shop across a changed world. *Jaws* and *The Empire Strikes Back* also teach recurrence in sound, a cousin of visual echo: a figure that returns until it is a system."
+ ],
+ "scenes": [
+  {
+   "film": "Shaun of the Dead",
+   "year": "2004",
+   "note": "The repeated trip to the local shop changes meaning as the world changes.",
+   "image": ""
+  },
+  {
+   "film": "Jaws",
+   "year": "1975",
+   "note": "A recurring musical figure becomes associated with the shark threat.",
+   "image": ""
+  },
+  {
+   "film": "The Empire Strikes Back",
+   "year": "1980",
+   "note": "The Imperial March gives the Empire a recurring musical identity.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is repetition and pattern in film?",
+   "a": "Shapes, colors, lines, positions, or actions repeat until the frame reads as a system. The pattern sets expectation. A break in the pattern is often the subject. Formal rhyme can also return on another day."
+  },
+  {
+   "q": "Repetition and Pattern vs Symmetry",
+   "a": "Symmetry mirrors across an axis. Pattern repeats a unit in a row, a grid, or in time. A line of hotel doors can be a pattern without left matching right. A mirrored lobby can be symmetrical with only two wings."
+  },
+  {
+   "q": "When should I use repetition and pattern?",
+   "a": "Use it for systems: armies, hotels, factories, offices, choruses. Use a break when someone fails to be a unit. Skip it in irregular private space unless the character is imposing order."
+  },
+  {
+   "q": "How do I prompt repetition and pattern for AI image or video?",
+   "a": "Name the repeating unit and the exception. Example: Repeating pattern around [Subject], columns, windows, soldiers, a break in the pattern as the story. Count the units if you can. Specify the break."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/symmetry",
+   "title": "Symmetry"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/repetition-pattern.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/repetition-pattern/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pattern Composition Film: Definition and Examples",
+  "description": "Repetition and pattern composition repeats shapes, colors, lines, positions, or actions so the eye reads a system of columns, windows, soldiers, or hotel door",
+  "og_title": "Pattern Composition Film: Definition and Examples"
+ }
+}

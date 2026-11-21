@@ -1,0 +1,124 @@
+{
+ "category": "genre-looks",
+ "slug": "maximalism",
+ "path": "/cinematic-techniques/genre-looks/maximalism",
+ "title": "Maximalism",
+ "aliases": [],
+ "definition": "Maximalist cinematography uses density as the point: too much color, too much pattern, ornament in every zone, and lighting that keeps the clutter readable rather than hiding it. Restraint would be a lie, so the frame is packed on purpose.",
+ "narrative": [
+  "Wallpaper fights the costume. A pastry fights the uniform.",
+  "Pink fights purple. The eye has no rest unless a centered axis organizes the noise (a hotel lobby) or a smash of hue refuses rest (a dance hall).",
+  "Speed and scale can join the density, but the optical fact is abundance. It is not Giallo .",
+  "Giallo stains relatively chic space with a weaponized primary. Maximalism fills the space with pattern for its own sake.",
+  "Hyper-Saturation is a grade. You can saturate a empty desert and still not be maximalist."
+ ],
+ "how": [
+  "Short to moderate lenses (24mm to 40mm) to pack furniture and pattern. Multiple colored practicals.",
+  "High chroma, high detail, often symmetry or a center line so the density composes. Keep enough stop that wallpaper does not melt into bokeh unless a close-up needs it.",
+  "Prompt too much color, too much pattern, density as the point."
+ ],
+ "when": [
+  "Use it when a world is ornamental, theatrical, or stuffed, and a sparse frame would deny that world. Do not use it as a loud grade on an empty room, or as giallo threat with one gel."
+ ],
+ "vs_text": [
+  "Maximalism is packed production design plus chroma. Giallo is fashion-threat primaries.",
+  "Hyper-Saturation is the grade only. Blockbuster Gloss can be relatively clean and expensive.",
+  "Arthouse empties. If you can count three competing patterns and they are all in focus, you are in maximalism."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Giallo or Hyper-Saturation : one violent gel, or a loud grade on bare walls. The tell is empty negative space and a single hue.",
+  "Fix: fill every zone with pattern, keep it sharp, and let several colors compete."
+ ],
+ "prompt_intro": [
+  "Maximalist frame of [Subject], too much color, too much pattern, multiple practicals, density as the point, 24mm to 40mm so the clutter stays readable. Name the wallpaper and the costume clash.",
+  "Do not empty the room."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/giallo-look",
+   "title": "Giallo",
+   "blurb": "Horror that is also fashion."
+  },
+  {
+   "path": "/cinematic-techniques/color/hyper-saturation",
+   "title": "Hyper-Saturation",
+   "blurb": "Feeling is louder than fact."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Maximalist frame of [Subject], too much color, too much pattern, density as the point.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Maximalist+frame+of+[Subject],+too+much+color,+too+much+pattern,+density+as+the+point.",
+ "in_film_text": [
+  "*The Grand Budapest Hotel* (centered density, uniforms, pastry, wallpaper as architecture). *Moulin Rouge*!",
+  "(theatrical color, patterned interiors, speed as ornament). Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Maximalism in film?",
+   "a": "A dense look: ornament, pattern, and chroma packed into every zone, with light that keeps the clutter readable. Abundance is the optical fact, not a side effect."
+  },
+  {
+   "q": "Maximalism vs Giallo",
+   "a": "Giallo uses primaries as threat inside often chic, relatively sparse interiors. Maximalism fills the interior with pattern for pleasure or theatrical excess. Both can be saturated. Only one is a murder-fashion plot."
+  },
+  {
+   "q": "When should I use Maximalism?",
+   "a": "When restraint would lie about the world: a hotel, a stage, a stuffed apartment. Skip it for empty arthouse air, for noir silver, or for a single gelled hallway."
+  },
+  {
+   "q": "How do I prompt Maximalism for AI image or video?",
+   "a": "Write: Maximalist frame of [Subject], too much color, too much pattern, density as the point, multiple practicals, clutter sharp. Name the wallpaper. Do not empty the frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/giallo-look",
+   "title": "Giallo"
+  },
+  {
+   "path": "/cinematic-techniques/color/hyper-saturation",
+   "title": "Hyper-Saturation"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/maximalism.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/maximalism/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Maximalist Cinematography: Definition and Examples",
+  "description": "Maximalist cinematography uses density as the point: too much color, too much pattern, ornament in every zone, and lighting that keeps the clutter readable ra",
+  "og_title": "Maximalist Cinematography: Definition and Examples"
+ }
+}

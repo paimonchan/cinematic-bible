@@ -1,0 +1,123 @@
+{
+ "category": "effects",
+ "slug": "infrared",
+ "path": "/cinematic-techniques/effects/infrared",
+ "title": "Infrared",
+ "aliases": [],
+ "definition": "Infrared cinematography photographs near-infrared reflectance (roughly 700 to 900 nm), not heat, so foliage often goes pale, skies go dark, and skin can look waxy. It is a different slice of reflected light, still a photograph of the location.",
+ "narrative": [
+  "The woods are white. The sky is near black.",
+  "Faces are wrong in a quiet way: veins, powder, fabric dyes all rewrite. The place is still Earth.",
+  "The spectrum is not the one the eye owns. Use it when a landscape should feel like another planet without leaving the location: a forbidden forest, a *concert IR* look, a surveillance still that is not green-tube night vision.",
+  "It is the wrong tool for hunting in total dark (that is image intensification) or for seeing body heat (that is thermal). If the image is green and noisy with blooming lamps, you have night vision.",
+  "If faces are ironbow masks, you have thermal."
+ ],
+ "how": [
+  "Use an IR-pass filter and a sensor or stock sensitive to near-IR, or remove a camera's IR-cut filter. Light is still reflected sunlight or IR-rich tungsten, not emitted heat.",
+  "Expose for the Wood effect on leaves. Prompt: pale foliage, dark sky, waxy skin, near-infrared photograph, not green phosphor, not a thermal palette."
+ ],
+ "when": [
+  "A rider on a ridge, trees gone chalky, sky black, skin slightly unearthly, still clearly a daylight landscape. Do not render it as predator heat colors or as a green goggle feed."
+ ],
+ "vs_text": [
+  "Night Vision intensifies residual photons onto a phosphor, usually green and grainy, as a hunting or surveillance eye. Thermal maps emitted long-wave radiation to a false-color palette.",
+  "Monochrome is visible-light black and white. Infrared can be printed mono, but its tonalities (white leaves, black sky) come from IR reflectance."
+ ],
+ "mistakes": [
+  "Wrong cousin: night vision or thermal. Tell: green phosphor grain, or ironbow heat masks, or ordinary black and white with normal dark trees.",
+  "Fix: invert the foliage and sky relationship, keep it a reflected-light still, no goggle HUD."
+ ],
+ "prompt_intro": [
+  "Specify near-IR reflectance, not heat. Example: Infrared look on [Subject], foliage going pale, skies black, skin waxy, near-infrared photograph, not night-vision green, not a thermal palette."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/night-vision",
+   "title": "Night Vision",
+   "blurb": "Someone is hunting in the dark."
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome",
+   "blurb": "Strip to drawing."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Infrared look on [Subject], foliage going pale, skies black, skin otherworldly, a spectrum humans do not own.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Infrared+look+on+[Subject],+foliage+going+pale,+skies+black,+skin+otherworldly,+a+spectrum+humans+do+not+own.",
+ "in_film_text": [
+  "*The Village* used infrared film in the woods so the forest would read as another world while remaining a photographed place. Concert IR photography is the live-music cousin: pale skin, dark clothing dyes, no green tube."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is infrared in film?",
+   "a": "Photography with near-infrared light. Leaves often go pale, skies darken, skin and dyes shift. It is reflectance, not a heat camera."
+  },
+  {
+   "q": "Infrared vs night vision",
+   "a": "Infrared film or IR photography is a spectral still of the world. Night vision is an image intensifier: residual light amplified onto a phosphor, typically green and grainy."
+  },
+  {
+   "q": "When should I use infrared?",
+   "a": "When a real landscape should look spectrally alien: pale woods, black sky. Do not use it for goggle POV or heat detection."
+  },
+  {
+   "q": "How do I prompt infrared for AI image or video?",
+   "a": "Ask for pale foliage, dark skies, waxy skin, near-infrared still. Explicitly forbid green phosphor and thermal color palettes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/night-vision",
+   "title": "Night Vision"
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/infrared.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/infrared/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Infrared Cinematography: Definition and Examples",
+  "description": "Infrared cinematography photographs near-infrared reflectance (roughly 700 to 900 nm), not heat, so foliage often goes pale, skies go dark, and skin can look ",
+  "og_title": "Infrared Cinematography: Definition and Examples"
+ }
+}

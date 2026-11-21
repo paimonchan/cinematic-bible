@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "135mm-telephoto",
+ "path": "/cinematic-techniques/lenses/135mm-telephoto",
+ "title": "135mm Telephoto",
+ "aliases": [],
+ "definition": "A 135mm telephoto in 135mm cinematography is a long lens used from a distant stand so planes stack and the background crowds the figure. The image feels like eavesdropping: you are far away, yet the world presses in.",
+ "narrative": [
+  "From across a street, a parking lot, or a sports field, 135mm restores a person to usable size and collapses the air between them and whatever sits behind. Cars, crowds, and buildings become a wall.",
+  "Approaches take forever. Isolation here is not portrait softness; it is surveillance distance.",
+  "It is the wrong tool inside a small room. You cannot get far enough, and if you force it the blocking dies.",
+  "It is also the wrong tool for a tender head-and-shoulders that should still feel like a conversation: that is 85mm Portrait . If the stack must be extreme, with heat shimmer and sniper intimacy, you wanted 200mm Long Telephoto ."
+ ],
+ "how": [
+  "Walk far away first. 135mm then crops that distant view tightly.",
+  "Compression is the distant viewpoint; the long lens only chooses how much of it to keep. Expect a thin depth of field even at moderate apertures, and expect atmospheric haze or heat if the throw is long enough.",
+  "A stick or beanbag beats handheld at this length. Prompt: 135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure."
+ ],
+ "when": [
+  "Use it for surveillance, sports, or a stacked city: a figure watched from a rooftop, a runner against a wall of spectators. Do not use it for table coverage or any scene whose geography needs deep, receding space."
+ ],
+ "vs_text": [
+  "85mm Portrait is the nearer telephoto: isolation without the eavesdrop. 200mm Long Telephoto is farther and harder, with more shimmer and less escape in depth.",
+  "Telephoto Compression is the perspective effect itself, which 135mm often frames. Macro is close-up scale, the opposite throw."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is 85mm Portrait (too near, too kind) or a wide shot labeled telephoto. The tell is a readable receding street, or a close conversational background.",
+  "Fix: put the camera far away, stack the background against the body, keep the throw obvious."
+ ],
+ "prompt_intro": [
+  "Name the distant stand and the crowded background. 135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure.",
+  "Add across-the-street or parking-lot throw. Do not write 85mm portrait, and do not ask for wide environmental stretch."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/200mm-long",
+   "title": "200mm Long Telephoto",
+   "blurb": "Far away and still in their pores."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/85mm-portrait",
+   "title": "85mm Portrait",
+   "blurb": "A person is the landscape."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=135mm+telephoto+on+[Subject],+stacked+planes,+eavesdropping+compression,+background+crowding+the+figure.",
+ "in_film_text": [
+  "*The Conversation* uses long glass as listening: Harry is in the crowd and apart from it. Heat stacks Los Angeles so bodies and city occupy the same plane.",
+  "Those films treat distance as a moral fact. Borrow the throw and the stack, not a matching still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is 135mm telephoto in film?",
+   "a": "It is a long lens used from a distant stand so depth planes stack and the background crowds the subject. The feeling is surveillance or sports distance, not a close conversation."
+  },
+  {
+   "q": "135mm Telephoto vs 85mm Portrait",
+   "a": "85mm isolates a face from a portrait working distance. 135mm requires more throw, stacks the world harder, and reads as eavesdropping. 85mm is intimacy. 135mm is watching from away."
+  },
+  {
+   "q": "When should I use 135mm telephoto?",
+   "a": "Use it for surveillance, sports, or a city that should press against a person. Skip it for small-room coverage and ordinary talk."
+  },
+  {
+   "q": "How do I prompt 135mm telephoto for AI image or video?",
+   "a": "Write: 135mm telephoto on [Subject], stacked planes, eavesdropping compression, background crowding the figure. Name the long throw. Forbid wide stretch and close-stand portraits."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/200mm-long",
+   "title": "200mm Long Telephoto"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/85mm-portrait",
+   "title": "85mm Portrait"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/135mm-telephoto-056-telephoto-compression-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/135mm-telephoto.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/135mm-telephoto/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/056-telephoto-compression-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "135mm Cinematography: Definition and Examples",
+  "description": "A 135mm telephoto in 135mm cinematography is a long lens used from a distant stand so planes stack and the background crowds the figure. The image feels like ",
+  "og_title": "135mm Cinematography: Definition and Examples"
+ }
+}

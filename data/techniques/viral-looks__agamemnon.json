@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "agamemnon",
+ "path": "/cinematic-techniques/viral-looks/agamemnon",
+ "title": "Agamemnon",
+ "aliases": [],
+ "definition": "Agamemnon, the agamemnon look, is a named grade of hard sun, bronze bounce, and a dusk sky the color of a bruise, so a living body reads as antique metal. The name is not a shot: you still lock a height, pick a lens, and place a figure who can hold that weather.",
+ "narrative": [
+  "Use it on a beat where the person is already doomed and the sky agrees. A rider on a ridge, a man on an empty platform, a coat at a parapet: the camera stays mostly still so metal and dusk can do the sentence.",
+  "Scale may go statue-large or map-small. Either is legal if the sun is hard and the fill never turns the face into a beauty still.",
+  "It is the wrong tool when the scene needs charm, flirtation, or a clean key. Pour it on a rom-com and you get a perfume ad with extra dirt, or a tragedy nobody asked for."
+ ],
+ "how": [
+  "Lock off, or use a slow push that does not steal the grade. Eye height to slightly low, 35mm to 50mm so faces do not melt.",
+  "Key is hard sun or a hard HMI from camera-left or behind. Bounce is warm dust, bronze, or iron, not a white card.",
+  "Shadows stay opaque. No neon, no beauty dish.",
+  "Then prompt: Agamemnon look on [Subject], bronze, blood-dusk, tragic scale, a king under a bad sky, antique epic as grade. Name the stand, the key side, and what must stay readable."
+ ],
+ "when": [
+  "A myth, a war portrait, or a contemporary face that should feel cursed: the rider pauses on the ridge and the citadel below already looks like a tomb. Do not use it as a default warm LUT on any wide."
+ ],
+ "vs_text": [
+  "Spaghetti Western shares hard sun and dust, but its moral weather is frontier irony, not antique bronze. Hard Light is the lamp without the metal-and-dusk law.",
+  "Knight's Diary is the same period hunger written as gold leaf and mud on a page, not as a king under a bad sky."
+ ],
+ "mistakes": [
+  "The usual cousin is a generic teal-and-gold prestige still, or a Hard Light beauty portrait. The tell is perfume-ad skin and a sky that is only pretty.",
+  "Fix it: name bronze, bruise dusk, and a figure small or statue-large, then kill the fill."
+ ],
+ "prompt_intro": [
+  "Lead with the person and the stand, then the grade. Example: Agamemnon look on [Subject], bronze, blood-dusk, tragic scale, a king under a bad sky, antique epic as grade.",
+  "Add hard sun camera-left, opaque shadows, 35mm, eye height, no neon. Do not write mood words in place of the key."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/spaghetti-western",
+   "title": "Spaghetti Western",
+   "blurb": "Myth in dirt."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot",
+   "blurb": "The image should spill."
+  }
+ ],
+ "prompt_example": "Agamemnon look on [Subject], bronze, blood-dusk, tragic scale, a king under a bad sky, antique epic as grade.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Agamemnon+look+on+[Subject],+bronze,+blood-dusk,+tragic+scale,+a+king+under+a+bad+sky,+antique+epic+as+grade.",
+ "in_film_text": [
+  "Troy gives the sun-and-metal grammar. *The Northman* gives mud, iron, and a face that already lost.",
+  "Borrow light and metal, not a copyrighted still."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Agamemnon in film?",
+   "a": "A named grade, not a camera move: hard sun, bronze bounce, and a bruise-colored dusk that makes a living body read as antique metal. You still have to choose height, lens, and subject."
+  },
+  {
+   "q": "Agamemnon vs Hard Light",
+   "a": "Hard light is any small, sharp source. Agamemnon is that hardness plus bronze skin-lights and a dusk that already judges the person. If you only spec a hard key, you have not asked for this look."
+  },
+  {
+   "q": "When should I use Agamemnon?",
+   "a": "On a tragic or mythic beat where the sky should feel wrong: a king, a rider, a modern portrait that wants to feel cursed. Skip it for flirtation, comedy, and clean fashion keys."
+  },
+  {
+   "q": "How do I prompt Agamemnon for AI image or video?",
+   "a": "Write the subject, camera height, and hard sun first, then the grade clause: Agamemnon look on [Subject], bronze, blood-dusk, tragic scale, a king under a bad sky, antique epic as grade. Lock the camera. No neon."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/spaghetti-western",
+   "title": "Spaghetti Western"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/ink-riot",
+   "title": "Ink Riot"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/agamemnon.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/agamemnon/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Agamemnon Look: Definition and Examples",
+  "description": "Agamemnon, the agamemnon look, is a named grade of hard sun, bronze bounce, and a dusk sky the color of a bruise, so a living body reads as antique metal. The",
+  "og_title": "Agamemnon Look: Definition and Examples"
+ }
+}

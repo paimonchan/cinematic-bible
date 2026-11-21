@@ -1,0 +1,148 @@
+{
+ "category": "composition",
+ "slug": "negative-space",
+ "path": "/cinematic-techniques/composition/negative-space",
+ "title": "Negative Space",
+ "aliases": [
+  "Unbalanced framing",
+  "Short-sided composition"
+ ],
+ "definition": "Negative space in negative space cinematography leaves a large, relatively empty area around or beside the subject so absence becomes a mass. The unoccupied field is still a world (sky, wall, snow, sea), and the subject occupies a small or unusual portion of the diagram.",
+ "narrative": [
+  "Loneliness needs room. So does dread, and so does waiting.",
+  "A face low under a slab of architecture, a man tiny in a desert, a woman with a blank wall as her partner: the empty area is the other character. It is the wrong tool when the scene is crowded with story.",
+  "If the blank wall is just an unlit set, you underexposed a failure. Empty is not automatically meaningful.",
+  "Unbalanced framing and short-sided composition are cousins, not synonyms. Negative space can sit above a head (headroom as weather), beside a look (air as future), or all around a speck (the world as indifference)."
+ ],
+ "how": [
+  "Decide what the unoccupied area means before you widen. Control eyeline, headroom, and background detail.",
+  "A longer lens can isolate a small figure against a simple field. A wide lens can make the field truly large.",
+  "Do not automatically rebalance. Stop down if the empty weather must stay a texture, or open up if it should melt to tone.",
+  "Prompt: Vast negative space around [Subject], the figure small, absence as weight, Antonioni emptiness."
+ ],
+ "when": [
+  "Use it when isolation, waiting, or land must outweigh a person: a figure under sky, a face under ceiling, a body at the edge of a pale wall. Do not confuse a blank backdrop with a designed void, and do not auto-balance if the imbalance is the beat."
+ ],
+ "vs_text": [
+  "Extreme Long Shot is a size that often produces this space. Negative space can also crush a close face under ceiling.",
+  "Short Siding specifically denies look-space. Negative space may sit in any direction.",
+  "Void erases the set into nothing. Negative space still belongs to a world.",
+  "Clean Frame tidies edges without requiring a small subject. Headroom is the vertical slice of this idea."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Extreme Long Shot with a busy horizon. The tell is a small figure against cluttered detail that competes.",
+  "The fix is to simplify the field, or to own the clutter as Architexture instead of claiming emptiness."
+ ],
+ "prompt_intro": [
+  "Say what is empty and where the body sits. Vast negative space around [Subject], the figure small, absence as weight, Antonioni emptiness.",
+  "Name the field (wall, sky, snow, sea) and the placement (low in frame, far right, a speck). Do not write lonely as a substitute for geometry."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot",
+   "blurb": "Scale is the emotion."
+  },
+  {
+   "path": "/cinematic-techniques/composition/short-siding",
+   "title": "Short Siding",
+   "blurb": "Deny the character air."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "A young woman sits in the bottom-right corner of a tall, nearly empty waiting room. Most of the frame is pale wall and high windows. She looks toward the near edge rather than into the empty space. Static shot, restrained performance, no decorative camera movement.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+young+woman+sits+in+the+bottom-right+corner+of+a+tall,+nearly+empty+waiting+room.+Most+of+the+frame+is+pale+wall+and+high+windows.+She+looks+toward+the+near+edge+rather+than+into+the+empty+space.+Static+shot,+restrained+performance,+no+decorative+camera+movement.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Ida parks faces low under large fields of architecture and sky. *L'Avventura* lets islands and empty coasts outweigh the searchers.",
+  "Her uses pale interiors and city air as partners for a small body. Mr.",
+  "Turner subordinates figures to weather. *No Country for Old Men* lets landscape refuse comfort.",
+  "Grammar of absence, not a desert kit."
+ ],
+ "scenes": [
+  {
+   "film": "Ida",
+   "year": "2013",
+   "note": "Low-positioned faces beneath large areas of architecture and sky.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/negative-space/famous/00-ida-2013.jpg"
+  },
+  {
+   "film": "Mr. Turner",
+   "year": "2014",
+   "note": "Figures can be subordinated to large spaces and atmosphere.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/negative-space/famous/01-mr-turner-2014.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is negative space in film?",
+   "a": "It is a large unoccupied area around or beside the subject that still reads as world: sky, wall, snow, sea. The empty field has weight. The person does not automatically own the frame."
+  },
+  {
+   "q": "Negative Space vs Void",
+   "a": "Negative space is emptiness inside a place. Void erases the place: a figure against black, white, or nothing. Ida's sky is negative space. A body in an unlit nowhere is a void. Both isolate. Only one still has geography."
+  },
+  {
+   "q": "When should I use negative space?",
+   "a": "Use it when absence should act: isolation, waiting, land that does not care. Do not use it as an unlit wall you forgot to dress. Tie the imbalance to pressure in the scene."
+  },
+  {
+   "q": "How do I prompt negative space for AI image or video?",
+   "a": "Place the figure and name the empty field. Example: Vast negative space around [Subject], the figure small, absence as weight, Antonioni emptiness. Say low in frame or far to one side. Forbid extra props in the empty area."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/composition/short-siding",
+   "title": "Short Siding"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/negative-space-042-negative-space-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/negative-space-042-negative-space-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/negative-space/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/negative-space/famous/00-ida-2013.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/negative-space/famous/01-mr-turner-2014.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Negative Space Cinematography: Definition and Examples",
+  "description": "Negative space in negative space cinematography leaves a large, relatively empty area around or beside the subject so absence becomes a mass. The unoccupied f",
+  "og_title": "Negative Space Cinematography: Definition and Examples"
+ }
+}

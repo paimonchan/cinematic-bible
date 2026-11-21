@@ -1,0 +1,148 @@
+{
+ "category": "composition",
+ "slug": "tableau",
+ "path": "/cinematic-techniques/composition/tableau",
+ "title": "Tableau",
+ "aliases": [
+  "tableau vivant",
+  "Frontal ensemble",
+  "Cinematic frieze"
+ ],
+ "definition": "A tableau (tableau vivant, frontal ensemble, or frieze) is a staged composition whose meaning develops inside a relatively fixed frame. Arranged bodies and objects form a living picture, so duration replaces coverage while the camera stays locked or nearly locked.",
+ "narrative": [
+  "Hold the arrangement and the audience reads at their own speed: who stands where, who fails to move, who sneaks a gesture. Stillness makes a tiny action loud.",
+  "Comedy, ceremony, and dread all use that delay. It is the wrong tool when the scene needs chase geography or a close-up of a lie.",
+  "If you cut the tableau to pieces immediately, you shot a master and threw it away. If the arrangement has no readable relationships, you shot decoration.",
+  "Tableau is not automatically centered, but it likes a designed field. Dirty edges can still apply if the living picture is glimpsed from a door."
+ ],
+ "how": [
+  "Block silhouettes, spacing, and sightlines before adding motion. Rehearse separate timings inside the shared frame.",
+  "Use enough depth of field that the intended points stay readable. A locked tripod is the default.",
+  "A slow creep is a different sentence. Prompt: Tableau of [Subject], arranged bodies, a living painting, duration instead of coverage."
+ ],
+ "when": [
+  "Use it for ritual, comic ensembles, processions, and any beat that should be discovered rather than prescribed by cutting. Do not hold a well-dressed but empty arrangement."
+ ],
+ "vs_text": [
+  "Static Locked-Off is the camera lock. Tableau is the staged picture that uses that lock.",
+  "Centered Composition is a common altar for it, not a requirement. Group Shot is a size.",
+  "Tableau is duration plus arrangement. Triangular Composition may be the geometry inside the hold.",
+  "Long Take may travel. A tableau usually stays and lets time do the move."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Master Shot you plan to chop, or a pretty still with no relationships. The tell is a posed group that exists to be pretty, then a cut to close-ups that do all the work.",
+  "The fix is to give each body a job and to let the hold be the coverage."
+ ],
+ "prompt_intro": [
+  "Ask for arrangement and a hold. Tableau of [Subject], arranged bodies, a living painting, duration instead of coverage.",
+  "Name positions (left standing, center seated, right in a doorway) and say camera locked off. For video, add little motion except a planned gesture, no coverage cuts."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition",
+   "blurb": "Control, ritual, comedy, or fate."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off",
+   "blurb": "Trust blocking and duration. Movement would be noise."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Locked wide frontal shot of five museum attendants preparing a display. Each performs a different small task; one repeatedly moves an object that another immediately returns. Clear spacing, readable full-body gestures, dry visual humor, no close-ups or camera motion.",
+ "prompt_video_link": "/ai-video-generator?prompt=Locked+wide+frontal+shot+of+five+museum+attendants+preparing+a+display.+Each+performs+a+different+small+task;+one+repeatedly+moves+an+object+that+another+immediately+returns.+Clear+spacing,+readable+full-body+gestures,+dry+visual+humor,+no+close-ups+or+camera+motion.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Barry Lyndon* holds painterly courts until a glance is an event. *Roy Andersson*'s films park ensembles in still rooms so a small failure is comic and awful.",
+  "*PlayTime* distributes gags across broad, held compositions. *The Color of Pomegranates* arranges people and objects as ritual friezes.",
+  "Grammar of duration, not a freeze."
+ ],
+ "scenes": [
+  {
+   "film": "PlayTime",
+   "year": "1967",
+   "note": "Office and restaurant scenes distribute comedy across broad compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tableau/famous/00-playtime-1967.jpg"
+  },
+  {
+   "film": "The Color of Pomegranates",
+   "year": "1969",
+   "note": "Frontal, ritualized arrangements of people and objects.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/tableau/famous/01-the-color-of-pomegranates-1969.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is tableau in film?",
+   "a": "It is a staged picture whose meaning develops inside a relatively fixed frame. Bodies and objects are arranged. Duration does the work that cutting would otherwise do. A living painting, not a freeze frame."
+  },
+  {
+   "q": "Tableau vs Static Locked-Off",
+   "a": "Static is a camera that does not move. Tableau is an arranged field that uses stillness, usually with a locked camera. You can lock off a messy documentary corner and have static without tableau. You can, rarely, drift across a tableau, but the default is a hold."
+  },
+  {
+   "q": "When should I use tableau?",
+   "a": "Use it for ritual, ensemble comedy, processions, and any scene the audience should read as a whole. Do not use it as a pretty pause in a chase, and do not cut it to bits immediately."
+  },
+  {
+   "q": "How do I prompt tableau for AI image or video?",
+   "a": "Describe the arrangement and the hold. Example: Tableau of [Subject], arranged bodies, a living painting, duration instead of coverage. List positions. For video, specify a locked camera and a long hold with one planned gesture."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/tableau.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/tableau/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/tableau/famous/00-playtime-1967.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/tableau/famous/01-the-color-of-pomegranates-1969.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/022-locked-off-duration-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Tableau Cinematography: Definition and Examples",
+  "description": "A tableau (tableau vivant, frontal ensemble, or frieze) is a staged composition whose meaning develops inside a relatively fixed frame. Arranged bodies and ob",
+  "og_title": "Tableau Cinematography: Definition and Examples"
+ }
+}

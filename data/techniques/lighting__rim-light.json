@@ -1,0 +1,123 @@
+{
+ "category": "lighting",
+ "slug": "rim-light",
+ "path": "/cinematic-techniques/lighting/rim-light",
+ "title": "Rim Light",
+ "aliases": [],
+ "definition": "Rim lighting is a narrow edge of light, usually from a flagged backlight, that separates a subject from the background without opening the face. The highlight sits on brim, hair, and coat; flesh stays mostly dark.",
+ "narrative": [
+  "The shot becomes a graphic: a profile or three-quarter figure drawn with a thread of exposure. You keep just enough flesh to know it is a person, not a paper doll.",
+  "Crime, spy, and night-city work use it so a body reads against wet asphalt or a black wall. It is the wrong tool for a dialogue close-up that needs both eyes.",
+  "If the rim fattens into a cheek slash, you have a kicker . If the whole figure goes empty and the sky is the subject, you have a silhouette ."
+ ],
+ "how": [
+  "Use a small hard source behind the subject, slightly off to one side, with flags or a snoot so the beam only kisses the outline. Keep it out of the lens unless you want veil.",
+  "Color is often white or slightly cool against a warmer dim key, or warm against night blue. Do not wrap to the front plane of the face.",
+  "Prompt: Photographic backlight on [Subject] from behind, a thin natural highlight on hat brim, hair, and coat edge, faces staying dark. Not a neon outline."
+ ],
+ "when": [
+  "Use it for a graphic night figure, a spy on a roof, a coat against a black street. Do not use it when the audience must read a mouth for a line."
+ ],
+ "vs_text": [
+  "Backlight is the broader rear direction; rim is the thin result. Kicker hits cheek, jaw, or shoulder as a hard side-back accent with more flesh.",
+  "Hair light lights only the hair from above-behind. Silhouette removes the edge highlight and exposes for the ground instead."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a neon outline or a full silhouette . The tell is a glowing closed stroke around the body, or no highlight at all.",
+  "Fix it by attaching a thin highlight to hair and cloth only, from a real rear source."
+ ],
+ "prompt_intro": [
+  "Forbid the cartoon stroke. Use: \"Photographic backlight on [Subject] from behind, a thin natural highlight on hat brim, hair, and coat edge, faces staying dark.",
+  "\" Name one rear lamp. Keep skin exposure low."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/kicker",
+   "title": "Kicker",
+   "blurb": "Add a slice of glamour or menace on the far side."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Photographic backlight on [Subject] from behind, a thin natural highlight on hat brim, hair, and coat edge, faces staying dark. Not a neon outline.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Photographic+backlight+on+[Subject]+from+behind,+a+thin+natural+highlight+on+hat+brim,+hair,+and+coat+edge,+faces+staying+dark.+Not+a+neon+outline.",
+ "in_film_text": [
+  "*Blade Runner* rims figures in smoky interiors so coats and hair hold against black. *Skyfall* uses thin natural rims on night exteriors, faces kept dark, outlines readable.",
+  "Those are edges from sources, not stickers."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is rim light in film?",
+   "a": "A narrow edge of light that separates the subject from the background. The face stays dark; brim, hair, and cloth catch the highlight."
+  },
+  {
+   "q": "Rim light vs kicker",
+   "a": "A rim traces the outline. A kicker is a harder side-back slash on jaw, cheek, or shoulder, with more flesh in the accent."
+  },
+  {
+   "q": "When should I use rim light?",
+   "a": "Use it when shape matters more than expression, and a dark figure must still unstick from a dark ground."
+  },
+  {
+   "q": "How do I prompt rim light for AI image or video?",
+   "a": "Specify a thin natural highlight on hair and coat from behind, face remaining dark, no neon outline. Name the rear source."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/kicker",
+   "title": "Kicker"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rim-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rim-light/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Rim Lighting: Definition and Examples",
+  "description": "Rim lighting is a narrow edge of light, usually from a flagged backlight, that separates a subject from the background without opening the face. The highlight",
+  "og_title": "Rim Lighting: Definition and Examples"
+ }
+}

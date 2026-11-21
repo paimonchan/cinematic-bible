@@ -1,0 +1,125 @@
+{
+ "category": "color",
+ "slug": "teal-orange",
+ "path": "/cinematic-techniques/color/teal-orange",
+ "title": "Teal and Orange",
+ "aliases": [],
+ "definition": "A teal and orange color grade pushes shadows and often skies toward cyan-teal while keeping skin and warm sources in the orange half of the wheel. It is a complementary split with faces protected, not a silver-retention process and not a general cool wash.",
+ "narrative": [
+  "Skin stays peach or tan. Asphalt, night air, and foliage slide toward teal.",
+  "Explosions, practicals, and desert sand sit on the orange side. The split is why contemporary studio action reads as punchy: complementary colors vibrate, and the audience still finds a face.",
+  "It is the wrong tool when the world should be drained, metallic, and merciless. That is Bleach Bypass , which crushes chroma and raises contrast instead of parking hues on a complementary axis.",
+  "It is also the wrong tool if you wanted an overall honey interior ( Warm Amber ) or a steel institution ( Cool Blue ). Taste is the limiter; the split becomes a cliche when every exterior night is the same teal wall."
+ ],
+ "how": [
+  "Grade shadows and non-skin midtones toward cyan-teal. Isolate skin so it remains warm; push highlights and practicals toward amber or orange if the scene supports it.",
+  "Do not paint half a face teal and half orange unless two sources actually do that. Contrast can be healthy, but this is hue geometry, not silver.",
+  "Prompt: Teal-and-orange grade on [Subject], skin staying warm, shadows and skies pushed cyan, complementary split."
+ ],
+ "when": [
+  "Use it when you want contemporary studio punch: a night street with warm skin against cyan air. Do not use it on a war or crime world that should feel silver and exhausted, and do not teal every shadow by default."
+ ],
+ "vs_text": [
+  "Bleach Bypass desaturates and densifies; it does not park skin on orange against teal air. Split Toning is the general tool (any highlight hue versus any shadow hue).",
+  "Teal-orange is one popular complementary instance, usually with skin isolation. Warm Amber is an overall warm world.",
+  "Blockbuster Gloss is a broader finish that often includes this split."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bleach Bypass (drained, contrasty, metallic) or a full Cool Blue wash that turns faces cyan. The tell is grey-green skin, or no orange left in highlights.",
+  "Fix: warm skin, cyan shadows and skies, complementary split, faces readable."
+ ],
+ "prompt_intro": [
+  "Protect skin, then split the rest. Teal-and-orange grade on [Subject], skin staying warm, shadows and skies pushed cyan, complementary split.",
+  "Name a warm practical if one exists. Do not write bleach-bypass, silver retention, or overall blue."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/blockbuster-gloss",
+   "title": "Blockbuster Gloss",
+   "blurb": "The shot must play on a billboard."
+  },
+  {
+   "path": "/cinematic-techniques/color/warm-amber",
+   "title": "Warm Amber",
+   "blurb": "Home, memory, or invitation."
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass",
+   "blurb": "War, crime, or a world without mercy."
+  }
+ ],
+ "prompt_example": "Teal-and-orange grade on [Subject], skin staying warm, shadows and skies pushed cyan, blockbuster complementary split.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Teal-and-orange+grade+on+[Subject],+skin+staying+warm,+shadows+and+skies+pushed+cyan,+blockbuster+complementary+split.",
+ "in_film_text": [
+  "*Transformers-era Hollywood* made the complementary split a default for studio action. *Mad Max: Fury Road* runs a harsher cousin: fire and chrome-orange against cyan-teal desert air.",
+  "Use the hue geometry, not a copied still of a truck."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is teal and orange in film?",
+   "a": "It is a color grade that parks shadows and skies toward teal or cyan while keeping skin and warm sources orange. Faces stay human; the world splits on a complementary axis."
+  },
+  {
+   "q": "Teal and Orange vs Bleach Bypass",
+   "a": "Teal-orange is a hue split with protected warm skin. Bleach bypass retains silver, raises contrast, and drains color into a metallic, grainy image. One is complementary grading. The other is density and desaturation."
+  },
+  {
+   "q": "When should I use teal and orange?",
+   "a": "Use it for contemporary studio punch when warm skin should sit against cool air. Skip it for merciless silver worlds, overall amber homes, and any grade that would turn faces teal."
+  },
+  {
+   "q": "How do I prompt teal and orange for AI image or video?",
+   "a": "Write: Teal-and-orange grade on [Subject], skin staying warm, shadows and skies pushed cyan, complementary split. Forbid bleach-bypass grit and a full blue wash."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/blockbuster-gloss",
+   "title": "Blockbuster Gloss"
+  },
+  {
+   "path": "/cinematic-techniques/color/warm-amber",
+   "title": "Warm Amber"
+  },
+  {
+   "path": "/cinematic-techniques/color/bleach-bypass",
+   "title": "Bleach Bypass"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/teal-orange.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/teal-orange/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Teal And Orange Color Grade: Definition and Examples",
+  "description": "A teal and orange color grade pushes shadows and often skies toward cyan-teal while keeping skin and warm sources in the orange half of the wheel. It is a com",
+  "og_title": "Teal And Orange Color Grade: Definition and Examples"
+ }
+}

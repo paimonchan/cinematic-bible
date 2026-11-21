@@ -1,0 +1,148 @@
+{
+ "category": "camera-angles",
+ "slug": "high-angle",
+ "path": "/cinematic-techniques/camera-angles/high-angle",
+ "title": "High Angle",
+ "aliases": [
+  "High angle shot",
+  "Plongée",
+  "Elevated observation"
+ ],
+ "definition": "A high-angle shot looks downward at the subject from above eye level, an oblique pitch rather than a straight drop. More floor enters the frame, the figure occupies less of the rectangle, and the viewpoint reads as observation from above.",
+ "narrative": [
+  "Height plus downward tilt is what assigns the smaller rank. A high angle can be pity, surveillance, or a clinical map of who can reach the door.",
+  "The face should still be a face: you see the crown and the shoulders, not only a scalp. Paths and distances that Eye Level would hide become readable because the floor is a diagram with walls still receding.",
+  "It is the wrong tool when you need a true plan view. If the tabletop must be a rectangle and bodies become pieces, you wanted Overhead Top-Down or a steep Bird's-Eye View .",
+  "It is also the wrong tool for a power confrontation; looking down on the boss fights the line."
+ ],
+ "how": [
+  "Raise the camera above the subject's eyes and pitch it down. Typical working range is a step-stool to a short ladder, 20 to 45 degrees of tilt, subject still recognizable through costume and contrast.",
+  "Top-light and ceiling practicals become the key more often, because you are now closer to the lights that hang. Keep roll level; a canted high angle is two techniques at once.",
+  "Prompt: high-angle shot looking down, figure diminished, more floor than sky, not top-down."
+ ],
+ "when": [
+  "Use it for vulnerability, surveillance, or a map of a room that eye-level cannot draw. Concrete beat: a lone figure on a station platform, camera above the lamps, suitcase readable on the boards.",
+  "Do not use a high oblique when the shot must be strictly top-down."
+ ],
+ "vs_text": [
+  "Eye Level stays on the sightline and assigns no rank. Bird's-Eye View looks steeply or straight down from a great height until people are a map.",
+  "Overhead Top-Down is 90 degrees, a flat-lay or room plan. Low Angle is the opposing pitch.",
+  "Crane Over is the move that can arrive at a high or overhead view."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bird's-Eye View or Overhead Top-Down : the model snaps to a drone plan. Tell: tops of heads only, table as a perfect rectangle, no face.",
+  "Fix: looking down 30 degrees, eyes and mouth still readable, walls receding. The other failure is a raised camera that stays level, which is a high vantage, not a high angle."
+ ],
+ "prompt_intro": [
+  "Name the look-down, not only camera up high. Quote: High-angle shot looking down on [Subject], the figure diminished, architecture or sky weighing on them.",
+  "Add: oblique angle, face still readable, more floor than ceiling, horizon not level to the eyes. Forbid 90-degree top-down unless you actually want Overhead Top-Down ."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle",
+   "blurb": "Power, monument, or intimidation."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "High oblique view of a lone cleaner crossing a vast empty railway hall after midnight. The architecture and floor pattern dominate. The cleaner pauses at a distant sound. Fixed elevated viewpoint, no drone swoop or zoom.",
+ "prompt_video_link": "/ai-video-generator?prompt=High+oblique+view+of+a+lone+cleaner+crossing+a+vast+empty+railway+hall+after+midnight.+The+architecture+and+floor+pattern+dominate.+The+cleaner+pauses+at+a+distant+sound.+Fixed+elevated+viewpoint,+no+drone+swoop+or+zoom.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Psycho* uses a steep high view on the stairway so Arbogast is placed inside the house's geometry before the attack. *The Shawshank Redemption* uses high views of the prison so human scale sits inside the walls.",
+  "*Citizen Kane* and *Prisoners* both look down when a person should feel watched or reduced. Borrow the downward pitch and the readable floor, not a poster."
+ ],
+ "scenes": [
+  {
+   "film": "Psycho",
+   "year": "1960",
+   "note": "The overhead view during Arbogast’s stairway encounter.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/high-angle/famous/00-psycho-1960.jpg"
+  },
+  {
+   "film": "The Shawshank Redemption",
+   "year": "1994",
+   "note": "High views establish the prison and its constrained human scale.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/high-angle/famous/01-the-shawshank-redemption-1994.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a high angle in film?",
+   "a": "A high-angle shot looks down at the subject from above eye level. The pitch is oblique, so you still read a person, only smaller in their space."
+  },
+  {
+   "q": "High angle vs bird's-eye view",
+   "a": "A high angle is a downward look that keeps the face and the room in perspective. A bird's-eye view is much higher and steeper, often nearly straight down, until life reads as a map."
+  },
+  {
+   "q": "When should I use a high angle?",
+   "a": "Use it when someone is vulnerable, watched, or when the floor plan of a room matters more than a power face. Do not use it as a default dramatic portrait."
+  },
+  {
+   "q": "How do I prompt a high angle for AI image or video?",
+   "a": "Write: High-angle shot looking down on [Subject], figure diminished, more floor than ceiling, face still readable, not top-down. Name an approximate tilt if the model keeps flattening the room."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/low-angle",
+   "title": "Low Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/high-angle-044-high-angle-vulnerability-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/high-angle.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/high-angle/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/high-angle/famous/00-psycho-1960.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/high-angle/famous/01-the-shawshank-redemption-1994.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "High Angle Shot: Definition and Examples",
+  "description": "A high-angle shot looks downward at the subject from above eye level, an oblique pitch rather than a straight drop. More floor enters the frame, the figure oc",
+  "og_title": "High Angle Shot: Definition and Examples"
+ }
+}

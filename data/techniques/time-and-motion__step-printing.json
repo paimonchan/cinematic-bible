@@ -1,0 +1,145 @@
+{
+ "category": "time-and-motion",
+ "slug": "step-printing",
+ "path": "/cinematic-techniques/time-and-motion/step-printing",
+ "title": "Step Printing",
+ "aliases": [
+  "Repeated-frame motion",
+  "Wong Kar-wai motion texture"
+ ],
+ "definition": "Step printing repeats or omits frames optically or digitally so motion advances in visible temporal steps. Combined with low-rate capture and long exposures, each frame smears internally while the sequence stutters forward, a texture of delay rather than clean high-frame-rate slow motion.",
+ "narrative": [
+  "Use it for longing that cannot move at normal speed: a walk through rain, a pursuit that feels remembered, a figure isolated from a city's rush. The smear belongs inside the frame.",
+  "The step belongs between frames. Together they make memory feel unstable without a digital glitch overlay.",
+  "It is the wrong tool for a readable impact study, a fight that must stay mechanical, or anxiety that should skip like a damaged mind. Those are slow motion and stutter.",
+  "Do not interpolate the cadence away. If the walk becomes silk, you left the technique."
+ ],
+ "how": [
+  "Shoot or generate a low temporal sample (often well below 24 fps) with enough shutter time for motion blur, then duplicate frames to the delivery rate. Test the cadence.",
+  "Keep practical lights saturated and the lonely figure more readable than the crowd. Prompt: Step-printed motion of [Subject], frames duplicated, stuttering lyric delay, long-exposure smear inside each frame."
+ ],
+ "when": [
+  "Use it on a rain walk or a night counter where one person should separate from the city's rush. Do not use it when you need clean 120 fps anatomy of a hit."
+ ],
+ "vs_text": [
+  "Step printing is not silk Slow Motion , which samples densely and interpolates smoothly. It is not Stutter / Stop-Stutter , which drops or repeats frames as anxious rhythm without requiring long-exposure smear.",
+  "Motion Blur can exist at normal cadence. Stop Motion builds poses by hand between exposures rather than reprinting live action."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Slow Motion . The tell is clean high-frame-rate motion with no step and no smear, or a datamosh overlay.",
+  "Fix: specify low-rate capture, long shutter, duplicated frames, and a cadence you can count."
+ ],
+ "prompt_intro": [
+  "Ask for duplicated frames and in-frame smear, not 120 fps. Still: a readable figure with strongly smeared passersby, long-exposure street texture.",
+  "Video: Step-printed slow motion of [Subject], stuttering duplicated frames, lyrical delay rather than smooth slow-mo. No generic glitch, no interpolated in-betweens."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/stutter",
+   "title": "Stutter / Stop-Stutter",
+   "blurb": "The mind skips."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  }
+ ],
+ "prompt_example": "A lonely man stands at a night food counter while pedestrians stream past as smeared, stuttering shapes. His small movements remain readable. Long-exposure motion texture with deliberate repeated-frame cadence, saturated practical lights, no clean high-frame-rate slow motion. Apply the cadence in post from a controlled base clip.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+lonely+man+stands+at+a+night+food+counter+while+pedestrians+stream+past+as+smeared,+stuttering+shapes.+His+small+movements+remain+readable.+Long-exposure+motion+texture+with+deliberate+repeated-frame+cadence,+saturated+practical+lights,+no+clean+high-frame-rate+slow+motion.+Apply+the+cadence+in+post+from+a+controlled+base+clip.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Chungking Express* gives crowded street movement a blurred, stuttering temporal texture. *Fallen Angels* uses irregular urban motion and smear as a lonely gait.",
+  "*In the Mood for Love* is often remembered as slow romance. Much of that delay is step-printed texture rather than overcranked silk."
+ ],
+ "scenes": [
+  {
+   "film": "Chungking Express",
+   "year": "1994",
+   "note": "Crowded street movement and pursuit have a blurred, stuttering temporal texture.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/step-printing/famous/00-chungking-express-1994.jpg"
+  },
+  {
+   "film": "Fallen Angels",
+   "year": "1995",
+   "note": "Urban passages use expressive irregular motion and blur.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/step-printing/famous/01-fallen-angels-1995.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Step Printing in film?",
+   "a": "Step printing repeats or skips frames, often after low-rate long-exposure capture, so motion smears inside frames and advances in steps."
+  },
+  {
+   "q": "Step Printing vs Slow Motion",
+   "a": "Slow motion is dense temporal sampling played slowly and smoothly. Step printing is a stepped, smeared cadence made by reprinting frames."
+  },
+  {
+   "q": "When should I use Step Printing?",
+   "a": "When a walk, a pursuit, or a night street should feel like delayed memory rather than inspected physics."
+  },
+  {
+   "q": "How do I prompt Step Printing for AI image or video?",
+   "a": "Write duplicated frames, stuttering lyric delay, and long-exposure smear. Forbid smooth 120 fps slow motion and generic digital glitches."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/stutter",
+   "title": "Stutter / Stop-Stutter"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/step-printing-083-step-printing-and-smeared-motion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/step-printing.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/step-printing/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/step-printing/famous/00-chungking-express-1994.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/step-printing/famous/01-fallen-angels-1995.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/083-step-printing-and-smeared-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/086-short-shutter-staccato-action-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Step Printing: Definition and Examples",
+  "description": "Step printing repeats or omits frames optically or digitally so motion advances in visible temporal steps. Combined with low-rate capture and long exposures, ",
+  "og_title": "Step Printing: Definition and Examples"
+ }
+}

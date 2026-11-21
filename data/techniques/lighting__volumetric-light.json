@@ -1,0 +1,128 @@
+{
+ "category": "lighting",
+ "slug": "volumetric-light",
+ "path": "/cinematic-techniques/lighting/volumetric-light",
+ "title": "Volumetric Light",
+ "aliases": [
+  "god rays",
+  "crepuscular rays"
+ ],
+ "definition": "Volumetric lighting makes beams visible through haze, fog, dust, smoke, or other particles, so the air photographs as well as the subject. Also called god rays or crepuscular rays when the shafts are distinct.",
+ "narrative": [
+  "Air has to be photographed. A cathedral, a forest, a smoky archive: the beam is architecture.",
+  "The source implies a world outside the frame. Without particles you only see where the light lands, not the path it took.",
+  "It is the wrong tool in clean air if you still want shafts, or when haze is so thick that every depth plane flattens. Disconnected glowing stripes with no lamp are not volumetric light.",
+  "They are stickers."
+ ],
+ "how": [
+  "You need a directional source (often hard, slightly back or high) and a scattering medium: haze, dust, rain, smoke. The camera usually sees some of the beam angle, which is why backlight helps.",
+  "Color follows the source: warm sun, cool window, searchlight white. Limit haze so foreground and background still separate.",
+  "Prompt: Volumetric rays through haze around [Subject], visible beams, dust in the shaft, cathedral or forest light as architecture."
+ ],
+ "when": [
+  "Use it when the air is part of the picture, a smoky interior, a forest morning, a searchlight. Do not add floating stripes with no source and no medium."
+ ],
+ "vs_text": [
+  "Backlight is the direction that often reveals volume. Atmospheric haze is the medium.",
+  "Dappled light patterns surfaces; volume patterns the air. Epiphany may use a sudden shaft, but epiphany is a change timed to understanding.",
+  "Silhouette can sit inside a bright shaft if the figure stays dark."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a backlight rim with no air, or painted god-ray stickers. The tell is stripes that ignore the lamp and the body.",
+  "Fix it by adding a scattering medium and a real rear or high source, then letting the body interrupt the beam."
+ ],
+ "prompt_intro": [
+  "Name source plus medium. \" Attach every beam to a window, sun, or searchlight.",
+  "Forbid disconnected glowing stripes."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Volumetric god rays through haze around [Subject], visible beams, dust in the shaft, cathedral or forest light as architecture.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Volumetric+god+rays+through+haze+around+[Subject],+visible+beams,+dust+in+the+shaft,+cathedral+or+forest+light+as+architecture.",
+ "in_film_text": [
+  "*Blade Runner 2049* builds interiors where dust and haze make shafts physical. *The Tree of Life* lets forest and interior sun become visible architecture.",
+  "*Blade Runner* (1982) searchlights through smoke are the same physics."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is volumetric light in film?",
+   "a": "Beams made visible by haze, fog, dust, smoke, or particles. You photograph the path of the light, not only where it lands."
+  },
+  {
+   "q": "Volumetric light vs backlight",
+   "a": "Backlight is the direction from behind. Volumetric light is the beam made visible in a medium. Backlight often helps you see that beam."
+  },
+  {
+   "q": "When should I use volumetric light?",
+   "a": "Use it when air, dust, or smoke should be visible architecture. Skip it in clean air, or when haze would flatten every plane."
+  },
+  {
+   "q": "How do I prompt volumetric light for AI image or video?",
+   "a": "Specify a real source and a scattering medium, visible beams, dust in the shaft. The body can interrupt the beam. No orphan glowing stripes."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/volumetric-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/volumetric-light/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Volumetric Lighting: Definition and Examples",
+  "description": "Volumetric lighting makes beams visible through haze, fog, dust, smoke, or other particles, so the air photographs as well as the subject. Also called god ray",
+  "og_title": "Volumetric Lighting: Definition and Examples"
+ }
+}

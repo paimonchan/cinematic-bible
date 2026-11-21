@@ -1,0 +1,122 @@
+{
+ "category": "framing",
+ "slug": "group-shot",
+ "path": "/cinematic-techniques/framing/group-shot",
+ "title": "Group Shot",
+ "aliases": [],
+ "definition": "A group shot frames a small ensemble as a relational unit, such as a family, a crew, or a jury. Position, height, and light say who belongs and who dominates.",
+ "narrative": [
+  "A group shot is not a crowd still. It is a unit: people who share a table, a job, a crime, a bloodline.",
+  "The audience should be able to rank them at a glance: who sits, who stands, who is brightest, who is at the edge. It is the wrong tool when the politics are only two or three principals, or when you needed a master of action rather than a portrait of the unit.",
+  "Lighting everyone the same makes a yearbook. Let one face own the key, or let depth split generations."
+ ],
+ "how": [
+  "Stage in layers: seated foreground, standing mid, a doorway back. Who is highest, central, nearest, brightest.",
+  "A slightly wider lens (35mm to 50mm) holds the unit without turning them into ants; go longer if you want compression to stack them. Prompt: Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light."
+ ],
+ "when": [
+  "Use it for a family, a crew, a jury: the unit as the subject. Do not light every face equally if someone owns the room, and do not use a group shot when the beat has become a two-person fight."
+ ],
+ "vs_text": [
+  "A Three-Shot is specifically three principals. A Master Shot covers the complete action; a group shot may be that master, or it may be a posed unit inside a larger scene.",
+  "A Two-Shot is a pair. Group means the ensemble is the relation, usually more than three, still small enough to read as people rather than a mob."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Three-Shot labeled group, or a Master Shot so wide the faces die. The tell is three people, or a mob with no rank.",
+  "Fix: a small ensemble, readable faces, one person owning position or key."
+ ],
+ "prompt_intro": [
+  "Name the unit and the owner. Example: Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light.",
+  "Specify count (five at a table, a crew of six) and who is brightest or highest. For video, a small shift in who stands can re-rank the group without a cut."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot",
+   "blurb": "A trio has politics."
+  },
+  {
+   "path": "/cinematic-techniques/framing/master-shot",
+   "title": "Master Shot",
+   "blurb": "Protect the scene. You can always go tighter."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Group+shot+containing+[Subject]+among+several+figures,+ensemble+blocking,+who+owns+the+frame+by+position+and+light.",
+ "in_film_text": [
+  "*The Godfather* stages families and crews so rank is seating, light, and who gets the center. *Parasite* uses household groupings the same way: who serves, who sits, who stands in a doorway.",
+  "Grammar: the unit, ranked."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Group Shot in film?",
+   "a": "A group shot frames a small ensemble as one relational unit so belonging and dominance read through blocking and light. It is more than a trio, still small enough that people remain individuals."
+  },
+  {
+   "q": "Group Shot vs Three-Shot",
+   "a": "A three-shot is three principals and their triangle. A group shot is a larger unit: family, crew, jury. If you only have three named people, write three-shot. If the unit is the household or the crew, write group."
+  },
+  {
+   "q": "When should I use Group Shot?",
+   "a": "Use it when the ensemble is the subject and rank should be visible. Do not use it for a pair or a trio, and do not flatten everyone with equal light."
+  },
+  {
+   "q": "How do I prompt Group Shot for AI image or video?",
+   "a": "Write Group shot containing [Subject] among several figures, ensemble blocking, who owns the frame by position and light. Give a head count and name the dominant body."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/master-shot",
+   "title": "Master Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/group-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/group-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Group Shot Cinematography: Definition and Examples",
+  "description": "A group shot frames a small ensemble as a relational unit, such as a family, a crew, or a jury. Position, height, and light say who belongs and who dominates.",
+  "og_title": "Group Shot Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "category": "effects",
+ "slug": "forced-perspective",
+ "path": "/cinematic-techniques/effects/forced-perspective",
+ "title": "Forced Perspective",
+ "aliases": [
+  "Apparent size manipulation",
+  "Perspective trick"
+ ],
+ "definition": "Forced perspective uses camera position, subject distance, and set geometry to alter apparent size or distance, and the lie exists only from the taking viewpoint. Bodies, furniture, and eyelines must agree or the scale collapses.",
+ "narrative": [
+  "A small adult sits at a table with a full-sized host. The table is built in two scales.",
+  "From one locked lens they share a meal. Move off the axis and the join shows.",
+  "The photograph looks ordinary. The measurements are not.",
+  "Use it to change size without a digital shrink: a hobbit beside a man, a grown actor in a giant childhood kitchen, a miniature city aligned with a live foreground. Fantasy stays inside a photograph.",
+  "It is the wrong tool for a free-moving camera unless the geometry is motion-controlled to match. It is also the wrong tool when you actually built a miniature of the whole world (that is diorama) or when you faked miniature scale with a tilted plane of focus (that is tilt-shift)."
+ ],
+ "how": [
+  "Choose the viewing position first. Place the small performer farther from camera, or the large one nearer, and scale the set pieces they touch.",
+  "Match eyelines and ground contact. Light both distances as one space.",
+  "Lock the camera, or move only on a path that preserves alignment. Prompt: in-camera scale by placement, shared table or floor, coherent eyelines, not a digital resize."
+ ],
+ "when": [
+  "A tiny adult guest and a normal host at one rustic table, locked camera, feet and hands sharing scaled furniture. Do not orbit the pair.",
+  "A new angle will break the alignment."
+ ],
+ "vs_text": [
+  "Diorama photographs a physical model standing in for a large world. Forced perspective usually uses real people at different distances.",
+  "Tilt-Shift fakes toy scale with a thin focus plane on a real landscape. Deep Focus often supports forced perspective so both scales stay sharp.",
+  "Duplication copies a person. Forced perspective copies a size relationship."
+ ],
+ "mistakes": [
+  "Wrong cousin: tilt-shift miniature look, or a person digitally scaled with wrong contact shadows. Tell: feet hover, eyelines miss, blur betrays true distance, or the camera freely orbits.",
+  "Fix: one axis, scaled contact, matched light, deep enough focus to sell both sizes."
+ ],
+ "prompt_intro": [
+  "Describe the viewpoint lie, not a shrink filter. Example: Forced perspective with [Subject], scale altered by camera placement and scaled furniture, giant or miniature in camera, locked viewpoint, matching eyelines, not a digital resize."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/tilt-shift",
+   "title": "Tilt-Shift",
+   "blurb": "Make a city a model, or slice focus through a crowd."
+  },
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus",
+   "blurb": "Let the audience find the story in the whole room."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "From one locked camera, a tiny adult guest sits beside a normal-sized host at a rustic table. Design the table and seating in separate scaled sections so their eyelines meet correctly. Stable hands, feet and contact shadows; no shrinking animation or distorted anatomy.",
+ "prompt_video_link": "/ai-video-generator?prompt=From+one+locked+camera,+a+tiny+adult+guest+sits+beside+a+normal-sized+host+at+a+rustic+table.+Design+the+table+and+seating+in+separate+scaled+sections+so+their+eyelines+meet+correctly.+Stable+hands,+feet+and+contact+shadows;+no+shrinking+animation+or+distorted+anatomy.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Lord of the Rings: The Fellowship of the Ring* seats humans and hobbits in shared compositions by distance and scaled props. *Eternal Sunshine of the Spotless Mind* puts Joel child-sized inside enlarged rooms.",
+  "Those are viewpoint constructions, not frames to duplicate."
+ ],
+ "scenes": [
+  {
+   "film": "The Lord of the Rings: The Fellowship of the Ring",
+   "year": "2001",
+   "note": "Human and hobbit scale relationships in shared compositions.",
+   "image": ""
+  },
+  {
+   "film": "Eternal Sunshine of the Spotless Mind",
+   "year": "2004",
+   "note": "Joel appears child-sized inside enlarged childhood environments.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is forced perspective in film?",
+   "a": "A viewpoint trick: distance, staging, and set scale make people or objects look larger or smaller than they are. It holds from the taking camera, not from every angle."
+  },
+  {
+   "q": "Forced perspective vs tilt-shift",
+   "a": "Forced perspective changes apparent size with geometry. Tilt-shift tilts the focus plane so a real scene looks like a toy. One lies about scale with placement. The other lies with focus."
+  },
+  {
+   "q": "When should I use forced perspective?",
+   "a": "When two scales must share one photograph without a digital shrink. Do not use it if the camera must roam off the designed axis."
+  },
+  {
+   "q": "How do I prompt forced perspective for AI image or video?",
+   "a": "Specify locked camera, two scales, shared furniture or ground, matching eyelines and contact shadows. Forbid free camera moves and simple resize."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/tilt-shift",
+   "title": "Tilt-Shift"
+  },
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/143-forced-perspective-and-scale-illusion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/forced-perspective-143-forced-perspective-and-scale-illusion-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/forced-perspective.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/forced-perspective/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/062-miniature-look-selective-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/143-forced-perspective-and-scale-illusion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Forced Perspective: Definition and Examples",
+  "description": "Forced perspective uses camera position, subject distance, and set geometry to alter apparent size or distance, and the lie exists only from the taking viewpo",
+  "og_title": "Forced Perspective: Definition and Examples"
+ }
+}

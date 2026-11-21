@@ -1,0 +1,127 @@
+{
+ "category": "editing",
+ "slug": "match-split",
+ "path": "/cinematic-techniques/editing/match-split",
+ "title": "Match Split",
+ "aliases": [],
+ "definition": "A match split continues a graphic line or motion across a divide, so one contour belongs to two worlds at once. One side of the join is a pane or half-frame; the other is its partner; the shared edge, horizon, or gesture is the match.",
+ "narrative": [
+  "A table edge runs from a 1960s kitchen into a present-day diner. A face is halved: left is the party you imagined, right is the party you got.",
+  "One line, two worlds. Use it when a split should feel like one organism rather than two televisions.",
+  "It is the wrong tool when the panes have no shared contour and are only simultaneous: that is ordinary Split Screen . It is also the wrong tool when you cut from one full frame to another rhyming full frame: that is a Match Cut or Graphic Match .",
+  "The divide is not a scratch. It is a designed seam that the eye can follow."
+ ],
+ "how": [
+  "Compose both halves so a line, eyeline, horizon, or motion vector continues across the boundary. Match scale of heads if two versions of one person share a couch.",
+  "Keep lighting motivated per world unless the gag is that light also matches. Prompt: match split of [Subject], a graphic divide that continues a line or motion into another space."
+ ],
+ "when": [
+  "Use it for twins, double lives, expectation versus reality, a road that is two times of day. Do not use it if the two spaces should not touch graphically.",
+  "If you need a phone call with frankly separate rooms, a clean split is enough."
+ ],
+ "vs_text": [
+  "Split Screen co-presents; match split is a split whose form rhymes or continues. A Match Cut replaces one full image with another.",
+  "Frame within Frame is a window in the set. Graphic Match happens across a hard cut in time, not across a simultaneous seam."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a generic Split Screen with unmatched eyelines, or a Match Cut in sequence. The tell: two stacked clips with no shared line, or a cut instead of a co-present seam.",
+  "The fix: design the divide, continue one contour, hold both worlds at once."
+ ],
+ "prompt_intro": [
+  "Match split of [Subject], a graphic divide that continues a line or motion into another space. Name the shared contour (horizon, table, eyeline), what each half contains, and that both are simultaneous.",
+  "For video, two plates, one continued line, a stable boundary. No morph across the seam."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen",
+   "blurb": "Two rooms, one moment."
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match",
+   "blurb": "Form carries you across time."
+  }
+ ],
+ "prompt_example": "Match split of [Subject], a graphic divide that continues a line or motion into another space.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Match+split+of+[Subject],+a+graphic+divide+that+continues+a+line+or+motion+into+another+space.",
+ "in_film_text": [
+  "*The Parent Trap* seats two versions of one girl in a shared graphic so the split is a relationship. *(500) Days of Summer* divides a party into expectation and reality along a readable seam.",
+  "Use the continued line, not the plot."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Match Split in film?",
+   "a": "A match split is a divided frame where a line, motion, or contour continues from one world into the other. Both sides of the join are visible together and graphically related."
+  },
+  {
+   "q": "Match Split vs Split Screen",
+   "a": "Split screen shows two fields at once. Match split is a split that rhymes or continues a line across the seam. All match splits are splits; not all splits match."
+  },
+  {
+   "q": "When should I use Match Split?",
+   "a": "Use it when one contour should belong to two worlds at the same time. Do not use it for a simple phone-call panel with no shared geometry."
+  },
+  {
+   "q": "How do I prompt Match Split for AI image or video?",
+   "a": "Name the continued line and both halves. Example: Match split of [Subject], a graphic divide that continues a line or motion into another space. Simultaneous panes, no morph."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  },
+  {
+   "path": "/cinematic-techniques/editing/split-screen",
+   "title": "Split Screen"
+  },
+  {
+   "path": "/cinematic-techniques/editing/graphic-match",
+   "title": "Graphic Match"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/05-match-split-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/match-split-05-match-split-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/match-split.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/match-split/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/05-match-split-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/099-graphic-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/120-simultaneous-split-screen-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Match Split: Definition and Examples",
+  "description": "A match split continues a graphic line or motion across a divide, so one contour belongs to two worlds at once. One side of the join is a pane or half-frame; ",
+  "og_title": "Match Split: Definition and Examples"
+ }
+}

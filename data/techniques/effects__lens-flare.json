@@ -1,0 +1,149 @@
+{
+ "category": "effects",
+ "slug": "lens-flare",
+ "path": "/cinematic-techniques/effects/lens-flare",
+ "title": "Lens Flare",
+ "aliases": [
+  "veiling flare",
+  "ghost flare",
+  "anamorphic streak",
+  "rainbow flare",
+  "Veiling glare",
+  "Light striking the lens"
+ ],
+ "definition": "Lens flare in lens flare cinematography is stray light scattered by glass, coatings, and barrel walls, producing ghosts, streaks, or veiling glare instead of a clean image. The artifacts live in the taking optic, so they track the source angle and dim when a body occludes the lamp.",
+ "narrative": [
+  "When a hard source sits near or inside the frame, the camera admits it cannot contain the light. Contrast falls.",
+  "A ghost of the iris repeats across the field. The sun, a hangar opening, or a bare practical becomes a force the glass is failing to image.",
+  "Use it when the observer is overwhelmed: encounter lights, headlights, a door onto daylight. The audience should feel the camera struggling to see, not a sticker riding the grade.",
+  "It is the wrong tool when no source can explain the artifact. If blocking the lamp does not change the flare, you have an overlay, not an optic."
+ ],
+ "how": [
+  "Place a small, hard source (sun, HMI, bare bulb) just off axis or in frame. Uncoated or vintage glass scatters more.",
+  "A dirty or filtered front element veils the whole field. Spherical lenses print circular ghosts that take the iris shape when you stop down.",
+  "For composites, parent flare position and intensity to the source and cut it when something crosses the beam. Prompt the source, its angle to the glass, and whether the result is veiling, ghosts, or both."
+ ],
+ "when": [
+  "A rescue worker opens a hangar onto daylight. The frame whites and veils, then clears as her body blocks the sun.",
+  "Do not drop a rainbow streak on a night interior with no lamp in the lens."
+ ],
+ "vs_text": [
+  "Anamorphic Flare is a horizontal streak from cylindrical anamorphic elements, not general scatter. Halation is a warm bloom on the emulsion around a highlight, not light bouncing inside the lens.",
+  "Light Leak is unfiltered light hitting film or sensor from a body gap, usually from the frame edge, not from a pictured source."
+ ],
+ "mistakes": [
+  "Wrong cousin: a grade overlay or an anamorphic streak pack with no lamp. Tell: the flare does not move or dim when the source is blocked, and it ignores occlusions.",
+  "Fix: put a real source in or near frame and parent the artifact to it."
+ ],
+ "prompt_intro": [
+  "Name the source and the glass, not a pack. Example: Lens flare across [Subject], the sun or a hard practical striking the front element, veiling contrast, ghost orbs tracking the source, source-linked not floating."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare",
+   "blurb": "Night lights and headlights should write on the lens."
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation",
+   "blurb": "Highlights should bleed like film, not clip like video."
+  },
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain",
+   "blurb": "The image should feel developed, not rendered."
+  }
+ ],
+ "prompt_example": "A rescue worker opens a hangar door onto dazzling daylight. As the source enters the lens angle, a restrained flare and brief veiling glare wash across the image, then clear as she blocks it. Realistic source-linked behavior, no floating decorative rainbow effects.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+rescue+worker+opens+a+hangar+door+onto+dazzling+daylight.+As+the+source+enters+the+lens+angle,+a+restrained+flare+and+brief+veiling+glare+wash+across+the+image,+then+clear+as+she+blocks+it.+Realistic+source-linked+behavior,+no+floating+decorative+rainbow+effects.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Close Encounters of the Third Kind* lets encounter lights overwhelm the viewing system. *Star Trek* (2009) lets bright practicals streak and veil the frame.",
+  "*Alien* lets industrial sources dirty the glass. *The Revenant* lets the sun strike the lens as weather, not as a logo."
+ ],
+ "scenes": [
+  {
+   "film": "Close Encounters of the Third Kind",
+   "year": "1977",
+   "note": "Powerful encounter lights overwhelm the viewing system.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/lens-flare/famous/00-close-encounters-of-the-third-kind-1977.jpg"
+  },
+  {
+   "film": "Star Trek",
+   "year": "2009",
+   "note": "Bright practical sources create conspicuous streaks and veiling light.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/lens-flare/famous/01-star-trek-2009.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is lens flare in film?",
+   "a": "Stray light scattered inside the lens as ghosts, streaks, or veiling glare. It is failed image-forming light, not a separate drawing on top of the picture."
+  },
+  {
+   "q": "Lens flare vs anamorphic flare",
+   "a": "Lens flare is any scatter in the optic. An anamorphic flare is a specific horizontal streak from cylindrical anamorphic elements, often with oval bokeh."
+  },
+  {
+   "q": "When should I use lens flare?",
+   "a": "When a hard source is in or near the lens and the camera should struggle to see. Skip it when the lamp is absent and the streak would float."
+  },
+  {
+   "q": "How do I prompt lens flare for AI image or video?",
+   "a": "Name the source, its angle to the glass, and the artifact type (veil, ghosts, streaks). Require the flare to track and occlude with the source."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/anamorphic-flare",
+   "title": "Anamorphic Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation"
+  },
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lens-flare-060-expressive-lens-flare-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/lens-flare.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lens-flare/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/lens-flare/famous/00-close-encounters-of-the-third-kind-1977.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/lens-flare/famous/01-star-trek-2009.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Lens Flare Cinematography: Definition and Examples",
+  "description": "Lens flare in lens flare cinematography is stray light scattered by glass, coatings, and barrel walls, producing ghosts, streaks, or veiling glare instead of ",
+  "og_title": "Lens Flare Cinematography: Definition and Examples"
+ }
+}

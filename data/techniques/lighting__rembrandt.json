@@ -1,0 +1,124 @@
+{
+ "category": "lighting",
+ "slug": "rembrandt",
+ "path": "/cinematic-techniques/lighting/rembrandt",
+ "title": "Rembrandt Lighting",
+ "aliases": [],
+ "definition": "Rembrandt lighting, in rembrandt lighting terms, is a portrait pattern in which the key sits high and about 45 degrees off axis so the nose shadow joins the shadow cheek, leaving a small triangle of light under the shadow-side eye. The rest of that cheek stays dark.",
+ "narrative": [
+  "The face becomes a painting with one lit plane and a pocket of light that proves the far eye still exists. Drama likes it because the head has volume without the graphic half-and-half of a split.",
+  "Period interiors and serious close-ups use it when the key could be a high window or a lamp. It is the wrong tool for a beauty close-up that should open both cheeks evenly, or for a character you want fully public.",
+  "If the nose shadow does not connect to the cheek shadow, you have loop lighting , not Rembrandt."
+ ],
+ "how": [
+  "Put a moderately hard or softly hard key high and roughly 45 degrees to one side, high enough that the nose shadow falls down and across until it meets the cheek shadow. The triangle sits below the far eye and should not spill across the whole far cheek.",
+  "Fill is low or absent. Color follows the source: warm interior, cooler window.",
+  "Short lighting (key on the far cheek) is the usual pairing. Prompt: Key light high and 45 degrees on [Subject], the near cheek in light, a small triangle of light on the shadow-side cheek, the rest of that cheek dark."
+ ],
+ "when": [
+  "Use it for a classic dramatic portrait, a period close-up, a bargainer across a table. Do not use it when you need an even glamour wrap or a literal half-lit mask."
+ ],
+ "vs_text": [
+  "Loop lighting makes a small nose shadow that does not connect to the cheek shadow. Split lighting keys at 90 degrees and divides the face in half with no triangle.",
+  "Butterfly lighting puts the key on axis, high, with a shadow under the nose, both cheeks open. Chiaroscuro is the larger contrast language this pattern often sits in.",
+  "Bounce light would wrap the triangle away. Motivated lighting can create Rembrandt if the window sits in that high 45, but motivated is a justification, not this pattern."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is loop or split . The tell is a floating nose comma that never meets the cheek, or a face divided down the center with no triangle.",
+  "Fix it by raising and swinging the key until the shadows join, leaving a small lit triangle under the far eye."
+ ],
+ "prompt_intro": [
+  "Demand the triangle by name. \" Say the nose shadow connects to the cheek shadow.",
+  "Forbid a half-and-half split."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/loop-lighting",
+   "title": "Loop Lighting",
+   "blurb": "Natural portrait that is still shaped."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/chiaroscuro",
+   "title": "Chiaroscuro",
+   "blurb": "Light is moral. Darkness hides or judges."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Key light high and 45 degrees on [Subject], the near cheek in light, a small triangle of light on the shadow-side cheek, the rest of that cheek dark.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Key+light+high+and+45+degrees+on+[Subject],+the+near+cheek+in+light,+a+small+triangle+of+light+on+the+shadow-side+cheek,+the+rest+of+that+cheek+dark.",
+ "in_film_text": [
+  "*Fanny and Alexander* uses painterly window keys that often land in this triangle. *Road to Perdition*, with Conrad Hall's portrait work, leans on Rembrandt-like faces in dark interiors.",
+  "Use the cheek geometry, not a still to duplicate."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Rembrandt lighting in film?",
+   "a": "A portrait setup with the key high and about 45 degrees off axis so a triangle of light appears on the shadow-side cheek under the eye."
+  },
+  {
+   "q": "Rembrandt lighting vs loop lighting",
+   "a": "In loop, the nose shadow is a small loop that does not touch the cheek shadow. In Rembrandt, that shadow connects, isolating a triangle of light on the far cheek."
+  },
+  {
+   "q": "When should I use Rembrandt lighting?",
+   "a": "Use it for a dramatic portrait that still shows both eyes, one in a pocket of light. Skip it for glamour evenness or a literal split face."
+  },
+  {
+   "q": "How do I prompt Rembrandt lighting for AI image or video?",
+   "a": "Place the key high and 45 degrees off axis. Specify a small triangle of light on the shadow-side cheek, the rest of that cheek dark, nose shadow connected."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/loop-lighting",
+   "title": "Loop Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/chiaroscuro",
+   "title": "Chiaroscuro"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rembrandt.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rembrandt/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Rembrandt Lighting: Definition and Examples",
+  "description": "Rembrandt lighting, in rembrandt lighting terms, is a portrait pattern in which the key sits high and about 45 degrees off axis so the nose shadow joins the s",
+  "og_title": "Rembrandt Lighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "flash-comic",
+ "path": "/cinematic-techniques/viral-looks/flash-comic",
+ "title": "Flash Comic",
+ "aliases": [],
+ "definition": "Flash comic, the flash comic look, is comic ink plus a strobe bang: inked edges, halftone, and a hard white burst, print and paparazzi in one hit. A panel that detonates: quiet comic ink without the flash is the cousin, not this.",
+ "narrative": [
+  "Punches, reveals, a joke that should look published and stolen: subject mid-gesture, one color spot, no balloons. Comic gives you the page.",
+  "This adds a white bang as a panel border of light. It is the wrong tool for a hush portrait, and the wrong tool if you only flash a photograph with no ink.",
+  "If there is no print law, you shot paparazzi. If there is no strobe, you shot comic."
+ ],
+ "how": [
+  "Eye height, 35mm to 50mm, lock-off at mid-gesture. Inked edges, halftone, hard on-camera flash burst, one color spot.",
+  "No balloons. Prompt: Flash-comic of [Subject], inked edges plus a strobe bang, print and paparazzi in one hit."
+ ],
+ "when": [
+  "A punch, a reveal, a published theft of a moment. Do not use it on a quiet study, and do not add balloons."
+ ],
+ "vs_text": [
+  "Comic is the page without the bang. 2000s Paparazzi is the strobe without the ink.",
+  "Flash comic is both in one hit. If you can delete the flash and keep the look, you wanted comic."
+ ],
+ "mistakes": [
+  "Comic without a strobe, or paparazzi without ink. The tell is only one half of the recipe.",
+  "Fix it: inked edges and a white bang on a mid-gesture."
+ ],
+ "prompt_intro": [
+  "Ink plus bang, mid-gesture. Flash-comic of [Subject], inked edges plus a strobe bang, print and paparazzi in one hit.",
+  "Add halftone, one color spot, on-camera flash, no balloons, photographic structure under the ink."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/comic",
+   "title": "Comic",
+   "blurb": "Print is the world."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+   "title": "2000s Paparazzi",
+   "blurb": "Fame as a strobe."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Flash-comic of [Subject], inked edges plus a strobe bang, print and paparazzi in one hit.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Flash-comic+of+[Subject],+inked+edges+plus+a+strobe+bang,+print+and+paparazzi+in+one+hit.",
+ "in_film_text": [
+  "*Dick Tracy*'s print faces can take a strobe. Spider-Man: Into the *Spider-Verse* supplies the print language you may wear as a grade, not copy as a frame.",
+  "The still should look like a panel that went off."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Flash Comic in film?",
+   "a": "Print law plus a strobe: inked edges, halftone, a hard flash burst. A panel that detonates. Not quiet comic, not plain paparazzi."
+  },
+  {
+   "q": "Flash Comic vs Comic",
+   "a": "Comic is live action wearing print. Flash comic adds a paparazzi bang. If the frame is quiet ink, you wanted comic."
+  },
+  {
+   "q": "When should I use Flash Comic?",
+   "a": "Punches, reveals, published theft. Skip hush portraits and balloons."
+  },
+  {
+   "q": "How do I prompt Flash Comic for AI image or video?",
+   "a": "Mid-gesture, then: Flash-comic of [Subject], inked edges plus a strobe bang, print and paparazzi in one hit. Keep one color spot. No balloons."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/comic",
+   "title": "Comic"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+   "title": "2000s Paparazzi"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/flash-comic-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/flash-comic-flash-comic-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/flash-comic.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/flash-comic/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/2000s-paparazzi-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/comic-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/flash-comic-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Flash Comic Look: Definition and Examples",
+  "description": "Flash comic, the flash comic look, is comic ink plus a strobe bang: inked edges, halftone, and a hard white burst, print and paparazzi in one hit. A panel tha",
+  "og_title": "Flash Comic Look: Definition and Examples"
+ }
+}

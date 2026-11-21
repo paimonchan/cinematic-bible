@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "dolly-zoom-in",
+ "path": "/cinematic-techniques/camera-movement/dolly-zoom-in",
+ "title": "Dolly Zoom In",
+ "aliases": [],
+ "definition": "A dolly zoom in approaches on wheels while the lens zooms out, so the figure holds or grows as the background warps inward. Counter-zoom is the point: size and space disagree.",
+ "narrative": [
+  "Approach that makes the world sick. The person stays large or grows while the room or street stretches and recedes.",
+  "*Vertigo* as getting closer. A plain push-in keeps perspective honest.",
+  "A plain zoom-out shrinks the person. The compound is the disagreement.",
+  "If either half is missing, you do not have the warp."
+ ],
+ "how": [
+  "Dolly in along the lens axis while zooming toward a wider focal length, timed so subject size holds or grows. Background perspective opens (more wide-angle) as you near, which reads as the world warping inward or falling away.",
+  "Prompt: Dolly zoom in on [Subject], counter-zoom so the figure grows while the background warps inward, vertigo as approach."
+ ],
+ "when": [
+  "Use it for a realization that arrives as nausea while you approach. Do not use it on a walk that only needs a dolly."
+ ],
+ "vs_text": [
+  "Dolly Zoom is the parent compound. Push In translates without the opposite zoom.",
+  "Dolly Zoom Out reverses the pair: retreat while zooming in, space yawning the other way."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a push-in or a zoom. The tell: the person grows and the background grows with them, or the person shrinks.",
+  "The fix: dolly in plus zoom out, subject size held or growing, background perspective warping."
+ ],
+ "prompt_intro": [
+  "Write both halves. Still: Dolly zoom in on [Subject], counter-zoom so the figure grows while the background warps inward, vertigo as approach.",
+  "Video: Dolly in while zooming out on [Subject] so size holds or grows as space warps. Name both moves.",
+  "Forbid a plain push."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+   "title": "Dolly Zoom",
+   "blurb": "A realization that the ground is not stable. Use once."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In",
+   "blurb": "A thought lands. Do not rush it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Dolly in while zooming out on [Subject] so size holds or grows as space warps.",
+ "prompt_video_link": "/ai-video-generator?prompt=Dolly+in+while+zooming+out+on+[Subject]+so+size+holds+or+grows+as+space+warps.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Jaws* uses the beach shock as an approach that makes the world recede around a still-large face. *Vertigo* names the warp.",
+  "*Goodfellas* uses a diner compound as the ground dropping under a thought. Grammar: size and space at odds."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dolly Zoom In in film?",
+   "a": "A dolly zoom in dollies toward the subject while zooming out, so the figure holds or grows as the background warps. Size and space disagree."
+  },
+  {
+   "q": "Dolly Zoom In vs Push In",
+   "a": "A push-in approaches with honest perspective. Dolly zoom in adds an opposite zoom so the world warps while the person stays large or grows."
+  },
+  {
+   "q": "When should I use Dolly Zoom In?",
+   "a": "Use it for an approach that should feel sick: a realization, a threat arriving. Do not use it as default coverage."
+  },
+  {
+   "q": "How do I prompt Dolly Zoom In for AI image or video?",
+   "a": "Write dolly in plus zoom out. Example: Dolly zoom in on [Subject], counter-zoom so the figure grows while the background warps inward."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-zoom",
+   "title": "Dolly Zoom"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/dolly-zoom-in-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dolly-zoom-in-dolly-zoom-in-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/dolly-zoom-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dolly-zoom-in/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/001-dolly-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dolly-zoom-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/push-in-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dolly Zoom In: Definition and Examples",
+  "description": "A dolly zoom in approaches on wheels while the lens zooms out, so the figure holds or grows as the background warps inward. Counter-zoom is the point: size an",
+  "og_title": "Dolly Zoom In: Definition and Examples"
+ }
+}

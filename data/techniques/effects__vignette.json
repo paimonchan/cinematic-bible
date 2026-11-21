@@ -1,0 +1,123 @@
+{
+ "category": "effects",
+ "slug": "vignette",
+ "path": "/cinematic-techniques/effects/vignette",
+ "title": "Vignette",
+ "aliases": [],
+ "definition": "A vignette in vignette cinematography darkens, desaturates, or lowers contrast toward the frame edges because of optical falloff, mechanical vignetting in the barrel, a filter, or a later grade. Optical vignette follows the lens, while a post oval is a drawing.",
+ "narrative": [
+  "The corners lose stop. Attention pools in the center without a spotlight on the actor.",
+  "Vintage wide glass and some anamorphics do this unasked. Cameo lighting can look similar, but that is a lighting plot, not falloff in the optic.",
+  "Use it to hold the eye in, to mimic old glass, or to admit that the field is darker off axis. Keep it gentle enough that the sides still exist.",
+  "It is the wrong tool as a heavy post oval crushed onto every wide. If the edges go to black like a spotlight and the falloff is a perfect geometric shape unrelated to the lens, you have a filter, not an optic."
+ ],
+ "how": [
+  "Wide-open vintage glass, a wide angle on a small coverage circle, or an ND or grad at the edges. Cosine-fourth falloff is natural.",
+  "Mechanical vignetting is the barrel cutting the bundle. In a grade, darken corners with a soft, lens-shaped roll, not a hard oval.",
+  "Prompt: natural optical vignette, edges falling off, vintage falloff, not a post oval."
+ ],
+ "when": [
+  "A rooftop figure at blue hour, corners a stop down, center holding the coat and the city. Do not crush the sides of a group shot until the people at the edge disappear."
+ ],
+ "vs_text": [
+  "Cameo Lighting lights a figure against a dark field. The darkness is in the set, not in the glass.",
+  "Vintage Cine Glass often includes natural vignette plus aberrations. Central Framing is a compositional choice that vignette can support.",
+  "Halation glows highlights. Vignette darkens edges."
+ ],
+ "mistakes": [
+  "Wrong cousin: a circular crop, cameo spotlight, or a heavy social-media oval. Tell: perfect ellipse of black, subjects at the edge crushed, no relation to the lens.",
+  "Fix: soft, stop-based roll, keep edge information, match the glass."
+ ],
+ "prompt_intro": [
+  "Ask for lens falloff, not a baked oval. Example: Natural optical vignette around [Subject], corners a stop down, attention pooled in the center, vintage falloff not a post oval."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass",
+   "blurb": "Memory, period, or beauty over resolution."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/cameo-lighting",
+   "title": "Cameo Lighting",
+   "blurb": "Erase the world. Keep the person."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Natural optical vignette around [Subject], edges falling off, attention pooled in the center, vintage falloff not a post oval.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Natural+optical+vignette+around+[Subject],+edges+falling+off,+attention+pooled+in+the+center,+vintage+falloff+not+a+post+oval.",
+ "in_film_text": [
+  "*Barry Lyndon* shows fast vintage glass with natural corner falloff in candlelit rooms. *The Witch* uses older optics whose edges go quietly, holding the eye in the clearing or the kitchen."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a vignette in film?",
+   "a": "Darkening or contrast loss at the frame edges from optics, the barrel, a filter, or a grade. Optical vignette is falloff. A post oval is an added shape."
+  },
+  {
+   "q": "Vignette vs cameo lighting",
+   "a": "Cameo lighting is a dark set with a figure lit in the middle. A vignette is the frame itself losing light toward the corners, even if the set is even."
+  },
+  {
+   "q": "When should I use a vignette?",
+   "a": "To hold the eye in or to match vintage glass. Do not crush the sides as a default filter, especially on groups and wides that need the edges."
+  },
+  {
+   "q": "How do I prompt a vignette for AI image or video?",
+   "a": "Request natural optical falloff, a stop or so in the corners, and no hard post oval. Name vintage glass if that is the cause."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/cameo-lighting",
+   "title": "Cameo Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/vignette.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/vignette/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Vignette Cinematography: Definition and Examples",
+  "description": "A vignette in vignette cinematography darkens, desaturates, or lowers contrast toward the frame edges because of optical falloff, mechanical vignetting in the",
+  "og_title": "Vignette Cinematography: Definition and Examples"
+ }
+}

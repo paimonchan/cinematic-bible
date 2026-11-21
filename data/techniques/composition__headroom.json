@@ -1,0 +1,125 @@
+{
+ "category": "composition",
+ "slug": "headroom",
+ "path": "/cinematic-techniques/composition/headroom",
+ "title": "Headroom",
+ "aliases": [],
+ "definition": "Headroom in headroom cinematography is the space between the crown of the head and the top frame edge. Tight headroom applies pressure, while generous headroom hands the upper field to air, architecture, or sky.",
+ "narrative": [
+  "The vertical diagram is easy to ignore until it is wrong. Too much accidental headroom makes a person sink, a student error.",
+  "Too little clips thought. Deliberate surplus (a nun under a pale wall, a man under oil derricks) makes emptiness a partner.",
+  "It is the wrong tool to 'fix' by always parking the eyes on a thirds line. Some faces need to be crushed under a ceiling.",
+  "Some need to float. The rule of thirds is a default for the eyes, not a law for the top edge.",
+  "Headroom talks to costume and architecture. A tall hat, a halo lamp, a beam: the top edge is a character."
+ ],
+ "how": [
+  "Measure from hair to the frame line, not from eyes. For a standard close-up, leave a modest band, enough that a nod will not clip.",
+  "For pressure, shave it to a hair. For weather or faith, drop the face in the lower third and let ceiling or sky own the rest.",
+  "Tilt and pedestal change headroom without changing lens. Prompt: Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky)."
+ ],
+ "when": [
+  "Use tight headroom when the room is a trap or the thought has no ceiling. Use open headroom when land, church, or sky must outweigh the skull.",
+  "Do not leave extra sky because you failed to tilt down."
+ ],
+ "vs_text": [
+  "Lead Room is horizontal air in the direction of motion. Headroom is vertical.",
+  "Close-Up is a size that makes headroom mistakes loud. Negative Space often lives in surplus headroom.",
+  "Short Siding crushes the look horizontally. Void can eat everything above a face until there is no ceiling, only nothing."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is accidental sink, a figure dropped because the operator did not tilt. The tell is leftover ceiling with no job and eyes nowhere near a decision.",
+  "The fix is to tilt down for a standard portrait, or to own the surplus as Negative Space and compose the face low on purpose."
+ ],
+ "prompt_intro": [
+  "State tight or open, and what lives in the gap. Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky).",
+  "If open, name the upper field (ceiling, sky, concrete). If tight, say hair almost touching the top frame edge."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/lead-room",
+   "title": "Lead Room",
+   "blurb": "They are going somewhere, even if standing."
+  },
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up",
+   "blurb": "Read micro-expression. Default for important dialogue."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky).",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Deliberate+headroom+on+[Subject],+either+tight+to+the+hair+(pressure)+or+generously+open+(air,+God,+sky).",
+ "in_film_text": [
+  "Classical coverage keeps modest headroom so a nod survives. Ida uses large upper fields of wall and sky as designed surplus, faces low in the diagram.",
+  "*There Will Be Blood* lets derricks and air dwarf a skull. Grammar of the top edge, not a crop preset."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is headroom in film?",
+   "a": "It is the gap between the top of the head and the top of the frame. Small gap: pressure. Large gap: air, architecture, or weather owns the upper field. Accidental large gap is a common error. Deliberate large gap is a composition."
+  },
+  {
+   "q": "Headroom vs Lead Room",
+   "a": "Headroom is vertical space above the skull. Lead room is horizontal space in the direction of a walk or a look. You can have generous lead room and tight headroom in the same single. They are different edges of the diagram."
+  },
+  {
+   "q": "When should I use headroom?",
+   "a": "Always, as a decision. Tighten it to press. Open it when sky or ceiling should act. Do not leave extra air because you missed the tilt."
+  },
+  {
+   "q": "How do I prompt headroom for AI image or video?",
+   "a": "Say tight or generous and name the upper field. Example: Deliberate headroom on [Subject], either tight to the hair (pressure) or generously open (air, God, sky). Models default to too much sky. Be explicit."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/lead-room",
+   "title": "Lead Room"
+  },
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/headroom.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/headroom/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Headroom Cinematography: Definition and Examples",
+  "description": "Headroom in headroom cinematography is the space between the crown of the head and the top frame edge. Tight headroom applies pressure, while generous headroo",
+  "og_title": "Headroom Cinematography: Definition and Examples"
+ }
+}

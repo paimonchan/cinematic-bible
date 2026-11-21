@@ -1,0 +1,196 @@
+{
+ "category": "composition",
+ "slug": "voyeur",
+ "path": "/cinematic-techniques/composition/voyeur",
+ "title": "Voyeur",
+ "aliases": [
+  "Unseen sound source",
+  "Sound beyond the frame"
+ ],
+ "definition": "Voyeur cinematography places the camera in concealment so the audience is trespassing: a view through foliage, glass, a grate, or a distant window, often with dirty edges. The diagram is a peephole, not coverage, and the owner of that hide does not want us there.",
+ "narrative": [
+  "The audience is trespassing. That is the beat.",
+  "A couple through blinds, a conversation across a square, a tent at night: we occupy a hiding place. The subject does not present.",
+  "They are caught, or they would be if they turned. It is the wrong tool for granted intimacy.",
+  "A close-up the character knows about is not voyeur. An over-the-shoulder in a dialogue scene is coverage, even if a shoulder dirties the edge.",
+  "Offscreen sound often rides with this view (a whistle, a courtyard, a tent wall) because the hide limits what we can see. The technique itself is the concealed camera, not the soundtrack."
+ ],
+ "how": [
+  "Put a real occluder between lens and subject and stand where a watcher could stand. Keep enough aperture to melt the hide (leaves, fabric, a slit) while holding the distant face.",
+  "A longer lens is the usual cheat for distance. Do not center the peephole like a pretty wreath unless the hide is a designed iris.",
+  "Prompt: Voyeur frame of [Subject], watching from concealment, dirty edges, a view we should not have."
+ ],
+ "when": [
+  "Use it when watching is transgression: affairs, surveillance, a neighbor, a hunter. Do not slap dirty leaves on a scene the character is performing for us."
+ ],
+ "vs_text": [
+  "Dirty Frame is the edge grammar voyeur often uses. Voyeur is the ethical position: concealment.",
+  "You can dirty a party from inside the crowd without hiding. Over-the-Shoulder Coverage is *dialogue coverage* with a known listener in the foreground.",
+  "Frame within Frame may be a window we are invited to look through. Windows stacks many lives.",
+  "Voyeur picks one hide. Point of View claims we are the character.",
+  "Voyeur often claims we are not supposed to be anyone."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a pretty Dirty Frame the subject could see, or an Over-the-Shoulder Coverage from a scene partner. The tell is eye contact with lens, or a hide that is only a vignette.",
+  "The fix is a real occluder, a plausible hiding place, and a subject who does not present."
+ ],
+ "prompt_intro": [
+  "Name the hide and the forbidden view. Voyeur frame of [Subject], watching from concealment, dirty edges, a view we should not have.",
+  "Say through blinds, from behind a car, through leaves, a long lens across a courtyard. Keep the subject unaware.",
+  "Occupy the edges with the hide."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame",
+   "blurb": "We are not supposed to have this view."
+  },
+  {
+   "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+   "title": "Over-the-Shoulder Coverage",
+   "blurb": "Default dialogue coverage with spatial glue."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Locked shot inside a dim railway waiting room. An unseen suitcase rolls across the platform outside; its wheels move audibly from left to right, pause, then return. The lone passenger reacts without the camera revealing the source. Design spatially coherent audio separately, with no visible creature or arbitrary musical sting.",
+ "prompt_video_link": "/ai-video-generator?prompt=Locked+shot+inside+a+dim+railway+waiting+room.+An+unseen+suitcase+rolls+across+the+platform+outside;+its+wheels+move+audibly+from+left+to+right,+pause,+then+return.+The+lone+passenger+reacts+without+the+camera+revealing+the+source.+Design+spatially+coherent+audio+separately,+with+no+visible+creature+or+arbitrary+musical+sting.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Rear Window* makes looking across a courtyard the plot. *The Conversation* records and watches until privacy is a myth.",
+  "Cache (Hidden) holds distant, unauthorized views until the camera itself is an aggressor. M and *The Blair Witch Project* let presence arrive from beyond the visible, often as sound around a limited hide.",
+  "Grammar of trespass, not a leaf kit."
+ ],
+ "scenes": [
+  {
+   "film": "M",
+   "year": "1931",
+   "note": "The murderer’s whistling identifies a presence beyond what is visible.",
+   "image": ""
+  },
+  {
+   "film": "The Blair Witch Project",
+   "year": "1999",
+   "note": "Night sounds suggest activity outside the tent and camera view.",
+   "image": ""
+  },
+  {
+   "film": "The Usual Suspects",
+   "year": "1995",
+   "note": "The final details destabilize the story that has been narrated.",
+   "image": ""
+  },
+  {
+   "film": "Fight Club",
+   "year": "1999",
+   "note": "Later information changes the meaning of earlier interactions.",
+   "image": ""
+  },
+  {
+   "film": "The Sixth Sense",
+   "year": "1999",
+   "note": "The ending reorganizes the viewer’s understanding of earlier scenes.",
+   "image": ""
+  },
+  {
+   "film": "Rear Window",
+   "year": "1954",
+   "note": "Jeff’s physical position limits what can be known about the courtyard.",
+   "image": ""
+  },
+  {
+   "film": "Alien",
+   "year": "1979",
+   "note": "The creature and ship’s spaces are revealed selectively.",
+   "image": ""
+  },
+  {
+   "film": "Jaws",
+   "year": "1975",
+   "note": "The shark is often suggested through effects and reactions rather than fully shown.",
+   "image": ""
+  },
+  {
+   "film": "Touch of Evil",
+   "year": "1958",
+   "note": "The audience sees the bomb before the ordinary street activity.",
+   "image": ""
+  },
+  {
+   "film": "Rope",
+   "year": "1948",
+   "note": "The hidden body’s location is known while guests remain unaware.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is voyeur in film?",
+   "a": "The camera watches from concealment. The audience is trespassing. Dirty edges, distance, and a peephole often result. The subject does not offer the view. We take it."
+  },
+  {
+   "q": "Voyeur vs Dirty Frame",
+   "a": "A dirty frame occupies the edges with matter. Voyeur is why we are standing there: we are hidden. A crowded street can be dirty without being voyeur. A clean, distant locked-off shot of an apartment can be voyeur without much edge chew, as in an unauthorized surveillance hold."
+  },
+  {
+   "q": "When should I use voyeur?",
+   "a": "Use it when looking is a transgression: neighbor, spy, hunter, affair. Do not use it as default decoration on a scene performed for the camera."
+  },
+  {
+   "q": "How do I prompt voyeur for AI image or video?",
+   "a": "Name the concealment and the unaware subject. Example: Voyeur frame of [Subject], watching from concealment, dirty edges, a view we should not have. Specify blinds, foliage, a grate, a long lens. Forbid eye contact with camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/dirty-frame",
+   "title": "Dirty Frame"
+  },
+  {
+   "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+   "title": "Over-the-Shoulder Coverage"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/voyeur-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/voyeur-voyeur-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/voyeur.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/voyeur/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/040-foreground-obstruction-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/088-over-the-shoulder-coverage-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/voyeur-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Voyeur Cinematography: Definition and Examples",
+  "description": "Voyeur cinematography places the camera in concealment so the audience is trespassing: a view through foliage, glass, a grate, or a distant window, often with",
+  "og_title": "Voyeur Cinematography: Definition and Examples"
+ }
+}

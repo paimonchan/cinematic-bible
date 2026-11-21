@@ -1,0 +1,127 @@
+{
+ "category": "genre-looks",
+ "slug": "photography",
+ "path": "/cinematic-techniques/genre-looks/photography",
+ "title": "Photography",
+ "aliases": [],
+ "definition": "Photographic cinematography treats the movie as a print: a single decisive frame, posed or found light, often Centered Composition or Tableau blocking, with the camera pretending it could hang on a wall. Motion is allowed, but the still is the law.",
+ "narrative": [
+  "Hold. This is the picture.",
+  "A candlelit room is arranged like a painting. A river still is exposed for the sky.",
+  "People occupy the frame as if a shutter, not a scene, were about to close. It is close to Arthouse patience but not the same.",
+  "Arthouse may be empty, slightly ugly, and long. Photography wants the print: a chosen moment, shaped light, a composition that would survive without time.",
+  "If the camera hunts, you have left the still."
+ ],
+ "how": [
+  "Tripod. One frame.",
+  "Pose the bodies or wait for a still gesture. Light as a stills photographer would: window, candle, or a single shaped key, not a moving TV-style fill.",
+  "35mm to 85mm, sometimes a zoom used as a stills crop (as in *Barry Lyndon*). Prompt still-photography grammar, a single decisive frame, posed light, the movie pretending to be a print."
+ ],
+ "when": [
+  "Use it when the beat is a picture, not a passage. Do not use it for coverage that must cut, or for empty duration that refuses to compose."
+ ],
+ "vs_text": [
+  "Photography is the print as grammar. Tableau is staged group composition.",
+  "Centered Composition is a placement rule. Arthouse may refuse the decisive moment.",
+  "Static Locked-Off is only the locked head. A photographically lit moving shot can still be this look if every frame could hang.",
+  "A locked empty hold with odd headroom is arthouse first."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Arthouse emptiness or a moving coverage scene: odd unused air, or a walk-and-talk. The tell is a frame that would not survive as a still, or a camera that hunts.",
+  "Fix: lock, compose as a print, and shape one light."
+ ],
+ "prompt_intro": [
+  "Still-photography grammar on [Subject], a single decisive frame, posed or window light, tripod, the movie pretending to be a print. Name the print logic (candle tableau, river still, posed portrait).",
+  "Do not add a hunting zoom or a rim that only exists for motion."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau",
+   "blurb": "Hold the arrangement."
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition",
+   "blurb": "Control, ritual, comedy, or fate."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Still-photography grammar on [Subject], a single decisive frame, posed light, the movie pretending to be a print.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Still-photography+grammar+on+[Subject],+a+single+decisive+frame,+posed+light,+the+movie+pretending+to+be+a+print.",
+ "in_film_text": [
+  "*Barry Lyndon* (candlelit stills, zoom as a painter's crop). *The New World* (natural light, frames that behave like exposed plates).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Photography in film?",
+   "a": "A look that treats motion pictures as prints: decisive framing, posed or found stills light, often tableau or centered, with the camera behaving like a shutter rather than like coverage."
+  },
+  {
+   "q": "Photography vs Arthouse",
+   "a": "Both may lock the camera. Arthouse uses duration and empty air, even if the still is imperfect. Photography wants a picture that could hang: posed light, a chosen moment. One waits. The other composes."
+  },
+  {
+   "q": "When should I use Photography?",
+   "a": "When the beat is a still: a portrait, a landscape plate, a candlelit tableau. Skip it for hunting vérité, for jump-cut streets, or for empty holds that refuse to compose."
+  },
+  {
+   "q": "How do I prompt Photography for AI image or video?",
+   "a": "Write: Still-photography grammar on [Subject], a single decisive frame, posed light, tripod, the movie pretending to be a print. Name the print type. Do not add a hunting camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau"
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/photography.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/photography/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Photographic Cinematography: Definition and Examples",
+  "description": "Photographic cinematography treats the movie as a print: a single decisive frame, posed or found light, often [[centered-composition]] or [[tableau]] blocking",
+  "og_title": "Photographic Cinematography: Definition and Examples"
+ }
+}

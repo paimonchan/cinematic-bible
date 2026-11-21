@@ -1,0 +1,125 @@
+{
+ "category": "color",
+ "slug": "filmic-faded",
+ "path": "/cinematic-techniques/color/filmic-faded",
+ "title": "Filmic Faded",
+ "aliases": [],
+ "definition": "A filmic faded grade in filmic color grade work imitates a print: blacks are lifted off true zero, highlights roll off instead of clipping like video, and contrast sits like photochemical display. It is not HDR punch, and it is not automatically period costume.",
+ "narrative": [
+  "The image looks like it could have gone through a projector. Shadows have air.",
+  "Bright windows go creamy instead of digital-clipped. Romance and memory often live here because the display already forgives, but the hues can still be present and modern.",
+  "It is the wrong tool when you need packed, merciless blacks ( Bleach Bypass or a hard digital contrast). It is the wrong tool if the fade is meant as expired dyes and period chemistry as a whole costume: that is Vintage .",
+  "Vintage Cine Glass is the taking lens; you can shoot modern glass and still fade the print. Film Grain is texture you may add, not the fade itself."
+ ],
+ "how": [
+  "Lift the toe (blacks sit at a low grey, not 0). Roll the shoulder so highlights compress instead of hard-clipping.",
+  "Keep saturation moderate unless the story is candy. A print-emulation LUT is a starting point; still check skin and that blacks are lifted, not milky-brown by accident.",
+  "Prompt: Filmic faded grade on [Subject], lifted blacks, rolled-off highlights, print-emulation, slightly expired romance."
+ ],
+ "when": [
+  "Use it when the display should feel like a print rather than HDR: a summer memory, a period-adjacent present. Do not use it on a look that needs crushed blacks, and do not treat fade as a substitute for vintage glass."
+ ],
+ "vs_text": [
+  "Vintage is a broader past-as-chemistry treatment (dye fade, period). Vintage Cine Glass is the lens.",
+  "Film Grain is grain. Bleach Bypass packs density instead of lifting the toe.",
+  "Natural Grade can be print-like or not; natural is about hue honesty, not the toe and shoulder."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Bleach Bypass (packed, harsh) or a milky brown wash. The tell is crushed blacks, or a foggy image with no rolled shoulder.",
+  "Fix: lifted toe, compressed highlights, hues still present, contrast like a print."
+ ],
+ "prompt_intro": [
+  "Name the print curve. Filmic faded grade on [Subject], lifted blacks, rolled-off highlights, print-emulation, slightly expired romance.",
+  "Say blacks are not crushed and highlights are not HDR-clipped. Do not write bleach-bypass, and do not add a sepia sticker unless you mean sepia."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain",
+   "blurb": "The image should feel developed, not rendered."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass",
+   "blurb": "Memory, period, or beauty over resolution."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "Filmic faded grade on [Subject], lifted blacks, rolled-off highlights, print-emulation, slightly expired romance.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Filmic+faded+grade+on+[Subject],+lifted+blacks,+rolled-off+highlights,+print-emulation,+slightly+expired+romance.",
+ "in_film_text": [
+  "*The Master* often sits in a print-like contrast with air in the blacks. *Call Me by Your Name* lets summer highlights roll instead of biting like video.",
+  "Grammar of toe and shoulder, not a still of a peach."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is filmic faded in film?",
+   "a": "It is a print-emulation grade: lifted blacks, rolled-off highlights, contrast that sits like photochemical display rather than HDR video. Hues may still be present."
+  },
+  {
+   "q": "Filmic Faded vs Vintage Cine Glass",
+   "a": "Vintage cine is the taking lens: coatings, swirl, optical bloom. Filmic faded is the curve of the grade: toe and shoulder of a print. You can fade a modern prime, and you can shoot old glass without lifting the blacks."
+  },
+  {
+   "q": "When should I use filmic faded?",
+   "a": "Use it when the image should feel like a print, not like HDR. Skip it when blacks must pack down, or when you only needed grain or old glass."
+  },
+  {
+   "q": "How do I prompt filmic faded for AI image or video?",
+   "a": "Write: Filmic faded grade on [Subject], lifted blacks, rolled-off highlights, print-emulation, slightly expired romance. Forbid crushed bleach-bypass blacks and HDR clip."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/film-grain",
+   "title": "Film Grain"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/vintage-cine",
+   "title": "Vintage Cine Glass"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/filmic-faded.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/filmic-faded/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/076-archival-or-damaged-medium-texture-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Filmic Color Grade: Definition and Examples",
+  "description": "A filmic faded grade in filmic color grade work imitates a print: blacks are lifted off true zero, highlights roll off instead of clipping like video, and con",
+  "og_title": "Filmic Color Grade: Definition and Examples"
+ }
+}

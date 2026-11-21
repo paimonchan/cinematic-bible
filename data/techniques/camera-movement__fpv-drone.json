@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "fpv-drone",
+ "path": "/cinematic-techniques/camera-movement/fpv-drone",
+ "title": "FPV Drone",
+ "aliases": [],
+ "definition": "An FPV drone shot is first-person aerial flying: the camera banks, dives, and threads architecture at high speed. It is proximity and flight, a racing craft with a lens, not a slow crane and not a high establishing hover.",
+ "narrative": [
+  "Impossible closeness at velocity. Windows, girders, and shoulders are obstacles in a flight path, not composition toys at a distance.",
+  "The horizon rolls because the craft banks. It is the wrong tool for a chapter-close aerial pullback, and the wrong tool for a dialogue two-shot.",
+  "If the drone flies like a tripod, you wanted a different aerial."
+ ],
+ "how": [
+  "A small quad flown in first-person view, often with a bound or slightly stabilized camera. Banked turns, fast acceleration, edge motion blur, proximity to surfaces.",
+  "Name the route and the end composition. Prompt FPV drone racing past the subject, first-person flight, banking turns, proximity to architecture, motion blur on edges."
+ ],
+ "when": [
+  "Use it for impossible proximity and speed. Concrete beat: through a hangar, past a fuselage, out a door, into sky.",
+  "Do not FPV a still interview."
+ ],
+ "vs_text": [
+  "An Aerial Pullback rises and recedes until geography wins, usually from helicopter or high drone with a level horizon. A Crash Zoom In is an optical snap from sticks, not a fly-by.",
+  "A Crane Up is an arm on the ground, tens of feet, not a missile path. FPV is 6DOF flight."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a slow Aerial Pullback or a Crane Up . The tell is a level, hovering horizon and no bank.",
+  "The fix: first-person flight, banking, speed, named obstacles, a physical end frame."
+ ],
+ "prompt_intro": [
+  "FPV drone racing past [Subject], first-person flight, banking turns, proximity to architecture, motion blur on edges, extreme sports camera path. For motion: FPV drone flies past and around [Subject] with banking turns and proximity to structures."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback",
+   "blurb": "Close a chapter. Geography wins."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "FPV drone flies past and around [Subject] with banking turns and proximity to structures.",
+ "prompt_video_link": "/ai-video-generator?prompt=FPV+drone+flies+past+and+around+[Subject]+with+banking+turns+and+proximity+to+structures.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Top Gun: Maverick second-unit language* made high-speed proximity a feature grammar. Music-video FPV popularized threading architecture and bodies at racing speeds.",
+  "Use the banked path and the near-miss, not a particular jet."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is FPV Drone in film?",
+   "a": "It is a first-person-view drone path that banks and threads space at speed, with the camera flying as a small aircraft rather than hovering as a crane."
+  },
+  {
+   "q": "FPV Drone vs Aerial Pullback",
+   "a": "Aerial pullback recedes until a person is a mark on a map, usually level and high. FPV stays close, banks, and treats architecture as a course."
+  },
+  {
+   "q": "When should I use FPV Drone?",
+   "a": "When proximity and speed are the information. Do not use it to gently reveal a landscape."
+  },
+  {
+   "q": "How do I prompt FPV Drone for AI image or video?",
+   "a": "Write FPV drone, first-person flight, banking turns, proximity to structures, edge blur, named route and end composition. Ban a slow level crane."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/aerial-pullback",
+   "title": "Aerial Pullback"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fpv-drone-fpv-drone-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fpv-drone.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fpv-drone/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/025-cosmic-scale-pull-back-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fpv Drone Shot: Definition and Examples",
+  "description": "An FPV drone shot is first-person aerial flying: the camera banks, dives, and threads architecture at high speed. It is proximity and flight, a racing craft w",
+  "og_title": "Fpv Drone Shot: Definition and Examples"
+ }
+}

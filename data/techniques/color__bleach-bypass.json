@@ -1,0 +1,145 @@
+{
+ "category": "color",
+ "slug": "bleach-bypass",
+ "path": "/cinematic-techniques/color/bleach-bypass",
+ "title": "Bleach Bypass",
+ "aliases": [
+  "Silver-retention look",
+  "Desaturated high-density image"
+ ],
+ "definition": "Bleach bypass retains silver during processing, or simulates that retention, so the dye image sits on leftover metallic density. Contrast rises, grain shows, saturation falls, and highlights turn harsh rather than candy-colored.",
+ "narrative": [
+  "The world looks abrasive, contaminated, or exhausted. Combat, crime, and unforgiving cities live here because color has been punished, not tastefully split.",
+  "Skin can go towards brass or grey. Blacks pack down.",
+  "It is a coordinated tonal system, not just the removal of hue. It is the wrong tool when you wanted complementary studio punch.",
+  "Teal and Orange keeps faces warm and skies cyan; bleach-bypass does not throw a party on the color wheel. It is also the wrong tool if you need full Monochrome : there is still some chroma, just crushed.",
+  "A simple Desaturation without the silver contrast is a paler, softer cousin."
+ ],
+ "how": [
+  "For a digital recreation, grade contrast, saturation, and highlight roll-off separately and test skin. Lift nothing in the blacks that should stay packed.",
+  "Keep a little hue so it does not collapse into black and white unless that is the intent. Original films may use different negative, intermediate, or print treatments; do not assume one lab recipe.",
+  "Prompt: Bleach-bypass look on [Subject], retained silver, crushed color, harsh contrast, metallic midtones."
+ ],
+ "when": [
+  "Use it for war, crime, or a world without mercy: a landing, a hunt through rain, a fluorescent interrogation. Do not use it as a synonym for teal-orange action gloss, and do not call every desaturated image bleach-bypass."
+ ],
+ "vs_text": [
+  "Desaturation only pulls chroma; contrast and silver behavior may stay gentle. Monochrome removes hue entirely.",
+  "Teal and Orange is a complementary grade with warm skin. Tonal Contrast is how you place dark against light in the rectangle, not a lab process."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Teal and Orange or mild Desaturation . The tell is warm peach skin against cyan night, or a flat grey wash with no extra density.",
+  "Fix: packed blacks, harsh highlights, drained but not absent color, metallic mids. A look label does not verify the exact photochemical stage of a particular release."
+ ],
+ "prompt_intro": [
+  "Name silver, crush, and metal. Bleach-bypass look on [Subject], retained silver, crushed color, harsh contrast, metallic midtones.",
+  "Add grain if the stock would show it. Do not write teal-orange, and do not ask for candy complementary skies."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/desaturation",
+   "title": "Desaturation",
+   "blurb": "Drain the world without going fully mono."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome",
+   "blurb": "Strip to drawing."
+  }
+ ],
+ "prompt_example": "Rain-soaked industrial street with restrained color, dense but separated blacks, pale stressed skin and hard wet highlights. Bleach-bypass-inspired tonal treatment, visible fine texture, no crushed black voids or monochrome conversion. Slow observational camera.",
+ "prompt_video_link": "/ai-video-generator?prompt=Rain-soaked+industrial+street+with+restrained+color,+dense+but+separated+blacks,+pale+stressed+skin+and+hard+wet+highlights.+Bleach-bypass-inspired+tonal+treatment,+visible+fine+texture,+no+crushed+black+voids+or+monochrome+conversion.+Slow+observational+camera.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Saving Private Ryan*'s combat imagery has a harsh, desaturated, high-contrast character associated with silver retention. *Se7en* packs interiors and city scenes with dense shadows and restrained color.",
+  "*Minority Report* is often cited for a related cold, dense, drained finish. Grammar of density, not a still to clone."
+ ],
+ "scenes": [
+  {
+   "film": "Saving Private Ryan",
+   "year": "1998",
+   "note": "Combat imagery has a harsh, desaturated, high-contrast character.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/bleach-bypass/famous/00-saving-private-ryan-1998.jpg"
+  },
+  {
+   "film": "Se7en",
+   "year": "1995",
+   "note": "Dark interiors and city scenes use dense shadows and restrained color.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/bleach-bypass/famous/01-se7en-1995.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is bleach bypass in film?",
+   "a": "It is a silver-retention process, or a digital imitation, that leaves metallic density in the image. Contrast and grain go up, saturation goes down, and highlights look harsh."
+  },
+  {
+   "q": "Bleach Bypass vs Desaturation",
+   "a": "Desaturation only reduces chroma. Bleach bypass also densifies the image: deeper blacks, harsher highlights, a metallic leftover. Drained color without that density is not bleach-bypass."
+  },
+  {
+   "q": "When should I use bleach bypass?",
+   "a": "Use it for war, crime, or any world that should feel merciless and abrasive. Skip it for studio complementary gloss and for true black and white."
+  },
+  {
+   "q": "How do I prompt bleach bypass for AI image or video?",
+   "a": "Write: Bleach-bypass look on [Subject], retained silver, crushed color, harsh contrast, metallic midtones. Forbid teal-orange skin splits and candy saturation."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/desaturation",
+   "title": "Desaturation"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bleach-bypass-072-bleach-bypass-style-contrast-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/bleach-bypass.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bleach-bypass/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/bleach-bypass/famous/00-saving-private-ryan-1998.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/bleach-bypass/famous/01-se7en-1995.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/072-bleach-bypass-style-contrast-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Bleach Bypass: Definition and Examples",
+  "description": "Bleach bypass retains silver during processing, or simulates that retention, so the dye image sits on leftover metallic density. Contrast rises, grain shows, ",
+  "og_title": "Bleach Bypass: Definition and Examples"
+ }
+}

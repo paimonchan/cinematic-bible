@@ -1,0 +1,173 @@
+{
+ "category": "framing",
+ "slug": "over-the-shoulder-frame",
+ "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+ "title": "Over-the-Shoulder Coverage (OTS)",
+ "aliases": [
+  "OTS",
+  "Amorce épaule"
+ ],
+ "definition": "Over-the-shoulder coverage, or an over the shoulder shot, puts a near shoulder or head in the foreground while the far face stays sharp. Paired reverses preserve relational space.",
+ "narrative": [
+  "OTS is default *dialogue coverage* with spatial glue. The partner remains physically present even in a close view.",
+  "Shoulder size and how much it obstructs can make the observer feel dominant, intimate, or trapped. It is the wrong tool when you need to isolate someone as if the other person had left the room: that is a clean single.",
+  "It is also the wrong tool if both faces are equally sharp and complete: that is a two-shot. An over-the-shoulder shot is a framing choice.",
+  "Shot/reverse shot is an editing pattern. They are not synonyms."
+ ],
+ "how": [
+  "Place the camera beside one body, looking past a soft near shoulder at the far face. The far person looks at the near person, toward that shoulder, never into the lens.",
+  "Match foreground body position, head size, and eyeline on the reverse. The 180-degree line is the axis between the two bodies.",
+  "OTS coverage lives on one side of that line. If the near shoulder sits camera-right, the far face looks camera-right.",
+  "The reverse OTS swaps who is near, but it stays on the same side of the axis so screen direction does not flip. Crossing the line is not a style choice in this coverage: it makes two people look like they share a bench instead of a conversation.",
+  "Use focus and lighting to keep the speaking face sharp and the near cloth soft. Prompt: Over-the-shoulder framing of [Subject], near shoulder soft in foreground, the far face sharp, looking toward the near shoulder, 180-line held.",
+  "Never cross the 180-degree line. Draw the axis between the two people and keep the camera on one side of it. Far face looks at the near shoulder. The reverse stays on the same side of the axis. If they look into the lens or away from each other, it is no longer OTS coverage."
+ ],
+ "when": [
+  "Use it as default *dialogue coverage* when you want the relationship to stay in the picture: a diner, a deposition, an interview through glass. Do not mismatch shoulder size on the reverse, and do not call a clean single an OTS."
+ ],
+ "vs_text": [
+  "A Two-Shot gives both faces authorship. A Single removes the foreground partner; a dirty single may chew the edge without a true shoulder anchor.",
+  "A Reaction Shot may be taken as OTS or as a single. OTS means: near body fragment, far face subject.",
+  "Match the pair."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Two-Shot (both faces complete) or a Single (no shoulder). The tell is two people equally sharp, or a clean portrait.",
+  "The worse tell is a broken 180: the far person looks into the lens or away from the near shoulder, so the reverse would make them appear to sit on the same side. Fix: one soft shoulder, one sharp face looking at that shoulder, matched reverse, line held."
+ ],
+ "prompt_intro": [
+  "Name the near shoulder and the far face. Example: Over-the-shoulder framing of [Subject], near shoulder soft in foreground, the far face sharp, looking toward the near shoulder, 180-line held.",
+  "Specify which body is near. For a pair, generate a matched reverse on the same side of the axis, same table and key.",
+  "Do not put both full faces to camera, and do not let the far person look into the lens."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot",
+   "blurb": "The relationship is the shot."
+  },
+  {
+   "path": "/cinematic-techniques/framing/single",
+   "title": "Single",
+   "blurb": "Isolate. The other person is gone even if they are in the room."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Generate two matching over-the-shoulder shots of a tense café conversation. A: the man’s blurred shoulder frames the woman’s face. B: her blurred shoulder frames his face. Preserve seat positions, cup placement and light direction. Edit on changing reactions, not every spoken word.",
+ "prompt_video_link": "/ai-video-generator?prompt=Generate+two+matching+over-the-shoulder+shots+of+a+tense+caf%C3%A9+conversation.+A:+the+man%E2%80%99s+blurred+shoulder+frames+the+woman%E2%80%99s+face.+B:+her+blurred+shoulder+frames+his+face.+Preserve+seat+positions,+cup+placement+and+light+direction.+Edit+on+changing+reactions,+not+every+spoken+word.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Social Network* runs confrontations and depositions in this geometry. *Heat*'s diner uses shared geography and opposing coverage between the two-shot and the tighter work.",
+  "*The Silence of the Lambs* interviews live on whose shoulder, whose glass, whose face. *The Stendhal Syndrome* connects a person and a painting through alternating views, related grammar of looking past one thing at another.",
+  "Grammar: relation still in the foreground."
+ ],
+ "scenes": [
+  {
+   "film": "The Social Network",
+   "year": "2010",
+   "note": "Confrontational conversations and deposition coverage.",
+   "image": ""
+  },
+  {
+   "film": "Heat",
+   "year": "1995",
+   "note": "The diner exchange uses shared geography and opposing coverage.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/over-the-shoulder-frame/famous/00-heat-1995.jpg"
+  },
+  {
+   "film": "Heat",
+   "year": "1995",
+   "note": "The diner conversation between Hanna and McCauley.",
+   "image": ""
+  },
+  {
+   "film": "The Silence of the Lambs",
+   "year": "1991",
+   "note": "Clarice and Lecter’s interviews.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/over-the-shoulder-frame/famous/01-the-silence-of-the-lambs-1991.jpg"
+  },
+  {
+   "film": "The Stendhal Syndrome",
+   "year": "1996",
+   "note": "Anna and the painting are connected through alternating views.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Over-the-Shoulder Coverage in film?",
+   "a": "Over-the-shoulder coverage frames the far person as the subject while a near shoulder or head anchors the foreground. Paired OTS shots keep two people in a shared geometry even when we are close on one face."
+  },
+  {
+   "q": "Over-the-Shoulder Coverage vs Single",
+   "a": "A single is one principal with no partner owning the foreground. OTS keeps a near shoulder or head in frame as a spatial glue. If the other person is gone from the rectangle, you have a single, even if they are still in the room."
+  },
+  {
+   "q": "When should I use Over-the-Shoulder Coverage?",
+   "a": "Use it for dialogue that should keep the relationship physically present. Do not use it when isolation is the point, and do not mismatch the reverse."
+  },
+  {
+   "q": "How do I prompt Over-the-Shoulder Coverage for AI image or video?",
+   "a": "Write Over-the-shoulder framing of [Subject], near shoulder soft in foreground, the far face sharp, looking toward the near shoulder. Name who is near. Hold the 180. For video, generate a matched reverse as a second shot on the same side of the line, rather than spinning the camera around them."
+  },
+  {
+   "q": "Does an over-the-shoulder shot break the 180-degree rule?",
+   "a": "No. A correct OTS is how you hold the 180. The camera stays on one side of the line between the two people. The far face looks toward the near shoulder, not into the lens. Crossing that line flips screen direction and is a coverage error, not a look."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/single",
+   "title": "Single"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/088-over-the-shoulder-coverage-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/over-the-shoulder-frame-088-over-the-shoulder-coverage-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/over-the-shoulder-frame.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/over-the-shoulder-frame/hero-180.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/over-the-shoulder-frame/famous/00-heat-1995.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/over-the-shoulder-frame/famous/01-the-silence-of-the-lambs-1991.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/088-over-the-shoulder-coverage-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Over The Shoulder Shot: Definition and Examples",
+  "description": "Over-the-shoulder coverage, or an over the shoulder shot, puts a near shoulder or head in the foreground while the far face stays sharp. Paired reverses prese",
+  "og_title": "Over The Shoulder Shot: Definition and Examples"
+ }
+}

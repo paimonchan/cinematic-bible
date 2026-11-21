@@ -1,0 +1,123 @@
+{
+ "category": "lighting",
+ "slug": "hair-light",
+ "path": "/cinematic-techniques/lighting/hair-light",
+ "title": "Hair Light",
+ "aliases": [],
+ "definition": "A hair light is a small source behind and above the subject that lights only the top of the hair as a rim so texture separates from the background. The face stays on the key or in cooler shadow.",
+ "narrative": [
+  "Black hair, black wardrobe, black set: without a hair light the head becomes a hole. The unit is a separation tool, not a beauty wash.",
+  "Studio portraits and classical close-ups use it so a bun, a wave, or a wet scalp has a specular edge. It is the wrong tool when the story is a hat brim or a bald scalp you do not want to grease, or when a full backlight should wrap shoulders as well.",
+  "If the lamp drops to cheek height it becomes a kicker ."
+ ],
+ "how": [
+  "Mount a small lamp high and behind, slightly opposite the key, snooted or barred so it hits hair and maybe the top of the shoulders only. Hardness is usually harder than the key so strands sparkle.",
+  "Color is often a bit warmer than the face, or matching the key. Keep it out of the eyes.",
+  "Prompt: A small lamp behind and above [Subject], lighting only the top of the hair as a rim. The face stays in cooler shadow."
+ ],
+ "when": [
+  "Use it when dark hair would vanish into a dark wall, for example a brunette in a black interior. Do not use it as a ceiling wash that skims the forehead and noses."
+ ],
+ "vs_text": [
+  "Backlight can include hair but also shoulders and veil. Rim light runs the whole outline.",
+  "Kicker kisses jaw, not the crown. Three-point lighting often uses a hair light as its back point.",
+  "Glam may include a hair edge, but glam is a frontal beauty package."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a full backlight or a halo. The tell is a glowing oval around the head, or forehead shine from above.",
+  "Fix it by snooting the unit onto hair only and keeping the face on the key."
+ ],
+ "prompt_intro": [
+  "Aim at the crown, not the nose. Use: \"A small lamp behind and above [Subject], lighting only the top of the hair as a rim.",
+  "\" Name hair color so the model does not bleach the scalp."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light",
+   "blurb": "Decide where the world is lit from. Everything else follows."
+  }
+ ],
+ "prompt_example": "A small lamp behind and above [Subject], lighting only the top of the hair as a rim. The face stays in cooler shadow.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=A+small+lamp+behind+and+above+[Subject],+lighting+only+the+top+of+the+hair+as+a+rim.+The+face+stays+in+cooler+shadow.",
+ "in_film_text": [
+  "Studio portraiture and classical close-ups, including blonde and brunette work in Gentlemen Prefer Blondes and the constructed hair edges in *Vertigo*, keep a small rear-top unit on the hair. The face still belongs to the key."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a hair light in film?",
+   "a": "A small lamp behind and above the subject that lights hair texture as a rim. It separates dark hair from a dark background without relighting the face."
+  },
+  {
+   "q": "Hair light vs backlight",
+   "a": "A hair light is a restricted backlight aimed at the crown. Backlight may wrap the whole rear edge, including shoulders and atmosphere."
+  },
+  {
+   "q": "When should I use a hair light?",
+   "a": "Use it when black or dark hair would merge with the set. Skip it on hats, bald heads you want matte, or when a full rear rim is the point."
+  },
+  {
+   "q": "How do I prompt a hair light for AI image or video?",
+   "a": "Place a small lamp behind and above, lighting only the top of the hair. Keep the face in the key or in cooler shadow."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/hair-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/hair-light/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Hair Light: Definition and Examples",
+  "description": "A hair light is a small source behind and above the subject that lights only the top of the hair as a rim so texture separates from the background. The face s",
+  "og_title": "Hair Light: Definition and Examples"
+ }
+}

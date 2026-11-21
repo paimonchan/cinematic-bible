@@ -1,0 +1,7 @@
+# raw crawl snapshots (regenerate with tools/fetch.py) and any local media mirror
+tools/html/
+tools/sitemap-en-US.xml
+assets/media/
+.DS_Store
+__pycache__/
+*.pyc

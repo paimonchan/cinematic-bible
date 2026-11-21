@@ -1,0 +1,125 @@
+{
+ "category": "lenses",
+ "slug": "vintage-cine",
+ "path": "/cinematic-techniques/lenses/vintage-cine",
+ "title": "Vintage Cine Glass",
+ "aliases": [],
+ "definition": "Vintage cine glass is older motion-picture optics whose coatings, contrast, and aberrations differ from modern clinical primes. Lower contrast, gentle halation, and sometimes swirling or rolling edges are properties of the lens, not a grade slapped on sharp digital.",
+ "narrative": [
+  "Put a face on Cooke, K35, or similar older glass and the image rolls off instead of biting. Highlights bloom a little.",
+  "Contrast sits down. Backgrounds can swirl or breathe at the edges.",
+  "Memory, period, or beauty over resolution is the job of the optic, before anyone touches the timeline. It is the wrong tool when you need hard edges for VFX or a documentary fact.",
+  "It is also the wrong tool if you only wanted a faded grade on modern glass: that is Filmic Faded or a Vintage treatment, not this lens. Halation can be stock or a filter; vintage cine may contribute similar bloom, but the swirl and the contrast live in the glass."
+ ],
+ "how": [
+  "Choose actual vintage or vintage-inspired cine primes and shoot them wide enough to show the aberrations. Do not stop down until they behave like modern glass if those aberrations are the point.",
+  "Keep skin highlights just hot enough to halate. Separate this from anamorphic squeeze: many vintage cine lenses are Spherical .",
+  "Prompt: Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 character, not clinical sharpness."
+ ],
+ "when": [
+  "Use it for memory, period, or a face that should not look like a catalog. Do not use it as a synonym for a faded LUT on a modern zoom."
+ ],
+ "vs_text": [
+  "Anamorphic is a squeeze system; some vintage glass is anamorphic, most of this entry is about spherical old coatings. Halation is highlight bloom, one trait.",
+  "Filmic Faded is a print-emulation grade. Vintage is a whole period treatment.",
+  "Vintage cine is the taking lens."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Filmic Faded grade or a Vintage dye fade on sharp modern glass. The tell is crunchy edges with a brown LUT, or grain with no optical swirl or halation.",
+  "Fix: lower contrast in the taking image, gentle highlight bloom, edge character from the lens."
+ ],
+ "prompt_intro": [
+  "Name the glass, not a sticker. Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 character, not clinical sharpness.",
+  "Add spherical unless you also want anamorphic ovals. Do not write faded LUT only, and do not add heavy grain as a substitute for the lens."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation",
+   "blurb": "Highlights should bleed like film, not clip like video."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic",
+   "blurb": "You want the frame to announce it is a movie."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  }
+ ],
+ "prompt_example": "Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 romance, not clinical sharpness.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Vintage+cine+glass+on+[Subject],+lower+contrast,+gentle+halation,+swirling+edges,+Cooke+or+K35+romance,+not+clinical+sharpness.",
+ "in_film_text": [
+  "*The Master* and *Phantom Thread* are often cited for older or character glass on faces: lower bite, gentle bloom, a refusal of clinical digital edges. Use that as grammar for optic character, not as a still to match pixel for pixel."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is vintage cine glass in film?",
+   "a": "It is older motion-picture lenses with coatings and aberrations that lower contrast, bloom highlights, and sometimes swirl the edges. The character is optical, not only a grade."
+  },
+  {
+   "q": "Vintage Cine Glass vs Filmic Faded",
+   "a": "Filmic faded is a print-emulation grade: lifted blacks, rolled highlights. Vintage cine is the lens: coatings, swirl, optical bloom. You can have one without the other."
+  },
+  {
+   "q": "When should I use vintage cine glass?",
+   "a": "Use it when the taking optic should be gentler than modern primes: memory, period, a face that should not look clinical. Skip it for hard VFX plates."
+  },
+  {
+   "q": "How do I prompt vintage cine glass for AI image or video?",
+   "a": "Write: Vintage cine glass on [Subject], lower contrast, gentle halation, swirling edges, Cooke or K35 character, not clinical sharpness. Forbid LUT-only fade and anamorphic squeeze unless you want those too."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/vintage-cine.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/vintage-cine/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Vintage Cine Lens: Definition and Examples",
+  "description": "Vintage cine glass is older motion-picture optics whose coatings, contrast, and aberrations differ from modern clinical primes. Lower contrast, gentle halatio",
+  "og_title": "Vintage Cine Lens: Definition and Examples"
+ }
+}

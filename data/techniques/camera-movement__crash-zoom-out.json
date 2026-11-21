@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "crash-zoom-out",
+ "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+ "title": "Crash Zoom Out",
+ "aliases": [],
+ "definition": "A crash zoom out is a sudden, fast widening of the lens from a tight frame into a much wider one, usually without moving the camera. It dumps the subject back into the environment in a fraction of a second.",
+ "narrative": [
+  "Scale, danger, or a joke appears all at once. The close moment is undercut because the world was always that large; the lens simply confessed.",
+  "The snap is the comedy or the horror, not a polite reveal. It is the wrong tool when you need to walk backward through furniture, or when the newly revealed space must pass the camera in layers.",
+  "Optical dump is not a retreat."
+ ],
+ "how": [
+  "Lock the body. Center the zoom so the subject does not smear sideways.",
+  "Snap from the tight composition to a pre-composed wide in under a second, then hold the wide. Radial blur during the change, not handheld bounce.",
+  "Prompt a sudden crash zoom out, environment exploding into view, then a locked wide hold."
+ ],
+ "when": [
+  "Use it to shock-reveal scale or undercut a close moment. Concrete beat: an intimate two-shot snaps to a parking lot full of witnesses.",
+  "Do not use it when the camera must physically leave the subject."
+ ],
+ "vs_text": [
+  "A Crash Zoom In punches the other way, into a detail. A Pull Out translates the camera backward with parallax.",
+  "A Slow Zoom Out discloses the same optical widening without the sting. Crash zoom out is the dump, then the hold."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Out or a Crash Zoom In fired in the wrong direction. The tell is sliding foreground or a punch that gets tighter instead of wider.",
+  "The fix: locked body, pre-composed wide end, snap out, hold."
+ ],
+ "prompt_intro": [
+  "Sudden crash zoom out from [Subject], the environment exploding into view in a fraction of a second, then a locked wide hold. For motion: snap zoom out from [Subject] in under a second, revealing the wider scene, then hold."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Snap zoom out from [Subject] in under a second, revealing the wider scene, then hold.",
+ "prompt_video_link": "/ai-video-generator?prompt=Snap+zoom+out+from+[Subject]+in+under+a+second,+revealing+the+wider+scene,+then+hold.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Shaun of the Dead* snaps from faces into wider comic geography. *Evil Dead* uses violent optical widening as shock.",
+  "*Hot Fuzz* works the same family in both directions. Copy the snap-and-hold, not the gag content."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Crash Zoom Out in film?",
+   "a": "It is a very fast decrease of focal length that throws a tight image into a wide one, usually from a still camera, then holds the wide."
+  },
+  {
+   "q": "Crash Zoom Out vs Pull Out",
+   "a": "A pull out moves the camera away so space opens with parallax. A crash zoom out only widens the lens, so the station point never changes."
+  },
+  {
+   "q": "When should I use Crash Zoom Out?",
+   "a": "When you need an instant scale joke, a threat revealed around a close face, or a hard undercut. Do not use it as a slow exit."
+  },
+  {
+   "q": "How do I prompt Crash Zoom Out for AI image or video?",
+   "a": "Write snap zoom out in under a second, camera body still, environment appearing at once, then a locked wide hold. Ban physical retreat."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/03-crash-zoom-out-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/crash-zoom-out-03-crash-zoom-out-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/crash-zoom-out-03-crash-zoom-out-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/crash-zoom-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/03-crash-zoom-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Crash Zoom Out: Definition and Examples",
+  "description": "A crash zoom out is a sudden, fast widening of the lens from a tight frame into a much wider one, usually without moving the camera. It dumps the subject back",
+  "og_title": "Crash Zoom Out: Definition and Examples"
+ }
+}

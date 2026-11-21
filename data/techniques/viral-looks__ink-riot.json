@@ -1,0 +1,127 @@
+{
+ "category": "viral-looks",
+ "slug": "ink-riot",
+ "path": "/cinematic-techniques/viral-looks/ink-riot",
+ "title": "Ink Riot",
+ "aliases": [],
+ "definition": "Ink riot, the ink riot effect, is liquid calligraphy occupying the air around a still-photographic subject: black and color blooming, dripping, exploding off a brush. The camera still needs a stand and a readable face, because the ink is weather, not a texture pack.",
+ "narrative": [
+  "The shot is a page that fought back. Hold the person.",
+  "Let ink do the violence: a bloom past the cheek, a splash that hides a doorway, a black tide that has not yet reached the eyes. Titles, music, and a character whose interior is a mess can survive this.",
+  "Procedural crime coverage usually cannot, unless you are in the credits. It is the wrong tool when you need geography, eyelines, or a clean insert.",
+  "If the face drowns, you shot a stock loop of paint, not a scene."
+ ],
+ "how": [
+  "Lock off, or use a tiny handheld that does not chase every splash. Eye height, 35mm to 50mm, subject sharp.",
+  "Key is a real lamp (sodium, window, practical) so the photographic body has a shadow. Describe ink as matter: blooming, dripping, occupying air.",
+  "One palette, not every hue. Keep eyes clear.",
+  "Prompt: Ink riot around [Subject], black and color blooming in liquid, calligraphy as explosion, a page that fights."
+ ],
+ "when": [
+  "A title card, a breakdown, a music still where the room should spill. Do not use it on a two-shot that has to cut on dialogue."
+ ],
+ "vs_text": [
+  "Collage is cut paper and edges, dry pieces, not liquid. Mixed Media stacks stocks and techniques.",
+  "Akrill is thick paint sitting on the world. Ink riot is airborne calligraphy around a face that still photographs."
+ ],
+ "mistakes": [
+  "Models drown the subject or add Comic halftone and oil at once. The tell is no eyes, or every medium in one frame.",
+  "Fix it: one ink palette, photographic face, lock-off, ink as matter in air."
+ ],
+ "prompt_intro": [
+  "Hold a readable subject, then the liquid. Ink riot around [Subject], black and color blooming in liquid, calligraphy as explosion, a page that fights.",
+  "Add lock-off, key side, and which features must stay dry. For motion, ink blooms and settles.",
+  "The person does not dissolve."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media",
+   "blurb": "No single medium owns the truth."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Ink riot around [Subject], black and color blooming in liquid, calligraphy as explosion, a page that fights.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Ink+riot+around+[Subject],+black+and+color+blooming+in+liquid,+calligraphy+as+explosion,+a+page+that+fights.",
+ "in_film_text": [
+  "Zhang Yimou's *Hero* uses ink-in-water as weather around bodies. *Sin City titles* treat ink as the world.",
+  "The still should look wet. You are borrowing the liquid law, not a frame."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Ink Riot in film?",
+   "a": "A graphic look where ink behaves as weather around a photographic subject: blooming, dripping calligraphy. The camera still has a stand. The face still has to read."
+  },
+  {
+   "q": "Ink Riot vs Collage",
+   "a": "Collage is cut pieces with dry edges. Ink riot is liquid in air. If you can peel a layer off the frame, you wanted collage. If it should look wet, you wanted this."
+  },
+  {
+   "q": "When should I use Ink Riot?",
+   "a": "Titles, music, a character whose interior spills. Skip it for procedural coverage and any beat that needs a clean eyeline."
+  },
+  {
+   "q": "How do I prompt Ink Riot for AI image or video?",
+   "a": "Name the person, lock the camera, name the key, then: Ink riot around [Subject], black and color blooming in liquid, calligraphy as explosion, a page that fights. Keep the eyes. One ink palette."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/ink-riot-ink-riot-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/ink-riot.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/ink-riot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/ink-riot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Ink Riot Effect: Definition and Examples",
+  "description": "Ink riot, the ink riot effect, is liquid calligraphy occupying the air around a still-photographic subject: black and color blooming, dripping, exploding off ",
+  "og_title": "Ink Riot Effect: Definition and Examples"
+ }
+}

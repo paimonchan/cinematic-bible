@@ -1,0 +1,126 @@
+{
+ "category": "framing",
+ "slug": "product",
+ "path": "/cinematic-techniques/framing/product",
+ "title": "Product",
+ "aliases": [],
+ "definition": "Product cinematography lights and frames an object the way a portrait treats a face: hero angle, catalog clarity, controlled reflections. The thing is the subject, not a plot insert in a messy room.",
+ "narrative": [
+  "A product frame sells readability: logo plane, material, edges, how metal and glass behave. Speculars are designed, not accidental.",
+  "The background is often a sweep, a void, or a set built to disappear. It is the wrong tool when the object is a story fact inside a scene (a bloody letter on a kitchen table).",
+  "That is an insert, and it should keep the room's key. It is also the wrong tool if the camera orbits so fast the form never settles.",
+  "Show the object; let a Lazy Susan turn it if every side must read."
+ ],
+ "how": [
+  "Choose a hero three-quarter or a true elevation. Large soft sources for wrapping highlights; flags and cards to kill ugly speculars on chrome.",
+  "Macro only for texture. A turntable or a slow orbit is a separate move.",
+  "Prompt: Product hero of [Subject], catalog clarity, controlled reflections, the object as the only subject."
+ ],
+ "when": [
+  "Use it to sell the thing by lighting it like a face: a phone, a bottle, a watch on a sweep. Do not use drama-insert mess if you need catalog clarity, and do not use this glamour on a plot object that should look found."
+ ],
+ "vs_text": [
+  "An Insert Shot lives in scene coverage as a plot fact, matching the room. Macro is an optic for small texture, which a product shot may use.",
+  "A Lazy Susan is a rotation method. Product is the *commercial portrait* job: controlled reflections, hero angle, the object as subject."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Insert Shot in dirty scene light, or a Macro texture with no hero angle. The tell is leftover room clutter, or a smear of uncontrolled speculars.",
+  "Fix: isolate the object, design the highlights, pick a hero angle."
+ ],
+ "prompt_intro": [
+  "Name the object as hero. Example: Product hero of [Subject], catalog clarity, controlled reflections, the object as the only subject.",
+  "Specify material (brushed aluminum, glass, leather) and the background (black sweep, white cyclorama). For video, one slow turn or a locked hero; do not add a person unless they are a scale hand."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro",
+   "blurb": "The plot is microscopic."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/lazy-susan",
+   "title": "Lazy Susan",
+   "blurb": "Show an object or costume from every side."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Product hero of [Subject], catalog clarity, controlled reflections, the object as celebrity.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Product+hero+of+[Subject],+catalog+clarity,+controlled+reflections,+the+object+as+celebrity.",
+ "in_film_text": [
+  "Commercials and *Apple keynotes* are the public grammar: one object, clean plane, designed highlights, no accidental kitchen mess. Feature films sometimes steal this for a fetishized prop, which is a choice.",
+  "Grammar: catalog clarity, not found-object dirt, unless the brief is worn-in hero."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Product in film?",
+   "a": "Product cinematography frames and lights an object as the subject, with catalog clarity and controlled reflections, the way a portrait treats a face. It is a commercial or hero-object job, not a synonym for any close-up of a thing."
+  },
+  {
+   "q": "Product vs Insert Shot",
+   "a": "An insert is a story detail inside a scene, usually matching that scene's light. A product shot isolates the object as a hero, often on a sweep or void, with designed speculars. A bloody envelope on a table is an insert; a phone on black acrylic is product."
+  },
+  {
+   "q": "When should I use Product?",
+   "a": "Use it when the object must read as a designed hero. Do not use it for a plot fact that should stay in the room, and do not let reflections go unmanaged on chrome and glass."
+  },
+  {
+   "q": "How do I prompt Product for AI image or video?",
+   "a": "Write Product hero of [Subject], catalog clarity, controlled reflections, the object as the only subject. Name materials and background. For video, a slow turntable or a locked hero beat."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/lazy-susan",
+   "title": "Lazy Susan"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/product.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/product/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/lazy-susan-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Product Cinematography: Definition and Examples",
+  "description": "Product cinematography lights and frames an object the way a portrait treats a face: hero angle, catalog clarity, controlled reflections. The thing is the sub",
+  "og_title": "Product Cinematography: Definition and Examples"
+ }
+}

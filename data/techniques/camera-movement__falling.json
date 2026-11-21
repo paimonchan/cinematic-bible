@@ -1,0 +1,124 @@
+{
+ "category": "camera-movement",
+ "slug": "falling",
+ "path": "/cinematic-techniques/camera-movement/falling",
+ "title": "Falling",
+ "aliases": [],
+ "definition": "A falling camera drops the lens through air with weight and wind, a body or viewpoint in free fall. *Gravity* is the path: the ground rises, air rushes, and the horizon may not stay polite.",
+ "narrative": [
+  "*Gravity* is the plot. A jump, a slip, a body leaving a roof: the shot lasts as long as the drop, often a few seconds, and the camera either falls with the subject or is the subject.",
+  "A crane down is not a fall. If the arm is supported and the speed is chosen, you have a boom, not weight.",
+  "A drone that eases down is also not this shot."
+ ],
+ "how": [
+  "The camera is dropped, thrown, or flown on a path that accelerates downward: wire, descender, or a digital fall with the same acceleration. Wide or moderate-wide helps the ground grow.",
+  "Prompt: Falling camera with [Subject], the lens dropping through air, weight, and wind, a body or viewpoint in free fall. Video: six seconds of drop, rushing air, ground rising."
+ ],
+ "when": [
+  "Use it when the beat is a drop: a leap, a slip, a body leaving structure. Do not use it as a stylish way to enter a lobby."
+ ],
+ "vs_text": [
+  "An FPV Drone can fall, but it can also turn, climb, and thread. Falling is committed to gravity.",
+  "Ground Level is a height at the end, not the drop. A Crane Down is a supported boom with chosen speed."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a crane down or a drone descend. The tell: constant speed, stable horizon, no sense of weight.",
+  "The fix: accelerate down, let the ground rise, add wind and a short duration."
+ ],
+ "prompt_intro": [
+  "Name the drop and the ground. Still: Falling camera with [Subject], the lens dropping through air, weight, and wind, a body or viewpoint in free fall.",
+  "Video: The camera falls with [Subject], rushing air, ground rising, six seconds of drop. Forbid a gentle crane."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone",
+   "blurb": "Impossible proximity and speed. Not a cinematic crane; a missile with a lens."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level",
+   "blurb": "Start from the dirt."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera falls with [Subject], rushing air, ground rising, six seconds of drop.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+falls+with+[Subject],+rushing+air,+ground+rising,+six+seconds+of+drop.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Walk* puts viewpoint and body into air above a city. *Point Break* uses freefall as the scene, not as a garnish.",
+  "Grammar: weight, wind, ground rising."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Falling in film?",
+   "a": "A falling camera drops through air under gravity, with the ground rising and wind in the frame. The path is a fall, not a supported boom."
+  },
+  {
+   "q": "Falling vs Crane Down",
+   "a": "A crane down is a chosen, supported descent. Falling accelerates with weight; the camera is in free fall with or as the body."
+  },
+  {
+   "q": "When should I use Falling?",
+   "a": "Use it when gravity is the beat: a jump, a slip, a drop from a roof. Do not use it to enter a room in style."
+  },
+  {
+   "q": "How do I prompt Falling for AI image or video?",
+   "a": "Write a drop, rushing air, and ground rising. Example: Falling camera with [Subject], the lens dropping through air, weight, and wind, a body or viewpoint in free fall."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/ground-level",
+   "title": "Ground Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/falling-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/falling-falling-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/falling.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/falling/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/falling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Falling Camera: Definition and Examples",
+  "description": "A falling camera drops the lens through air with weight and wind, a body or viewpoint in free fall. Gravity is the path: the ground rises, air rushes, and the",
+  "og_title": "Falling Camera: Definition and Examples"
+ }
+}

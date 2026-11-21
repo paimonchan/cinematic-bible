@@ -1,0 +1,148 @@
+{
+ "category": "camera-movement",
+ "slug": "slow-zoom-in",
+ "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+ "title": "Slow Zoom In",
+ "aliases": [
+  "gradual zoom",
+  "creep zoom",
+  "Creeping zoom",
+  "Zoom progressif"
+ ],
+ "definition": "A slow zoom in is slow zoom in cinematography that tightens the frame by increasing focal length while the camera body stays locked. Perspective relations stay fixed: the world does not slide, it only enlarges as the lens compresses space.",
+ "narrative": [
+  "The shot is a thought that closes without walking. Geography stays put, so the audience feels watched or analyzed rather than approached.",
+  "Faces grow, walls stay in the same relation, and the pressure is optical. Use it when attention must narrow and the room must not rearrange itself.",
+  "It is the wrong tool when you need to enter a mind by occupying the same air: that job belongs to a physical approach, because a zoom never changes the camera's station point."
+ ],
+ "how": [
+  "Lock a heavy tripod. Keep height, tilt, and nodal point still.",
+  "Drive focal length smoothly over several seconds and rehearse focus compensation as depth of field shallows. Compression increases: distant planes look closer to the subject even though nobody moved.",
+  "Prompt a locked camera body, a gradual optical zoom in, rising compression, and an explicit ban on dolly parallax."
+ ],
+ "when": [
+  "Use it to raise pressure on a still figure while the architecture stays legally the same. Concrete beat: a surveillance long-lens slowly isolating one person in a crowd.",
+  "Do not use it if foreground objects must peel and prove the camera walked."
+ ],
+ "vs_text": [
+  "A Dolly In translates the whole camera, so foreground and background change speed. A Push In is a physical or virtual walk whose job is a realization landing.",
+  "A Crash Zoom In uses the same optical mechanism at sting speed. Stay on slow zoom in when the station point must not move."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly In or a digital crop sold as a zoom. The tell is parallax: if a foreground chair slides against the wall, you translated.",
+  "The fix is a locked head, a true focal-length change, and a hold on the final tight frame."
+ ],
+ "prompt_intro": [
+  "Slow optical zoom in on [Subject], camera body locked on a heavy tripod, lens gradually tightening over several seconds, background compression increasing, no physical dolly, prestige-drama patience. For motion: the lens slowly zooms in for 6 seconds while the camera body stays locked and the subject stays centered.",
+  "Smooth optical zoom only."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In",
+   "blurb": "A thought lands. Do not rush it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In",
+   "blurb": "Enter a mind, a room, or a threat. Geography changes because the camera walks."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  }
+ ],
+ "prompt_example": "From a distant fixed window, slowly zoom into a solitary woman waiting at the center of a city square. Eight seconds, no camera translation, no foreground parallax, patient observational mood. She never acknowledges the camera.",
+ "prompt_video_link": "/ai-video-generator?prompt=From+a+distant+fixed+window,+slowly+zoom+into+a+solitary+woman+waiting+at+the+center+of+a+city+square.+Eight+seconds,+no+camera+translation,+no+foreground+parallax,+patient+observational+mood.+She+never+acknowledges+the+camera.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Conversation* isolates figures in Union Square with a gradual long-lens close. *There Will Be Blood* and *Phantom Thread* use slow optical tightening as patience and scrutiny.",
+  "These are grammar for locked-body compression, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Barry Lyndon",
+   "year": "1975",
+   "note": "Slow widening views reveal painterly social tableaux.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/slow-zoom-in/famous/00-barry-lyndon-1975.jpg"
+  },
+  {
+   "film": "The Conversation",
+   "year": "1974",
+   "note": "The opening surveillance view gradually isolates figures in Union Square.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/slow-zoom-in/famous/01-the-conversation-1974.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Slow Zoom In in film?",
+   "a": "It is a gradual increase of focal length with the camera support still. The image tightens and space compresses, but the camera does not occupy a new position."
+  },
+  {
+   "q": "Slow Zoom In vs Dolly In",
+   "a": "Dolly in walks the camera so perspective and parallax change. Slow zoom in only walks the lens: size grows, relative geometry of planes stays the same."
+  },
+  {
+   "q": "When should I use Slow Zoom In?",
+   "a": "When you want pressure, scrutiny, or a slow isolation and you need the room to remain the same place. Skip it if the beat is actually entering the space."
+  },
+  {
+   "q": "How do I prompt Slow Zoom In for AI image or video?",
+   "a": "Name a locked tripod, optical zoom in, duration, and no body travel. Example: camera body locked, lens slowly zooming in for 6 seconds, compression increasing, no dolly."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/push-in",
+   "title": "Push In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/dolly-in",
+   "title": "Dolly In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/slow-zoom-in-01-slow-zoom-in-v2-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/slow-zoom-in-01-slow-zoom-in-v2.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/slow-zoom-in/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/slow-zoom-in/famous/00-barry-lyndon-1975.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/slow-zoom-in/famous/01-the-conversation-1974.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/002-slow-dolly-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/push-in-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Slow Zoom In Cinematography: Definition and Examples",
+  "description": "A slow zoom in is slow zoom in cinematography that tightens the frame by increasing focal length while the camera body stays locked. Perspective relations sta",
+  "og_title": "Slow Zoom In Cinematography: Definition and Examples"
+ }
+}

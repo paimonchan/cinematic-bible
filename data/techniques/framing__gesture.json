@@ -1,0 +1,125 @@
+{
+ "category": "framing",
+ "slug": "gesture",
+ "path": "/cinematic-techniques/framing/gesture",
+ "title": "Gesture",
+ "aliases": [],
+ "definition": "Gesture cinematography sizes and times a shot around a discrete expressive body movement: a hand, a glance, a weight shift. The plot is in the motion, not in an object sitting still.",
+ "narrative": [
+  "Sometimes the scene is not the face and not the prop, but the almost-touch, the glove tightening, the look that does not land. Gesture coverage treats that small action as the beat.",
+  "Duration matters: the movement has a start, a peak, and a settle. It is the wrong tool when the object is the fact (a key, a letter) rather than what the body does.",
+  "It is also the wrong tool as a wide master where fingers die in the noise of a room. Get close enough that the motion reads, then let it finish."
+ ],
+ "how": [
+  "Frame for the moving part. Hands often want a close crop without becoming a product shot; a glance may live in a Close-Up of the eyes.",
+  "Keep the body connected enough that the motion has a source (wrist, shoulder). Light to separate fingers from background.",
+  "Prompt: Gesture close on [Subject], the meaning in a hand, a glance, a weight shift, coverage of the small action."
+ ],
+ "when": [
+  "Use it when the plot is in the fingers: an almost-touch in a corridor, a glove, a glass that does not quite rise. Do not cover it so wide the motion dies, and do not freeze it into an object insert."
+ ],
+ "vs_text": [
+  "An Insert Shot is usually the object as fact. A Close-Up is a size that may hold a gesture, or may hold a still face.",
+  "An Extreme Close-Up can be a fingertip as texture rather than as action. Gesture means the expressive movement is the subject.",
+  "If nothing moves, you probably wanted an insert."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Insert Shot of a still object, or a Close-Up of a face that never moves. The tell is a static prop hero, or a wide where the hand is a blur.",
+  "Fix: size to the moving part, let the action complete."
+ ],
+ "prompt_intro": [
+  "Name the movement. Example: Gesture close on [Subject], the meaning in a hand, a glance, a weight shift, coverage of the small action.",
+  "Say what the body does (fingers almost touching, a look away). For video, one motion with a settle; do not add a camera tour."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot",
+   "blurb": "Point at the thing that will matter later."
+  },
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up",
+   "blurb": "Read micro-expression. Default for important dialogue."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Gesture close on [Subject], the meaning in a hand, a glance, a weight shift, coverage of the small action.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Gesture+close+on+[Subject],+the+meaning+in+a+hand,+a+glance,+a+weight+shift,+coverage+of+the+small+action.",
+ "in_film_text": [
+  "*In the Mood for Love* builds withheld romance out of hands, glances, and slow weight shifts more than out of speeches. *Drive* lets gloves, a wheel, and small body decisions carry threat.",
+  "Grammar: the small action is the line."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Gesture in film?",
+   "a": "Gesture coverage is a shot sized and timed for a discrete expressive body movement: a hand, a glance, a shift of weight. The meaning is the action, not a still object and not a wide master of the room."
+  },
+  {
+   "q": "Gesture vs Insert Shot",
+   "a": "An insert shows a story object or detail, often still enough to read as a fact. Gesture shows what a body does with or without that object. A key in the palm can be an insert; the hesitation before the hand closes is gesture."
+  },
+  {
+   "q": "When should I use Gesture?",
+   "a": "Use it when the beat is a small body action the wide cannot prove. Do not use it for a still product-like object, and do not bury the motion in a master."
+  },
+  {
+   "q": "How do I prompt Gesture for AI image or video?",
+   "a": "Write Gesture close on [Subject], and name the hand, glance, or weight shift. For video, describe one motion and a settle. Keep the camera still unless the technique is a move."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/insert",
+   "title": "Insert Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/close-up",
+   "title": "Close-Up"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/gesture.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/gesture/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/095-narrative-insert-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Gesture Cinematography: Definition and Examples",
+  "description": "Gesture cinematography sizes and times a shot around a discrete expressive body movement: a hand, a glance, a weight shift. The plot is in the motion, not in ",
+  "og_title": "Gesture Cinematography: Definition and Examples"
+ }
+}

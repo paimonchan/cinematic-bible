@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "three-point-lighting",
+ "path": "/cinematic-techniques/lighting/three-point-lighting",
+ "title": "Three-Point Lighting",
+ "aliases": [],
+ "definition": "Three-point lighting, the basic three point lighting setup, places a key, a fill, and a backlight so a face is modeled from one dominant side, opened in the shadows, and separated from the background. The key is brightest and sets direction; fill and back exist only as ratios against it.",
+ "narrative": [
+  "In a scene it is the default portrait grammar: the audience can read both eyes, the cheekbones have a light side and a shadow side, and the hair does not melt into the wall. Classical coverage uses it so reverse shots match, and so a close-up still feels like the same room as the master.",
+  "It is the wrong tool when the room already has a single honest source, or when the story wants a face half-erased. Teaching the setup is useful.",
+  "Leaving it on every night interior as three hidden movie lights is how a crime scene starts to look like a cosmetics ad."
+ ],
+ "how": [
+  "Place the key about 45 degrees off camera axis and 30 to 45 degrees above the eyes, large enough to be slightly soft unless the scene is harsh. 5 to 3 stops down so the shadow cheek still has pores.",
+  "Put backlight high and behind, often slightly opposite the key, warm or white, flagged so it rims hair and shoulders without flaring the lens. Prompt: Classic three-point lighting on [Subject]: key at 45 degrees, soft fill opening shadows, warm backlight rim, modeled volume."
+ ],
+ "when": [
+  "Use it for a teachable talking-head or a studio close-up that must stay readable across a whole scene. Do not use it as the only language of a night interior that is supposed to be one lamp."
+ ],
+ "vs_text": [
+  "Key light is the dominant source inside this setup, not the setup itself. Fill light only opens the key's shadows; it has no third direction.",
+  "Backlight is the rear unit that separates the figure. Rembrandt lighting and loop lighting are facial patterns you can make with the key while the other two points still exist."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a single frontal soft light labeled as three-point. The tell is even cheeks, no hair edge, and a shadowless nose.",
+  "Fix it by offsetting the key, dropping fill, and adding a flagged rear rim."
+ ],
+ "prompt_intro": [
+  "Name all three jobs, not the word portrait. \" Add key side (left or right), fill ratio, and backlight color.",
+  "Do not write a mood word in place of the three positions."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light",
+   "blurb": "Decide where the world is lit from. Everything else follows."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/fill-light",
+   "title": "Fill Light",
+   "blurb": "Control how much of the dark you can still read."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  }
+ ],
+ "prompt_example": "Classic three-point lighting on [Subject]: key at 45 degrees, soft fill opening shadows, warm backlight rim, sculpted dimensionality.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Classic+three-point+lighting+on+[Subject]:+key+at+45+degrees,+soft+fill+opening+shadows,+warm+backlight+rim,+sculpted+dimensionality.",
+ "in_film_text": [
+  "Casablanca and Rebecca show the *classical Hollywood* version: key, fill, and a hair or back edge kept in ratio so stars stay modeled in every size. Use that grammar, not a poster to copy.",
+  "Later films keep the three jobs even when the units are hidden in practicals."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is three-point lighting in film?",
+   "a": "A conventional arrangement of key, fill, and backlight. The key sets direction and exposure, fill opens the shadow side, and backlight separates the subject from the background."
+  },
+  {
+   "q": "Three-point lighting vs key light",
+   "a": "Key light is one source. Three-point lighting is a three-job system in which that key is joined by a dimmer fill and a rear separation light."
+  },
+  {
+   "q": "When should I use three-point lighting?",
+   "a": "Use it when a face must stay fully readable and consistent across coverage. Skip it when a single motivated source should own the room."
+  },
+  {
+   "q": "How do I prompt three-point lighting for AI image or video?",
+   "a": "State key at about 45 degrees, soft fill on the opposite cheek, and a warm or white backlight rim. Name which side is keyed so the model does not flatten the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/fill-light",
+   "title": "Fill Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/three-point-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/three-point-lighting/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Three Point Lighting: Definition and Examples",
+  "description": "Three-point lighting, the basic three point lighting setup, places a key, a fill, and a backlight so a face is modeled from one dominant side, opened in the s",
+  "og_title": "Three Point Lighting: Definition and Examples"
+ }
+}

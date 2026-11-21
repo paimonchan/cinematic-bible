@@ -1,0 +1,145 @@
+{
+ "category": "time-and-motion",
+ "slug": "speed-ramp",
+ "path": "/cinematic-techniques/time-and-motion/speed-ramp",
+ "title": "Speed Ramp",
+ "aliases": [
+  "Variable-speed action",
+  "Ralenti accéléré"
+ ],
+ "definition": "Speed ramping changes playback or capture speed inside a single shot rather than holding one retiming ratio. Approach and recovery stay energetic while one motivated instant (impact, glance, turn) stretches, then the clock returns.",
+ "narrative": [
+  "Treat it as temporal close-up. The shot walks up in real time, lands on the fact that matters, and releases.",
+  "A fight, a catch, a look across a room can all take the ramp if the event is readable. The audience should feel one continuous action, not a new clip glued on.",
+  "It is the wrong tool when the whole beat should stay slow, or when you only need a smash of magnification. If rate never returns, you shot slow motion and called it a ramp.",
+  "If the picture punches in by focal length, you wanted a crash zoom. Do not ramp to hide unreadable choreography."
+ ],
+ "how": [
+  "Capture enough temporal detail (high frame rate) that both the fast and slow portions have samples. Identify the motivated event, then shape the acceleration curve and matching motion blur.",
+  "The body must stay mechanically continuous through the change. Prompt: Speed ramp on [Subject], real time slamming into slow motion at the impact or glance, then releasing."
+ ],
+ "when": [
+  "Use it to mark one instant inside a fight or a look, such as a board leaving the ramp at the peak of a jump. Do not use it on every cut or the emphasis dies."
+ ],
+ "vs_text": [
+  "A ramp is not constant Slow Motion , which never returns to real time. It is not a Crash Zoom In , which changes focal length rather than the clock.",
+  "Freeze Frame holds one image. Bullet Time lets the camera orbit a nearly stopped instant instead of stretching and releasing the same viewpoint's action."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is wall-to-wall Slow Motion . The tell is a shot that never returns to real time, or a jump in pose at the speed change.",
+  "Fix: write approach, hold, and release, and keep the body continuous through the curve."
+ ],
+ "prompt_intro": [
+  "Name the real-time approach, the stretched beat, and the recovery. Still: three readable phases implied in one pose is weaker than a video ramp.",
+  "Video: Speed ramp: real-time movement of [Subject] suddenly stretches into slow motion at the key beat, then recovers. One coherent action, readable contacts, natural gravity."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  }
+ ],
+ "prompt_example": "A skateboarder approaches a small ramp at normal speed, slows smoothly to reveal the board rotating beneath their feet, then returns to normal speed on landing. One coherent action, readable foot placement, natural gravity, no impossible extra spin. Specify and refine the ramp in editing.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+skateboarder+approaches+a+small+ramp+at+normal+speed,+slows+smoothly+to+reveal+the+board+rotating+beneath+their+feet,+then+returns+to+normal+speed+on+landing.+One+coherent+action,+readable+foot+placement,+natural+gravity,+no+impossible+extra+spin.+Specify+and+refine+the+ramp+in+editing.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "300 moves combat between fast and extended slow-motion beats so selected blows become readable. *Sherlock Holmes* (2009) isolates anticipated fight details, then snaps back to the hit as performed.",
+  "*The Matrix* mixes rates around chosen impacts, though its array orbits are a different machine."
+ ],
+ "scenes": [
+  {
+   "film": "300",
+   "year": "2006",
+   "note": "Combat moves between fast and extended slow-motion beats.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/speed-ramp/famous/00-300-2006.jpg"
+  },
+  {
+   "film": "Sherlock Holmes",
+   "year": "2009",
+   "note": "Anticipated combat details are isolated before action resumes.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/speed-ramp/famous/01-sherlock-holmes-2009.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Speed Ramp in film?",
+   "a": "A speed ramp is a change of playback or capture speed inside one shot, used to emphasize a single instant and then return."
+  },
+  {
+   "q": "Speed Ramp vs Slow Motion",
+   "a": "Slow motion holds one stretched rate. A speed ramp enters that rate at a motivated event and leaves it, so approach and recovery stay fast."
+  },
+  {
+   "q": "When should I use Speed Ramp?",
+   "a": "When one contact, recognition, or turn must be inspected without draining the energy of the surrounding action."
+  },
+  {
+   "q": "How do I prompt Speed Ramp for AI image or video?",
+   "a": "Write real time into slow motion at a named beat, then recovery. Demand one continuous action and matching motion blur, not a cut to a different clip."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/079-speed-ramp-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/speed-ramp-079-speed-ramp-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/speed-ramp.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/speed-ramp/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/speed-ramp/famous/00-300-2006.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/speed-ramp/famous/01-sherlock-holmes-2009.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/079-speed-ramp-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Speed Ramping: Definition and Examples",
+  "description": "Speed ramping changes playback or capture speed inside a single shot rather than holding one retiming ratio. Approach and recovery stay energetic while one mo",
+  "og_title": "Speed Ramping: Definition and Examples"
+ }
+}

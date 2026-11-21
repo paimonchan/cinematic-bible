@@ -1,0 +1,124 @@
+{
+ "category": "viral-looks",
+ "slug": "lost-in-a-book",
+ "path": "/cinematic-techniques/viral-looks/lost-in-a-book",
+ "title": "Lost in a Book",
+ "aliases": [],
+ "definition": "Lost in a book, the lost in a book effect, uses an open volume as a door: near-plane paper, a gutter as threshold, illustration or weather coming out of the page, a reader looking in or falling in. A person reading on a couch is not the recipe.",
+ "narrative": [
+  "Childhood, grief, a story that eats the teller: hands and paper close to lens, a world on the other side of the binding. Type should be unreadable texture so letters do not garble.",
+  "One world spills. A library wide with no portal is just a library.",
+  "It is the wrong tool when nothing leaves the page, and the wrong tool if you wanted a castle without a book. Fairytale castle is the destination.",
+  "This is the hinge."
+ ],
+ "how": [
+  "Close enough that the book occupies the near third, 24mm to 50mm, lock-off or a tiny push into the gutter. Key from the page (light or weather leaving the paper) plus a dim room lamp.",
+  "Keep type as texture. Prompt: Lost-in-a-book of [Subject], a reader falling into illustration, pages becoming rooms."
+ ],
+ "when": [
+  "A child or adult at the threshold of a story, grief that opens a page, a tale that eats the teller. Do not use it as a couch-reading still with a closed book."
+ ],
+ "vs_text": [
+  "Object Portal is the generic device through any object. Lost in a book names the volume as the door.",
+  "Fairytale Castle is the world on the other side. Show the hinge in the binding or you only had a library."
+ ],
+ "mistakes": [
+  "A person reading on a couch, or a castle with no page. The tell is no threshold.",
+  "Fix it: open book in the near plane, something leaving the gutter, reader looking in or falling in."
+ ],
+ "prompt_intro": [
+  "Book near, world leaving the gutter. Lost-in-a-book of [Subject], a reader falling into illustration, pages becoming rooms.",
+  "Add open book in foreground, unreadable type as texture, light or weather from the page, one world on the other side. Not a couch with a closed book."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/object-portal",
+   "title": "Object Portal",
+   "blurb": "A prop is a wormhole."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/fairytale-castle",
+   "title": "Fairytale Castle",
+   "blurb": "The location is a tale."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Lost-in-a-book of [Subject], a reader falling into illustration, pages becoming rooms.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Lost-in-a-book+of+[Subject],+a+reader+falling+into+illustration,+pages+becoming+rooms.",
+ "in_film_text": [
+  "*The NeverEnding Story* makes the book a threshold you can fall through. *Inkheart* treats reading as a door with consequences.",
+  "The still should have paper in the near plane and a world leaving the gutter."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Lost in a Book in film?",
+   "a": "A portal recipe: an open book in the near plane, pages becoming rooms, a reader at the hinge. The book is a door, not a prop."
+  },
+  {
+   "q": "Lost in a Book vs Object Portal",
+   "a": "Object portal is any object as a door. Lost in a book specifies paper, gutter, illustration spilling. If the door is a wardrobe or a screen, you wanted the generic cousin."
+  },
+  {
+   "q": "When should I use Lost in a Book?",
+   "a": "Childhood, grief, a story that eats the teller. Skip library wides with no portal."
+  },
+  {
+   "q": "How do I prompt Lost in a Book for AI image or video?",
+   "a": "Open book in foreground, then: Lost-in-a-book of [Subject], a reader falling into illustration, pages becoming rooms. Keep type unreadable. Show the hinge."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/object-portal",
+   "title": "Object Portal"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/fairytale-castle",
+   "title": "Fairytale Castle"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/lost-in-a-book-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lost-in-a-book-lost-in-a-book-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/lost-in-a-book.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lost-in-a-book/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/lost-in-a-book-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/object-portal-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Lost In A Book Effect: Definition and Examples",
+  "description": "Lost in a book, the lost in a book effect, uses an open volume as a door: near-plane paper, a gutter as threshold, illustration or weather coming out of the p",
+  "og_title": "Lost In A Book Effect: Definition and Examples"
+ }
+}

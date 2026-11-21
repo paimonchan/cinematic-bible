@@ -1,0 +1,127 @@
+{
+ "category": "composition",
+ "slug": "clean-frame",
+ "path": "/cinematic-techniques/composition/clean-frame",
+ "title": "Clean Frame",
+ "aliases": [],
+ "definition": "A clean frame in clean frame cinematography keeps the edges empty of accidental objects so isolation arrives by tidiness, not by blur. The diagram has no landlord in the corners, which is studio-poster clarity even on a real street.",
+ "narrative": [
+  "Nothing extra. Who owns space is whoever you left in the rectangle.",
+  "A driver against night, a bottle on seamless, a dancer in a cleared hall: the edges do not argue. It is the wrong tool for eavesdropping and for documentary crowding.",
+  ", a clean frame may be a lie unless someone in the story has already tidied for an inspection. Clean is not the same as empty.",
+  "A fully dressed set can still be clean if no lamp, plant, or shoulder nicks the four sides. Negative space is extra emptiness.",
+  "Clean is extra discipline."
+ ],
+ "how": [
+  "Clear the near field. Watch all four edges on the monitor.",
+  "Use flags and art department, not only a long lens. A longer lens helps by excluding, but a wide clean frame is a stronger claim: you composed the whole room and still kept the borders empty.",
+  "Stop down if you need the empty walls sharp. Prompt: Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness."
+ ],
+ "when": [
+  "Use it for product, ritual, poster portraits, and any character who lives in control. Do not clean a view that should feel stolen."
+ ],
+ "vs_text": [
+  "Dirty Frame occupies the edges. That is the opposite ethic.",
+  "Negative Space makes emptiness a mass, which a clean frame may also do, but a clean frame can be full of designed set as long as the borders are tidy. Centered Composition often wants clean edges so the altar is not nibbled.",
+  "Void deletes the world. Clean still allows a world, just a disciplined one."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a dirty street pretending to be a poster, or a Void you got by turning off the lights. The tell is a stray shoulder, a plant in the corner, or a black field with no place.",
+  "The fix is to clear the edges or to admit you wanted occupied edges and shoot Dirty Frame ."
+ ],
+ "prompt_intro": [
+  "Forbid the corners. Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness.",
+  "Say no foreground occluders, margins clear. If the set is dressed, add fully dressed room, edges still empty of accident."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space",
+   "blurb": "Loneliness needs room."
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition",
+   "blurb": "Control, ritual, comedy, or fate."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Clean+frame+of+[Subject],+edges+empty,+no+accidental+objects,+studio-poster+clarity,+isolation+by+tidiness.",
+ "in_film_text": [
+  "Drive isolates night figures and cars with poster discipline: edges held, little accident. Product cinema clears tables until an object is a monument.",
+  "The grammar is control. A scuff on that control should be intended."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a clean frame in film?",
+   "a": "The edges are empty of accidental objects. Every inch is chosen. Isolation comes from tidiness. The camera is granted a view, not a peephole."
+  },
+  {
+   "q": "Clean Frame vs Negative Space",
+   "a": "Negative space is a large empty mass that acts in the story. A clean frame is about edges without accident. You can have a crowded, designed interior that is still clean at the borders. You can also have dirty edges around a tiny figure in a huge sky."
+  },
+  {
+   "q": "When should I use a clean frame?",
+   "a": "Use it for control, product, ritual, and poster isolation. Do not tidy a stolen view or a documentary crush."
+  },
+  {
+   "q": "How do I prompt clean frame for AI image or video?",
+   "a": "Ban occluders. Example: Clean frame of [Subject], edges empty, no accidental objects, studio-poster clarity, isolation by tidiness. Add no foreground objects at the edges. Models love plants in corners. Forbid them."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/negative-space",
+   "title": "Negative Space"
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/clean-frame.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/clean-frame/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/042-negative-space-v2-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Clean Frame Cinematography: Definition and Examples",
+  "description": "A clean frame in clean frame cinematography keeps the edges empty of accidental objects so isolation arrives by tidiness, not by blur. The diagram has no land",
+  "og_title": "Clean Frame Cinematography: Definition and Examples"
+ }
+}

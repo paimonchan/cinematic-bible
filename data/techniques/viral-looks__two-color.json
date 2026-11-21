@@ -1,0 +1,149 @@
+{
+ "category": "viral-looks",
+ "slug": "two-color",
+ "path": "/cinematic-techniques/viral-looks/two-color",
+ "title": "Two Color",
+ "aliases": [
+  "Color isolation",
+  "Spot color"
+ ],
+ "definition": "Two color, in two color cinematography, is a duotone law: a pair of hues doing all the drawing, print as cinematography. Two inks, no extras: teal-and-orange with a thousand leftovers is not this.",
+ "narrative": [
+  "Posters, fables, a political still: assign the two hues to shadow and light, or to figure and ground, then kill everything else. Spot color can attach to a coat, a person, or a changing state of the world.",
+  "Naturalistic skin may break the law unless one hue is the skin. It is the wrong tool as a mild grade, and the wrong tool if random colors leak through motion.",
+  "The selection must stay stable. Complexity of extra inks is a leak, not richness."
+ ],
+ "how": [
+  "Lock off, 35mm to 50mm. Plan wardrobe and walls so only two hues survive, then mask or grade the rest to the pair or to monochrome plus one.",
+  "Prompt: Two-color law on [Subject], a pair of hues doing all the drawing, print as cinematography. Name the two hues."
+ ],
+ "when": [
+  "A poster, a fable, a political still, a coat that must be the only color. Do not use it as teal-orange blockbuster, and do not let extra hues leak."
+ ],
+ "vs_text": [
+  "Palette is a restricted set that may still hold more than two. Monochrome is one ink.",
+  "Two color is a pair, or monochrome plus a spot. If leftovers survive, you wanted palette, or you failed the law."
+ ],
+ "mistakes": [
+  "A teal-orange blockbuster, or random leaks. The tell is a thousand leftovers.",
+  "Fix it: two hues only, assigned, stable through occlusion."
+ ],
+ "prompt_intro": [
+  "Name the two hues and assign them. Two-color law on [Subject], a pair of hues doing all the drawing, print as cinematography.",
+  "Add wardrobe planned for the split, lock-off, no leftover inks, stable through motion. Not teal-orange."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/palette",
+   "title": "Palette",
+   "blurb": "Too many colors would be noise."
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome",
+   "blurb": "Strip to drawing."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "A crowded monochrome railway platform, with only one small yellow suitcase retaining its natural color. Track the suitcase as it changes hands; all other objects stay black and white. Stable object identity, clean edge tracking, no random patches of color.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+crowded+monochrome+railway+platform,+with+only+one+small+yellow+suitcase+retaining+its+natural+color.+Track+the+suitcase+as+it+changes+hands;+all+other+objects+stay+black+and+white.+Stable+object+identity,+clean+edge+tracking,+no+random+patches+of+color.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Schindler's List* keeps the red coat as a signal inside monochrome. *Pleasantville* lets color arrive as a change of state.",
+  "*Sin City* punctuates high-contrast monochrome with selected inks. Law, not a LUT.",
+  "Keep the selection stable."
+ ],
+ "scenes": [
+  {
+   "film": "Schindler’s List",
+   "year": "1993",
+   "note": "The girl’s red coat stands out within the monochrome imagery.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/two-color/famous/00-schindler-s-list-1993.jpg"
+  },
+  {
+   "film": "Pleasantville",
+   "year": "1998",
+   "note": "Color appears selectively as the town and its inhabitants change.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/two-color/famous/01-pleasantville-1998.jpg"
+  },
+  {
+   "film": "Sin City",
+   "year": "2005",
+   "note": "Selected colors punctuate high-contrast monochrome imagery.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/two-color/famous/02-sin-city-2005.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Two Color in film?",
+   "a": "A duotone or spot-color law: two hues do all the drawing, or one object keeps color in a monochrome world. Print as cinematography, not a mild grade."
+  },
+  {
+   "q": "Two Color vs Monochrome",
+   "a": "Monochrome is one ink. Two color is a pair, or monochrome plus a chosen signal. If everything is grey, you wanted monochrome. If a coat stays red, you are in this family."
+  },
+  {
+   "q": "When should I use Two Color?",
+   "a": "Posters, fables, political stills, a recurring color signal. Skip teal-orange leftovers and leaky masks."
+  },
+  {
+   "q": "How do I prompt Two Color for AI image or video?",
+   "a": "Name the two hues, plan wardrobe, then: Two-color law on [Subject], a pair of hues doing all the drawing, print as cinematography. Kill every other ink. Keep the rule stable in motion."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/palette",
+   "title": "Palette"
+  },
+  {
+   "path": "/cinematic-techniques/color/monochrome",
+   "title": "Monochrome"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/two-color.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/two-color/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/two-color/famous/00-schindler-s-list-1993.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/two-color/famous/01-pleasantville-1998.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/two-color/famous/02-sin-city-2005.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/073-selective-color-in-monochrome-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Two Color Cinematography: Definition and Examples",
+  "description": "Two color, in two color cinematography, is a duotone law: a pair of hues doing all the drawing, print as cinematography. Two inks, no extras: teal-and-orange ",
+  "og_title": "Two Color Cinematography: Definition and Examples"
+ }
+}

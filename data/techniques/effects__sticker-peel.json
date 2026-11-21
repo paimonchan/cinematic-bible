@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "sticker-peel",
+ "path": "/cinematic-techniques/effects/sticker-peel",
+ "title": "Sticker Peel",
+ "aliases": [],
+ "definition": "A sticker peel effect lifts the image from a backing: adhesive shine, a die-cut layer coming off the world. Thickness, curl, and glue are the physics, not a still collage of torn paper.",
+ "narrative": [
+  "A corner of the frame rolls. Underneath is another layer or the street.",
+  "Use it when identity is something stuck on, and removing it is the beat: titles, a poster, a face as vinyl. It is the wrong tool for a fight, and for a collage that only layers stills without a peel event.",
+  "If media collide as equal sources, that is mixed media. If torn paper sits still, that is collage.",
+  "This one has a curl and a specular of adhesive."
+ ],
+ "how": [
+  "Build a die-cut layer with paper tooth or vinyl gloss. Animate one peel direction.",
+  "Show the adhesive shine on the underside and the backing that is revealed. A hand is optional.",
+  "Keep the face or object on the sticker readable. Light the curl with a small hard source so the edge has a tick.",
+  "Prompt a sticker peel on the subject: the image lifting from a backing, adhesive shine. For video, a sticker layer peels off, revealing another layer."
+ ],
+ "when": [
+  "Use it for titles, identity jokes, a reveal of what was under the poster. Do not use it as a transition in a chase that still needs geography."
+ ],
+ "vs_text": [
+  "Collage layers images without a peel. Mixed Media collides capture modes.",
+  "Sticker peel is a single graphic layer with thickness, curl, and glue, coming off a backing."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a poster in the set. The tell is no curl, no glue, no die-cut edge.",
+  "The fix is a lifting layer, adhesive specular, and a reveal underneath."
+ ],
+ "prompt_intro": [
+  "Sticker peel on [Subject], the image lifting from a backing, adhesive shine, a graphic coming off the world. Video: A sticker layer peels off [Subject] or the frame, revealing another layer.",
+  "Name the curl direction and the backing. Ban a person merely standing in front of a poster."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media",
+   "blurb": "No single medium owns the truth."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A sticker layer peels off [Subject] or the frame, revealing another layer.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+sticker+layer+peels+off+[Subject]+or+the+frame,+revealing+another+layer.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Title design and *motion graphics* are the well-known uses: a credit that is a label, a street-art rip, a vinyl coming off a wall. Grammar of paper as matter, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is sticker peel in film?",
+   "a": "Sticker peel lifts the image from a backing like a label. You see thickness, curl, and adhesive shine. The picture comes off the world."
+  },
+  {
+   "q": "Sticker peel vs collage",
+   "a": "Collage stacks stills. Sticker peel is a peel event: one die-cut layer rolling off a backing. One is layers at rest. The other is glue and curl."
+  },
+  {
+   "q": "When should I use sticker peel?",
+   "a": "Use it for titles, identity jokes, a reveal under a poster. Skip it in action that still needs a real room and a real camera path."
+  },
+  {
+   "q": "How do I prompt sticker peel for AI image or video?",
+   "a": "Write Sticker peel on [Subject], the image lifting from a backing, adhesive shine. For video, a layer peels off, revealing another. Name curl direction and backing."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/effects/mixed-media",
+   "title": "Mixed Media"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/sticker-peel-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/sticker-peel-sticker-peel-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/sticker-peel.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/sticker-peel/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/sticker-peel-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Sticker Peel Effect: Definition and Examples",
+  "description": "A sticker peel effect lifts the image from a backing: adhesive shine, a die-cut layer coming off the world. Thickness, curl, and glue are the physics, not a s",
+  "og_title": "Sticker Peel Effect: Definition and Examples"
+ }
+}

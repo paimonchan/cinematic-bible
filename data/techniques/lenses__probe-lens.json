@@ -1,0 +1,124 @@
+{
+ "category": "lenses",
+ "slug": "probe-lens",
+ "path": "/cinematic-techniques/lenses/probe-lens",
+ "title": "Probe Lens",
+ "aliases": [],
+ "definition": "A probe lens is a long, narrow macro optic that can pass through small spaces and create extreme close moving shots from inside the subject. The front element is tiny and far from the camera body, so the viewpoint can enter a glass, a wound of machinery, food, or a miniature set.",
+ "narrative": [
+  "The camera body stays outside. The tube goes where a camera cannot: through ice in a drink, between gears, across a tabletop forest, into a bottle.",
+  "The view is often wide at the tip, so a drop of liquid becomes a lake and a crumb becomes a boulder, while the move can travel through that world. It is the wrong tool when a standard Macro from outside already sees the surface you need.",
+  "It is also the wrong tool for a face portrait; the look is proximity through a hole, not an 85mm single. If you only wanted a 14mm in a normal room, you wanted 14mm Ultra-Wide , not a probe."
+ ],
+ "how": [
+  "Mount the probe, protect the barrel, and plan a path the tip can physically travel. Light from outside the tiny space or fiber the interior; the front element is close to the subject and will see your flags if you are careless.",
+  "Depth of field is still small despite the typical slow stop, because you are close. Stabilize the move; inches are miles.",
+  "Prompt: Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world."
+ ],
+ "when": [
+  "Use it to go where a camera body cannot: through a drink, into a watch, across a plated meal as if it were terrain. Do not use it as a synonym for macro on a tabletop you could shoot from above."
+ ],
+ "vs_text": [
+  "Macro photographs a small object from outside at high scale. A probe enters the space.",
+  "14mm Ultra-Wide is a wide field from a normal camera body. Magnification is the scale; the probe is a delivery system that also tends to be wide at the tip."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Macro from outside, or a 14mm in a full-size room. The tell is a tabletop still with the camera clearly outside, or a normal interior wide.",
+  "Fix: viewpoint from inside a small space, barrel-path move, wide-at-the-tip scale."
+ ],
+ "prompt_intro": [
+  "Name the tube and the interior path. Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world.",
+  "Describe the path (through the ice, between gears). Do not write 85mm portrait or ordinary overhead macro."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro",
+   "blurb": "The plot is microscopic."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide",
+   "blurb": "Put the audience inside a space that is too big or too close."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide",
+   "blurb": "Person plus place, neither winning."
+  }
+ ],
+ "prompt_example": "Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Probe-lens+view+of+[Subject],+tiny+wide+lens+on+a+stick,+impossible+proximity+through+glass,+food,+or+machinery,+miniature+world.",
+ "in_film_text": [
+  "Commercial food and product work uses probes constantly so a camera can travel through bubbles and garnish. The Hobbit's miniature-language cousins (and similar tabletop/miniature photography) rely on tiny viewpoints inside constructed worlds.",
+  "Treat those as grammar for impossible proximity, not as a still to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a probe lens in film?",
+   "a": "It is a long, narrow close-focus optic whose tiny front element can enter small spaces. You get extreme proximity and, often, a wide view from inside an object or miniature set."
+  },
+  {
+   "q": "Probe Lens vs Macro",
+   "a": "Macro is close-focus from outside: a lens aimed at a small object. A probe is a barrel that can pass through that object or between objects, with the camera body remaining outside the tiny space."
+  },
+  {
+   "q": "When should I use a probe lens?",
+   "a": "Use it when the shot must travel through a drink, a machine, food, or a miniature gap a camera body cannot enter. Skip it if a normal macro from outside already sees the surface."
+  },
+  {
+   "q": "How do I prompt a probe lens for AI image or video?",
+   "a": "Write: Probe-lens view of [Subject], tiny wide lens on a stick, impossible proximity through glass, food, or machinery, miniature world. Name the path through the space. Forbid ordinary portraits and overhead macros."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/macro",
+   "title": "Macro"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/ultra-wide-14mm",
+   "title": "14mm Ultra-Wide"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/24mm-wide",
+   "title": "24mm Wide"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/probe-lens.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/probe-lens/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/055-close-wide-angle-distortion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/058-macro-insert-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Probe Lens: Definition and Examples",
+  "description": "A probe lens is a long, narrow macro optic that can pass through small spaces and create extreme close moving shots from inside the subject. The front element",
+  "og_title": "Probe Lens: Definition and Examples"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "dappled-light",
+ "path": "/cinematic-techniques/lighting/dappled-light",
+ "title": "Dappled Light",
+ "aliases": [],
+ "definition": "Dappled light is broken patches of brightness and shadow caused by foliage, water, blinds, or another irregular obstruction in a hard beam. The pattern is organic and often moving.",
+ "narrative": [
+  "A tree writes on a coat. Jungle, orchard, and bedroom blinds turn a person into a field of spots.",
+  "Nature or architecture becomes the gobo without looking designed as a logo. It is the wrong tool for a clean beauty close-up or a graphic prison-bar statement.",
+  "If the pattern is a crisp logo or perfectly parallel slats, you have shifted toward gobo lighting . Dappled wants irregular leaf-shaped or caustic patches."
+ ],
+ "how": [
+  "You need a relatively hard sun or lamp, plus an obstructing layer (leaves, a tree, water surface, dirty glass) between source and subject. Distance from gobo to subject controls softness of the patches.",
+  "Color is usually daylight. Wind or water makes the patches crawl.",
+  "Prompt: Sun through leaves on [Subject], irregular patches of brightness and leaf-shaped shadows on coat and horse, a real tree overhead."
+ ],
+ "when": [
+  "Use it when nature or blinds should break the key, a forest walk, a siesta under a tree. Do not use a clean unobstructed key and then paint spots in post as stickers."
+ ],
+ "vs_text": [
+  "Gobo lighting is the designed version: a cucoloris, bars, or blinds placed to write a graphic. Dappled is irregular and usually natural.",
+  "Hard light is required for sharp patches. Window light through trees outside can be dappled.",
+  "Volumetric light shows beams in air; dappled shows patches on surfaces."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a clean key or a designed gobo of bars. The tell is even skin, or perfectly parallel slats.",
+  "Fix it by putting a real tree, water, or irregular foliage in a hard beam."
+ ],
+ "prompt_intro": [
+  "Name the obstruction. Use: \"Sun through leaves on [Subject], irregular patches of brightness and leaf-shaped shadows on coat and horse, a real tree overhead.\" Forbid a clean unpatterned key and a venetian-bar prison graphic unless blinds are the story."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting",
+   "blurb": "The room writes on the person."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Sun through leaves on [Subject], irregular patches of brightness and leaf-shaped shadows on coat and horse, a real tree overhead.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Sun+through+leaves+on+[Subject],+irregular+patches+of+brightness+and+leaf-shaped+shadows+on+coat+and+horse,+a+real+tree+overhead.",
+ "in_film_text": [
+  "*The Thin Red Line* lets jungle canopy break sun on soldiers. *Moonlight* uses broken daylight and night sources so bodies carry irregular patches.",
+  "The obstruction is real, not a texture overlay."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is dappled light in film?",
+   "a": "Broken patches of light and shadow from foliage, water, or similar irregular obstruction in a hard beam. The pattern is organic."
+  },
+  {
+   "q": "Dappled light vs gobo lighting",
+   "a": "Dappled is irregular, usually from nature. Gobo lighting places a designed pattern (cucoloris, blinds, bars) in the beam to throw a graphic."
+  },
+  {
+   "q": "When should I use dappled light?",
+   "a": "Use it under trees, by water, or through messy glass when the world should break the key. Skip it for clean glamour or a prison-bar statement."
+  },
+  {
+   "q": "How do I prompt dappled light for AI image or video?",
+   "a": "Put a real tree or irregular obstruction in hard sun. Ask for leaf-shaped or caustic patches on cloth and skin, not a clean key and not parallel bars."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/gobo-lighting",
+   "title": "Gobo Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dappled-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dappled-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Dappled Light: Definition and Examples",
+  "description": "Dappled light is broken patches of brightness and shadow caused by foliage, water, blinds, or another irregular obstruction in a hard beam. The pattern is org",
+  "og_title": "Dappled Light: Definition and Examples"
+ }
+}

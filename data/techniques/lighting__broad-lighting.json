@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "broad-lighting",
+ "path": "/cinematic-techniques/lighting/broad-lighting",
+ "title": "Broad Lighting",
+ "aliases": [],
+ "definition": "Broad lighting keys the side of the face turned toward camera, so the near cheek is the bright one and the shadow sits on the far side. The face reads open, public, and less mysterious.",
+ "narrative": [
+  "Someone is presenting themselves: a speech, a studio comic, a star who must be fully available to the lens. The camera-facing plane carries the exposure, so pores and expression on that cheek are easy to read.",
+  "It is the wrong tool for menace, secrecy, or a slimming portrait on a wide face. Broad is not high-key; you can still have a dark room.",
+  "The definition is only which cheek is near and lit."
+ ],
+ "how": [
+  "Turn the face or swing the key so the camera-facing cheek takes the key, often 30 to 45 degrees off a near-frontal axis. Fill can be generous.",
+  "Hardness is often softer than noir short lighting. Color is whatever the public space is: daylight, studio tungsten, a bright practical.",
+  "Prompt: Broad lighting on [Subject], the camera-facing side keyed, open and public, less shadow on the near cheek."
+ ],
+ "when": [
+  "Use it for an open, readable portrait, a public figure, a comic close-up. Do not use it when the near cheek should be the secret."
+ ],
+ "vs_text": [
+  "Short lighting is the reverse: far cheek keyed, near cheek dark. High-key lighting is overall contrast, which often pairs with broad but is not the same job.",
+  "Butterfly lighting is on-axis, so neither cheek is favored. Loop lighting can be executed broad or short depending on head turn."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is short lighting . The tell is a dark near cheek and a bright far sliver.",
+  "Fix it by turning the key onto the camera-facing side or turning the face toward the key."
+ ],
+ "prompt_intro": [
+  "Light the near cheek. Use: \"Broad lighting on [Subject], the camera-facing side keyed, open and public, less shadow on the near cheek.\" Say the bright plane is the one occupying most of the frame."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/short-lighting",
+   "title": "Short Lighting",
+   "blurb": "Sculpt a face; add mystery on the camera side."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting",
+   "blurb": "Comedy, heaven, hospital, or candy."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Broad lighting on [Subject], the camera-facing side keyed, open and public, less shadow on the near cheek.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Broad+lighting+on+[Subject],+the+camera-facing+side+keyed,+open+and+public,+less+shadow+on+the+near+cheek.",
+ "in_film_text": [
+  "Classical portraiture and studio comedy close-ups, including open faces in Roman Holiday and Singin' in the Rain, key the near cheek so the public can have the person. The shadow, if any, lives on the far side."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is broad lighting in film?",
+   "a": "Lighting the side of the face turned toward camera. The near cheek is bright; the shadow sits farther away."
+  },
+  {
+   "q": "Broad lighting vs short lighting",
+   "a": "Broad keys the near cheek and feels open. Short keys the far cheek and puts mystery on the camera side."
+  },
+  {
+   "q": "When should I use broad lighting?",
+   "a": "Use it when a face should feel public and easy to read. Skip it when you want sculpture and withheld information."
+  },
+  {
+   "q": "How do I prompt broad lighting for AI image or video?",
+   "a": "Specify the camera-facing side keyed, open near cheek, less shadow on the plane closest to camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/short-lighting",
+   "title": "Short Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/high-key",
+   "title": "High-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/broad-lighting.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/broad-lighting/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/064-high-key-brightness-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Broad Lighting: Definition and Examples",
+  "description": "Broad lighting keys the side of the face turned toward camera, so the near cheek is the bright one and the shadow sits on the far side. The face reads open, p",
+  "og_title": "Broad Lighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "category": "camera-angles",
+ "slug": "overhead",
+ "path": "/cinematic-techniques/camera-angles/overhead",
+ "title": "Overhead Top-Down",
+ "aliases": [
+  "Bird’s-eye tableau",
+  "Plan zénithal"
+ ],
+ "definition": "An overhead top-down shot looks nearly straight down at 90 degrees, flattening bodies and spaces into a graphic arrangement. Faces are scarce; silhouette, props, and the plan of the table or room do the talking.",
+ "narrative": [
+  "This is the crime scene, the place setting, the dance formation, the town drawn as a floor plan. People become pieces in a system.",
+  "Shadows draw on the surface because the camera is the ceiling. It can make an ordinary ritual strange by removing the social face.",
+  "A steep High Angle still has walls in perspective. A Bird's-Eye View still has altitude and drop.",
+  "Overhead wants the tabletop's geometry to match a plan: rectangles stay rectangles. If you still need the eyes, you are in the wrong viewpoint."
+ ],
+ "how": [
+  "Mount the camera on an overhead rig, a high grid, or a virtual parent looking down the world Z-axis. Pitch at 90 degrees, roll chosen so the set's long axis sits square.",
+  "Arrange performers for silhouette: heads, hands, plates, chalk outlines. Because faces are less available, costume color and contrast have to carry identity.",
+  "Prompt: overhead top-down at 90 degrees, flat-lay or room plan, shadows as drawing."
+ ],
+ "when": [
+  "Use it for a table, a crime scene, or a dance formation that should read as a diagram. Concrete beat: four pairs of hands setting a long table, plates passing, the rectangle of the wood filling the frame.",
+  "Do not use it when the line is on a face."
+ ],
+ "vs_text": [
+  "Bird's-Eye View is a steep look from a great height; overhead is the 90-degree plan, often closer. High Angle is oblique and keeps a readable face.",
+  "Crane Over is the move that can finish as this viewpoint. A product flat-lay is the still-life cousin; film overhead usually still includes a body as a piece in the plan."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a steep High Angle that still shows a wall and a face. Tell: trapezoid table, eyeline into camera, room in perspective.",
+  "Fix: 90 degrees, plan geometry, silhouette clarity. The other failure is a bird's-eye city when you asked for a kitchen table: wrong scale.",
+  "Name the surface (table, bed, street as plan) and the distance."
+ ],
+ "prompt_intro": [
+  "Lock 90 degrees and the rectangle. Quote: Overhead top-down shot of [Subject] at 90 degrees, flat-lay or room plan, shadows as drawing.",
+  "Add: camera straight down, tabletop or floor as a true rectangle, tops of heads, no three-quarter face. If the model tilts, say no perspective wedge on the table."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View",
+   "blurb": "Turn life into a board game or a ritual."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-over",
+   "title": "Crane Over",
+   "blurb": "Turn a scene into a map without cutting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "Strict top-down locked shot of four people setting a long table, their hands passing plates in a coordinated pattern. The tabletop forms a clean rectangle, no perspective tilt, no camera rotation. One person stops and the system loses its rhythm.",
+ "prompt_video_link": "/ai-video-generator?prompt=Strict+top-down+locked+shot+of+four+people+setting+a+long+table,+their+hands+passing+plates+in+a+coordinated+pattern.+The+tabletop+forms+a+clean+rectangle,+no+perspective+tilt,+no+camera+rotation.+One+person+stops+and+the+system+loses+its+rhythm.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Dogville* exposes the town as a floor-plan layout from above. *The Grand Budapest Hotel* uses top-down desks, pastries, and objects as graphic systems.",
+  "*Oldboy*'s corridor coverage from above turns bodies into a moving diagram. Borrow the plan view, not the wallpaper."
+ ],
+ "scenes": [
+  {
+   "film": "Dogville",
+   "year": "2003",
+   "note": "Overhead views expose the town’s floor-plan-like layout.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/overhead/famous/00-dogville-2003.jpg"
+  },
+  {
+   "film": "The Grand Budapest Hotel",
+   "year": "2014",
+   "note": "Top-down object and desk compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/overhead/famous/01-the-grand-budapest-hotel-2014.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is overhead top-down in film?",
+   "a": "An overhead shot looks nearly straight down at 90 degrees. Bodies and rooms flatten into a graphic plan; faces give way to silhouette and arrangement."
+  },
+  {
+   "q": "Overhead vs bird's-eye view",
+   "a": "Overhead is a straight-down plan, often over a table, a body, or a marked floor. Bird's-eye view is from a great height, a map of a place with a sense of drop."
+  },
+  {
+   "q": "When should I use overhead top-down?",
+   "a": "Use it when systems, evidence, or choreography should be legible as a diagram. Do not use it for a talking face."
+  },
+  {
+   "q": "How do I prompt overhead for AI image or video?",
+   "a": "Write: Overhead top-down shot of [Subject] at 90 degrees, flat-lay or room plan, table or floor as a rectangle, shadows as drawing. Forbid an oblique high angle."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/birds-eye",
+   "title": "Bird's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/crane-over",
+   "title": "Crane Over"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/overhead-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/overhead-overhead-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/overhead.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/overhead/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/overhead/famous/00-dogville-2003.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/overhead/famous/01-the-grand-budapest-hotel-2014.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/045-top-down-diagrammatic-view-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/crane-over-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/overhead-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Overhead Shot: Definition and Examples",
+  "description": "An overhead top-down shot looks nearly straight down at 90 degrees, flattening bodies and spaces into a graphic arrangement. Faces are scarce; silhouette, pro",
+  "og_title": "Overhead Shot: Definition and Examples"
+ }
+}

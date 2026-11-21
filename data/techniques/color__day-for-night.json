@@ -1,0 +1,142 @@
+{
+ "category": "color",
+ "slug": "day-for-night",
+ "path": "/cinematic-techniques/color/day-for-night",
+ "title": "Day for Night",
+ "aliases": [
+  "Nuit américaine",
+  "Daylight transformed into night"
+ ],
+ "definition": "Day for night cinematography photographs daylight so it will read as nighttime while still showing terrain that true night might hide. Exposure, sky, and highlight control do the lying; a blue wash alone is not the technique.",
+ "narrative": [
+  "You cannot wait for night, or night must still show a desert, a ranch, a ridge. The sun is skipped, flagged, or placed as a hard moon.",
+  "Underexposure and a cool bias sell darkness, but headlights, windows, and eyes must still find something to see. It is the wrong tool when you can light a real night with a sculpted moon ( Moonlight Gel ) and do not need miles of terrain.",
+  "It is the wrong tool if you only grade a day interior steel ( Cool Blue ) without hiding day cues: blue sky, short hard shadows from high sun, warm unlit windows. Ordinary day-for-night and a special high-sensitivity or infrared capture system are not the same production method."
+ ],
+ "how": [
+  "Control daylight direction, often shooting when the sun is lower or back, and underexpose. Avoid obvious daytime cues (pale blue zenith, visible sun disc, lit-looking clouds).",
+  "Reshape color toward moonlight. More advanced approaches combine differently sensitive captures.",
+  "Do not equate the technique with simply making footage blue. Prompt: Day-for-night treatment of [Subject], underexposed daylight, blue wash, skipped-over sun, moonlight as a lie that reads."
+ ],
+ "when": [
+  "Use it when you cannot wait for night, or night must still show terrain: a desert chase, a ranch under a false moon. Do not use it as a blue LUT on a sunny street with the sun in frame."
+ ],
+ "vs_text": [
+  "Cool Blue is a grade, including on true night or interiors. Moonlight Gel is a cool key you hang.",
+  "Blue Hour is real twilight. Tungsten Balance can turn daylight windows blue as mixed color, which is not the same as selling a whole landscape as night."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Cool Blue LUT on obvious day, or underexposed day that still shows a white sky and short noon shadows. The tell is blue-tinted sunlight with the sun in shot.",
+  "Fix: skip the sun, underexpose, cool the key, keep terrain, kill daytime sky cues."
+ ],
+ "prompt_intro": [
+  "Hide the day, keep the land. Day-for-night treatment of [Subject], underexposed daylight, blue wash, skipped-over sun, moonlight as a lie that reads.",
+  "Ban a visible sun disc and a pale daytime zenith. Do not write simply blue grade on a sunny street."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue",
+   "blurb": "Cold institutions, night, or alienation."
+  },
+  {
+   "path": "/cinematic-techniques/color/moonlight-gel",
+   "title": "Moonlight Gel",
+   "blurb": "Night that is still sculpted."
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange",
+   "blurb": "You want contemporary studio punch. Use with taste."
+  }
+ ],
+ "prompt_example": "A wide horse ranch under apparent moonlight: deep dark sky, subtly readable distant hills, muted color and believable cool low-level illumination. One rider crosses the field. No bright daytime clouds, no obvious noon shadows, no uniform blue overlay. Generate a controlled base and grade sky and terrain separately.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+wide+horse+ranch+under+apparent+moonlight:+deep+dark+sky,+subtly+readable+distant+hills,+muted+color+and+believable+cool+low-level+illumination.+One+rider+crosses+the+field.+No+bright+daytime+clouds,+no+obvious+noon+shadows,+no+uniform+blue+overlay.+Generate+a+controlled+base+and+grade+sky+and+terrain+separately.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Classic Westerns often sold day as night to keep horses and mesas readable. *Mad Max: Fury Road* has stylized blue night passages in the desert.",
+  "*Nope*'s ranch-at-night work uses a specific capture approach that should not be flattened into ordinary day-for-night. Grammar of terrain-at-night, not a copied sky."
+ ],
+ "scenes": [
+  {
+   "film": "Nope",
+   "year": "2022",
+   "note": "The ranch and surrounding landscape at apparent night.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/day-for-night/famous/00-nope-2022.jpg"
+  },
+  {
+   "film": "Mad Max: Fury Road",
+   "year": "2015",
+   "note": "The stylized blue night passages in the desert.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/day-for-night/famous/01-mad-max-fury-road-2015.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is day for night in film?",
+   "a": "It is daylight photography transformed to read as night while retaining enough information to show large spaces. Exposure, sky, and highlights do the work, not only a blue tint."
+  },
+  {
+   "q": "Day for Night vs Cool Blue",
+   "a": "Cool blue is a grade you can put on any capture. Day-for-night is a way of shooting or transforming daylight so it passes as night. If the sun and a pale zenith are still obvious, you have only tinted day."
+  },
+  {
+   "q": "When should I use day for night?",
+   "a": "Use it when night must show terrain you cannot light, or when true night is impractical. Skip it when you can sculpt a real moon key, and skip a blue LUT on unhidden day."
+  },
+  {
+   "q": "How do I prompt day for night for AI image or video?",
+   "a": "Write: Day-for-night treatment of [Subject], underexposed daylight, blue wash, skipped-over sun, moonlight as a lie that reads. Forbid a visible sun and a pale daytime sky."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/color/cool-blue",
+   "title": "Cool Blue"
+  },
+  {
+   "path": "/cinematic-techniques/color/moonlight-gel",
+   "title": "Moonlight Gel"
+  },
+  {
+   "path": "/cinematic-techniques/color/teal-orange",
+   "title": "Teal and Orange"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/071-day-for-night-landscape-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/day-for-night-071-day-for-night-landscape-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/day-for-night.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/day-for-night/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/day-for-night/famous/00-nope-2022.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/day-for-night/famous/01-mad-max-fury-road-2015.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/071-day-for-night-landscape-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Day For Night Cinematography: Definition and Examples",
+  "description": "Day for night cinematography photographs daylight so it will read as nighttime while still showing terrain that true night might hide. Exposure, sky, and high",
+  "og_title": "Day For Night Cinematography: Definition and Examples"
+ }
+}

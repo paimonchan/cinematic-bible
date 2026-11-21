@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "cyclope",
+ "path": "/cinematic-techniques/effects/cyclope",
+ "title": "Cyclope",
+ "aliases": [],
+ "definition": "A cyclope camera is one giant iris looking: fisheye as a monster eye, a single hole, too close. The lens is the creature.",
+ "narrative": [
+  "A machine stares. A lighthouse stares.",
+  "A god stares. Distortion is the character.",
+  "The subject looms, edges fall away, a catchlight keeps the hole an organ. It is the wrong tool for a beauty close-up, and for a human point of view with hands in frame.",
+  "If you only want extreme wide geometry, use a fisheye as a lens. If a body owns the camera, that is first-person."
+ ],
+ "how": [
+  "Write an extreme fisheye or a circular iris mask. Place the subject near the glass so the nose or the machine fills the hole.",
+  "Edges barrel. Keep one catchlight.",
+  "Do not add a Dutch unless the creature is off its axis. The camera is the eye.",
+  "Height is the creature's height, often slightly high or dead-on. Prompt a cyclope view: a single giant iris, fisheye as a monster eye, one hole looking."
+ ],
+ "when": [
+  "Use it for surveillance, monsters, HAL-like machines, a stare that is not human. Do not use it on a portrait that still needs courtesy."
+ ],
+ "vs_text": [
+  "Fisheye is the optic without the monster-eye mask: a wide, barrelled world. Cyclope is that optic as one organ.",
+  "First-Person implies a human body, hands, breath. Cyclope is a single hole that looks."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a mildly wide close-up. The tell is a normal nose and a rectangular room.",
+  "The fix is a mountain of a near feature, a globe of a room, one iris."
+ ],
+ "prompt_intro": [
+  "Cyclope view of [Subject], a single giant iris, fisheye as a monster eye, one hole looking. Demand barrel distortion, a catchlight, and a circular hole.",
+  "Ban a mildly wide face and ban extra human hands unless they are the prey."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/fisheye",
+   "title": "Fisheye",
+   "blurb": "The mind is warped, or the space is a dome."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person",
+   "blurb": "The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Cyclope view of [Subject], a single giant iris, fisheye as a monster eye, one hole looking.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cyclope+view+of+[Subject],+a+single+giant+iris,+fisheye+as+a+monster+eye,+one+hole+looking.",
+ "in_film_text": [
+  "*2001*'s HAL is a red iris that watches. *The Lighthouse* turns a stare into a blinding organ.",
+  "Grammar of one eye, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is cyclope in film?",
+   "a": "Cyclope is a single giant iris looking, fisheye as a monster eye. The camera is one hole, too close, and distortion is the character."
+  },
+  {
+   "q": "Cyclope vs fisheye",
+   "a": "Fisheye is a lens choice that barrels the world. Cyclope uses that distortion as a creature or machine eye, often with a circular hole and a catchlight."
+  },
+  {
+   "q": "When should I use cyclope?",
+   "a": "Use it for a nonhuman stare: surveillance, monsters, a machine. Skip it for a flattering close-up or a human POV with hands."
+  },
+  {
+   "q": "How do I prompt cyclope for AI image or video?",
+   "a": "Write Cyclope view of [Subject], a single giant iris, fisheye as a monster eye, one hole looking. Demand barrel distortion and a catchlight. Keep one eye."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/fisheye",
+   "title": "Fisheye"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/first-person",
+   "title": "First-Person"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/cyclope-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cyclope-cyclope-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/cyclope.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cyclope/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/059-fisheye-space-distortion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/cyclope-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/first-person-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cyclope Camera: Definition and Examples",
+  "description": "A cyclope camera is one giant iris looking: fisheye as a monster eye, a single hole, too close. The lens is the creature. One eye, too close.",
+  "og_title": "Cyclope Camera: Definition and Examples"
+ }
+}

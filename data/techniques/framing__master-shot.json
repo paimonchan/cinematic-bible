@@ -1,0 +1,131 @@
+{
+ "category": "framing",
+ "slug": "master-shot",
+ "path": "/cinematic-techniques/framing/master-shot",
+ "title": "Master Shot",
+ "aliases": [
+  "wide master",
+  "moving master",
+  "master scene"
+ ],
+ "definition": "A master shot covers the complete dramatic action and the spatial geography of a scene in one setup. It is the skeleton you can play in full, then cut into.",
+ "narrative": [
+  "A master protects the scene. If every close-up dies, you still have who sat where, who could reach the door, and how the argument moved through the room.",
+  "It is usually wide enough for blocking, not so wide that faces and props stop meaning anything. It is the wrong tool when you only needed to name the building from outside: that is an establish.",
+  "It is also the wrong tool as a lifeless wide you never intend to use, parked for safety while all the acting happens in mismatched singles. A moving master can carry the whole beat if blocking and camera path are designed together."
+ ],
+ "how": [
+  "Set a camera that sees all essential blocking: seats, door, table, the path out. Size is often a Wide Shot or a loose Two-Shot , but the job is coverage of the action, not a particular crop.",
+  "Keep faces and key props readable enough to cut. Mark the 180.",
+  "You can later cut in or go to singles. Prompt: Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame, coverage can cut in later."
+ ],
+ "when": [
+  "Use it to protect the scene: a jury room argument that could play in one take, a party whose crossings you must understand. Do not skip it and hope singles will invent geography, and do not treat an exterior postcard as a master."
+ ],
+ "vs_text": [
+  "An Establishing Shot says where and when; a master says what happens in this space. A Wide Shot is a size.",
+  "A Two-Shot may be the master if two people and their blocking are the whole scene. A Group Shot shows an ensemble as a unit; it is a master only if the complete action plays inside it.",
+  "You can always go tighter. You cannot always invent a door that was never in the skeleton."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is an Establishing Shot (place, no action) or a Wide Shot that crops out the door you will need. The tell is a pretty exterior, or a wide so empty that the scene cannot play.",
+  "Fix: every important path and body must be in, and the take must be able to run the beat."
+ ],
+ "prompt_intro": [
+  "Demand all blocking. Example: Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame.",
+  "Name the door, the table, and who stands where. For video, let the action play; do not punch in.",
+  "Coverage can be generated as later sizes from the same geography."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot",
+   "blurb": "Open a scene. Tell us where and when."
+  },
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot",
+   "blurb": "The relationship is the shot."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame, coverage can cut in later.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Wide+master+of+[Subject]+with+all+blocking+visible,+the+skeleton+of+the+scene+in+one+continuous+frame,+coverage+can+cut+in+later.",
+ "in_film_text": [
+  "*12 Angry Men* keeps returning to roomy views that clarify the changing jury arrangement so singles have a map. *Nashville* builds scenes whose wider coverage holds crossings and music as one geography.",
+  "Grammar: the scene could play here."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Master Shot in film?",
+   "a": "A master shot is a setup that covers the complete dramatic action and spatial geography of a scene. It is the skeleton of the scene, often wide, and you can cut in tighter coverage later."
+  },
+  {
+   "q": "Master Shot vs Establishing Shot",
+   "a": "An establishing shot introduces location and time. A master covers the action inside the scene: who moves where, who can reach whom. A skyline cannot be your master if the argument happens in a kitchen."
+  },
+  {
+   "q": "When should I use Master Shot?",
+   "a": "Use it to protect the scene so geography and blocking remain true. Do not confuse it with an exterior establish, and do not shoot a lifeless wide you never intended to play."
+  },
+  {
+   "q": "How do I prompt Master Shot for AI image or video?",
+   "a": "Write Wide master of [Subject] with all blocking visible, the skeleton of the scene in one continuous frame. Name furniture, doors, and positions. For video, play the whole beat in that frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/master-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/master-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Master Shot: Definition and Examples",
+  "description": "A master shot covers the complete dramatic action and the spatial geography of a scene in one setup. It is the skeleton you can play in full, then cut into. P",
+  "og_title": "Master Shot: Definition and Examples"
+ }
+}

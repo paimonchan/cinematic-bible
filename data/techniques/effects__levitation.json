@@ -1,0 +1,144 @@
+{
+ "category": "effects",
+ "slug": "levitation",
+ "path": "/cinematic-techniques/effects/levitation",
+ "title": "Levitation",
+ "aliases": [
+  "Wire work",
+  "Wire removal"
+ ],
+ "definition": "A levitation shot holds a body or object in a quiet impossible hover, refusing ordinary gravity while support is hidden or removed. Hair and cloth still hang, and the gap under the feet is the proof.",
+ "narrative": [
+  "Someone leaves the floor and stays. The room does not drop away.",
+  "The camera often holds so we can read the air under the shoes. Use it when weight is optional and the performance should still look human: a takeoff, an apex, a landing.",
+  "It is the wrong tool for a fall. If the body is going down, even slowly, you want a floating fall.",
+  "If the camera itself is dropping, you want falling."
+ ],
+ "how": [
+  "Support the performer on wires, a crane, or a hidden platform, then remove the rig in a clean plate. Keep a hard side-key so the gap under the feet is visible.",
+  "Cloth and hair hang downward because gravity still acts on fabric. Specify launch, trajectory, apex, and landing rather than a vague request to fly.",
+  "Prompt levitation of the subject: body or object refusing gravity, a quiet impossible hover, no visible support."
+ ],
+ "when": [
+  "Use it for the beat when a person hangs in a room, on a rooftop, or over a street and the hover is the fact. Do not use it for a drop that must still feel like disaster."
+ ],
+ "vs_text": [
+  "Falling drops the camera or the body with real weight, ground rising. Bullet Time orbits a pose that is frozen in time.",
+  "Levitation is a sustained hover with a living performance. Floating Fall still goes down.",
+  "This does not."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a balloon hover or a fall shot in slow motion. The tell is missing takeoff and landing, rubber limbs, or cloth that floats as if underwater.",
+  "The fix is a readable gap, downward hang of fabric, and a human push-off or settle."
+ ],
+ "prompt_intro": [
+  "Levitation of [Subject], body or object refusing gravity, a quiet impossible hover. Video: [Subject] hangs in air, slow drift, no visible support.",
+  "Name the gap under the feet, the hang of cloth, and takeoff or landing if they exist."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/falling",
+   "title": "Falling",
+   "blurb": "Gravity is the plot."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/bullet-time",
+   "title": "Bullet Time",
+   "blurb": "A moment is so important it becomes architecture."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "A fictional acrobat crosses between two low rooftops in one graceful extended leap. Clear push-off, smooth rising arc, brief suspension and weighted landing with knees absorbing impact. Loose fabric follows the body with delay. Fixed wide camera, consistent architecture, no teleportation or rubber limbs.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+fictional+acrobat+crosses+between+two+low+rooftops+in+one+graceful+extended+leap.+Clear+push-off,+smooth+rising+arc,+brief+suspension+and+weighted+landing+with+knees+absorbing+impact.+Loose+fabric+follows+the+body+with+delay.+Fixed+wide+camera,+consistent+architecture,+no+teleportation+or+rubber+limbs.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Crouching Tiger, Hidden Dragon* keeps human effort inside rooftop and bamboo flight. *The Matrix* suspends combat so a body can hang and strike.",
+  "*Mary Poppins* arrives by an impossible hold in the air. Grammar for hover, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Crouching Tiger, Hidden Dragon",
+   "year": "2000",
+   "note": "Rooftop movement and the bamboo-forest duel.",
+   "image": ""
+  },
+  {
+   "film": "The Matrix",
+   "year": "1999",
+   "note": "Suspended and extended movements during combat.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is levitation in film?",
+   "a": "A levitation shot holds a body or object in a hover that ordinary jumping cannot sustain. Support is hidden or removed. Hair and cloth still hang."
+  },
+  {
+   "q": "Levitation vs floating fall",
+   "a": "Levitation stays up. A floating fall still descends, with delayed gravity on hair and coat. One is a hover. The other is a drop with the clock wrong."
+  },
+  {
+   "q": "When should I use levitation?",
+   "a": "Use it when a person or object must hang in air as a quiet fact, with a human takeoff or landing. Skip it when the story is the ground coming up."
+  },
+  {
+   "q": "How do I prompt levitation for AI image or video?",
+   "a": "Write Levitation of [Subject], a quiet impossible hover, no visible support. Demand a gap under the feet and cloth hanging down. For video, slow drift, and name takeoff, apex, and landing."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/falling",
+   "title": "Falling"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/bullet-time",
+   "title": "Bullet Time"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/145-wire-assisted-flight-and-levitation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/levitation-145-wire-assisted-flight-and-levitation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/levitation.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/levitation/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/080-bullet-time-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/145-wire-assisted-flight-and-levitation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/falling-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Levitation Shot: Definition and Examples",
+  "description": "A levitation shot holds a body or object in a quiet impossible hover, refusing ordinary gravity while support is hidden or removed. Hair and cloth still hang,",
+  "og_title": "Levitation Shot: Definition and Examples"
+ }
+}

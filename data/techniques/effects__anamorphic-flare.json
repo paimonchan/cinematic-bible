@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "anamorphic-flare",
+ "path": "/cinematic-techniques/effects/anamorphic-flare",
+ "title": "Anamorphic Flare",
+ "aliases": [],
+ "definition": "An anamorphic flare is a horizontal streak produced when a bright point hits the cylindrical elements of an anamorphic lens. It is a subset of lens flare, not a general haze, and it usually arrives with oval bokeh from the same squeeze.",
+ "narrative": [
+  "Night lamps and headlights write a bar across the frame because the front optic stretches one axis. The streak is cyan, blue, or magenta depending on coatings, and it stays level with the squeezed world.",
+  "Oval highlights in the background confirm the same glass. Use it when the night should be written on the taking lens: wet streets, neon, a car coming toward camera.",
+  "The streak is evidence of scope optics, not of brightness alone. It is the wrong tool in spherical coverage, or when you want a circular ghost of the iris.",
+  "If the bokeh is round and the streak is a random rainbow, you have mixed two lens families."
+ ],
+ "how": [
+  "Shoot anamorphic (typically 2x squeeze). Put a hard point source in or near frame: headlight, practical, sun.",
+  "Keep the cylindrical axis consistent so streaks stay horizontal. Coatings and the front element decide color and length.",
+  "Stop down and ovals become more polygonal. In a prompt, say horizontal anamorphic streak, name the hue, and demand oval bokeh, not round discs."
+ ],
+ "when": [
+  "A car cresting a wet overpass at night, headlights drawing cyan bars through a figure in a raincoat. Do not add horizontal streaks to a spherical 50mm close-up with round bokeh."
+ ],
+ "vs_text": [
+  "Lens Flare covers ghosts, veiling, and spherical scatter. Anamorphic flare is the horizontal bar from cylindrical glass.",
+  "Anamorphic is the lens format itself: squeeze, oval bokeh, and the flare are consequences. Bokeh is the out-of-focus disc shape.",
+  "Oval discs support the claim. Round discs contradict it."
+ ],
+ "mistakes": [
+  "Wrong cousin: generic lens flare or a spherical rainbow. Tell: round bokeh with a pasted horizontal bar that ignores source position.",
+  "Fix: match oval highlights, keep streaks horizontal, and lock them to a pictured point source."
+ ],
+ "prompt_intro": [
+  "State squeeze and streak axis. Example: Horizontal anamorphic flares streaking through [Subject], cyan or magenta bars from headlights or neon, oval bokeh, 2x squeeze, not round spherical ghosts."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic",
+   "blurb": "You want the frame to announce it is a movie."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation",
+   "blurb": "Highlights should bleed like film, not clip like video."
+  }
+ ],
+ "prompt_example": "Horizontal anamorphic flares streaking through [Subject], cyan or magenta bars, oval bokeh, scope cinema signature.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Horizontal+anamorphic+flares+streaking+through+[Subject],+cyan+or+magenta+bars,+oval+bokeh,+scope+cinema+signature.",
+ "in_film_text": [
+  "*Blade Runner* lets neon and headlights write on anamorphic glass. J.",
+  "Abrams films push the horizontal streak until it becomes a signature. Super 8 (2011) uses the same family of bars as period scope language."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is anamorphic flare in film?",
+   "a": "A horizontal streak from light hitting cylindrical anamorphic elements. It is optical, usually paired with oval bokeh from the same squeeze."
+  },
+  {
+   "q": "Anamorphic flare vs lens flare",
+   "a": "Lens flare is any scatter in the optic. Anamorphic flare is specifically the long horizontal bar of squeezed glass, not circular ghosts or a general veil."
+  },
+  {
+   "q": "When should I use anamorphic flare?",
+   "a": "When night points (headlights, neon, practicals) should write on scope glass. Do not use it on spherical lenses with round bokeh."
+  },
+  {
+   "q": "How do I prompt anamorphic flare for AI image or video?",
+   "a": "Ask for horizontal streaks, a named hue, oval bokeh, and a point source in or near frame. Ban round discs and floating rainbows."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lenses/anamorphic",
+   "title": "Anamorphic"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  },
+  {
+   "path": "/cinematic-techniques/effects/halation",
+   "title": "Halation"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/anamorphic-flare.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/anamorphic-flare/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/057-anamorphic-optical-character-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/061-diffusion-and-halation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Anamorphic Flare: Definition and Examples",
+  "description": "An anamorphic flare is a horizontal streak produced when a bright point hits the cylindrical elements of an anamorphic lens. It is a subset of lens flare, not",
+  "og_title": "Anamorphic Flare: Definition and Examples"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "category": "composition",
+ "slug": "one-point-perspective",
+ "path": "/cinematic-techniques/composition/one-point-perspective",
+ "title": "One-Point Perspective",
+ "aliases": [
+  "Central vanishing point",
+  "Axial composition"
+ ],
+ "definition": "One-point perspective in one point perspective cinematography squares the camera to a plane so receding parallels meet at a single vanishing point, often on the central axis. The result is tunnel depth or ceremonial order: a corridor, a nave, a hotel hall aimed at infinity or at a person.",
+ "narrative": [
+  "Destiny has a vanishing point when the architecture agrees. Walk toward it and the world funnels.",
+  "Stand in the middle and the world presents. A small step off axis becomes a scandal because the construction was so true.",
+  "It is the wrong tool in a room with no parallel receding edges, or when the scene should feel found rather than designed. Forcing a tunnel onto a forest is a lie unless the trees were planted as a nave.",
+  "Centering a face is not enough. If the walls do not recede to one point, you have central framing in a box."
+ ],
+ "how": [
+  "Align the lens with the centerline of the architecture. Keep verticals vertical (shift, a level, or a longer lens farther back).",
+  "Place the vanishing point on a face, on a door, or on empty infinity. A moderate wide (24mm to 35mm) shows the funnel.",
+  "Too wide bows the walls. Prompt: One-point perspective corridor toward [Subject] or through them, vanishing point on axis, Kubrick infinity."
+ ],
+ "when": [
+  "Use it for hotels, spaceships, naves, bunkers, and any fate that should feel designed. Do not square up a messy street and call it one-point because a face is in the middle."
+ ],
+ "vs_text": [
+  "Leading Lines may converge without a full axial construction. Centered Composition plants the subject on the axis but may be a flat altar with no tunnel.",
+  "Vanishing Point is the meeting place itself and can sit off-axis in two-point perspective. Symmetry often arrives with one-point, but a tunnel can hide an unmatched object as the break.",
+  "Architexture may flatten facade as texture instead of aiming it."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a centered portrait in a hall shot from a corner. The tell is two vanishing points, a wall receding on one side only.",
+  "The fix is to move onto the axis until left and right converge together, or to own Vanishing Point as a two-point street."
+ ],
+ "prompt_intro": [
+  "Demand a single vanishing point and a square camera. One-point perspective corridor toward [Subject] or through them, vanishing point on axis, Kubrick infinity.",
+  "Name the receding architecture. Say camera on the centerline, verticals true.",
+  "If the person is the target, put the point on them. If they are a gate, put the point beyond."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/leading-lines",
+   "title": "Leading Lines",
+   "blurb": "Architecture should point."
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition",
+   "blurb": "Control, ritual, comedy, or fate."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "A lone night porter stands centered at the end of a perfectly symmetrical hotel corridor. Locked axial camera, central vanishing point, balanced lamps and doorways. Hold still as one door on the far left opens slightly, breaking the order. No camera move.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+lone+night+porter+stands+centered+at+the+end+of+a+perfectly+symmetrical+hotel+corridor.+Locked+axial+camera,+central+vanishing+point,+balanced+lamps+and+doorways.+Hold+still+as+one+door+on+the+far+left+opens+slightly,+breaking+the+order.+No+camera+move.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Shining* aims Overlook corridors at a point that feels like destiny. *2001: A Space Odyssey* uses axial interiors as designed future.",
+  "*Leon* and *The Grand Budapest Hotel* also square halls and lobbies so order is the air you breathe. Grammar of construction, not a carpet to copy."
+ ],
+ "scenes": [
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "The Overlook’s corridors and architectural interiors.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/one-point-perspective/famous/00-the-shining-1980.jpg"
+  },
+  {
+   "film": "The Grand Budapest Hotel",
+   "year": "2014",
+   "note": "Frontal hotel interiors and concierge compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/one-point-perspective/famous/01-the-grand-budapest-hotel-2014.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is one-point perspective in film?",
+   "a": "The camera is square to a plane. Parallel receding lines meet at one vanishing point, often on the central axis. Halls, naves, and designed interiors become tunnels or ceremonies."
+  },
+  {
+   "q": "One-Point Perspective vs Centered Composition",
+   "a": "Centered composition puts the subject on the axis. One-point perspective constructs space toward a single vanishing point. You can center a face against a flat wall with no tunnel. You can also shoot a one-point hall with the actor off to the side as a break."
+  },
+  {
+   "q": "When should I use one-point perspective?",
+   "a": "Use it when architecture can funnel: hotels, ships, churches, bunkers, a fate that feels designed. Do not fake it in irregular space, and do not confuse a centered head with a vanishing construction."
+  },
+  {
+   "q": "How do I prompt one-point perspective for AI image or video?",
+   "a": "Ask for one vanishing point on axis and a square camera. Example: One-point perspective corridor toward [Subject] or through them, vanishing point on axis, Kubrick infinity. Name the corridor. Add verticals true."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/leading-lines",
+   "title": "Leading Lines"
+  },
+  {
+   "path": "/cinematic-techniques/composition/centered-composition",
+   "title": "Centered Composition"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/037-symmetry-and-one-point-perspective-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/one-point-perspective-037-symmetry-and-one-point-perspective-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/one-point-perspective.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/one-point-perspective/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/one-point-perspective/famous/00-the-shining-1980.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/one-point-perspective/famous/01-the-grand-budapest-hotel-2014.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/037-symmetry-and-one-point-perspective-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/038-tableau-staging-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "One Point Perspective Cinematography: Definition and Examples",
+  "description": "One-point perspective in one point perspective cinematography squares the camera to a plane so receding parallels meet at a single vanishing point, often on t",
+  "og_title": "One Point Perspective Cinematography: Definition and Examples"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "robo-arm",
+ "path": "/cinematic-techniques/camera-movement/robo-arm",
+ "title": "Robo Arm",
+ "aliases": [],
+ "definition": "A robotic camera arm runs a programmed path with inhuman precision, repeatable every take for product geometry or a stunt match. No operator shake; the spline is the performance.",
+ "narrative": [
+  "The path must be identical every take. Commercials, *previs stages*, a bottle that must match a CGI pass, a stunt that must fit a plate: the arm does not interpret.",
+  "A human dolly will drift. An orbit-360 can be walked and will breathe.",
+  "Bolt cam is a throw, not a repeatable spline (unless the throw is itself robotic). If you want error and life, do not use the arm."
+ ],
+ "how": [
+  "Motion-control arm or a six-axis robot, programmed XYZ and pan/tilt/roll. Speed can be inhumanly even or inhumanly fast.",
+  "Product tables, crash pads, or a repeatable orbit. Prompt: Robotic arm move around [Subject], programmed path, inhuman precision, product or stunt geometry."
+ ],
+ "when": [
+  "Use it when takes must match: VFX, product, a stunt plate. Do not use it for a scene that needs human drift."
+ ],
+ "vs_text": [
+  "360-Degree Orbit can be a human walk or a circular dolly with breath. Bolt Cam is a crash throw aimed at impact.",
+  "Robo-arm is the repeatable spline, any shape, no shake."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a steadicam orbit. The tell: a little sway, a human accel.",
+  "The fix: write programmed path, identical takes, no operator shake."
+ ],
+ "prompt_intro": [
+  "Programmed, repeatable, no shake. Still: Robotic arm move around [Subject], programmed path, inhuman precision, product or stunt geometry.",
+  "Video: A precise robotic-arm path around [Subject], repeatable, no human shake. Name the path shape.",
+  "Forbid handheld error."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/bolt-cam",
+   "title": "Bolt Cam",
+   "blurb": "The camera itself is the punch."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A precise robotic-arm path around [Subject], repeatable, no human shake.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+precise+robotic-arm+path+around+[Subject],+repeatable,+no+human+shake.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Commercials and *previs stages* are the native grammar: bottles, cars, and stunt geometry that must composite. The precision is the style."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Robo Arm in film?",
+   "a": "A robo arm is a robotic camera on a programmed path, repeatable every take, with no human shake. Product and stunt geometry live here."
+  },
+  {
+   "q": "Robo Arm vs 360-Degree Orbit",
+   "a": "An orbit-360 is a circular walk or dolly and can breathe. A robo arm can orbit, but the point is a programmed spline that matches take to take."
+  },
+  {
+   "q": "When should I use Robo Arm?",
+   "a": "Use it when the path must be identical: VFX plates, product, stunts. Do not use it when you want human error."
+  },
+  {
+   "q": "How do I prompt Robo Arm for AI image or video?",
+   "a": "Write a programmed path with no shake. Example: Robotic arm move around [Subject], programmed path, inhuman precision, product or stunt geometry."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/bolt-cam",
+   "title": "Bolt Cam"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/robo-arm-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/robo-arm-robo-arm-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/robo-arm.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/robo-arm/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/bolt-cam-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/robo-arm-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Robotic Camera Arm: Definition and Examples",
+  "description": "A robotic camera arm runs a programmed path with inhuman precision, repeatable every take for product geometry or a stunt match. No operator shake; the spline",
+  "og_title": "Robotic Camera Arm: Definition and Examples"
+ }
+}

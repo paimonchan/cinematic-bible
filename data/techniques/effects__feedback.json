@@ -1,0 +1,125 @@
+{
+ "category": "effects",
+ "slug": "feedback",
+ "path": "/cinematic-techniques/effects/feedback",
+ "title": "Feedback",
+ "aliases": [],
+ "definition": "Video feedback is made by pointing a camera at its own live output so the picture nests into a recursive corridor of the same face. Each generation is a rephotograph of the monitor, with bloom, lag, and a tunnel of shrinking frames.",
+ "narrative": [
+  "The medium stares at itself. A face on a tube is recaptured, recaptured again, and the room becomes a hallway of the same look.",
+  "Use it when the story is about watching, broadcast, or a mind that cannot get out of the signal. It is the wrong tool for a simple loop of action.",
+  "If the last frame merely sews to the first, you have a cycle in time, not a camera eating its monitor."
+ ],
+ "how": [
+  "Aim the taking lens at a playback screen that shows the live feed. A slight off-axis angle builds a corridor.",
+  "Dead-on nesting builds rectangles inside rectangles. Gain, lag, and the phosphor or pixel bloom set how fast the tunnel eats itself.",
+  "The subject is usually close to the screen so the first generation is readable. Prompt video feedback around the subject: camera looking into its own output, infinite corridor of the same face."
+ ],
+ "when": [
+  "Use it when a person is trapped in a transmission, a title, or a night of monitors. Do not use it as wallpaper behind a dialogue scene that still needs geography."
+ ],
+ "vs_text": [
+  "Kaleidoscope mirrors facets of one image into symmetry. Feedback nests generations of the same capture.",
+  "Infinite Loop sews the last frame to the first in time. Feedback is optical recursion, not a cycle of action."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Kaleidoscope or a simple video loop. The tell is mirrored wedges or a repeating walk with no nested screen.",
+  "The fix is a camera aimed at its own output, generations shrinking down a tunnel."
+ ],
+ "prompt_intro": [
+  "Video feedback around [Subject], camera looking into its own output, infinite corridor of the same face. For video: Recursive video feedback of [Subject], the image eating itself into a tunnel.",
+  "Name the first generation (a face, a room) so the nest has a source."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/kaleidoscope",
+   "title": "Kaleidoscope",
+   "blurb": "Ornament, drugs, or chorus girls."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/infinite-loop",
+   "title": "Infinite Loop",
+   "blurb": "Duration without progress."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Recursive video feedback of [Subject], the image eating itself into a tunnel.",
+ "prompt_video_link": "/ai-video-generator?prompt=Recursive+video+feedback+of+[Subject],+the+image+eating+itself+into+a+tunnel.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*1960s tape experiments* pointed cameras at monitors until the image tunnelled. The Doctor Who howlaround titles are the famous broadcast version.",
+  "Music videos still use the same recursive corridor. Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is feedback in film?",
+   "a": "Video feedback is a camera looking into its own output so the image rephotographs itself into a nested corridor. Bloom, lag, and a tunnel of the same face are the picture."
+  },
+  {
+   "q": "Feedback vs kaleidoscope",
+   "a": "A kaleidoscope mirrors one image into symmetric facets. Feedback recaptures the live picture from a monitor, stacking generations rather than folding the frame."
+  },
+  {
+   "q": "When should I use feedback?",
+   "a": "Use it when the story is the signal watching itself: broadcast, hypnosis, a face trapped in a tube. Skip it for ordinary looping action."
+  },
+  {
+   "q": "How do I prompt feedback for AI image or video?",
+   "a": "Say video feedback, camera looking into its own output, infinite corridor of the same face. For motion, the image should eat itself into a tunnel. Keep a readable first generation."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/kaleidoscope",
+   "title": "Kaleidoscope"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/infinite-loop",
+   "title": "Infinite Loop"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/feedback-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/feedback-feedback-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/feedback.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/feedback/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/126-time-loop-with-evolving-behavior-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/feedback-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Video Feedback: Definition and Examples",
+  "description": "Video feedback is made by pointing a camera at its own live output so the picture nests into a recursive corridor of the same face. Each generation is a repho",
+  "og_title": "Video Feedback: Definition and Examples"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "category": "viral-looks",
+ "slug": "superstar",
+ "path": "/cinematic-techniques/viral-looks/superstar",
+ "title": "Superstar",
+ "aliases": [],
+ "definition": "Superstar, the superstar look, is a face built for covers: beauty key, catchlights, a flash wall or crowd implied, wardrobe that photographs as money. Fame is a fact in the lighting, and the room is already looking.",
+ "narrative": [
+  "Arrivals, stages, a character who wins by being seen. Hold the eyeline.",
+  "Do not dirty the frame unless the fame is collapsing. Glamour is in the setup, not added later as a grade.",
+  "A spy in a basement does not want this. It is the wrong tool when attention is theft rather than consent.",
+  "That sidewalk glare is 2000s paparazzi. If nobody in the world of the shot would stop walking, you did not shoot a superstar."
+ ],
+ "how": [
+  "Eye height, 85mm or 50mm, lock-off. Beauty key with a large source, catchlights, a little diffusion, optional kicker.",
+  "Flash wall or crowd implied in highlights, not as readable letters. Wardrobe that reads as money.",
+  "Prompt: Superstar treatment of [Subject], paparazzi bloom, flash wall, a face built for covers."
+ ],
+ "when": [
+  "A red-carpet arrival, a stage still, a character the public already paid to see. Do not use it on a hunted sidewalk face, and do not use it in a basement spy scene."
+ ],
+ "vs_text": [
+  "Glam is the lighting language. Superstar adds the social fact of being watched.",
+  "2000s Paparazzi is the ugly stolen flash. Magazine is the page layout around the face, masthead space included."
+ ],
+ "mistakes": [
+  "Soft beauty with no myth, or a slide into 2000s Paparazzi sidewalk glare. The tell is a face nobody would stop for, or a stolen red-eye.",
+  "Fix it: catchlights, flash wall implied, eyeline held, sanctioned light."
+ ],
+ "prompt_intro": [
+  "Beauty key, eyeline, implied public. Superstar treatment of [Subject], paparazzi bloom, flash wall, a face built for covers.",
+  "Add 85mm, catchlights, clean frame, wardrobe that photographs as money. No compact-digital accident."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam",
+   "blurb": "Sell the face."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+   "title": "2000s Paparazzi",
+   "blurb": "Fame as a strobe."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Superstar treatment of [Subject], paparazzi bloom, flash wall, a face built for covers.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Superstar+treatment+of+[Subject],+paparazzi+bloom,+flash+wall,+a+face+built+for+covers.",
+ "in_film_text": [
+  "*A Star Is Born* lights fame as public weather around a face. *Dreamgirls* treats the stage key as destiny.",
+  "Light like the public already paid. Not a poster to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Superstar in film?",
+   "a": "A fame recipe: beauty key, catchlights, implied flash wall, a face the room is already looking at. The camera is usually locked. The light is consent, not theft."
+  },
+  {
+   "q": "Superstar vs 2000s Paparazzi",
+   "a": "Superstar is sanctioned cover light. 2000s paparazzi is on-camera flash, compact digital, a face not ready. If the shadow on the wall is ugly and accidental, you wanted the cousin."
+  },
+  {
+   "q": "When should I use Superstar?",
+   "a": "Arrivals, stages, a character who wins by being seen. Skip spies, basements, and hunted sidewalks."
+  },
+  {
+   "q": "How do I prompt Superstar for AI image or video?",
+   "a": "85mm, beauty key, catchlights, then: Superstar treatment of [Subject], paparazzi bloom, flash wall, a face built for covers. Hold eyeline. Do not dirty the frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/glam",
+   "title": "Glam"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/2000s-paparazzi",
+   "title": "2000s Paparazzi"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/superstar-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/superstar-superstar-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/superstar.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/superstar/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/2000s-paparazzi-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/superstar-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Superstar Look: Definition and Examples",
+  "description": "Superstar, the superstar look, is a face built for covers: beauty key, catchlights, a flash wall or crowd implied, wardrobe that photographs as money. Fame is",
+  "og_title": "Superstar Look: Definition and Examples"
+ }
+}

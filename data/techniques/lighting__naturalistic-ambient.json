@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "naturalistic-ambient",
+ "path": "/cinematic-techniques/lighting/naturalistic-ambient",
+ "title": "Naturalistic Ambient",
+ "aliases": [],
+ "definition": "Naturalistic ambient lighting wraps the subject in soft, directionally plausible room or sky tone so the craft reads as unstyled even when units are added. Shadows stay believable; nothing announces a movie lamp.",
+ "narrative": [
+  "Invisible craft. A kitchen, a car, a holiday apartment: the light feels like the space, and the audience stops thinking about lighting.",
+  "Independent drama uses it so emotion is not underlined by a slash of hard key. It is the wrong tool when the story wants a theatrical cut, a butterfly, or a concert edge.",
+  "If the wrap is so complete that direction dies, you have flattened the room. Naturalistic still has a window side."
+ ],
+ "how": [
+  "Start from the real window or overhead, then add large soft sources or bounce along that same axis. Keep ratios gentle (often under 4:1).",
+  "Hardness is soft; color matches the space (daylight through glass, warm tungsten mix at dusk). Avoid hair lights that cannot be a ceiling and kickers that cannot be a lamp.",
+  "Prompt: Naturalistic ambient wrap on [Subject], soft room tone, believable shadow, window-motivated without theatricality."
+ ],
+ "when": [
+  "Use it for quiet contemporary drama, a memory that should not look lit. Do not use it for noir graphic or a glamour package."
+ ],
+ "vs_text": [
+  "Available light forbids adding units; this look may add them. Soft light is the hardness you will use.",
+  "Motivated lighting is the justification; naturalistic ambient is the overall unstyled wrap. Bounce light is a common method.",
+  "High-key is brighter and more even than most lived-in rooms."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is three-point or frankly available noon sun. The tell is a rim that no ceiling could throw, or harsh unshaped sun while you asked for quiet.",
+  "Fix it by aligning every unit to the window and softening until direction remains only as a gentle side."
+ ],
+ "prompt_intro": [
+  "Ask for room tone, not a named portrait pattern. \" Name a window side.",
+  "Forbid hair lights and hard kickers."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light",
+   "blurb": "Commit to the hour you have."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Naturalistic ambient wrap on [Subject], soft room tone, believable shadow, window-motivated without theatricality.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Naturalistic+ambient+wrap+on+[Subject],+soft+room+tone,+believable+shadow,+window-motivated+without+theatricality.",
+ "in_film_text": [
+  "*Aftersun* lets holiday rooms and sky feel found. *Manchester by the Sea* keeps New England interiors and winter daylight in a believable wrap.",
+  "Neither film advertises a key position even when units are surely there."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is naturalistic ambient in film?",
+   "a": "A crafted wrap that looks like ordinary room or sky light. Units may be added, but direction, hardness, and color stay plausible for the space."
+  },
+  {
+   "q": "Naturalistic ambient vs available light",
+   "a": "Available light uses only what exists. Naturalistic ambient imitates that existence and may hide lights to keep faces readable."
+  },
+  {
+   "q": "When should I use naturalistic ambient?",
+   "a": "Use it for quiet drama that should not look lit. Skip it when graphic shadow or glamour is the point."
+  },
+  {
+   "q": "How do I prompt naturalistic ambient for AI image or video?",
+   "a": "Ask for a soft room-tone wrap, believable shadow, window-motivated, no theatrical hair light or hard kicker. Name the window side."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/available-light",
+   "title": "Available Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/naturalistic-ambient.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/naturalistic-ambient/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Naturalistic Lighting: Definition and Examples",
+  "description": "Naturalistic ambient lighting wraps the subject in soft, directionally plausible room or sky tone so the craft reads as unstyled even when units are added. Sh",
+  "og_title": "Naturalistic Lighting: Definition and Examples"
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "category": "effects",
+ "slug": "deep-focus",
+ "path": "/cinematic-techniques/effects/deep-focus",
+ "title": "Deep Focus",
+ "aliases": [
+  "Extended depth of field",
+  "Grande profondeur de champ"
+ ],
+ "definition": "Deep focus in deep focus cinematography keeps multiple near and far planes legibly sharp in one image. It is a continuous depth of field, not merely action arranged in depth while the glass stays selective.",
+ "narrative": [
+  "A hand stamps a form near the lens. A visitor waits in a distant doorway.",
+  "Both are readable. The audience may look at either without a pull or a cut dictating the choice.",
+  "Cause and effect share the room. Use it when the story is the whole space: a child outside a window while adults sign papers, a street and a face, two rooms through a doorway.",
+  "Staging does the directing. The lens declines to choose.",
+  "It is the wrong tool for intimacy that should exclude the world, or when light cannot support a small aperture. Two sharp planes with a blur belt between them are a split diopter or a composite, not deep focus."
+ ],
+ "how": [
+  "Balance shorter focal length, smaller aperture, enough illumination, and subject distances that the stop can cover. Some famous deep-focus-looking shots also used in-camera composites.",
+  "The screen result does not prove a single-pass method. Prompt: everything sharp from a named near object to the far plane, no rack, no seam, continuous space."
+ ],
+ "when": [
+  "A clerk's hand in the near field and an anxious visitor in a far doorway, both sharp, locked wide. Do not claim deep focus if a blur boundary splits the frame in two."
+ ],
+ "vs_text": [
+  "Shallow Focus isolates one plane. Deep focus refuses that isolation.",
+  "Split Diopter cheats two sharp distances with a visible or hidden seam and a soft belt. Layered Depth is compositional stacking.",
+  "It can be shot shallow or deep. Rack Focus would choose for the audience.",
+  "Deep focus leaves the choice open. Forced Perspective may need deep focus so the scale lie is not exposed by blur."
+ ],
+ "mistakes": [
+  "Wrong cousin: split diopter or a composite of two sharp layers with mush in the middle. Tell: a vertical blur stripe, mismatched grain between planes, or a rack hiding in the still.",
+  "Fix: one continuous volume, matched perspective, both distances sharp without a join."
+ ],
+ "prompt_intro": [
+  "Demand continuous sharpness, not two cut planes. Example: Deep focus on [Subject] and the far plane, near action and distant doorway both sharp, no rack focus, no split-diopter seam, the eye may wander."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/layered-depth",
+   "title": "Layered Depth",
+   "blurb": "A shot should be walkable."
+  },
+  {
+   "path": "/cinematic-techniques/lenses/split-diopter",
+   "title": "Split Diopter",
+   "blurb": "Two distances must both be true at once."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Locked wide shot of a courthouse office: a clerk’s hand stamps a form near the lens while an anxious visitor stands in a distant doorway. Both near and far action remain sharply readable, natural perspective, no rack focus, no artificial split-screen seam.",
+ "prompt_video_link": "/ai-video-generator?prompt=Locked+wide+shot+of+a+courthouse+office:+a+clerk%E2%80%99s+hand+stamps+a+form+near+the+lens+while+an+anxious+visitor+stands+in+a+distant+doorway.+Both+near+and+far+action+remain+sharply+readable,+natural+perspective,+no+rack+focus,+no+artificial+split-screen+seam.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* keeps young Kane readable outside the window behind the adults. *Touch of Evil* holds near and distant figures in the same legible compositions.",
+  "*The Best Years of Our Lives* uses deep space so a whole room can act at once."
+ ],
+ "scenes": [
+  {
+   "film": "Citizen Kane",
+   "year": "1941",
+   "note": "The young Kane outside the window remains legible behind the adults.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/deep-focus/famous/00-citizen-kane-1941.jpg"
+  },
+  {
+   "film": "Touch of Evil",
+   "year": "1958",
+   "note": "Near and distant figures share strongly legible compositions.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/deep-focus/famous/01-touch-of-evil-1958.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is deep focus in film?",
+   "a": "A large range of distances appearing acceptably sharp in one image, so near and far action can be read together without a focus pull."
+  },
+  {
+   "q": "Deep focus vs split diopter",
+   "a": "Deep focus is continuous sharpness through space. A split diopter is a half-lens that sharpens two planes and leaves a blur seam between them."
+  },
+  {
+   "q": "When should I use deep focus?",
+   "a": "When the audience should find the story in the whole room. Do not use it when isolation is the point, or when the stop would underexpose the set."
+  },
+  {
+   "q": "How do I prompt deep focus for AI image or video?",
+   "a": "Name a near object and a far plane, require both sharp, forbid rack focus and a split seam, and keep perspective continuous."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/layered-depth",
+   "title": "Layered Depth"
+  },
+  {
+   "path": "/cinematic-techniques/lenses/split-diopter",
+   "title": "Split Diopter"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/deep-focus-051-deep-focus-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/deep-focus.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/deep-focus/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/deep-focus/famous/00-citizen-kane-1941.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/deep-focus/famous/01-touch-of-evil-1958.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/039-deep-space-staging-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/054-split-diopter-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Deep Focus Cinematography: Definition and Examples",
+  "description": "Deep focus in deep focus cinematography keeps multiple near and far planes legibly sharp in one image. It is a continuous depth of field, not merely action ar",
+  "og_title": "Deep Focus Cinematography: Definition and Examples"
+ }
+}

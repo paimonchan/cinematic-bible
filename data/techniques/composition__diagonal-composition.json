@@ -1,0 +1,127 @@
+{
+ "category": "composition",
+ "slug": "diagonal-composition",
+ "path": "/cinematic-techniques/composition/diagonal-composition",
+ "title": "Diagonal Composition",
+ "aliases": [
+  "Diagonal lines"
+ ],
+ "definition": "Diagonal composition uses diagonal lines and masses (stairs, rifles, rain, a body on the bias, a street receding on a corner) to raise energy, instability, or depth. The camera can stay level, because the set supplies the tilt of the diagram.",
+ "narrative": [
+  "Stillness would be a lie if the scene is a riot, a chase down stairs, or a city that will not sit square. Diagonals shove the eye and refuse a calm horizon of furniture.",
+  "It is the wrong tool for a formal treaty, a joke about order, or a face that needs to be an altar. If you roll the camera to fake a diagonal that the set does not have, you have made a dutch angle, which is a different sentence.",
+  "A single strong bias line can be enough: a banister, a shadow, a gun. Filling the frame with accidental slants is not composition.",
+  "It is a crooked set."
+ ],
+ "how": [
+  "Keep the head level unless you truly want a dutch. Find a bias vector in blocking or architecture and place the subject on it or against it.",
+  "A wider lens increases the thrust of a receding diagonal. Hard light can throw a diagonal shadow as a second line.",
+  "Prompt: Diagonal composition through [Subject], energy on the bias, unstable, rain or stairs as the line."
+ ],
+ "when": [
+  "Use it for stairs, street corners, rain, battles, and any beat where a level diagram would calm the scene down. Do not roll the camera to counterfeit a line the location does not offer."
+ ],
+ "vs_text": [
+  "Dutch Angle rolls the camera so the horizon itself tilts. Diagonal composition can keep a true horizon while stairs and bodies cut across.",
+  "Leading Lines may be diagonal, but they can also be straight corridors on axis. One-Point Perspective is usually a square, ceremonial tunnel.",
+  "Asymmetry offsets mass without requiring a bias line."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dutch Angle . The tell is a tilted horizon and no architectural diagonal.",
+  "The fix is to level the camera and find stairs, a corner, or a gesture that actually cuts the frame."
+ ],
+ "prompt_intro": [
+  "Name the bias line and keep the horizon honest unless you also want a dutch. Diagonal composition through [Subject], energy on the bias, unstable, rain or stairs as the line.",
+  "Replace rain or stairs with the actual vector. Add horizon level if the camera must not roll."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle",
+   "blurb": "The world is off its axis. Do not use as decoration."
+  },
+  {
+   "path": "/cinematic-techniques/composition/leading-lines",
+   "title": "Leading Lines",
+   "blurb": "Architecture should point."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Diagonal composition through [Subject], energy on the bias, unstable, dynamic, rain or stairs as the line.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Diagonal+composition+through+[Subject],+energy+on+the+bias,+unstable,+dynamic,+rain+or+stairs+as+the+line.",
+ "in_film_text": [
+  "*Battleship Potemkin* drives rifles, stairs, and crowds on the bias so the massacre cannot sit still. *The Third Man* turns Vienna's streets, stairs, and wet shadows into diagonal traps while the camera is often simply in the right place.",
+  "Grammar of instability, not a tilt preset."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is diagonal composition in film?",
+   "a": "It is a picture organized on the bias: stairs, streets, rain, bodies, shadows as diagonal vectors. Energy and instability come from those lines. The camera may remain level. The set does the tilting."
+  },
+  {
+   "q": "Diagonal Composition vs Dutch Angle",
+   "a": "A dutch angle rolls the camera so the whole world lists. Diagonal composition uses lines already in the scene. You can have both, but a rolled horizon is not automatically a diagonal composition, and stairs on a level camera are not a dutch."
+  },
+  {
+   "q": "When should I use diagonal composition?",
+   "a": "Use it when a square, restful diagram would lie: pursuit, stairs, street violence, weather that cuts. Do not use it as a default slant on a calm interior."
+  },
+  {
+   "q": "How do I prompt diagonal composition for AI image or video?",
+   "a": "Name the bias and whether the camera is level. Example: Diagonal composition through [Subject], energy on the bias, unstable, rain or stairs as the line. Specify the line. Add horizon level to block an unwanted dutch."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/dutch-angle",
+   "title": "Dutch Angle"
+  },
+  {
+   "path": "/cinematic-techniques/composition/leading-lines",
+   "title": "Leading Lines"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/diagonal-composition.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/diagonal-composition/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/161-dutch-angle-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Diagonal Composition: Definition and Examples",
+  "description": "Diagonal composition uses diagonal lines and masses (stairs, rifles, rain, a body on the bias, a street receding on a corner) to raise energy, instability, or",
+  "og_title": "Diagonal Composition: Definition and Examples"
+ }
+}

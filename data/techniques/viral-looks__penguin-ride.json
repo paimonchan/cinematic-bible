@@ -1,0 +1,126 @@
+{
+ "category": "viral-looks",
+ "slug": "penguin-ride",
+ "path": "/cinematic-techniques/viral-looks/penguin-ride",
+ "title": "Penguin Ride",
+ "aliases": [],
+ "definition": "Penguin ride, as a penguin ride preset, is an absurd mount played straight: a person on a penguin through ice, slush, or the wrong city. The vehicle is the joke, and a penguin standing next to a person is not the sentence.",
+ "narrative": [
+  "Gags and dream logistics: documentary camera, horizon honest, face committed. Ice in the air or city slush.",
+  "Dolphin ride is bright water. Skatedog is pavement sport.",
+  "This is a flightless bird as engine, which is already funny if you do not wink. It is the wrong tool for a nature film that respects penguins, and the wrong tool if the animal is only a companion in frame.",
+  "Mounted. Moving."
+ ],
+ "how": [
+  "Wide, rider height or slightly low, 24mm to 35mm. Ice, snow, or an inappropriate street.",
+  "Overcast white or hard polar sun. Animal fully readable, person mounted, slush or ice crystals in air.",
+  "Still: Penguin-ride of [Subject], an absurd mount, ice gag, tourism of the wrong animal. Video: [Subject] rides a penguin through ice or city, a straight-faced gag."
+ ],
+ "when": [
+  "A gag commute, a dream of ice tourism, a postcard that cannot be true. Do not use it in wildlife coverage, and do not park the penguin beside the person."
+ ],
+ "vs_text": [
+  "Dolphin Ride is sea and splash. Skatedog is low pavement sport.",
+  "Puffin Ride is cliffs and a flying seabird. Penguin ride is ice or wrong city, flightless mount, same postcard law."
+ ],
+ "mistakes": [
+  "A penguin standing next to a person, or a wink. The tell is no mount.",
+  "Fix it: they are on the bird, it is moving, ice or slush in the air, documentary camera."
+ ],
+ "prompt_intro": [
+  "Mounted, ice, no wink. Penguin-ride of [Subject], an absurd mount, ice gag, tourism of the wrong animal.",
+  "Add wide lens, readable penguin, slush in air, face committed. Video: [Subject] rides a penguin through ice or city, a straight-faced gag."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/viral-looks/dolphin-ride",
+   "title": "Dolphin Ride",
+   "blurb": "The gag is the vehicle."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/skatedog",
+   "title": "Skatedog",
+   "blurb": "Keep it stupid and low."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "[Subject] rides a penguin through ice or city, a straight-faced gag.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+rides+a+penguin+through+ice+or+city,+a+straight-faced+gag.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "There is no canonical penguin-ride feature. Borrow ice-and-body grammar from polar coverage and play the mount as viral impossible tourism.",
+  "Postcard law: it looks like it happened."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Penguin Ride in film?",
+   "a": "A straight-faced mount gag on a penguin, usually through ice or a wrong city. The animal is the engine. Standing beside it does not count."
+  },
+  {
+   "q": "Penguin Ride vs Dolphin Ride",
+   "a": "Dolphin ride is bright water and a cetacean. Penguin ride is ice, slush, a flightless mount. Same documentary postcard, different physics."
+  },
+  {
+   "q": "When should I use Penguin Ride?",
+   "a": "Gags and dream logistics. Skip respectful nature films."
+  },
+  {
+   "q": "How do I prompt Penguin Ride for AI image or video?",
+   "a": "Wide ice or city, mounted [Subject], then: Penguin-ride of [Subject], an absurd mount, ice gag, tourism of the wrong animal. Video: [Subject] rides a penguin through ice or city. Face committed."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/viral-looks/dolphin-ride",
+   "title": "Dolphin Ride"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/skatedog",
+   "title": "Skatedog"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/penguin-ride-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/penguin-ride-penguin-ride-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/penguin-ride.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/penguin-ride/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/dolphin-ride-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/penguin-ride-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/skatedog-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Penguin Ride Preset: Definition and Examples",
+  "description": "Penguin ride, as a penguin ride preset, is an absurd mount played straight: a person on a penguin through ice, slush, or the wrong city. The vehicle is the jo",
+  "og_title": "Penguin Ride Preset: Definition and Examples"
+ }
+}

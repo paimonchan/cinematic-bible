@@ -1,0 +1,128 @@
+{
+ "category": "effects",
+ "slug": "floating-fall",
+ "path": "/cinematic-techniques/effects/floating-fall",
+ "title": "Floating Fall",
+ "aliases": [],
+ "definition": "A floating fall is a body hanging in a slow drop: delayed gravity on hair and coat, still going down. The path remains toward the ground, even when the clock on the body is late.",
+ "narrative": [
+  "Someone has left the roof. The coat opens late.",
+  "Hair hangs. The street is still far.",
+  "Use it for the beat after the push, when the drop should feel like a hymn and a disaster at once. It is the wrong tool for a hover, and for a real-time camera drop.",
+  "If there is no net descent, you shot levitation. If the whole frame is simply overcranked equally, you shot slow motion of a normal fall."
+ ],
+ "how": [
+  "Keep downward travel. Delay gravity on hair, coat, and debris more than on the torso.",
+  "If the camera is locked, the body drifts down through a stable frame. If the camera also drops, the building or cliff should still parallax as falling-past.",
+  "A side-key keeps the body separate from the void. Name the height and what is already below.",
+  "Prompt a floating fall: a body hanging in slow drop, delayed gravity. For video, falls in slow, floating pieces, delayed gravity."
+ ],
+ "when": [
+  "Use it for the second after leaving the ledge, the dream of dropping, the stunt that should hang. Do not use it for a slapstick trip down stairs unless the joke is that time went soft."
+ ],
+ "vs_text": [
+  "Levitation hovers with no net drop. Falling uses real-time weight, ground rushing.",
+  "Slow Motion overcranks the whole shot equally. A floating fall delays gravity on the body while descent remains the plot."
+ ],
+ "mistakes": [
+  "The usual wrong cousins are balloon Levitation and ordinary Slow Motion . The tell is a body that never descends, or a normal fall that is only slowed.",
+  "The fix is net downward travel, delayed cloth, and a readable ground."
+ ],
+ "prompt_intro": [
+  "Floating fall of [Subject], a body hanging in slow drop, weightless disaster, hair and coat in delayed gravity. Video: [Subject] falls in slow, floating pieces, delayed gravity, a dream of dropping.",
+  "Name the height, the ground, and that the path is down."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/falling",
+   "title": "Falling",
+   "blurb": "Gravity is the plot."
+  },
+  {
+   "path": "/cinematic-techniques/effects/levitation",
+   "title": "Levitation",
+   "blurb": "Weight is optional."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "[Subject] falls in slow, floating pieces, delayed gravity, a dream of dropping.",
+ "prompt_video_link": "/ai-video-generator?prompt=[Subject]+falls+in+slow,+floating+pieces,+delayed+gravity,+a+dream+of+dropping.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Inception*'s hallway physics turns a fall into a drift through architecture. *The Matrix* rooftop and street drops hang bodies in delayed time.",
+  "Grammar of delayed gravity, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is floating fall in film?",
+   "a": "A floating fall is a drop with delayed gravity: the body hangs in a slow descent, hair and coat late, the ground still far. It is a fall, not a hover."
+  },
+  {
+   "q": "Floating fall vs levitation",
+   "a": "Levitation stays up. A floating fall goes down with the clock wrong. One needs a gap under the feet that does not close. The other needs a ground that is coming."
+  },
+  {
+   "q": "When should I use floating fall?",
+   "a": "Use it for the beat after the push, when a drop should hang. Skip it for a true hover, and for a real-time camera fall with rushing ground."
+  },
+  {
+   "q": "How do I prompt floating fall for AI image or video?",
+   "a": "Write Floating fall of [Subject], a body hanging in slow drop, hair and coat in delayed gravity. Name height and ground. For video, slow floating pieces, path still down."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/falling",
+   "title": "Falling"
+  },
+  {
+   "path": "/cinematic-techniques/effects/levitation",
+   "title": "Levitation"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/floating-fall-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/floating-fall-floating-fall-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/floating-fall.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/floating-fall/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/145-wire-assisted-flight-and-levitation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/falling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/floating-fall-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Floating Fall: Definition and Examples",
+  "description": "A floating fall is a body hanging in a slow drop: delayed gravity on hair and coat, still going down. The path remains toward the ground, even when the clock ",
+  "og_title": "Floating Fall: Definition and Examples"
+ }
+}

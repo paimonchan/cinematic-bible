@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "pass-through",
+ "path": "/cinematic-techniques/camera-movement/pass-through",
+ "title": "Pass Through",
+ "aliases": [],
+ "definition": "A camera pass through travels through a wall, a body, or a window as if matter were optional. The path is continuous: one side of the barrier, its thickness, then the next space, without a cut.",
+ "narrative": [
+  "Cut the building, not the film. A house can become a mechanism, a club a sequence of rooms, a body a door.",
+  "The audience is given omniscient access to geography. If you hide a cut on a passing truck, you have an invisible cut, not a pass-through.",
+  "The thickness of the wall or the flesh has to occupy the lens for a moment, or the cheat will read."
+ ],
+ "how": [
+  "Build a 3D route or a set with a removable wall, then composite so objects keep thickness and shape. Lens behavior should stay coherent (no melting plaster).",
+  "Speed can ease through the barrier. Prompt: Pass-through of [Subject], the camera traveling through a wall, a body, a window as if matter were optional."
+ ],
+ "when": [
+  "Use it to enter the next room without a cut, or to treat a house as a machine. Do not use it as a default transition between any two shots."
+ ],
+ "vs_text": [
+  "Flying Cam Transition is a flight that punches a threshold and lands in a new room as a designed join. Through Object In uses a named prop (keyhole, cup) and often changes scale.",
+  "Object Portal is the object-as-door idea. FPV Drone can thread a real opening; pass-through may ignore matter."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a cut on a dark frame or a passing object. The tell: a pop to a new room with no thickness.",
+  "The fix: travel through the barrier and keep its shape during the passage."
+ ],
+ "prompt_intro": [
+  "Name the barrier and the far side. Still: Pass-through of [Subject], the camera traveling through a wall, a body, a window as if matter were optional.",
+  "Video: The camera passes through architecture or [Subject] into the next space. Show the hole.",
+  "Forbid a hidden wipe."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/object-portal",
+   "title": "Object Portal",
+   "blurb": "A prop is a wormhole."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone",
+   "blurb": "Impossible proximity and speed. Not a cinematic crane; a missile with a lens."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera passes through architecture or [Subject] into the next space.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+passes+through+architecture+or+[Subject]+into+the+next+space.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Enter the Void* flies through Tokyo rooms and bodies as if walls were optional. The *Fight Club house tour* treats a dwelling as a continuous mechanism.",
+  "Grammar: thickness, then the next space."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pass Through in film?",
+   "a": "A pass-through sends the camera through a wall, body, or window as a continuous path, treating matter as optional while keeping the next space coherent."
+  },
+  {
+   "q": "Pass Through vs Through Object In",
+   "a": "Pass-through uses architecture or a body as the barrier. Through-object-in enters via a named prop such as a keyhole or cup, often with a scale change."
+  },
+  {
+   "q": "When should I use Pass Through?",
+   "a": "Use it to change rooms without a cut, or to make a building feel like a mechanism. Do not use it as a cheap wipe."
+  },
+  {
+   "q": "How do I prompt Pass Through for AI image or video?",
+   "a": "Name the barrier and the arrival space, and keep the path continuous. Example: Pass-through of [Subject], the camera traveling through a wall, a body, a window as if matter were optional."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/object-portal",
+   "title": "Object Portal"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/fpv-drone",
+   "title": "FPV Drone"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/pass-through-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pass-through-pass-through-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pass-through.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pass-through/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fpv-drone-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/object-portal-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pass-through-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Camera Pass Through: Definition and Examples",
+  "description": "A camera pass through travels through a wall, a body, or a window as if matter were optional. The path is continuous: one side of the barrier, its thickness, ",
+  "og_title": "Camera Pass Through: Definition and Examples"
+ }
+}

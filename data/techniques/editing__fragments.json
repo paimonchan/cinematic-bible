@@ -1,0 +1,145 @@
+{
+ "category": "editing",
+ "slug": "fragments",
+ "path": "/cinematic-techniques/editing/fragments",
+ "title": "Fragments",
+ "aliases": [
+  "Constructed action",
+  "Montage implication"
+ ],
+ "definition": "Fragments, or fragmented editing, build an event from partial views, so the audience infers an action more complete than anything shown in one shot. Each side of a join is a shard: a blade, a mouth, a drain, a hand too late; the whole lives in the gaps.",
+ "narrative": [
+  "You never get the master. You get a sleeve, a missed catch, a face, ceramic already on the floor, and one offscreen crash.",
+  "Do not give the whole. The viewer assembles the blow.",
+  "Use it to make an impact intense while withholding explicit depiction, or to show a night that will not assemble. It is the wrong tool when the audience must see a legal, continuous action.",
+  "It is also not just speed: Quick Cuts can show complete blows rapidly. Fragments hide the complete blow.",
+  "Fast shards alone do not guarantee clarity. Direction, causal order, and sound have to let the viewer reconstruct the event."
+ ],
+ "how": [
+  "Break the event into distinct visual elements that can be shot safely: the approaching object, a body part, a reaction, the aftermath. Preserve screen direction and order.",
+  "Bind with timing and sound; do not require the dangerous contact on camera. Prompt: fragments of [Subject], shattered coverage, pieces of a moment, the scene as shards.",
+  "Name what is missing."
+ ],
+ "when": [
+  "Use it for a shower, a staircase massacre built from details, a panic, a memory. Do not use it for a demonstration that must be readable as one take.",
+  "If the pieces cannot be ordered into a cause, you have a Collage , not an event."
+ ],
+ "vs_text": [
+  "Quick Cuts are a rate pattern and may show complete actions. Montage collides complete images for an idea or a month.",
+  "Collage is a paper or composite of pieces as a surface. Jump Cut holes one setup.",
+  "Fragments are incomplete views of one action whose whole is inferred."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Quick Cuts of the same complete wide, or a Collage texture. The tell: a master already shows the whole, or the pieces have no direction.",
+  "The fix: withhold the complete contact, keep a causal line, let sound and order finish the blow in the viewer's head."
+ ],
+ "prompt_intro": [
+  "Fragments of [Subject], shattered coverage, pieces of a moment, the scene as shards. List the shards in causal order and name the missing master.",
+  "For video, separate partial shots plus a binding sound; no single wide that completes the event, no incoherent duplication of the object."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/editing/quick-cuts",
+   "title": "Quick Cuts",
+   "blurb": "Pace is the meaning."
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut",
+   "blurb": "Two images are the same idea."
+  }
+ ],
+ "prompt_example": "Imply a valuable vase being accidentally knocked over without showing the full break. Generate separate shots of a sleeve brushing its base, a hand reaching too late, a startled face and ceramic pieces already on the floor. Join with one offscreen crash. No real hazardous stunt or incoherent object duplication.",
+ "prompt_video_link": "/ai-video-generator?prompt=Imply+a+valuable+vase+being+accidentally+knocked+over+without+showing+the+full+break.+Generate+separate+shots+of+a+sleeve+brushing+its+base,+a+hand+reaching+too+late,+a+startled+face+and+ceramic+pieces+already+on+the+floor.+Join+with+one+offscreen+crash.+No+real+hazardous+stunt+or+incoherent+object+duplication.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "Psycho constructs the shower from brief fragments, reactions, and sound rather than one continuous explicit view. *Battleship Potemkin* builds the Odessa Steps from details and reactions.",
+  "*Requiem for a Dream* and *Memento* use shards as a nervous or backward structure. Use inference, not a copied stab."
+ ],
+ "scenes": [
+  {
+   "film": "Psycho",
+   "year": "1960",
+   "note": "The shower murder is constructed from brief fragments, reactions and sound rather than one continuous explicit view.",
+   "image": ""
+  },
+  {
+   "film": "Battleship Potemkin",
+   "year": "1925",
+   "note": "The Odessa Steps sequence builds violence through details and reactions.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Fragments in film?",
+   "a": "Fragmented editing constructs an event from partial views. Each side of a join is a shard; the audience infers an action more complete than any single shot."
+  },
+  {
+   "q": "Fragments vs Quick Cuts",
+   "a": "Quick cuts are short complete views in a rhythm. Fragments are incomplete views of one event. Speed is not the definition; withholding the whole is."
+  },
+  {
+   "q": "When should I use Fragments?",
+   "a": "Use it when the blow should be inferred: violence, panic, a night that will not assemble. Do not use it when a continuous demonstration is required."
+  },
+  {
+   "q": "How do I prompt Fragments for AI image or video?",
+   "a": "List the shards and what is missing. Example: Fragments of [Subject], shattered coverage, pieces of a moment. Keep causal order and a binding sound; forbid a complete master of the contact."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/editing/quick-cuts",
+   "title": "Quick Cuts"
+  },
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/editing/match-cut",
+   "title": "Match Cut"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/176-fragmented-action-and-implied-impact-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fragments-176-fragmented-action-and-implied-impact-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fragments.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fragments/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-match-cut-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/06-quick-cuts-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/176-fragmented-action-and-implied-impact-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fragmented Editing: Definition and Examples",
+  "description": "Fragments, or fragmented editing, build an event from partial views, so the audience infers an action more complete than anything shown in one shot. Each side",
+  "og_title": "Fragmented Editing: Definition and Examples"
+ }
+}

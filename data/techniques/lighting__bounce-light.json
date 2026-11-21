@@ -1,0 +1,122 @@
+{
+ "category": "lighting",
+ "slug": "bounce-light",
+ "path": "/cinematic-techniques/lighting/bounce-light",
+ "title": "Bounce Light",
+ "aliases": [],
+ "definition": "Bounce lighting reflects light from a surface (wall, ceiling, poly, card) before it reaches the subject, so the apparent source becomes that large surface. Direction remains, but shadow edges soften and wrap.",
+ "narrative": [
+  "You keep a window side or a lamp side without the brutality of the bare source. Faces wrap, rooms feel inhabited, and the key still has a direction because the bounce surface occupies a place in the world.",
+  "Period interiors and daylight rooms use it so skin does not speckle. It is the wrong tool when you need razor shadows, a gobo pattern, or a hard split.",
+  "Bounce is a method, not a facial pattern: it is not Rembrandt , not split , not butterfly . Those patterns die if you bounce too much."
+ ],
+ "how": [
+  "Aim a lamp or the sun at a white or neutral surface, then let that surface light the subject. Larger and closer bounce means softer light.",
+  "Color picks up the bounce surface: white stays honest, a cream wall warms, a green wall will tint. The key side is the side of the bounce, not the lamp behind it.",
+  "Prompt: Bounce light on [Subject], key ricocheted off a white wall or poly, wrapping, gentle, large-source softness."
+ ],
+ "when": [
+  "Use it to soften without losing direction, a face by a white wall, a ceiling bounce in a low room. Do not bounce when you need a crisp nose shadow or projected blinds."
+ ],
+ "vs_text": [
+  "Soft light can also come from a large silk in line with the lamp; bounce specifically reflects first. Window light is often bounced by walls after entering.",
+  "Fill light is a job bounce often performs. Motivated lighting may use bounce to imitate a wall the story has.",
+  "Hard light is the quality bounce destroys."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a bare hard key or a frontal silk that is not a bounce. The tell is razor nose shadows, or a source that still looks small.",
+  "Fix it by making the last surface before the face a large wall or board, and by naming that surface."
+ ],
+ "prompt_intro": [
+  "Name the reflecting surface. \" State the wall's side and color.",
+  "Forbid a small bare bulb as the apparent source."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/window-light",
+   "title": "Window Light",
+   "blurb": "Day interiors without looking lit."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Bounce light on [Subject], key ricocheted off a white wall or poly, wrapping, gentle, large-source softness.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Bounce+light+on+[Subject],+key+ricocheted+off+a+white+wall+or+poly,+wrapping,+gentle,+large-source+softness.",
+ "in_film_text": [
+  "*Cries and Whispers* uses wrap from walls and rooms so faces glow without a hard edge. *The Tree of Life* often lets sun hit interiors and bounce into skin.",
+  "The method is the ricochet, not a filter named soft."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is bounce light in film?",
+   "a": "Light that hits a surface and then the subject. The surface becomes a large, softer source while keeping some direction."
+  },
+  {
+   "q": "Bounce light vs soft light",
+   "a": "Soft light is the quality (large apparent source). Bounce is one method of getting that quality, by reflecting off a wall, ceiling, or board."
+  },
+  {
+   "q": "When should I use bounce light?",
+   "a": "Use it when you want wrap and gentle shadows without losing which side is keyed. Skip it for hard graphic shadow."
+  },
+  {
+   "q": "How do I prompt bounce light for AI image or video?",
+   "a": "Say the key ricochets off a white wall or poly before hitting the subject. Name the bounce side and the wrap. No small bare source on the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/window-light",
+   "title": "Window Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bounce-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bounce-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Bounce Lighting: Definition and Examples",
+  "description": "Bounce lighting reflects light from a surface (wall, ceiling, poly, card) before it reaches the subject, so the apparent source becomes that large surface. Di",
+  "og_title": "Bounce Lighting: Definition and Examples"
+ }
+}

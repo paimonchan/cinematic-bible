@@ -1,0 +1,142 @@
+{
+ "category": "lighting",
+ "slug": "chiaroscuro",
+ "path": "/cinematic-techniques/lighting/chiaroscuro",
+ "title": "Chiaroscuro",
+ "aliases": [
+  "Selective darkness",
+  "Clair-obscur"
+ ],
+ "definition": "Chiaroscuro lighting uses strong light-dark contrast to model volume and to create moral, psychological, or dramatic tension. Darkness withholds; the lit plane is what the scene will admit.",
+ "narrative": [
+  "A single warm source, a face turning into light, the rest of the room falling away: the audience reads character as a matter of what remains visible. Tenebrism is the hard end of this, where everything beyond arm's reach is black.",
+  "Crime, period night, and religious doubt all use the same physics. It is the wrong tool for a wide that must describe architecture, or for comedy that needs a second face in the shadows.",
+  "Underexposing an even room is not chiaroscuro. You have to place a key and let falloff do the cutting."
+ ],
+ "how": [
+  "Place one motivated key (window, lamp, candle), reduce fill, and flag spill. The key is often warm, slightly high, and small enough to fall off fast.",
+  "Hardness can be moderately hard so planes of the face turn quickly. Keep enough separation that eyes and hands in the pool stay legible.",
+  "Prompt: Chiaroscuro lighting on [Subject], Caravaggio tenebrism, a single warm source, everything beyond arm's reach falling into black."
+ ],
+ "when": [
+  "Use it when light is moral and darkness hides or judges, for example a confession across a desk lamp. Do not use it as a global grade on a daylight street."
+ ],
+ "vs_text": [
+  "Low-key lighting is the broader contrast strategy; chiaroscuro insists on modeled volume, not just a dark frame. Rembrandt lighting is a specific cheek-triangle pattern that often lives inside chiaroscuro.",
+  "Cameo lighting isolates against void and may flatten the world to a stage cutout. Hard light helps the cut but is not required if falloff is steep."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is muddy underexposure. The tell is no key direction and featureless blacks.",
+  "Fix it by placing one warm source, flagging bounce, and exposing the lit planes."
+ ],
+ "prompt_intro": [
+  "One source, fast falloff, modeled planes. \" Name the lamp.",
+  "Forbid extra fill and even ambient."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting",
+   "blurb": "Mystery, crime, or moral night."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rembrandt",
+   "title": "Rembrandt Lighting",
+   "blurb": "Classic dramatic portrait."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A tailor listens to an uneasy visitor in a dim back room. One high window shapes half the tailor’s face; the rest falls into deep but readable shadow. Warm desk practical in the distance, no even beauty fill, no crushed featureless blacks.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+tailor+listens+to+an+uneasy+visitor+in+a+dim+back+room.+One+high+window+shapes+half+the+tailor%E2%80%99s+face;+the+rest+falls+into+deep+but+readable+shadow.+Warm+desk+practical+in+the+distance,+no+even+beauty+fill,+no+crushed+featureless+blacks.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Godfather*'s dark office against the wedding outside is textbook withholding. *The Third Man* uses Vienna night so figures appear and vanish in designed dark.",
+  "*Barry Lyndon* and *The Night of the Hunter* both let a single source model faces while the room dies."
+ ],
+ "scenes": [
+  {
+   "film": "The Godfather",
+   "year": "1972",
+   "note": "The Don’s dark office contrasts with the wedding outside.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/chiaroscuro/famous/00-the-godfather-1972.jpg"
+  },
+  {
+   "film": "The Third Man",
+   "year": "1949",
+   "note": "Vienna’s night streets and hidden figures.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/chiaroscuro/famous/01-the-third-man-1949.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is chiaroscuro in film?",
+   "a": "Strong light-dark contrast used to model volume and to create tension. Selected areas are lit; substantial parts of the image stay dark on purpose."
+  },
+  {
+   "q": "Chiaroscuro vs Rembrandt lighting",
+   "a": "Chiaroscuro is the overall contrast language. Rembrandt lighting is a portrait pattern: a triangle of light on the shadow-side cheek."
+  },
+  {
+   "q": "When should I use chiaroscuro?",
+   "a": "Use it when what is hidden matters as much as what is shown: confession, crime, night bargains. Skip it when the whole room must read."
+  },
+  {
+   "q": "How do I prompt chiaroscuro for AI image or video?",
+   "a": "Specify a single warm source, faces modeled, everything beyond arm's reach falling into black. No extra fill, no even room tone."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/low-key",
+   "title": "Low-Key Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rembrandt",
+   "title": "Rembrandt Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/chiaroscuro-063-low-key-chiaroscuro-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/chiaroscuro.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/chiaroscuro/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/chiaroscuro/famous/00-the-godfather-1972.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/chiaroscuro/famous/01-the-third-man-1949.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/063-low-key-chiaroscuro-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Chiaroscuro Lighting: Definition and Examples",
+  "description": "Chiaroscuro lighting uses strong light-dark contrast to model volume and to create moral, psychological, or dramatic tension. Darkness withholds; the lit plan",
+  "og_title": "Chiaroscuro Lighting: Definition and Examples"
+ }
+}

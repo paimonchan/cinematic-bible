@@ -1,0 +1,136 @@
+{
+ "category": "effects",
+ "slug": "morphing",
+ "path": "/cinematic-techniques/effects/morphing",
+ "title": "Morphing",
+ "aliases": [
+  "Geometric image transformation"
+ ],
+ "definition": "Morphing cinematography transforms one shape or image continuously into another by interpolating geometry, rather than merely fading between pictures. Identity is a dissolve you can watch as contour.",
+ "narrative": [
+  "A face becomes another face while the eyes stay aligned. A body interpolates toward a new contour.",
+  "Use it when becoming should be visible as a correspondence of landmarks, not as a cut or a fade. It is the wrong tool when the person stays the same and the room should change, or when makeup and performance can do the work in stages.",
+  "If only opacity changes, you shot a dissolve."
+ ],
+ "how": [
+  "Lock pose, eyeline, and key on two endpoints. Set landmark matches (eyes to eyes, mouth to mouth, silhouette to silhouette).",
+  "Separate foreground from background so the warp does not drag the room. Control which features change first.",
+  "The midpoint should be an intentional in-between, not a melt. Prompt a morph of the subject into another state: continuous transformation, identity as a dissolve you can watch.",
+  "For video, morph into another form over the shot."
+ ],
+ "when": [
+  "Use it for the beat when one form must become another in a few seconds of continuous view. Do not use it as a fancy cut between two unrelated shots with no shared landmarks."
+ ],
+ "vs_text": [
+  "Morph as an edit uses the warp as the join between two shots. Morphing here is the geometric interpolation itself.",
+  "Transformation can be practical makeup, a set change, or a world swap around a stable body. Morphing is landmark geometry, not a new room."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dissolve . The tell is two images fading with no shared contour, or a liquefying face with no midpoint design.",
+  "The fix is matched pose, matched light, and landmarks that travel."
+ ],
+ "prompt_intro": [
+  "Morph of [Subject] into another state, continuous transformation, identity as a dissolve you can watch. Video: [Subject] morphs into another form over the shot.",
+  "Name both endpoints, keep eyes aligned, and forbid a cross-dissolve of unmatched poses."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/match-morph",
+   "title": "Morph",
+   "blurb": "Identity is unstable."
+  },
+  {
+   "path": "/cinematic-techniques/effects/transformation",
+   "title": "Transformation",
+   "blurb": "The change is the scene."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Transform a close-up of a young fictional woman’s face into her older self over four seconds. Keep eyes aligned, head pose, expression and light direction fixed. Age changes occur gradually and coherently. Use matched endpoint portraits and controlled landmark-based compositing, no identity swap or liquefying face.",
+ "prompt_video_link": "/ai-video-generator?prompt=Transform+a+close-up+of+a+young+fictional+woman%E2%80%99s+face+into+her+older+self+over+four+seconds.+Keep+eyes+aligned,+head+pose,+expression+and+light+direction+fixed.+Age+changes+occur+gradually+and+coherently.+Use+matched+endpoint+portraits+and+controlled+landmark-based+compositing,+no+identity+swap+or+liquefying+face.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Terminator 2* interpolates chrome and flesh as correspondence. Michael Jackson's Black or White walks faces through aligned landmarks.",
+  "*Willow* interpolates between creature forms. Grammar, not frames to copy."
+ ],
+ "scenes": [
+  {
+   "film": "Willow",
+   "year": "1988",
+   "note": "Transformation passages visibly interpolate between forms.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is morphing in film?",
+   "a": "Morphing transforms one shape or image continuously into another by interpolating geometry. It is not a fade. Contours travel from one form to the next."
+  },
+  {
+   "q": "Morphing vs dissolve",
+   "a": "A dissolve changes opacity. Morphing changes shape. A cross-dissolve can resemble a morph for a few frames, but it does not continuously transform geometry."
+  },
+  {
+   "q": "When should I use morphing?",
+   "a": "Use it when identity or form must become another form in continuous view, with matched landmarks. Skip it when the room should change around a stable person, or when a simple fade is enough."
+  },
+  {
+   "q": "How do I prompt morphing for AI image or video?",
+   "a": "Write Morph of [Subject] into another state, continuous transformation. Specify both endpoints, aligned eyes, and which features change first. For video, morph over the shot, not a cut."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/match-morph",
+   "title": "Morph"
+  },
+  {
+   "path": "/cinematic-techniques/effects/transformation",
+   "title": "Transformation"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/morphing-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/morphing-morphing-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/morphing.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/morphing/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/108-morph-transition-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/147-continuous-material-transformation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/morphing-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Morphing Cinematography: Definition and Examples",
+  "description": "Morphing cinematography transforms one shape or image continuously into another by interpolating geometry, rather than merely fading between pictures. Identit",
+  "og_title": "Morphing Cinematography: Definition and Examples"
+ }
+}

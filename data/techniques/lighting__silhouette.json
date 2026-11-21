@@ -1,0 +1,143 @@
+{
+ "category": "lighting",
+ "slug": "silhouette",
+ "path": "/cinematic-techniques/lighting/silhouette",
+ "title": "Silhouette",
+ "aliases": [
+  "Shape-led composition",
+  "Ombre chinoise"
+ ],
+ "definition": "A silhouette shot places the subject dark against a brighter background so the figure reads as shape, not as a modeled face. Gesture and contour do the work; surface detail is gone.",
+ "narrative": [
+  "Identity is less important than emblem: a rider on a ridge, a bicycle against a moon, a man in a doorway. The audience recognizes an action from outline alone.",
+  "If two shapes merge, the sentence is lost. It is the wrong tool when a line of dialogue needs a mouth, or when you still want pores and color in the coat.",
+  "A little rim is not a silhouette. If you can name the eye color, you overexposed the figure."
+ ],
+ "how": [
+  "Expose for the bright ground (sky, doorway, fire, sun disk). Keep the key off the subject, or far below the background.",
+  "Backlight may exist as a sky, not as a facial key. Separate limbs, hats, and props so the outline parses.",
+  "Hardness of the background source can be hard sun or a bright overcast; the subject is simply underexposed. Prompt: Silhouette of [Subject] as a dark shape against a bright ground, surface detail gone, mythic outline only."
+ ],
+ "when": [
+  "Use it when identity matters less than shape, a departure through a door, a figure against dusk. Do not use it if the action cannot be read from the outline."
+ ],
+ "vs_text": [
+  "Backlight can create a silhouette if you expose for it, or a rim if you hold the face a little. Rim light keeps a thread of flesh highlight; silhouette usually does not.",
+  "Cameo lighting is the inverse: a lit figure on a black ground. Low-key lighting still models something in the pool."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a rim portrait or a muddy underexposure on a dark ground. The tell is visible eyes, or a black figure on a black field.",
+  "Fix it by brightening the background, killing keys on the body, and separating the limbs."
+ ],
+ "prompt_intro": [
+  "Expose the ground, starve the body. \" Name a readable outline (limbs separated).",
+  "Forbid facial detail and neon rims."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight",
+   "blurb": "Separate a dark figure from a dark world."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light",
+   "blurb": "Graphic silhouette with just enough flesh."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "A parent and child carry a small telescope up a ridge at dusk, rendered as clean dark silhouettes against a luminous pale sky. Keep their limbs and the telescope distinct. Locked wide view, gentle wind, no visible facial detail or artificial rim halo.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+parent+and+child+carry+a+small+telescope+up+a+ridge+at+dusk,+rendered+as+clean+dark+silhouettes+against+a+luminous+pale+sky.+Keep+their+limbs+and+the+telescope+distinct.+Locked+wide+view,+gentle+wind,+no+visible+facial+detail+or+artificial+rim+halo.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "T. the Extra-Terrestrial puts bicycle and riders in silhouette across the moon.",
+  "*The Searchers* isolates a figure against a bright doorway and landscape. *Lawrence of Arabia* and *Skyfall* use desert and sun as the bright field that turns bodies into emblems."
+ ],
+ "scenes": [
+  {
+   "film": "E.T. the Extra-Terrestrial",
+   "year": "1982",
+   "note": "The bicycle and riders pass in silhouette across the moon.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/silhouette/famous/00-e-t-the-extra-terrestrial-1982.jpg"
+  },
+  {
+   "film": "The Searchers",
+   "year": "1956",
+   "note": "The figure is isolated against the bright doorway and landscape.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/silhouette/famous/01-the-searchers-1956.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a silhouette in film?",
+   "a": "A subject placed dark against a brighter background so contour and gesture read instead of facial detail."
+  },
+  {
+   "q": "Silhouette vs rim light",
+   "a": "A silhouette is an unmodeled dark shape on a bright field. Rim light keeps a thin highlight on the edge of a still-dark figure, often on a dark field."
+  },
+  {
+   "q": "When should I use a silhouette?",
+   "a": "Use it when the outline is the sentence: departure, arrival, emblem. Skip it when the face must speak."
+  },
+  {
+   "q": "How do I prompt a silhouette for AI image or video?",
+   "a": "Ask for a dark shape against a bright ground, no surface detail, limbs separated. Expose for the sky or doorway, not the face."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/backlight",
+   "title": "Backlight"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/rim-light",
+   "title": "Rim Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/silhouette-049-silhouette-as-graphic-storytelling-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/silhouette.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/silhouette/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/silhouette/famous/00-e-t-the-extra-terrestrial-1982.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/silhouette/famous/01-the-searchers-1956.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/049-silhouette-as-graphic-storytelling-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/067-hard-backlight-through-atmosphere-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Silhouette Shot: Definition and Examples",
+  "description": "A silhouette shot places the subject dark against a brighter background so the figure reads as shape, not as a modeled face. Gesture and contour do the work; ",
+  "og_title": "Silhouette Shot: Definition and Examples"
+ }
+}

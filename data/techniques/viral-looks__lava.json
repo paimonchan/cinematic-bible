@@ -1,0 +1,122 @@
+{
+ "category": "viral-looks",
+ "slug": "lava",
+ "path": "/cinematic-techniques/viral-looks/lava",
+ "title": "Lava",
+ "aliases": [],
+ "definition": "Lava, in lava look cinematography, is molten light: black crust, orange wounds, heat as the key from below, air that shimmers. The ground is still deciding, and an orange grade on a normal street is not geology.",
+ "narrative": [
+  "Ends of worlds, rage, a love that burns the set: night helps, a small figure, incandescent cracks. Under-light without crust is a campfire.",
+  "A kitchen argument is not lava unless you are joking. It is the wrong tool as a warm LUT, and the wrong tool if there is no heat warp in the air.",
+  "Show crust and flow. No volcano-park signs."
+ ],
+ "how": [
+  "Slightly high or eye height, figure small, 24mm to 35mm, lock-off. Key from below: incandescent cracks, black rock, heat shimmer.",
+  "Night. Prompt: Lava light on [Subject], black crust, orange wounds, heat as the key from below."
+ ],
+ "when": [
+  "An ending of a world, rage, a set that is still molten. Do not use it as orange grade on a street, and do not use it on a kitchen argument unless the joke is geology."
+ ],
+ "vs_text": [
+  "Hard Light is the sharpness. Underlighting is the axis without magma.",
+  "Lava is geology as lamp: crust, flow, heat shimmer, key from below. If the ground is asphalt with an orange LUT, you missed it."
+ ],
+ "mistakes": [
+  "Orange grade on a normal street, or Underlighting without geology. The tell is no crust and no shimmer.",
+  "Fix it: black rock, incandescent cracks, heat as key from below."
+ ],
+ "prompt_intro": [
+  "Key from below, crust, shimmer. Lava light on [Subject], black crust, orange wounds, heat as the key from below.",
+  "Add night, small figure, heat warp, black rock, no park signs. Not an orange street LUT."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light",
+   "blurb": "Grit, noon sun, or interrogation."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting",
+   "blurb": "The source is fire, a screen on the floor, or a monster."
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon",
+   "blurb": "Make them ancient and doomed."
+  }
+ ],
+ "prompt_example": "Lava light on [Subject], black crust, orange wounds, heat as the key from below.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Lava+light+on+[Subject],+black+crust,+orange+wounds,+heat+as+the+key+from+below.",
+ "in_film_text": [
+  "*Blade Runner 2049 furnaces* throw orange from below onto bodies. Volcano cinema and *The Lord of the Rings*: The Return of the King treat flow as both location and key.",
+  "Light from below. Grammar, not a copied crater."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Lava in film?",
+   "a": "Molten light as both set and key: black crust, orange wounds, heat from below, shimmer in the air. Not an orange LUT."
+  },
+  {
+   "q": "Lava vs Underlighting",
+   "a": "Underlighting is any key from below. Lava is that axis plus magma: crust, flow, heat warp. A campfire is under-light. This is geology."
+  },
+  {
+   "q": "When should I use Lava?",
+   "a": "World-endings, rage, a molten set. Skip orange streets and kitchen arguments unless the joke is lava."
+  },
+  {
+   "q": "How do I prompt Lava for AI image or video?",
+   "a": "Night, small [Subject], then: Lava light on [Subject], black crust, orange wounds, heat as the key from below. Demand shimmer and crust."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/viral-looks",
+   "title": "Viral Looks"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/hard-light",
+   "title": "Hard Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/under-light",
+   "title": "Underlighting"
+  },
+  {
+   "path": "/cinematic-techniques/viral-looks/agamemnon",
+   "title": "Agamemnon"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/lava-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/lava-lava-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/lava.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/lava/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/lava-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Lava Look Cinematography: Definition and Examples",
+  "description": "Lava, in lava look cinematography, is molten light: black crust, orange wounds, heat as the key from below, air that shimmers. The ground is still deciding, a",
+  "og_title": "Lava Look Cinematography: Definition and Examples"
+ }
+}

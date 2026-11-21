@@ -1,0 +1,160 @@
+{
+ "category": "camera-angles",
+ "slug": "fourth-wall",
+ "path": "/cinematic-techniques/camera-angles/fourth-wall",
+ "title": "Fourth Wall",
+ "aliases": [
+  "Narration",
+  "Subjective verbal commentary"
+ ],
+ "definition": "A fourth-wall look aims the subject's eyes into the taking lens, so the scene admits an audience. The camera is no longer an invisible observer; it is a person in the room, or the spectator the character has decided to include.",
+ "narrative": [
+  "Theatre named the fourth wall; film breaks it when a Ferris explains the day to us, when a killer in *Funny Games* checks whether we are still complicit, when Alvy steps out of *Annie Hall* to argue. The eyeline is the mechanism.",
+  "Everything else in the shot can stay naturalistic. The turn is the look into glass.",
+  "It is not Point of View (we see what they see). It is not a diary voiceover laid over a face that never finds the lens (*Taxi Driver*'s narration can run without a break).",
+  "It is close to Interview , except interview eyeline is usually just off-lens, to a listener, while fourth-wall treats us as the partner."
+ ],
+ "how": [
+  "Place the camera at the subject's eye height and put their eyeline in the center of the taking lens (or a marked pupil on the matte box). Keep the rest of the blocking honest so the look is the only rupture.",
+  "A slight Eye Level three-quarter that then turns into the glass can stage the break as a decision. Prompt: fourth-wall look, eyes into the lens, the scene admitting an audience."
+ ],
+ "when": [
+  "Use it when they know we are here: a plan explained to us, a dare, a confession that includes the spectator. Concrete beat: a character pauses in a room, finds the lens, and continues the line to us.",
+  "Do not sprinkle random winks; the break has to change the contract of the scene."
+ ],
+ "vs_text": [
+  "Point of View inhabits their look into the world. First-Person is their body seeing; other people may look at camera as if at that body, which is diegetic address, not a break.",
+  "Interview aims just off-lens to an offscreen questioner. Profile looks away.",
+  "Reverse Angle answers another character, not us."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Interview (eyeline off-lens) or a Point of View of another character (someone looking at the first-person body). Tell: they look past the camera, or we see what they see instead of their eyes.",
+  "Fix: pupils on the lens, address to the audience. Voiceover without a look is narration, not this shot."
+ ],
+ "prompt_intro": [
+  "The eyeline is the law. Quote: Fourth-wall look from [Subject], eyes into the lens, the scene admitting an audience.",
+  "Add: both eyes to camera, eye-level, not a profile, not looking just off-lens as in an interview. If they were in a scene with others, say the others do not look at camera unless that is the joke."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View",
+   "blurb": "Force identification. The audience is the character."
+  },
+  {
+   "path": "/cinematic-techniques/framing/interview",
+   "title": "Interview",
+   "blurb": "Someone is answering a question we did not hear."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "A meticulous traveler narrates how carefully she plans every journey while the images show her repeatedly improvising: borrowing a map, following a stranger’s gesture and boarding at the last moment. Write restrained original narration that reveals self-image through contradiction rather than explaining visible actions.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+meticulous+traveler+narrates+how+carefully+she+plans+every+journey+while+the+images+show+her+repeatedly+improvising:+borrowing+a+map,+following+a+stranger%E2%80%99s+gesture+and+boarding+at+the+last+moment.+Write+restrained+original+narration+that+reveals+self-image+through+contradiction+rather+than+explaining+visible+actions.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Ferris Bueller*'s Day Off lets Ferris comment on his own behavior directly to viewers. *Funny Games* uses looks (and more) to implicate the spectator.",
+  "*Annie Hall* lets Alvy address the audience and step outside ordinary scene realism. *The Office* glances at the lens as documentary embarrassment, a softer cousin of the same eyeline."
+ ],
+ "scenes": [
+  {
+   "film": "Taxi Driver",
+   "year": "1976",
+   "note": "Travis’s diary-like narration frames his view of the city.",
+   "image": ""
+  },
+  {
+   "film": "Badlands",
+   "year": "1973",
+   "note": "Holly’s narration creates distance from the events being shown.",
+   "image": ""
+  },
+  {
+   "film": "Ferris Bueller’s Day Off",
+   "year": "1986",
+   "note": "Ferris explains and comments on his behavior directly to viewers.",
+   "image": ""
+  },
+  {
+   "film": "Annie Hall",
+   "year": "1977",
+   "note": "Alvy addresses the audience and steps outside ordinary scene realism.",
+   "image": ""
+  },
+  {
+   "film": "Funny Games",
+   "year": "1997",
+   "note": "Direct looks and overt manipulation implicate the spectator.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is fourth wall in film?",
+   "a": "Breaking the fourth wall means a character looks into the taking lens and admits the audience. The eyeline into the camera is the break."
+  },
+  {
+   "q": "Fourth wall vs POV",
+   "a": "Fourth wall looks at us. A POV shot is what the character sees in their world. One admits a spectator; the other inhabits a looker."
+  },
+  {
+   "q": "When should I use fourth wall?",
+   "a": "Use it when the contract of the scene should include the audience: explanation, dare, complicity. Do not use it as a random wink with no change in address."
+  },
+  {
+   "q": "How do I prompt fourth wall for AI image or video?",
+   "a": "Write: Fourth-wall look from [Subject], eyes into the lens, eye-level, the scene admitting an audience. Not an interview off-lens look, not a POV of the scenery."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/pov",
+   "title": "Point of View"
+  },
+  {
+   "path": "/cinematic-techniques/framing/interview",
+   "title": "Interview"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/135-direct-address-and-fourth-wall-break-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fourth-wall-135-direct-address-and-fourth-wall-break-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fourth-wall.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fourth-wall/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/090-subjective-optical-pov-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/135-direct-address-and-fourth-wall-break-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Breaking The Fourth Wall: Definition and Examples",
+  "description": "A fourth-wall look aims the subject's eyes into the taking lens, so the scene admits an audience. The camera is no longer an invisible observer; it is a perso",
+  "og_title": "Breaking The Fourth Wall: Definition and Examples"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "rapid-zoom-out",
+ "path": "/cinematic-techniques/camera-movement/rapid-zoom-out",
+ "title": "Rapid Zoom Out",
+ "aliases": [],
+ "definition": "A rapid zoom out snaps from the subject to a wide, the environment exploding into view, then holds. Reveal as shock or joke; the camera body still does not travel.",
+ "narrative": [
+  "Reveal as a joke or a shock. A close face becomes a tiny figure in a huge problem: a crowd, a desert, a mess.",
+  "The snap is the gag. A pull-out walks away with parallax.",
+  "A crash zoom out is the readable cousin. Rapid is the snap.",
+  "If the environment does not suddenly exist, you only loosened a portrait."
+ ],
+ "how": [
+  "Locked body, zoom thrown wide in a few frames, then hold. Tight to wide.",
+  "Prompt: Rapid zoom out from [Subject], the environment exploding into view in a snap."
+ ],
+ "when": [
+  "Use it to reveal scale or context as a shock. Do not use a slow zoom out and call it rapid."
+ ],
+ "vs_text": [
+  "Crash Zoom Out is the readable optical reverse. Pull Out translates the camera away.",
+  "Rapid zoom out is the snap to a wide, then a hold, body still."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a pull-out. The tell: the camera walked, lamps sheared.",
+  "The fix: lock the body, snap the glass wide, hold on the new map."
+ ],
+ "prompt_intro": [
+  "Snap to wide, hold. Still: Rapid zoom out from [Subject], the environment exploding into view in a snap.",
+  "Video: Snap zoom out from [Subject] to a wide, then hold. Name what appears.",
+  "Forbid a dolly reverse."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+   "title": "Crash Zoom Out",
+   "blurb": "Shock-reveal scale or undercut a close moment."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out",
+   "blurb": "Show the container around a feeling."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Snap zoom out from [Subject] to a wide, then hold.",
+ "prompt_video_link": "/ai-video-generator?prompt=Snap+zoom+out+from+[Subject]+to+a+wide,+then+hold.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Shaun of the Dead* snaps out to dump a person into a problem. *Scott Pilgrim* uses snap outs as graphic punctuation.",
+  "Grammar: environment exploding into view."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Rapid Zoom Out in film?",
+   "a": "A rapid zoom out is a snap from the subject to a wide in a few frames, environment exploding into view, then a hold. No body travel."
+  },
+  {
+   "q": "Rapid Zoom Out vs Pull Out",
+   "a": "A pull-out physically retreats and produces parallax. Rapid zoom out only changes focal length, as a snap, then holds."
+  },
+  {
+   "q": "When should I use Rapid Zoom Out?",
+   "a": "Use it to reveal context as a shock or a joke. Do not use it as a slow opener."
+  },
+  {
+   "q": "How do I prompt Rapid Zoom Out for AI image or video?",
+   "a": "Write a snap to a wide, then a hold. Example: Rapid zoom out from [Subject], the environment exploding into view in a snap."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-out",
+   "title": "Crash Zoom Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/pull-out",
+   "title": "Pull Out"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/rapid-zoom-out-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rapid-zoom-out-rapid-zoom-out-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/rapid-zoom-out.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rapid-zoom-out/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/03-crash-zoom-out-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pull-out-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/rapid-zoom-out-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Rapid Zoom Out: Definition and Examples",
+  "description": "A rapid zoom out snaps from the subject to a wide, the environment exploding into view, then holds. Reveal as shock or joke; the camera body still does not tr",
+  "og_title": "Rapid Zoom Out: Definition and Examples"
+ }
+}

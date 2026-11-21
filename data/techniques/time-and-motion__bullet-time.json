@@ -1,0 +1,139 @@
+{
+ "category": "time-and-motion",
+ "slug": "bullet-time",
+ "path": "/cinematic-techniques/time-and-motion/bullet-time",
+ "title": "Bullet Time",
+ "aliases": [
+  "Time-slice orbit",
+  "The Matrix effect"
+ ],
+ "definition": "Bullet time freezes or radically slows action while the viewpoint travels around it, decoupling camera speed from subject time. The instant becomes inspectable space: a time-slice orbit around a sculpture of speed, not ordinary slow motion with a handheld camera.",
+ "narrative": [
+  "Use it when a split-second decision should become architecture. The audience seems to occupy a viewpoint no observer inside the event could have.",
+  "Debris, rain, and coat tails hang so we can walk around them. The path is one move, usually an arc.",
+  "It is the wrong tool for a dinner scene, a lyric walk, or a simple impact study from a locked camera. If the camera is locked, you wanted frozen in motion or a freeze.",
+  "If the fighter keeps moving at stretched rate and the camera stays put, you wanted slow motion. Do not add a zoom on top of the orbit unless you are making a different shot."
+ ],
+ "how": [
+  "Use a synchronized or time-offset multi-camera array with interpolation, or a fully controlled 3D scene. Enforce frozen or near-frozen subject geometry while changing viewpoint.",
+  "Particles should be countable and rigid enough to survive the arc. Prompt: Bullet time around [Subject], the moment frozen while the camera orbits, a slice of time as a sculpture."
+ ],
+ "when": [
+  "Use it to inspect an impact, a leap, or a dodge that already happened, as on a rooftop lean under gunfire. Do not use it as slow motion with a shaky camera."
+ ],
+ "vs_text": [
+  "Bullet time is not Slow Motion , which stretches action without requiring a traveling viewpoint around a hold. It is not a normal 360-Degree Orbit , which circles living time.",
+  "It is not Freeze Frame , which stops the camera too. Frozen in Motion may let a chosen person move through a stopped world.",
+  "Bullet time stops or crushes the event while the camera walks around it."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is handheld Slow Motion . The tell is a moving fighter and a camera that does not orbit, or a freeze with no parallax.",
+  "Fix: subject frozen or nearly frozen, camera orbits a named arc, debris hanging, consistent shadows."
+ ],
+ "prompt_intro": [
+  "Write two clocks: action stopped or crushed, camera continuing on a path. Still: one instant seen as if from a step along an orbit, hanging debris, consistent anatomy.",
+  "Video: Time freezes around [Subject] while the camera orbits, a bullet-time array move. No handheld slow-mo, no lock-off freeze."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion",
+   "blurb": "Too much life for real time."
+  }
+ ],
+ "prompt_example": "A dancer is suspended at the peak of a leap while loose paper hangs around her. The camera moves smoothly through a 90-degree arc at normal viewing speed while the leap advances only slightly. Consistent anatomy, rigid paper shapes, coherent shadows, no repeated body limbs. Build with multi-view keyframes or 3D for control.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+dancer+is+suspended+at+the+peak+of+a+leap+while+loose+paper+hangs+around+her.+The+camera+moves+smoothly+through+a+90-degree+arc+at+normal+viewing+speed+while+the+leap+advances+only+slightly.+Consistent+anatomy,+rigid+paper+shapes,+coherent+shadows,+no+repeated+body+limbs.+Build+with+multi-view+keyframes+or+3D+for+control.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*The Matrix* rooftop, Neo leaning under gunfire, is the textbook array move. *Wanted* curves bullets as inspectable paths through space.",
+  "Later action films borrow the split between body-time and camera-time. Prompt the physics, not a trademark."
+ ],
+ "scenes": [
+  {
+   "film": "The Matrix",
+   "year": "1999",
+   "note": "Neo leans backward under gunfire on the rooftop.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/bullet-time/famous/00-the-matrix-1999.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Bullet Time in film?",
+   "a": "Bullet time is a viewpoint traveling around an event that is frozen or radically slowed, so camera speed and subject time are no longer the same clock."
+  },
+  {
+   "q": "Bullet Time vs Slow Motion",
+   "a": "Slow motion stretches the action. Bullet time nearly stops the action and moves the camera around it, often with an array or a 3D reconstruction."
+  },
+  {
+   "q": "When should I use Bullet Time?",
+   "a": "When a split-second must be inspected as space: a dodge, a leap, an impact the audience should walk around."
+  },
+  {
+   "q": "How do I prompt Bullet Time for AI image or video?",
+   "a": "Write that time freezes around [Subject] while the camera orbits. Demand hanging debris and frozen geometry. Ban ordinary slow motion and lock-off stills."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/fast-motion",
+   "title": "Fast Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/080-bullet-time-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/bullet-time-080-bullet-time-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/bullet-time.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/bullet-time/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/bullet-time/famous/00-the-matrix-1999.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/078-accelerated-action-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/080-bullet-time-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Bullet Time: Definition and Examples",
+  "description": "Bullet time freezes or radically slows action while the viewpoint travels around it, decoupling camera speed from subject time. The instant becomes inspectabl",
+  "og_title": "Bullet Time: Definition and Examples"
+ }
+}

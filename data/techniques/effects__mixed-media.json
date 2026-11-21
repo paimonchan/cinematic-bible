@@ -1,0 +1,126 @@
+{
+ "category": "effects",
+ "slug": "mixed-media",
+ "path": "/cinematic-techniques/effects/mixed-media",
+ "title": "Mixed Media",
+ "aliases": [],
+ "definition": "Mixed media film combines live action with type, illustration, and stock in one plane so no single capture method owns the truth of the frame. Media collide rather than dissolve into one photograph.",
+ "narrative": [
+  "A face is a photograph. The wall is a drawing.",
+  "A headline sits on the glass. Use it when the story is already a pile of documents, broadcasts, and drawings, and the cut would lie by smoothing them.",
+  "It is the wrong tool for a single elegant composite that should feel like one camera. If every layer is the same still torn into pieces, you are closer to collage.",
+  "If the only extra layer is words as objects, you are closer to typography."
+ ],
+ "how": [
+  "Shoot or generate a live-action plate with a real key. Add illustration, type, and stock as separate layers with visible edges: torn, keyed, or butted.",
+  "Lighting does not have to match across media. The mismatch is evidence of different sources.",
+  "Keep one subject readable so the collision has a center. Prompt mixed media around the subject: live action, type, illustration, and stock colliding in one plane."
+ ],
+ "when": [
+  "Use it for the beat when news, memory, and the body cannot agree on one medium. Do not use it as a sticker pack on a scene that still wants photochemical unity."
+ ],
+ "vs_text": [
+  "Collage layers stills and textures into one picture. Mixed media insists on different capture modes in the same plane.",
+  "Typography puts words in the world as objects. Mixed media can include type, but type is only one of the colliding sources."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a graded live-action still with a font on top, or a pure Collage of one photo. The tell is one texture, one grain, one key.",
+  "The fix is at least two capture modes, edges showing, one readable subject."
+ ],
+ "prompt_intro": [
+  "Mixed media around [Subject], live action, type, illustration, and stock colliding in one plane. Name each medium.",
+  "Keep edges visible. Ban a single seamless grade that hides the collision."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage",
+   "blurb": "One image is not enough; stack them."
+  },
+  {
+   "path": "/cinematic-techniques/effects/typography",
+   "title": "Typography",
+   "blurb": "The sentence is in the shot."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "Mixed media around [Subject], live action, type, illustration, and stock colliding in one plane.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Mixed+media+around+[Subject],+live+action,+type,+illustration,+and+stock+colliding+in+one+plane.",
+ "in_film_text": [
+  "*Natural Born Killers* collides broadcast, film, and graphic interruption. *Everything Everywhere All at Once* lets illustration, stock, and live action share a plane when the universe will not stay one medium.",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is mixed media in film?",
+   "a": "Mixed media combines live action with type, illustration, and stock in one plane. No single medium owns the truth of the frame."
+  },
+  {
+   "q": "Mixed media vs collage",
+   "a": "Collage is layers of stills and textures. Mixed media is different capture methods colliding: a photograph next to a drawing next to type. One is torn paper. The other is torn ontology."
+  },
+  {
+   "q": "When should I use mixed media?",
+   "a": "Use it when documents, broadcasts, and bodies cannot be one photograph. Skip it when the scene still wants a single camera's truth."
+  },
+  {
+   "q": "How do I prompt mixed media for AI image or video?",
+   "a": "Write Mixed media around [Subject], live action, type, illustration, and stock colliding in one plane. Name the media and keep their edges. Do not melt them into one grade."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/collage",
+   "title": "Collage"
+  },
+  {
+   "path": "/cinematic-techniques/effects/typography",
+   "title": "Typography"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/mixed-media-mixed-media-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/mixed-media.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/mixed-media/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/mixed-media-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/typography-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Mixed Media Film: Definition and Examples",
+  "description": "Mixed media film combines live action with type, illustration, and stock in one plane so no single capture method owns the truth of the frame. Media collide r",
+  "og_title": "Mixed Media Film: Definition and Examples"
+ }
+}

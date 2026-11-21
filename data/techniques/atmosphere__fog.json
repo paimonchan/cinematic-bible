@@ -1,0 +1,132 @@
+{
+ "category": "atmosphere",
+ "slug": "fog",
+ "path": "/cinematic-techniques/atmosphere/fog",
+ "title": "Fog",
+ "aliases": [
+  "haze",
+  "smoke",
+  "dust",
+  "rain",
+  "snow",
+  "steam"
+ ],
+ "definition": "Fog is a dense local suspension of water droplets that collapses depth, turns lamps into globes, and delays the reveal of figures. The air is matter close to camera; geography hides until someone walks into the last few meters.",
+ "narrative": [
+  "A sodium lamp becomes a ball. A platform ends in nothing.",
+  "A coat arrives late, as if the world were only as large as a flashlight. Hide geography.",
+  "Delay the reveal. Use it for horror, docks, London streets, any beat that should withhold the next plane.",
+  "It is the wrong tool when you still want kilometers of readable landscape: that is Atmospheric Haze . It is the wrong tool when the veil is thin and lyrical: that is Mist .",
+  "Combustion with a source is Smoke . If faces at three meters are crisp and only the grade is grey, you do not have fog.",
+  "You have a LUT."
+ ],
+ "how": [
+  "Fill a volume with dense droplets (machines or weather) so contrast falls with distance on a short scale. Backlight or sidelight the fog to make globes around practicals; front light flattens it to milk.",
+  "Keep practicals inside the soup, not only a filter on the lens. Prompt: dense fog around [Subject], depth collapsing, lamps becoming globes, figures appearing late, horror or London grammar."
+ ],
+ "when": [
+  "Use it when a figure should appear late, a road should end in white, a house should have no yard. Do not use it on a vista you still need to read.",
+  "If the far ridge must stay a ridge, use haze or mist."
+ ],
+ "vs_text": [
+  "Mist is thinner: layered, see-through, lyric. Atmospheric Haze stacks paler planes over kilometers, not a wall at ten meters.",
+  "Smoke has a source and a direction and is not weather. Steam rises from heat and thins as it cools.",
+  "Fog is a local, dense water veil."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Atmospheric Haze (distance) or a desaturated grade. The tell: sharp buildings a block away, lamps with no globes, faces fully lit at thirty meters.",
+  "The fix: short visibility, backlit bloom on lights, late arrivals."
+ ],
+ "prompt_intro": [
+  "Dense fog around [Subject], depth collapsing, lamps becoming globes, figures appearing late. Name density (visibility in meters), the practicals blooming, and what is hidden.",
+  "For video, figures emerging from soup, no crisp far architecture. Do not describe a grey grade on a clear street."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist",
+   "blurb": "Softer mystery than fog. Lyric, not monster."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Dense fog around [Subject], depth collapsing, lamps becoming globes, figures appearing late, horror or London grammar.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dense+fog+around+[Subject],+depth+collapsing,+lamps+becoming+globes,+figures+appearing+late,+horror+or+London+grammar.",
+ "in_film_text": [
+  "*The Exorcist* and *The Others* use fog to withhold houses, lamps, and bodies. *Sicario* lets dust and fog-like veils erase desert edges (a cousin in opacity).",
+  "Use delayed reveal and globes around lamps, not a copied graveyard."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Fog in film?",
+   "a": "Fog is a dense local cloud of water droplets that hides depth. Lamps bloom into globes and figures appear only when they enter the near ground."
+  },
+  {
+   "q": "Fog vs Mist",
+   "a": "Fog is opaque enough to collapse geography at short range. Mist is thinner, layered, and still lets you read the next plane. Fog withholds; mist veils."
+  },
+  {
+   "q": "When should I use Fog?",
+   "a": "Use it to hide geography and delay a reveal. Do not use it when you need a long, readable landscape, and do not fake it with a grey LUT."
+  },
+  {
+   "q": "How do I prompt Fog for AI image or video?",
+   "a": "Name the soup and the bloom. Example: dense fog around [Subject], lamps becoming globes, figures appearing late. Give a short visibility distance and forbid crisp far detail."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/mist",
+   "title": "Mist"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fog.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fog/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Cinematic Fog: Definition and Examples",
+  "description": "Fog is a dense local suspension of water droplets that collapses depth, turns lamps into globes, and delays the reveal of figures. The air is matter close to ",
+  "og_title": "Cinematic Fog: Definition and Examples"
+ }
+}

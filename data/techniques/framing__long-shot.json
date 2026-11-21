@@ -1,0 +1,128 @@
+{
+ "category": "framing",
+ "slug": "long-shot",
+ "path": "/cinematic-techniques/framing/long-shot",
+ "title": "Long Shot (WS)",
+ "aliases": [
+  "wide shot",
+  "WS",
+  "LS"
+ ],
+ "definition": "A long shot in cinematography shows the full subject plus a substantial portion of the environment, so a person sits small in geography. The figure is still locatable as a human; the world is large enough to ignore them.",
+ "narrative": [
+  "A long shot places a human in a world that could continue without them. You still recognize a body, a walk, a horse, but land, street, or weather takes most of the rectangle.",
+  "The sentence is person-in-world, not person-as-portrait. It is the wrong tool when you need the face, the holster, or a complete figure that still owns the height of the frame.",
+  "It is also the wrong tool when the person has become an unreadable speck: that is farther still. Use it to locate a body in a place, then go closer for the decision."
+ ],
+ "how": [
+  "Keep a full figure readable, then add enough architecture or terrain that the person does not fill the height. Working from farther back with a 24mm to 35mm, or from a ridge with a longer lens, both can get you here; the crop is the size.",
+  "Deep enough focus that the place reads. Prompt: Long shot of [Subject] small in a large environment, full figure plus geography."
+ ],
+ "when": [
+  "Use it to place a human in a world that could ignore them: a rider on a ridge, a coat on a platform, a body in a square. Do not use it to read an eyelid, and do not use it when you only needed head-to-toe as a portrait."
+ ],
+ "vs_text": [
+  "A Full Body keeps the person large, head to toe, with place as a border. A Wide Shot is environment-forward coverage: place still speaks, often as the map of a scene.",
+  "An Extreme Long Shot turns the figure into a speck and gives the land the subject. Long shot is full figure plus geography, not those three.",
+  "An Establishing Shot is a job (where and when), which may use this size."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Full Body (person fills the height) or an Extreme Long Shot (speck). The tell is either a fashion lookbook figure or a landscape with no readable human.",
+  "Fix: full figure visible, world dominant, person still a person."
+ ],
+ "prompt_intro": [
+  "Say full figure plus geography. Example: Long shot of [Subject] small in a large environment, full figure plus geography.",
+  "Do not write head to toe as a hero portrait, and do not write speck against vast terrain. For video, keep the body identifiable; if they vanish into texture, you have gone to extreme long shot."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot",
+   "blurb": "Scale is the emotion."
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot",
+   "blurb": "Open a scene. Tell us where and when."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Long shot of [Subject] small in a large environment, full figure plus geography, mythic placement of a person in land.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Long+shot+of+[Subject]+small+in+a+large+environment,+full+figure+plus+geography,+mythic+placement+of+a+person+in+land.",
+ "in_film_text": [
+  "*Lawrence of Arabia* sets riders in desert so the person is still a figure and the land is already huge. *Seven Samurai* plants bodies in village dirt and fields the same way.",
+  "Grammar: locatable human, large world, not a postage-stamp speck and not a costume portrait."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Long Shot in film?",
+   "a": "A long shot shows a full subject and a substantial portion of the environment, so a person is small in a large place but still readable as a figure. It is a size, not automatically an establishing shot."
+  },
+  {
+   "q": "Long Shot vs Wide Shot",
+   "a": "A long shot is the person-in-world size: full figure plus geography. A wide shot is environment-forward coverage whose job is to let place speak and not isolate yet. They overlap in the wild, but wide is a coverage attitude; long is the figure-plus-land sentence."
+  },
+  {
+   "q": "When should I use Long Shot?",
+   "a": "Use it to locate a human in a place large enough to ignore them. Do not use it for faces, and do not use it when you wanted a full-body portrait or a speck-scale landscape."
+  },
+  {
+   "q": "How do I prompt Long Shot for AI image or video?",
+   "a": "Write Long shot of [Subject] small in a large environment, full figure plus geography. Keep the body identifiable. Do not say head-to-toe hero and do not say speck."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/extreme-long-shot",
+   "title": "Extreme Long Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/establishing-shot",
+   "title": "Establishing Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/long-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/long-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/096-establishing-and-reestablishing-shots-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Long Shot Cinematography: Definition and Examples",
+  "description": "A long shot in cinematography shows the full subject plus a substantial portion of the environment, so a person sits small in geography. The figure is still l",
+  "og_title": "Long Shot Cinematography: Definition and Examples"
+ }
+}

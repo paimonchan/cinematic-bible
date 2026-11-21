@@ -1,0 +1,168 @@
+{
+ "category": "camera-angles",
+ "slug": "reverse-angle",
+ "path": "/cinematic-techniques/camera-angles/reverse-angle",
+ "title": "Reverse Angle",
+ "aliases": [
+  "Delayed object of the look",
+  "Restricted coverage"
+ ],
+ "definition": "A reverse-angle shot views the same spatial relationship from the opposing side, completing the axis of a look, a dialogue, or a standoff. Geography flips; the 180-degree line is respected so screen direction still matches.",
+ "narrative": [
+  "Someone looks. The reverse is who or what occupies the other pole.",
+  "In a diner, it is the other booth. In a gunfight, it is the other holster.",
+  "Matching size and height keeps the cut from feeling like a new scene. The reverse can be a clean Single or an Over-the-Shoulder Coverage ; the name is the axis, not the foreground shoulder.",
+  "Withholding the reverse is a different editorial choice: a look, a reaction, and no answering view. *The Blair Witch Project* and Rosemary's Baby live on that denial.",
+  "The reverse-angle shot itself is the answering camera, not the refusal of it."
+ ],
+ "how": [
+  "Hold the 180-line. Move the camera to the opposite side of the axis, still on the same side of the line, and match lens height to the new subject (sit versus stand, adult versus child).",
+  "Match shot size to the outgoing picture unless the cut is meant to punch. Eyelines must cross the same empty air.",
+  "Prompt: reverse angle, opposing view of the dialogue or standoff, 180-line respected, geography flipping."
+ ],
+ "when": [
+  "Use it to complete the axis: show who they were looking at. Concrete beat: after a look across a table, the matching-size single of the other person, eyeline opposing.",
+  "Do not fire the reverse when the scene's power is the withheld object of the look."
+ ],
+ "vs_text": [
+  "Over-the-Shoulder Coverage is a composition often used as the reverse, with a near shoulder; a reverse can also be a clean Single . Point of View shows what they see, which may not be a face.",
+  "Eye Level may match on both sides, but the reverse is the opposing camera, not a height. Profile two-shots can reverse into opposing profiles."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a new setup that crosses the line or changes size for no reason. Tell: both faces look camera-right, or a wide answering a choker.",
+  "Fix: opposing eyelines, matched height and size, 180-line held. The other mix-up is Point of View : an empty doorway they were watching is a POV, not a reverse on the other person."
+ ],
+ "prompt_intro": [
+  "Describe both poles even if you generate one still. Quote: Reverse angle on [Subject], the opposing view of a dialogue or standoff, 180-line respected, geography flipping.",
+  "Add: matching size to the first angle, opposing eyeline, same room, camera on the other side of the axis. For a pair, specify who was in the outgoing shot."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+   "title": "Over-the-Shoulder Coverage",
+   "blurb": "Default dialogue coverage with spatial glue."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  }
+ ],
+ "prompt_example": "Close-up of a caretaker opening a basement door just outside frame. Her expression changes as she sees something below, but hold on her face and the dark edge of the doorway. A quiet mechanical clicking comes from downstairs. Never cut to what she sees during this shot.",
+ "prompt_video_link": "/ai-video-generator?prompt=Close-up+of+a+caretaker+opening+a+basement+door+just+outside+frame.+Her+expression+changes+as+she+sees+something+below,+but+hold+on+her+face+and+the+dark+edge+of+the+doorway.+A+quiet+mechanical+clicking+comes+from+downstairs.+Never+cut+to+what+she+sees+during+this+shot.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Heat*'s diner keeps clear opposing screen directions on two three-quarter singles. *The Good, the Bad and the Ugly* builds the cemetery standoff from answering views along one axis.",
+  "*The Shining*'s red-bathroom talk uses startling opposing spatial views. *Neighbors* (1920) is an early lesson in preserving orientation across reverses."
+ ],
+ "scenes": [
+  {
+   "film": "The Blair Witch Project",
+   "year": "1999",
+   "note": "Characters’ reactions and restricted recorded views withhold much of the threat.",
+   "image": ""
+  },
+  {
+   "film": "Rosemary’s Baby",
+   "year": "1968",
+   "note": "Partial views and delayed information keep the spectator outside complete knowledge.",
+   "image": ""
+  },
+  {
+   "film": "Heat",
+   "year": "1995",
+   "note": "The diner encounter maintains clear opposing screen directions.",
+   "image": ""
+  },
+  {
+   "film": "Neighbors",
+   "year": "1920",
+   "note": "Editing preserves the action’s spatial orientation.",
+   "image": ""
+  },
+  {
+   "film": "The Shining",
+   "year": "1980",
+   "note": "The red-bathroom conversation with Grady uses startling opposing spatial views.",
+   "image": ""
+  },
+  {
+   "film": "Tokyo Story",
+   "year": "1953",
+   "note": "Conversation coverage follows a spatial system different from conventional Hollywood axis continuity.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a reverse angle in film?",
+   "a": "A reverse angle shows the same spatial relationship from the opposing side. It completes a look or a dialogue axis while keeping the 180-degree line."
+  },
+  {
+   "q": "Reverse angle vs over-the-shoulder",
+   "a": "A reverse is the opposing camera on the axis. Over-the-shoulder is a framing that often serves as that reverse, with a near shoulder in the foreground. The reverse can also be a clean single."
+  },
+  {
+   "q": "When should I use a reverse angle?",
+   "a": "Use it when the audience must see the other pole of a look, a talk, or a standoff. Do not use it when withholding the object of the look is the point."
+  },
+  {
+   "q": "How do I prompt a reverse angle for AI image or video?",
+   "a": "Write: Reverse angle on [Subject], opposing view of the dialogue or standoff, 180-line respected, matching size, eyeline opposite the first shot. Name the geography that should flip."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/over-the-shoulder-frame",
+   "title": "Over-the-Shoulder Coverage"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/098-withheld-reverse-angle-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/reverse-angle-098-withheld-reverse-angle-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/reverse-angle.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/reverse-angle/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/088-over-the-shoulder-coverage-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/098-withheld-reverse-angle-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Reverse Angle Shot: Definition and Examples",
+  "description": "A reverse-angle shot views the same spatial relationship from the opposing side, completing the axis of a look, a dialogue, or a standoff. Geography flips; th",
+  "og_title": "Reverse Angle Shot: Definition and Examples"
+ }
+}

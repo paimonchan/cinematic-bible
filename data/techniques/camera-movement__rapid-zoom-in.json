@@ -1,0 +1,126 @@
+{
+ "category": "camera-movement",
+ "slug": "rapid-zoom-in",
+ "path": "/cinematic-techniques/camera-movement/rapid-zoom-in",
+ "title": "Rapid Zoom In",
+ "aliases": [],
+ "definition": "A rapid zoom in snaps focal length faster than a polite crash, almost a cut, the world tightening in a few frames, then a hold. The camera body does not travel.",
+ "narrative": [
+  "No time for a dolly. Emphasis as a weapon: a face, a gun, a sign.",
+  "The snap is so short it can read as an axial cut with a trail of glass. A crash zoom is already fast; this is faster than a polite crash.",
+  "If you can feel a leisurely enlarge, it is not rapid. If the body moved, you dollied."
+ ],
+ "how": [
+  "Locked sticks or a locked handheld brace, zoom thrown to the end stop in a fraction of a second, then hold. Wide to tight.",
+  "No parallax. Prompt: Rapid zoom in on [Subject], faster than a polite crash, almost a cut, the world snapping tight."
+ ],
+ "when": [
+  "Use it when a fact must arrive as a snap, not a walk. Do not use it on every line."
+ ],
+ "vs_text": [
+  "Crash Zoom In is the punch that is still readable as a zoom. Rapid is nearer a cut.",
+  "YoYo Zoom comes back out. A true cut would have no optical trail."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a dolly-in or a slow crash. The tell: parallax, or a leisurely enlarge.",
+  "The fix: locked body, snap to tight in a few frames, hold."
+ ],
+ "prompt_intro": [
+  "Faster than a crash, then hold. Still: Rapid zoom in on [Subject], faster than a polite crash, almost a cut, the world snapping tight.",
+  "Video: Extremely fast zoom into [Subject], nearly a cut, then a hold. Body still.",
+  "Forbid wheels."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In",
+   "blurb": "Punctuate a hit, a realization, or a comic sting."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/yoyo-zoom",
+   "title": "YoYo Zoom",
+   "blurb": "One axis, two punches."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Extremely fast zoom into [Subject], nearly a cut, then a hold.",
+ "prompt_video_link": "/ai-video-generator?prompt=Extremely+fast+zoom+into+[Subject],+nearly+a+cut,+then+a+hold.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Hot Fuzz* weaponizes snap zooms as punctuation. *Kill Bill* uses snap zooms as comic and violent emphasis.",
+  "Grammar: almost a cut, then a hold."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Rapid Zoom In in film?",
+   "a": "A rapid zoom in is an extremely fast optical snap into the subject, almost a cut, then a hold. The camera body stays put."
+  },
+  {
+   "q": "Rapid Zoom In vs Crash Zoom In",
+   "a": "A crash zoom in is a fast but readable punch. Rapid zoom in is faster than a polite crash, nearer to a cut with a trail of glass."
+  },
+  {
+   "q": "When should I use Rapid Zoom In?",
+   "a": "Use it when there is no time for a dolly and the fact must snap tight. Do not use it on every line."
+  },
+  {
+   "q": "How do I prompt Rapid Zoom In for AI image or video?",
+   "a": "Write an extremely fast zoom, then a hold. Example: Rapid zoom in on [Subject], faster than a polite crash, almost a cut, the world snapping tight."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/crash-zoom-in",
+   "title": "Crash Zoom In"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/yoyo-zoom",
+   "title": "YoYo Zoom"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/rapid-zoom-in-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/rapid-zoom-in-rapid-zoom-in-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/rapid-zoom-in.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/rapid-zoom-in/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/014-crash-zoom-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/rapid-zoom-in-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/yoyo-zoom-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Rapid Zoom In: Definition and Examples",
+  "description": "A rapid zoom in snaps focal length faster than a polite crash, almost a cut, the world tightening in a few frames, then a hold. The camera body does not trave",
+  "og_title": "Rapid Zoom In: Definition and Examples"
+ }
+}

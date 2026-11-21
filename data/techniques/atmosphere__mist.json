@@ -1,0 +1,124 @@
+{
+ "category": "atmosphere",
+ "slug": "mist",
+ "path": "/cinematic-techniques/atmosphere/mist",
+ "title": "Mist",
+ "aliases": [],
+ "definition": "Mist is a thinner water suspension than fog: pale layered air that still lets you read the next plane. Droplets are matter, but the veil is lyric, a morning or mountain breath rather than a wall.",
+ "narrative": [
+  "Ridges stack as paler copies of themselves. A horse is readable, then a second ridge, then a paler third.",
+  "Softer mystery than fog. Lyric, not monster.",
+  "Use it for dawn, river valleys, high cold air, a courtyard that should glow rather than vanish. It is the wrong tool when a killer should appear at two meters with no yard behind them: that is Fog .",
+  "It is the wrong tool when the paleness is only far, far away over desert: that is Atmospheric Haze . If you cannot see the subject at all, you overshot into fog.",
+  "If every plane is equally sharp, you have no mist."
+ ],
+ "how": [
+  "Use a light density of droplets or a real inversion layer. Backlight the layers so each plane separates (aerial perspective at short-to-medium range).",
+  "Keep contrast on the near subject; let receding planes lift in value and lose saturation. Prompt: light mist around [Subject], softer than fog, morning or mountain breath, layers of pale air."
+ ],
+ "when": [
+  "Use it for a hunt at dawn, a mountain pass, a wet garden. Do not use it as horror soup, and do not fill an interior with it unless the windows are open on a cold morning.",
+  "Interiors with volume are often Smoke or haze juice, not mist."
+ ],
+ "vs_text": [
+  "Fog hides. Atmospheric Haze is scattering over long distance, often without local wetness on skin.",
+  "Smoke has a source. Rain falls.",
+  "Mist hangs, layers, and remains see-through at working distance."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Fog (too dense) or Atmospheric Haze (only the horizon pales). The tell: the hero vanishes, or only the skyline is pale while mid-ground is hard.",
+  "The fix: keep the subject readable, stack two or three paler planes, backlight the moisture."
+ ],
+ "prompt_intro": [
+  "Light mist around [Subject], softer than fog, morning or mountain breath, layers of pale air. Name near-subject readability, paler far planes, and a backlight or low sun.",
+  "For video, slow drift of layers, no wall of white, no falling rain unless you add it."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog",
+   "blurb": "Hide geography. Delay the reveal."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze",
+   "blurb": "Show kilometers, not just meters."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Light mist around [Subject], softer than fog, morning or mountain breath, layers of pale air.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Light+mist+around+[Subject],+softer+than+fog,+morning+or+mountain+breath,+layers+of+pale+air.",
+ "in_film_text": [
+  "*The Revenant* uses morning and mountain moisture as stacked pale planes around bodies. *Raise the Red Lantern* lets courtyard air go milky without erasing architecture.",
+  "Use layered breath, not a white-out."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Mist in film?",
+   "a": "Mist is a light suspension of water droplets that layers the air without erasing the subject. It is thicker than clear air and thinner than fog."
+  },
+  {
+   "q": "Mist vs Fog",
+   "a": "Fog collapses depth at short range and delays figures. Mist leaves the near ground readable and stacks pale planes. One is a wall; the other is breath."
+  },
+  {
+   "q": "When should I use Mist?",
+   "a": "Use it for morning, mountains, and lyric distance at human scale. Do not use it when geography must disappear for a scare."
+  },
+  {
+   "q": "How do I prompt Mist for AI image or video?",
+   "a": "Ask for layered pale air and a readable subject. Example: light mist around [Subject], softer than fog, morning or mountain breath. Specify backlight and forbid a white-out."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/atmosphere/fog",
+   "title": "Fog"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/haze",
+   "title": "Atmospheric Haze"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/mist.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/mist/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Cinematic Mist: Definition and Examples",
+  "description": "Mist is a thinner water suspension than fog: pale layered air that still lets you read the next plane. Droplets are matter, but the veil is lyric, a morning o",
+  "og_title": "Cinematic Mist: Definition and Examples"
+ }
+}

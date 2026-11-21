@@ -1,0 +1,142 @@
+{
+ "category": "camera-movement",
+ "slug": "camera-roll",
+ "path": "/cinematic-techniques/camera-movement/camera-roll",
+ "title": "Camera Roll",
+ "aliases": [
+  "Roll set",
+  "Revolving room"
+ ],
+ "definition": "A camera roll rotates the frame around the lens axis as if the world has lost its up, either by rolling the camera or by rotating a room around a weighted body. *Gravity* becomes optional, which is stronger than a small Dutch cant.",
+ "narrative": [
+  "A familiar corridor can become an unstable physical system. The effect is strongest when bodies retain weight and surfaces remain solid: people walk on walls because the set or the camera has rewritten up.",
+  "It is the wrong tool for a 15-degree unease, and the wrong tool if you only tilted the image in post with no sense of mass. A tilted still is not a room physically rotating."
+ ],
+ "how": [
+  "Either roll the camera continuously around the optical axis, or build a rotating set and keep the camera's relationship designed. Practical work needs engineered sets, restrained objects, and stunt coordination.",
+  "Prompt a full camera roll, the frame rotating as if the world has lost its up, or a rotating corridor with weighted bodies."
+ ],
+ "when": [
+  "Use it when gravity is optional. Concrete beat: a fight in a hotel corridor whose floor becomes a wall.",
+  "Do not roll a quiet dialogue that only needed a Dutch."
+ ],
+ "vs_text": [
+  "A Dutch Roll is a slow transition into a cant. A Dutch Angle is frozen.",
+  "An 360-Degree Orbit circles a subject in yaw, changing azimuth, not rolling the horizon around the lens. Camera roll is about up and down swapping, not about walking around someone."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dutch Angle or an 360-Degree Orbit . The tell is a still cant, or a camera circling while the horizon stays mostly level.",
+  "The fix: roll around the lens axis, or rotate the room, until up is no longer the top of the frame."
+ ],
+ "prompt_intro": [
+  "Full camera roll around [Subject], the frame rotating as if the world has lost its up, disorientation or dance-floor physics. For motion: the camera rolls continuously around its lens axis with [Subject] in frame."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dutch-roll",
+   "title": "Dutch Roll",
+   "blurb": "Unease that arrives in time, not as a still cant."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit",
+   "blurb": "Time collapses around one person: kiss, threat, or product hero."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "A rigid hotel corridor slowly rolls ninety degrees while a courier braces against a wall that becomes the floor. Maintain coherent gravity, body weight, cloth motion and contact. Previsualize the room rotation in 3D, then generate short connected beats from fixed endpoints. No bending walls or effortless floating.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+rigid+hotel+corridor+slowly+rolls+ninety+degrees+while+a+courier+braces+against+a+wall+that+becomes+the+floor.+Maintain+coherent+gravity,+body+weight,+cloth+motion+and+contact.+Previsualize+the+room+rotation+in+3D,+then+generate+short+connected+beats+from+fixed+endpoints.+No+bending+walls+or+effortless+floating.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Inception*'s hotel corridor fight is a rotating set with weighted bodies. *2001: A Space Odyssey* moves through circular spacecraft interiors so walking in a ring redefines down.",
+  "Distinguish the rotating room from a simple tilted grade."
+ ],
+ "scenes": [
+  {
+   "film": "Inception",
+   "year": "2010",
+   "note": "Arthur fights in the rotating hotel corridor.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/camera-roll/famous/00-inception-2010.jpg"
+  },
+  {
+   "film": "2001: A Space Odyssey",
+   "year": "1968",
+   "note": "Movement through the spacecraft’s circular interior.",
+   "image": ""
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Camera Roll in film?",
+   "a": "It is rotation around the lens axis (or a rotating set) so the horizon turns and up is no longer stable."
+  },
+  {
+   "q": "Camera Roll vs Dutch Roll",
+   "a": "Dutch roll eases a level frame into a cant. Camera roll continues the idea until gravity is in question, sometimes with a revolving room rather than a small tilt."
+  },
+  {
+   "q": "When should I use Camera Roll?",
+   "a": "When the story has unhooked gravity: spacecraft, dream architecture, a dance floor that forgets the floor. Do not use it as a default unease."
+  },
+  {
+   "q": "How do I prompt Camera Roll for AI image or video?",
+   "a": "Write camera rolls continuously around its lens axis, or a rotating room with weighted bodies. Name whether the set turns or only the camera."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/dutch-roll",
+   "title": "Dutch Roll"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/orbit-360",
+   "title": "360-Degree Orbit"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/016-camera-roll-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/camera-roll-016-camera-roll-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/camera-roll.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/camera-roll/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/camera-roll/famous/00-inception-2010.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/007-orbit-around-a-subject-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/016-camera-roll-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/dutch-roll-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Camera Roll Shot: Definition and Examples",
+  "description": "A camera roll rotates the frame around the lens axis as if the world has lost its up, either by rolling the camera or by rotating a room around a weighted bod",
+  "og_title": "Camera Roll Shot: Definition and Examples"
+ }
+}

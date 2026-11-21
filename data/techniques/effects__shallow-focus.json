@@ -1,0 +1,145 @@
+{
+ "category": "effects",
+ "slug": "shallow-focus",
+ "path": "/cinematic-techniques/effects/shallow-focus",
+ "title": "Shallow Focus",
+ "aliases": [
+  "Selective focus",
+  "Faible profondeur de champ"
+ ],
+ "definition": "Shallow focus keeps a narrow depth range sharp while foreground or background falls off. It is a depth-of-field choice made with distance, focal length, and aperture together, not a button labeled blur.",
+ "narrative": [
+  "The near eye is true. Ears, wallpaper, and the street outside go.",
+  "Isolation is optical: the world is still there, the glass has declined to report it. Intimacy is a byproduct of exclusion.",
+  "Use it when nothing else is invited: a ticket seller behind glass, a close-up in a crowded station, a face in an apartment. The blur should clarify who we are with.",
+  "It is the wrong tool for blocking that lives in depth, for geography, or for any beat where a background reaction still has to read. If hair is cut out like a mask and the backdrop is a smear without discs, you left photography."
+ ],
+ "how": [
+  "8), longer glass or closer camera, and real subject-to-background distance. Keep the important eye as the mark, especially if the actor moves.",
+  "Bokeh character follows the lens. Do not treat aperture as the only control.",
+  "Prompt the stop, the sharp plane (near eye), and that the background is optically soft, not replaced."
+ ],
+ "when": [
+  "An elderly ticket seller, near eye sharp, station crowd reduced to unreadable shapes. Do not use it on a wide that still has to show who entered the far door."
+ ],
+ "vs_text": [
+  "Bokeh is how the blur looks. Shallow focus is that the blur exists.",
+  "Deep Focus is the opposite: near and far both legible. Rack Focus starts from shallow focus and moves the mark.",
+  "85mm Portrait often produces this look because of distance and length, but any focal length can go shallow if you get close and open up."
+ ],
+ "mistakes": [
+  "Wrong cousin: a subject cutout, or deep-focus staging with a fake blur. Tell: sticker edges on hair, both ears as sharp as the eye, no disc highlights.",
+  "Fix: a real distance gap, one eye as the plane, optical falloff, readable bokeh discs."
+ ],
+ "prompt_intro": [
+  "Name the mark and the stop. Example: Very shallow focus on [Subject], T1.4, near eye sharp, background dissolved into optical discs, intimacy by exclusion, not a cutout mask."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/effects/bokeh",
+   "title": "Bokeh",
+   "blurb": "Only one plane may be true."
+  },
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus",
+   "blurb": "Let the audience find the story in the whole room."
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare",
+   "blurb": "Light is too strong to be polite."
+  }
+ ],
+ "prompt_example": "An elderly ticket seller sits behind glass in a busy station. Tight portrait with the near eye sharp and the crowd reduced to soft, unrecognizable shapes. Tiny natural movements, stable eye focus, no plastic skin, no abrupt background replacement.",
+ "prompt_video_link": "/ai-video-generator?prompt=An+elderly+ticket+seller+sits+behind+glass+in+a+busy+station.+Tight+portrait+with+the+near+eye+sharp+and+the+crowd+reduced+to+soft,+unrecognizable+shapes.+Tiny+natural+movements,+stable+eye+focus,+no+plastic+skin,+no+abrupt+background+replacement.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Central Station* isolates portraits from busy surroundings. Her keeps Theodore in a thin plane against a soft city.",
+  "*In the Mood for Love* uses selective focus as crowding and privacy at once. *The Master* often holds faces in a narrow range against rooms that fall away."
+ ],
+ "scenes": [
+  {
+   "film": "Central Station",
+   "year": "1998",
+   "note": "Portraits isolate individuals from busy surroundings.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/shallow-focus/famous/00-central-station-1998.jpg"
+  },
+  {
+   "film": "Her",
+   "year": "2013",
+   "note": "Intimate close-ups separate Theodore from his environment.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/shallow-focus/famous/01-her-2013.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is shallow focus in film?",
+   "a": "A narrow distance range in focus, with foreground or background soft. It is depth of field, produced by stop, focal length, and camera-to-subject distance."
+  },
+  {
+   "q": "Shallow focus vs bokeh",
+   "a": "Shallow focus is the thin sharp plane. Bokeh is the character of the out-of-focus parts. One is a depth choice. The other is glass handwriting."
+  },
+  {
+   "q": "When should I use shallow focus?",
+   "a": "When only one person or object is invited. Do not use it when the room, a far doorway, or a background reaction still has to read."
+  },
+  {
+   "q": "How do I prompt shallow focus for AI image or video?",
+   "a": "State T-stop, which plane is sharp (usually the near eye), subject-background separation, and optical blur rather than a masked backdrop."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/effects/bokeh",
+   "title": "Bokeh"
+  },
+  {
+   "path": "/cinematic-techniques/effects/deep-focus",
+   "title": "Deep Focus"
+  },
+  {
+   "path": "/cinematic-techniques/effects/lens-flare",
+   "title": "Lens Flare"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/shallow-focus-052-shallow-focus-isolation-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/shallow-focus.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/shallow-focus/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/shallow-focus/famous/00-central-station-1998.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/shallow-focus/famous/01-her-2013.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/051-deep-focus-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/052-shallow-focus-isolation-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/060-expressive-lens-flare-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Shallow Focus: Definition and Examples",
+  "description": "Shallow focus keeps a narrow depth range sharp while foreground or background falls off. It is a depth-of-field choice made with distance, focal length, and a",
+  "og_title": "Shallow Focus: Definition and Examples"
+ }
+}

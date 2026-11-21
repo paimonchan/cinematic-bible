@@ -1,0 +1,125 @@
+{
+ "category": "camera-movement",
+ "slug": "pan-right",
+ "path": "/cinematic-techniques/camera-movement/pan-right",
+ "title": "Pan Right",
+ "aliases": [],
+ "definition": "A pan right shot is a horizontal rotation of a locked-off camera toward the right. It connects two parts of the same geography in one continuous turn from a single station point.",
+ "narrative": [
+  "End on the story beat, not on a wall. The rightward turn can follow a look, a car, or a line of dialogue that points off-screen.",
+  "Because the camera does not walk, the ethics of the shot stay those of a witness who can turn but cannot follow. It is the wrong tool for a chase that must match pace, and the wrong tool for a sting that needs motion blur as a cut."
+ ],
+ "how": [
+  "Fluid head, yaw only, horizon level, feathered stop on a composed end frame. Keep exposure in mind if you pan into a window.",
+  "Prompt a slow pan right from a locked tripod, fluid head rotation, level horizon, a continuous horizontal reveal."
+ ],
+ "when": [
+  "Same job as pan left, other direction. End on the story beat.",
+  "Concrete beat: a speaker finishes, the pan finds the listener who will decide. Do not overshoot and hunt."
+ ],
+ "vs_text": [
+  "Pan Left is the mirrored yaw. A Dolly Right trucks the body.",
+  "A Whip Pan blurs this same axis on purpose. If the support slides, you left the pan family."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Dolly Right or a Whip Pan that never resolves. The tell is parallax you did not want, or blur that never hard-stops.",
+  "The fix: locked sticks, yaw right, level horizon, clean settle."
+ ],
+ "prompt_intro": [
+  "Slow pan right from a locked tripod across [Subject], fluid head rotation, level horizon, a continuous horizontal reveal. For motion: the camera pans right from a fixed tripod across [Subject].",
+  "Smooth horizontal rotation only."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-left",
+   "title": "Pan Left",
+   "blurb": "Connect two things in one geography without moving the support."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan",
+   "blurb": "Transition, punchline, or sudden attention shift."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "The camera pans right from a fixed tripod across [Subject]. Smooth horizontal rotation only.",
+ "prompt_video_link": "/ai-video-generator?prompt=The+camera+pans+right+from+a+fixed+tripod+across+[Subject].+Smooth+horizontal+rotation+only.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*There Will Be Blood* turns across interiors and landscapes to bind oil, prayer, and land in one station. *The Rules of the Game* uses fluid pans through the chateau so class and hunting share deep space.",
+  "Grammar of the turn, not a layout to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Pan Right in film?",
+   "a": "It is a rightward yaw of the camera on a fixed tripod, sweeping the view horizontally without moving the support."
+  },
+  {
+   "q": "Pan Right vs Dolly Right",
+   "a": "Dolly right relocates the camera on an X axis. Pan right only rotates, so you look at a new part of the same place from the same spot."
+  },
+  {
+   "q": "When should I use Pan Right?",
+   "a": "When the next fact is to the right and a turn is enough to connect it. Do not use it to fake a track along a street."
+  },
+  {
+   "q": "How do I prompt Pan Right for AI image or video?",
+   "a": "Write fixed tripod, pan right, horizontal rotation only, level horizon, no body travel. Name the landing frame."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/pan-left",
+   "title": "Pan Left"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/whip-pan",
+   "title": "Whip Pan"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/008-pan-and-discovery-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/pan-right-008-pan-and-discovery-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/pan-right.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/pan-right/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/008-pan-and-discovery-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/013-whip-pan-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/pan-left-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Pan Right Shot: Definition and Examples",
+  "description": "A pan right shot is a horizontal rotation of a locked-off camera toward the right. It connects two parts of the same geography in one continuous turn from a s",
+  "og_title": "Pan Right Shot: Definition and Examples"
+ }
+}

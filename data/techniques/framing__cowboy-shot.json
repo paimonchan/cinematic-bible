@@ -1,0 +1,128 @@
+{
+ "category": "framing",
+ "slug": "cowboy-shot",
+ "path": "/cinematic-techniques/framing/cowboy-shot",
+ "title": "Cowboy Shot",
+ "aliases": [
+  "American shot",
+  "knee shot",
+  "medium long shot",
+  "three-quarter shot"
+ ],
+ "definition": "A cowboy shot frames a person from mid-thigh or the knees upward so the hands stay in at the holster line. It is also called an American shot or knee shot; it is not a waist shot and not a full figure.",
+ "narrative": [
+  "The cowboy exists because hands are plot. A gun, a bottle, a fist, a coat hem at the thigh: the stance is the sentence.",
+  "You get face and threat or ease in one frame without spending the extra air that feet and floor demand. It is the wrong tool when gait, shoes, or the full costume silhouette is the information.",
+  "It is also the wrong tool for table talk: you will be cropping a booth at mid-thigh for no reason. Use it for standing confrontation, weapons, and posture, then go tighter for the eyes or wider for the walk."
+ ],
+ "how": [
+  "Bottom frame through mid-thigh. Holster, hanging hands, and coat edge should read.",
+  "A 35mm to 50mm from a few steps back is common. Pairing with Hip Level puts the lens near the gunbelt; that height is a choice, not the size itself.",
+  "You can shoot a cowboy at eye height. Prompt: Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line."
+ ],
+ "when": [
+  "Use it to show hands, weapons, or stance without going full body: a hand hovering at a belt, a bottle hanging, a ready posture. Do not use it if you need feet and walk, or if the beat is only a face."
+ ],
+ "vs_text": [
+  "A Medium Shot cuts at the waist, so the holster and hanging hands are gone. A Full Body includes head to toe and a strip of floor.",
+  "Cowboy is the mid-thigh sentence: American shot, not MS, not full figure. Do not call it a medium long shot as if that erased the holster line."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Medium Shot (waist) or a Full Body (feet in). The tell is a belt-only crop, or shoes.",
+  "Fix: bottom frame through the thigh, hands in, feet out. Another tell is a sitting medium labeled cowboy because the genre is Western."
+ ],
+ "prompt_intro": [
+  "Name mid-thigh and the hands. Example: Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line, American shot.",
+  "Do not write waist up or head to toe. For video, if the feet enter you have left cowboy; if the belt is the bottom you have returned to medium."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/medium-shot",
+   "title": "Medium Shot",
+   "blurb": "Workhorse coverage. Most scenes live here."
+  },
+  {
+   "path": "/cinematic-techniques/framing/full-body",
+   "title": "Full Body",
+   "blurb": "Costume, blocking, and gait matter."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line, American shot, casual authority.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Cowboy+shot+of+[Subject]+framed+mid-thigh+up,+hands+visible+at+the+holster+line,+American+shot,+casual+authority.",
+ "in_film_text": [
+  "*The Good, the Bad and the Ugly* uses this standing size so guns and faces share one frame before the eyes take over. *Django Unchained* keeps hands and weapons readable in the same band.",
+  "Grammar: stance plus face, not a landscape and not a waist-up talk shot."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Cowboy Shot in film?",
+   "a": "A cowboy shot frames a person from mid-thigh or knees up so the hands remain visible at the holster line. It is also called an American shot. It is a standing size for stance and weapons, not a synonym for medium or full body."
+  },
+  {
+   "q": "Cowboy Shot vs Full Body",
+   "a": "Full body includes the feet and a little floor; the whole figure is complete. A cowboy stops at mid-thigh, so gait and shoes are out while hands stay in. If you can see boots on the ground, you have left cowboy."
+  },
+  {
+   "q": "When should I use Cowboy Shot?",
+   "a": "Use it when hands, weapons, or stance matter and you do not need the walk. Do not use it for table dialogue or for costume-and-gait beats that require feet."
+  },
+  {
+   "q": "How do I prompt Cowboy Shot for AI image or video?",
+   "a": "Write Cowboy shot of [Subject] framed mid-thigh up, hands visible at the holster line. Say American shot if that helps the model. Forbid feet and forbid a waist crop."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/medium-shot",
+   "title": "Medium Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/full-body",
+   "title": "Full Body"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/cowboy-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/cowboy-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Cowboy Shot: Definition and Examples",
+  "description": "A cowboy shot frames a person from mid-thigh or the knees upward so the hands stay in at the holster line. It is also called an American shot or knee shot; it",
+  "og_title": "Cowboy Shot: Definition and Examples"
+ }
+}

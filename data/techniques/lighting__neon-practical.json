@@ -1,0 +1,124 @@
+{
+ "category": "lighting",
+ "slug": "neon-practical",
+ "path": "/cinematic-techniques/lighting/neon-practical",
+ "title": "Neon Practicals",
+ "aliases": [],
+ "definition": "Neon practicals are visible neon or similar sign tubes used as actual keys or strong accents, coloring the subject with magenta, cyan, or other tube hues instead of a hidden white source. The city fixture is the lamp.",
+ "narrative": [
+  "Night streets, hotels, and rain: the sign is not decoration. Wet pavement bounces the same hue back up.",
+  "Mixed gels are honest because different signs disagree. Faces pick up the nearest tube as a key and the next one as a kicker.",
+  "It is the wrong tool for a daylight office, or for a teal-and-orange grade with no tubes in frame. If the neon is only in the background and a white key lights the face, you have set dressing, not neon practicals."
+ ],
+ "how": [
+  "Put working tubes in frame close enough to expose. Hardness is that of a long, thin source: relatively soft along the tube, harder across it, with specular lines in eyes and on wet cloth.",
+  "Color is the gas and the gel: magenta, cyan, red, green, often mixed. Wet-down helps bounce.",
+  "Prompt: Neon practicals coloring [Subject], magenta and cyan signs as real keys, wet bounce, mixed gels, night-city chromatics."
+ ],
+ "when": [
+  "Use it when the city is the lighting department, a wet street, a motel sign, a night market. Do not use a white key and a neon wallpaper."
+ ],
+ "vs_text": [
+  "Practical lighting is the parent class. Motivated lighting can hide units that match a sign's hue.",
+  "Blue hour often mixes with neon as warm and cool together. Cool blue and warm amber are grades; neon is a physical tube.",
+  "Cross lighting happens when two signs oppose."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a white key plus neon bokeh. The tell is neutral skin in front of colored circles.",
+  "Fix it by letting the nearest tube be the key and allowing mixed color on the face."
+ ],
+ "prompt_intro": [
+  "Make the signs the keys. \" Name which tube hits which cheek.",
+  "Forbid a white beauty key."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting",
+   "blurb": "Let the set light the face."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light",
+   "blurb": "Decide where the world is lit from. Everything else follows."
+  }
+ ],
+ "prompt_example": "Neon practicals coloring [Subject], magenta and cyan signs as real keys, wet bounce, mixed gels, night-city chromatics.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Neon+practicals+coloring+[Subject],+magenta+and+cyan+signs+as+real+keys,+wet+bounce,+mixed+gels,+night-city+chromatics.",
+ "in_film_text": [
+  "*Blade Runner* uses signage and tubes as interior and street keys. *Chungking Express* lets Hong Kong neon hit faces at mixed hues.",
+  "*Drive* keeps magenta and cyan signs as real contributors on wet night streets."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is neon practical lighting in film?",
+   "a": "Visible neon or similar signs used as real lights on the subject. The tube's color becomes the key or a strong accent, often with wet bounce."
+  },
+  {
+   "q": "Neon practicals vs practical lighting",
+   "a": "Practical lighting includes any visible fixture. Neon practicals are the subset where gas tubes or similar signs supply the hue and the exposure."
+  },
+  {
+   "q": "When should I use neon practicals?",
+   "a": "Use them for night-city faces that should be colored by signs. Skip them if the neon is only background decoration."
+  },
+  {
+   "q": "How do I prompt neon practicals for AI image or video?",
+   "a": "State magenta and cyan signs as real keys, wet bounce, mixed gels. The face takes the tube color. No hidden white movie key."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/practical-lighting",
+   "title": "Practical Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/key-light",
+   "title": "Key Light"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/neon-practical.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/neon-practical/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/065-practical-source-motivation-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Neon Lighting Cinematography: Definition and Examples",
+  "description": "Neon practicals are visible neon or similar sign tubes used as actual keys or strong accents, coloring the subject with magenta, cyan, or other tube hues inst",
+  "og_title": "Neon Lighting Cinematography: Definition and Examples"
+ }
+}

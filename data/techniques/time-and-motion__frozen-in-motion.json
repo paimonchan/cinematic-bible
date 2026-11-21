@@ -1,0 +1,144 @@
+{
+ "category": "time-and-motion",
+ "slug": "frozen-in-motion",
+ "path": "/cinematic-techniques/time-and-motion/frozen-in-motion",
+ "title": "Frozen in Motion",
+ "aliases": [
+  "Time-stop environment"
+ ],
+ "definition": "Frozen in motion stops the environment and most people while a chosen character, the viewpoint, or both continue to move. Particles, extras, and pigeons hang, and the rule of who may move is the entire effect.",
+ "narrative": [
+  "Use it to separate a mind from consequence: superhuman perception, a wish to step outside a square, a kitchen instant stretched into a walk. Julie can run through a stopped Oslo.",
+  "Quicksilver can work a room the rest of the world cannot occupy. Hair, weather, shadows, and loose objects must obey the same freeze or the illusion dies.",
+  "It is the wrong tool when the whole picture should hold (freeze-frame), when the camera should orbit a crushed event (bullet time), or when crowds should race around a statue (timelapse human). Do not freeze the hero and the street together unless you mean a still."
+ ],
+ "how": [
+  "Decide the rule: extras hold, fluids and debris are suspended, the subject and/or camera may travel. Use held extras and practical supports for simple beats, VFX or 3D for complex hangs.",
+  "Prompt: Frozen-in-motion of [Subject], the world stopped mid-gesture, particles hanging, [Subject] or the camera still allowed to move."
+ ],
+ "when": [
+  "Use it when one person should walk a stopped street, or work a stopped kitchen, while pigeons and extras hang. Do not use it as a freeze of the entire frame, and do not race the crowd."
+ ],
+ "vs_text": [
+  "Frozen in motion is not Freeze Frame (camera and world both stop). It is not Bullet Time (event crushed, camera orbits a sculpture).",
+  "It is not Timelapse Human (crowd races, hero holds). Slow Motion still advances everyone, only slower.",
+  "Keep the permission list explicit."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Freeze Frame , Bullet Time , or Timelapse Human . The tell is a fully still picture, an orbit around a statue, or people as smoke.",
+  "Fix: write the freeze rule, hang the extras, and let only the chosen body or camera continue."
+ ],
+ "prompt_intro": [
+  "Name who moves. Still: one active subject in a square of frozen pedestrians and hanging debris.",
+  "Video: Action around [Subject] freezes mid-move while [Subject] and/or the camera may still travel. Coherent suspended poses, no breathing crowds, no racing extras, no array orbit unless you actually want bullet time."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/bullet-time",
+   "title": "Bullet Time",
+   "blurb": "A moment is so important it becomes architecture."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/freeze-frame",
+   "title": "Freeze Frame",
+   "blurb": "End, joke, or evidence."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "A woman walks through a city square where all other people are motionless mid-gesture and pigeons hang in the air. Only she, her clothing and the following camera move. Coherent suspended poses, no breathing crowds, no melting birds, quiet suspended mood.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+woman+walks+through+a+city+square+where+all+other+people+are+motionless+mid-gesture+and+pigeons+hang+in+the+air.+Only+she,+her+clothing+and+the+following+camera+move.+Coherent+suspended+poses,+no+breathing+crowds,+no+melting+birds,+quiet+suspended+mood.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*X-Men: Days of Future Past* expands Quicksilver's Pentagon kitchen into a subjective instant the others cannot share. *The Worst Person in the World* lets Julie run through an Oslo whose other inhabitants are suspended.",
+  "*The Matrix* rooftop is the orbiting cousin, bullet time, not this split of who may walk."
+ ],
+ "scenes": [
+  {
+   "film": "X-Men: Days of Future Past",
+   "year": "2014",
+   "note": "The Pentagon kitchen sequence expands Quicksilver’s subjective instant.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/frozen-in-motion/famous/00-x-men-days-of-future-past-2014.jpg"
+  },
+  {
+   "film": "The Worst Person in the World",
+   "year": "2021",
+   "note": "Julie runs through an Oslo whose other inhabitants are suspended.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/frozen-in-motion/famous/01-the-worst-person-in-the-world-2021.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Frozen in Motion in film?",
+   "a": "Frozen in motion stops most of the world while a chosen person and/or the camera keep moving, so one clock splits from the rest."
+  },
+  {
+   "q": "Frozen in Motion vs Bullet Time",
+   "a": "Bullet time walks the camera around a nearly frozen event. Frozen in motion lets a character inhabit a stopped world, not only inspect it from an orbit."
+  },
+  {
+   "q": "When should I use Frozen in Motion?",
+   "a": "When one person's experience should leave the world's clock: a run through a stopped city, a superhuman chore in a held kitchen."
+  },
+  {
+   "q": "How do I prompt Frozen in Motion for AI image or video?",
+   "a": "Write a stopped environment, hanging particles, and a clear permission: who may move. Ban a full freeze, a racing crowd, and an array orbit unless you want those cousins."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/bullet-time",
+   "title": "Bullet Time"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/freeze-frame",
+   "title": "Freeze Frame"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/081-frozen-world-with-a-moving-viewpoint-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/frozen-in-motion-081-frozen-world-with-a-moving-viewpoint-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/frozen-in-motion.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/frozen-in-motion/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/frozen-in-motion/famous/00-x-men-days-of-future-past-2014.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/frozen-in-motion/famous/01-the-worst-person-in-the-world-2021.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/080-bullet-time-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/081-frozen-world-with-a-moving-viewpoint-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/082-freeze-frame-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Frozen In Motion: Definition and Examples",
+  "description": "Frozen in motion stops the environment and most people while a chosen character, the viewpoint, or both continue to move. Particles, extras, and pigeons hang,",
+  "og_title": "Frozen In Motion: Definition and Examples"
+ }
+}

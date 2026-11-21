@@ -1,0 +1,123 @@
+{
+ "category": "composition",
+ "slug": "triangular-composition",
+ "path": "/cinematic-techniques/composition/triangular-composition",
+ "title": "Triangular Composition",
+ "aliases": [],
+ "definition": "Triangular composition arranges subjects or visual masses into a triangle so three points lock the frame. A group gets a hierarchy: the apex is usually power, witness, or the object of desire, and the base is support, threat, or the audience inside the picture.",
+ "narrative": [
+  "Two people and a desk, a family and a doorway, three men and a gun: the triangle tells you who sits at the top of the diagram. Renaissance blocking taught this before cinema.",
+  "The camera inherited the altar. It is the wrong tool for a true two-hander that should be a flat axis, or for a crowd that has no hierarchy.",
+  "Forcing a triangle onto two people plus a plant is a fake court. The apex can be low (a child, a corpse, a briefcase) and still run the picture.",
+  "Height is not automatically rank. Placement in the triangle is."
+ ],
+ "how": [
+  "Block three masses with clear vertices. Check the silhouette on a wide enough lens that all three read (often 27mm to 40mm, or a longer lens at a distance).",
+  "Keep depth of field sufficient for the intended points. A Three-Shot is a size.",
+  "The triangle is the geometry inside it. Prompt: Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking."
+ ],
+ "when": [
+  "Use it when a group has a hierarchy: a don and two captains, a family portrait with a secret, a bargaining table. Do not invent a third mass to complete a shape nobody in the scene would form."
+ ],
+ "vs_text": [
+  "Three-Shot is coverage of three bodies, which may sit in a line. Triangular composition is the pyramid, even if one mass is a doorway or a lamp.",
+  "Visual Weight decides which vertex wins the eye. Centered Composition may plant the apex on the axis.",
+  "Tableau can freeze the triangle for duration. Symmetry may split a triangle into a formal court."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a flat Three-Shot in a line. The tell is three heads at one height, no pyramid.",
+  "The fix is to sit one figure, stand another, and give the third a doorway or a chair so the triangle actually locks."
+ ],
+ "prompt_intro": [
+  "Name the three masses and the apex. Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking.",
+  "Say who or what occupies the other two vertices. If rank is the point, say the apex is the authority."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot",
+   "blurb": "A trio has politics."
+  },
+  {
+   "path": "/cinematic-techniques/composition/visual-weight",
+   "title": "Visual Weight",
+   "blurb": "The eye should land where the story is."
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  }
+ ],
+ "prompt_example": "Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Triangular+arrangement+with+[Subject]+at+an+apex,+three+masses+locking+the+frame,+Renaissance+blocking.",
+ "in_film_text": [
+  "*The Godfather* uses office blocking as a pyramid of power: who sits, who stands, who waits at the door. Painters' Last Supper language (a central apex, flanking groups) is the ancestor of that court.",
+  "Cinema borrowed the altar long before it borrowed the name. Grammar of rank, not a painting to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is triangular composition in film?",
+   "a": "Subjects or masses form a triangle in the frame. Three points lock the picture. The apex usually holds power, desire, or the thing being judged. The base supports or threatens."
+  },
+  {
+   "q": "Triangular Composition vs Three-Shot",
+   "a": "A three-shot is a framing size: three people in the picture. They might stand in a row. Triangular composition is geometry. One vertex can even be an object or a doorway. Size is not shape."
+  },
+  {
+   "q": "When should I use triangular composition?",
+   "a": "Use it when a group has rank or a secret third term: family, court, deal, interrogation. Do not fake a third point with furniture that has no job."
+  },
+  {
+   "q": "How do I prompt triangular composition for AI image or video?",
+   "a": "Name the apex and the other two masses. Example: Triangular arrangement with [Subject] at an apex, three masses locking the frame, Renaissance blocking. State standing versus sitting if height is the hierarchy."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/three-shot",
+   "title": "Three-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/composition/visual-weight",
+   "title": "Visual Weight"
+  },
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/triangular-composition.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/triangular-composition/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Triangular Composition: Definition and Examples",
+  "description": "Triangular composition arranges subjects or visual masses into a triangle so three points lock the frame. A group gets a hierarchy: the apex is usually power,",
+  "og_title": "Triangular Composition: Definition and Examples"
+ }
+}

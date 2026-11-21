@@ -1,0 +1,123 @@
+{
+ "category": "framing",
+ "slug": "three-shot",
+ "path": "/cinematic-techniques/framing/three-shot",
+ "title": "Three-Shot",
+ "aliases": [],
+ "definition": "A three-shot, or three shot, frames three principal subjects together, usually so alliances and the odd one out are readable in the blocking. It is a group sentence of three, not three singles cut together.",
+ "narrative": [
+  "A trio has politics. Two against one, a hinge person in the middle, a late arrival who splits a pair: the triangle is the story.",
+  "If you only cover this as ping-pong singles, the audience never sees who is left out in real space. It is the wrong tool when there are four or more as a unit, or when the scene has collapsed to a pair.",
+  "It is also the wrong tool if you line three heads up with equal light and equal height and call that drama. Someone should own a peak of the triangle, or stand in the cold of it."
+ ],
+ "how": [
+  "Arrange three bodies as a triangle in depth or across the frame, not a flat police lineup unless the story is a firing squad. Triangular Composition helps, but blocking comes first: seats, levels, who faces whom.",
+  "Keep all three faces or postures readable enough to compare. Prompt: Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking."
+ ],
+ "when": [
+  "Use it when a trio has politics: three gunmen, three people at a verdict, a couple plus the person who should not be there. Do not flatten them into equal portraits, and do not use a three-shot for a crowd."
+ ],
+ "vs_text": [
+  "A Two-Shot is a pair; adding a third changes the grammar. A Group Shot holds a small ensemble larger than three as a relational unit.",
+  "A Master Shot may be a three-shot if the whole action is those three bodies. Do not treat three-shot as a synonym for any wide with extra extras."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a Two-Shot that crops the third, or a Group Shot with extras filling the sides. The tell is two faces and a shoulder, or a crowd.",
+  "Fix: three principals, triangular blocking, one of them slightly out."
+ ],
+ "prompt_intro": [
+  "Name three and the triangle. Example: Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking.",
+  "Specify who is isolated by height, light, or gap. For video, a small blocking shift (one step back) should change the politics without a cut."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot",
+   "blurb": "The relationship is the shot."
+  },
+  {
+   "path": "/cinematic-techniques/framing/group-shot",
+   "title": "Group Shot",
+   "blurb": "A family, a crew, a jury."
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up",
+   "blurb": "A detail is the scene: an eye, a mouth, a trigger."
+  }
+ ],
+ "prompt_example": "Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Three-shot+of+[Subject]+in+a+triangular+group,+alliances+and+the+odd+one+out+readable+in+blocking.",
+ "in_film_text": [
+  "*The Good, the Bad and the Ugly* is the textbook trio: three men, three distances, one cemetery geometry. The standoff only works because all three remain comparable in shared frames before the eyes take over.",
+  "Grammar: three principals, readable alliance."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Three-Shot in film?",
+   "a": "A three-shot frames three principal people in one composition so their alliances, blocking, and who is left out are readable. It is not three close-ups in a row."
+  },
+  {
+   "q": "Three-Shot vs Two-Shot",
+   "a": "A two-shot is a pair and the space between them. A three-shot adds a third principal and a triangle of politics. If the third person is only an out-of-focus extra, you still have a two-shot."
+  },
+  {
+   "q": "When should I use Three-Shot?",
+   "a": "Use it when the scene's power is three-way: alliances, a hinge, an odd one out. Do not use it for a pair, and do not use it as a stand-in for a larger ensemble."
+  },
+  {
+   "q": "How do I prompt Three-Shot for AI image or video?",
+   "a": "Write Three-shot of [Subject] in a triangular group, alliances and the odd one out readable in blocking. Name who is isolated. Keep all three readable."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/framing/two-shot",
+   "title": "Two-Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/group-shot",
+   "title": "Group Shot"
+  },
+  {
+   "path": "/cinematic-techniques/framing/extreme-close-up",
+   "title": "Extreme Close-Up"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/three-shot.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/three-shot/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/048-profile-two-shot-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/163-extreme-facial-close-up-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Three Shot: Definition and Examples",
+  "description": "A three-shot, or three shot, frames three principal subjects together, usually so alliances and the odd one out are readable in the blocking. It is a group se",
+  "og_title": "Three Shot: Definition and Examples"
+ }
+}

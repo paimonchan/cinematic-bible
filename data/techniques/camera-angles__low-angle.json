@@ -1,0 +1,164 @@
+{
+ "category": "camera-angles",
+ "slug": "low-angle",
+ "path": "/cinematic-techniques/camera-angles/low-angle",
+ "title": "Low Angle",
+ "aliases": [
+  "Low angle shot",
+  "Tatami-level composition",
+  "Ozu-style low camera"
+ ],
+ "definition": "A low-angle shot looks upward at the subject from below eye level, so verticals converge and ceilings or sky take weight. The camera is not merely low; it is pitched up, and that pitch is what assigns monument or intimidation.",
+ "narrative": [
+  "Looking up makes a body into architecture. Door frames, ceiling beams, and the underside of a chin enter the picture.",
+  "A boss in a doorway, a statue, a threat: the subject occupies the top of the frame and we occupy the floor. *Citizen Kane* built ceilings (and sometimes dug a pit) so the look-up had a real lid.",
+  "Do not confuse this with a low camera that stays level. A tatami or seated-height camera with a horizontal sightline is a height choice, close to seated Eye Level , not a low angle.",
+  "Ozu's rooms sit low without turning the family into towers. If you pitch up on that setup, you have changed the sentence.",
+  "It is the wrong tool for a peer conversation and for a true worm's view of a skyscraper. Moderate look-up is a portrait with rank.",
+  "Extreme look-up is Worm's-Eye View ."
+ ],
+ "how": [
+  "Drop the camera below the subject's eyes (chest, waist, or a hole in the floor) and tilt up until verticals converge toward the top of the frame. A wider lens exaggerates the convergence; a longer lens from the same height still looks up but with less stretch.",
+  "Practicals on the ceiling become motivated keys. Keep roll level unless you are also doing a Dutch Angle .",
+  "Prompt: low-angle looking up, converging verticals, ceiling or sky in frame, not camera on the dirt looking straight up."
+ ],
+ "when": [
+  "Use it for power, monument, or intimidation: someone who should fill the doorway. Concrete beat: a standing figure shot from a seated listener, ceiling beams closing over the head.",
+  "Do not pitch up on every protagonist as a default poster."
+ ],
+ "vs_text": [
+  "Eye Level keeps the sightline horizontal. Worm's-Eye View looks sharply up from ground or below until the subject is a tower and verticals collapse inward.",
+  "Ground Level is a floor-height camera; it may look along the dirt instead of up. High Angle is the opposing pitch.",
+  "Trunk Shot looks up from inside a container, which is a location, not only a tilt."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Worm's-Eye View or a generic Ground Level boot shot. Tell: only nostrils and a vanishing point in the sky, or only shoes.",
+  "Fix: below eye height, tilted up, eyes and mouth still readable, ceiling in. The other mix-up is Ozu: low height, level camera.",
+  "If doorways and floor lines stay orthogonal, you never pitched up."
+ ],
+ "prompt_intro": [
+  "Name the look-up and the ceiling. Quote: Low-angle shot looking up at [Subject], converging verticals, heroic or oppressive height, *Citizen Kane* floor.",
+  "Add: camera below their eyes, horizon low, ceiling or sky in frame, face still a portrait. Ban from the ground looking straight up unless you want Worm's-Eye View ."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View",
+   "blurb": "The subject is a tower. You are dust."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  }
+ ],
+ "prompt_example": "A quiet family conversation in a modest room, filmed from a low seated height with the camera level. Two adults sit beside a low table, doorways carefully balanced, no dramatic upward angle. Locked shot, small natural gestures, patient pauses.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+quiet+family+conversation+in+a+modest+room,+filmed+from+a+low+seated+height+with+the+camera+level.+Two+adults+sit+beside+a+low+table,+doorways+carefully+balanced,+no+dramatic+upward+angle.+Locked+shot,+small+natural+gestures,+patient+pauses.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Citizen Kane* puts ceilings and looming bodies into confrontations by looking up from a lowered camera. *Touch of Evil* uses the same grammar on Quinlan so bulk becomes the image.",
+  "*The Dark Knight* often pitches up on costume and architecture so the figure reads as a structure. *Tokyo Story* and *Late Spring* are the usual mix-up: low seated cameras, mostly level, not this tilt."
+ ],
+ "scenes": [
+  {
+   "film": "Tokyo Story",
+   "year": "1953",
+   "note": "Domestic conversations filmed from a low, stable viewpoint.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/00-tokyo-story-1953.jpg"
+  },
+  {
+   "film": "Late Spring",
+   "year": "1949",
+   "note": "Seated interiors and carefully arranged domestic exchanges.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/01-late-spring-1949.jpg"
+  },
+  {
+   "film": "Citizen Kane",
+   "year": "1941",
+   "note": "Low-angle confrontations make ceilings and looming bodies part of the image.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/00-citizen-kane-1941.jpg"
+  },
+  {
+   "film": "Touch of Evil",
+   "year": "1958",
+   "note": "Quinlan’s imposing low-angle appearances.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/01-touch-of-evil-1958.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a low angle in film?",
+   "a": "A low-angle shot looks up at the subject from below eye level. Verticals converge, ceilings or sky gain area, and the figure reads larger than an eye-level portrait."
+  },
+  {
+   "q": "Low angle vs worm's-eye view",
+   "a": "A low angle is a moderate look-up that still functions as a face. A worm's-eye view is extreme: lens at or below ground, looking sharply up, verticals collapsing inward, the subject as a tower."
+  },
+  {
+   "q": "When should I use a low angle?",
+   "a": "Use it when power, monument, or intimidation should be in the geometry: a standing threat over a seated listener, a figure in a doorway. Do not use it as default flattery."
+  },
+  {
+   "q": "How do I prompt a low angle for AI image or video?",
+   "a": "Write: Low-angle shot looking up at [Subject], camera below their eyes, converging verticals, ceiling in frame. Say it is not a worm's-eye or floor-only boot shot."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/worms-eye",
+   "title": "Worm's-Eye View"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/low-angle-043-low-angle-power-and-ceilings-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/low-angle.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/low-angle/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/00-tokyo-story-1953.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/01-late-spring-1949.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/00-citizen-kane-1941.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/low-angle/famous/01-touch-of-evil-1958.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/043-low-angle-power-and-ceilings-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Low Angle Shot: Definition and Examples",
+  "description": "A low-angle shot looks upward at the subject from below eye level, so verticals converge and ceilings or sky take weight. The camera is not merely low; it is ",
+  "og_title": "Low Angle Shot: Definition and Examples"
+ }
+}

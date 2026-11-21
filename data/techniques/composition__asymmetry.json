@@ -1,0 +1,124 @@
+{
+ "category": "composition",
+ "slug": "asymmetry",
+ "path": "/cinematic-techniques/composition/asymmetry",
+ "title": "Asymmetry",
+ "aliases": [],
+ "definition": "Asymmetry, or asymmetrical composition, offsets the dominant mass and answers it with a different kind of weight: color, light, a small face, a dark void, or a distant doorway. The frame does not mirror, so leftover space is a counterweight rather than a matching wing.",
+ "narrative": [
+  "Who owns space is unsettled. A woman in a corridor may occupy a sliver while red wallpaper and a lamp own the rest.",
+  "A driver may sit in a third of night while neon and road own the surplus. The counterweight is the point, not the empty accident of a bad mark.",
+  "It is the wrong tool when the scene is a ceremony of order. If both sides should salute, shoot the mirror.",
+  "If the character should be presented as an altar, do not hide them in a wing. Asymmetry is not automatically thirds.",
+  "Thirds is one recipe for offset. You can hang a figure in a far corner and balance them with a bright speck, which is visual weight, not a student grid."
+ ],
+ "how": [
+  "Place the main body off the centerline. Find a counterweight: a practical, a second figure, a block of color, a window.",
+  "Check the frame on a monitor without overlay first. If it tips over, add weight or crop.",
+  "A slightly wide lens (32mm to 40mm) lets the unused field stay a real place. Prompt: Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror."
+ ],
+ "when": [
+  "Use it for desire, class, loneliness, and any conversation where the room is not fair. Do not use it as a default mess: unmotivated clutter is not balance."
+ ],
+ "vs_text": [
+  "Rule of Thirds is a specific offset grid. Asymmetry is the larger family.",
+  "Visual Weight is the currency that makes an unequal picture hold. Symmetry is the opposite claim.",
+  "Short Siding is a harsh asymmetric trap that denies look-space rather than composing a counterweight. Negative Space lets emptiness itself be the other mass."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a failed centered shot. The tell is a person who missed their mark and nothing answering them.",
+  "The fix is to add a real counterweight, move them to a thirds intersection, or recenter and own Symmetry ."
+ ],
+ "prompt_intro": [
+  "Name the offset and the answer. Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror.",
+  "Say which side holds the body and what holds the other side (lamp, doorway, red wall, dark road). Do not write unbalanced as a mood."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds",
+   "blurb": "Default dynamic balance. Break it later on purpose."
+  },
+  {
+   "path": "/cinematic-techniques/composition/visual-weight",
+   "title": "Visual Weight",
+   "blurb": "The eye should land where the story is."
+  },
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio",
+   "blurb": "A more secret order than thirds."
+  }
+ ],
+ "prompt_example": "Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Asymmetrical+balance+with+[Subject]+offset,+counterweights+of+color+or+mass,+tension+instead+of+mirror.",
+ "in_film_text": [
+  "*In the Mood for Love* parks bodies in corridors and door gaps so wallpaper, lamps, and rain own as much as faces. *Drive* lets night, steel, and neon outweigh a still driver.",
+  "The pictures hold because something answers the offset. Grammar, not mood boards."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is asymmetry in film?",
+   "a": "It is a composition that does not mirror. The main mass sits off-axis and is answered by a different mass: light, color, a small figure, empty weather. The frame holds by tension, not by reflection."
+  },
+  {
+   "q": "Asymmetry vs Rule of Thirds",
+   "a": "Thirds is one offset recipe: lines at one-third. Asymmetry includes thirds and also stranger diagrams, a body in a corner balanced by a bright speck or a void. If you only know thirds, every offset will look like homework."
+  },
+  {
+   "q": "When should I use asymmetry?",
+   "a": "Use it when the room is not fair: desire, class, isolation, a look that cannot have a mirror. Do not use it as leftover clutter. If nothing answers the offset, the picture just tips."
+  },
+  {
+   "q": "How do I prompt asymmetry for AI image or video?",
+   "a": "State the offset and the counterweight. Example: Asymmetrical balance with [Subject] offset, counterweights of color or mass, tension instead of mirror. Name the side and the answering object. Avoid the word messy unless mess is the counterweight."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/composition/rule-of-thirds",
+   "title": "Rule of Thirds"
+  },
+  {
+   "path": "/cinematic-techniques/composition/visual-weight",
+   "title": "Visual Weight"
+  },
+  {
+   "path": "/cinematic-techniques/composition/golden-ratio",
+   "title": "Golden Ratio"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/asymmetry.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/asymmetry/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Asymmetrical Composition: Definition and Examples",
+  "description": "Asymmetry, or asymmetrical composition, offsets the dominant mass and answers it with a different kind of weight: color, light, a small face, a dark void, or ",
+  "og_title": "Asymmetrical Composition: Definition and Examples"
+ }
+}

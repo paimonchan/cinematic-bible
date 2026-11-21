@@ -1,0 +1,127 @@
+{
+ "category": "camera-movement",
+ "slug": "fixed-cam",
+ "path": "/cinematic-techniques/camera-movement/fixed-cam",
+ "title": "Fixed Cam",
+ "aliases": [
+  "locked camera"
+ ],
+ "definition": "A fixed camera locks position and tilt so all motion belongs to the world, not the operator. The mount does not pan, tilt, or travel; blocking has to finish the shot.",
+ "narrative": [
+  "Trust blocking. A kitchen, a hallway, a stage: people enter, work, leave, and the frame stays a law.",
+  "Duration becomes visible because the camera refuses to help. It is the wrong tool when a look or a stand requires a reframe to keep power readable.",
+  "If you start drifting to be kind, you no longer have a fixed cam. You have a timid pan."
+ ],
+ "how": [
+  "Sticks, a wall mount, or a hidden lock-off. Pick height (often eye or a formal chest) and a lens that holds the room (often 35 to 50mm).",
+  "Deep enough focus that action in more than one plane can be read. Prompt: Fixed camera on [Subject], locked position and tilt, all motion belonging to the world, not the operator."
+ ],
+ "when": [
+  "Use it when the scene is blocking: chores, a ritual, a joke that happens in the wide. Do not free the head to chase a line."
+ ],
+ "vs_text": [
+  "Static Locked-Off is the locked-off shot as a catalog size of move (none). Tableau is a staging idea: a composed field to be read as a picture.",
+  "Fixed cam is the camera-movement rule: the support does not participate. A Pan that only adjusts a little is already a different contract."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a slow wander or a motivated pan. The tell: the frame eases to keep a face centered.",
+  "The fix: pick a composition, lock pan and tilt, and let people leave the frame if they must."
+ ],
+ "prompt_intro": [
+  "Lock it. Still: Fixed camera on [Subject], locked position and tilt, all motion belonging to the world, not the operator.",
+  "Video: Camera locked. Only [Subject] and the air move.",
+  "Name the height. Forbid even a small pan."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off",
+   "blurb": "Trust blocking and duration. Movement would be noise."
+  },
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau",
+   "blurb": "Hold the arrangement."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In",
+   "blurb": "Use to raise pressure without changing geography. The world stays put; attention closes."
+  }
+ ],
+ "prompt_example": "Camera locked. Only [Subject] and the air move.",
+ "prompt_video_link": "/ai-video-generator?prompt=Camera+locked.+Only+[Subject]+and+the+air+move.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Jeanne Dielman* holds rooms until chores become the film. *Rope* is often cited for long takes, but those cameras travel; a true fixed cam would not.",
+  "Use Akerman as the lock-off grammar."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Fixed Cam in film?",
+   "a": "A fixed camera is locked in position and tilt. People and weather may move; the operator does not."
+  },
+  {
+   "q": "Fixed Cam vs Tableau",
+   "a": "Tableau is a staging idea, a picture to be read. Fixed cam is the mechanical rule that the support does not pan, tilt, or travel. They often meet, but they are not the same word."
+  },
+  {
+   "q": "When should I use Fixed Cam?",
+   "a": "Use it when blocking can carry the scene: a room, a ritual, a gag in the wide. Do not free the head to chase dialogue."
+  },
+  {
+   "q": "How do I prompt Fixed Cam for AI image or video?",
+   "a": "Write a locked position and tilt. Example: Fixed camera on [Subject], locked position and tilt, all motion belonging to the world, not the operator."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/lenses",
+   "title": "Lenses and Optics"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-movement/static",
+   "title": "Static Locked-Off"
+  },
+  {
+   "path": "/cinematic-techniques/composition/tableau",
+   "title": "Tableau"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/slow-zoom-in",
+   "title": "Slow Zoom In"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/fixed-cam-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/fixed-cam-fixed-cam-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/fixed-cam.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/fixed-cam/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/01-slow-zoom-in-v2-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/022-locked-off-duration-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/fixed-cam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Fixed Camera: Definition and Examples",
+  "description": "A fixed camera locks position and tilt so all motion belongs to the world, not the operator. The mount does not pan, tilt, or travel; blocking has to finish t",
+  "og_title": "Fixed Camera: Definition and Examples"
+ }
+}

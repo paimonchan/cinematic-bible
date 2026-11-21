@@ -1,0 +1,127 @@
+{
+ "category": "genre-looks",
+ "slug": "stylistic-suck",
+ "path": "/cinematic-techniques/genre-looks/stylistic-suck",
+ "title": "Stylistic Suck",
+ "aliases": [],
+ "definition": "Stylistic suck is deliberate amateur cinematography: hunting zooms, cheap video, and the wrong white balance as a choice of the film's own camera, not necessarily of a character's recovered tape. Polish would be dishonest, so the image is ugly on purpose.",
+ "narrative": [
+  "Auto-exposure pumps. A zoom overshoots a face.",
+  "Fluorescent kitchens go green. Highlights blow like 1990s VHS.",
+  "The film is allowed to look poorly made because that look is the argument: poverty, joke, cruelty, or anti-beauty. It overlaps Found Footage but is not the same.",
+  "Found footage needs a diegetic operator and a tape story. Stylistic suck can be omniscient and still ugly: no timestamp required.",
+  "It also overlaps Cinéma Vérité , but vérité hunts in order to witness. Suck hunts in order to fail, as style."
+ ],
+ "how": [
+  "Consumer camcorder or VHS: auto gain, hunting zoom, rolling shutter, blown practicals, wrong WB left wrong. Allow bad centering.",
+  "Do not 'fix' in the grade. If you add a pretty close-up, you have broken the contract.",
+  "Prompt deliberate amateur look, bad zoom, cheap video, the wrong white balance as a choice."
+ ],
+ "when": [
+  "Use it when polish would be dishonest. Do not use it as accidental incompetence, and do not use it as found footage without an operator story."
+ ],
+ "vs_text": [
+  "Stylistic Suck is the film choosing ugliness. Found Footage is a character's recorder.",
+  "Cinéma Vérité is available-light witnessing. Documentary may still be respectful and sharp.",
+  "If there is a timestamp and a diegetic reason the camera exists, you are in found footage. If the ugliness is the film's voice, you are here."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Found Footage : you add a timestamp and an operator without meaning to. The tell is a recovered-tape premise you did not want, or a pretty backup angle.",
+  "Fix: keep the film's camera ugly and omniscient, or commit fully to a diegetic device if that is the story."
+ ],
+ "prompt_intro": [
+  "Deliberate amateur look on [Subject], hunting zoom, cheap video, wrong white balance as a choice, blown practicals, bad centering. Do not add a timestamp unless there is also a diegetic camera.",
+  "Do not correct the color."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/genre-looks/found-footage-look",
+   "title": "Found Footage",
+   "blurb": "The operator is in danger too."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité",
+   "blurb": "Style would be propaganda."
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir",
+   "blurb": "Crime, guilt, and streetlamps."
+  }
+ ],
+ "prompt_example": "Deliberate amateur look on [Subject], bad zoom, cheap video, the wrong white balance as a choice.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Deliberate+amateur+look+on+[Subject],+bad+zoom,+cheap+video,+the+wrong+white+balance+as+a+choice.",
+ "in_film_text": [
+  "*The Blair Witch Project* (amateur optics; also found footage, so use it as overlap, not as the whole definition). *Trash Humpers* (VHS, blown highlights, ugliness as the work).",
+  "Grammar, not frames to copy."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Stylistic Suck in film?",
+   "a": "A chosen amateur look: hunting zooms, cheap video, wrong white balance, blown highlights. The film's own camera refuses polish. It does not require a recovered-tape story."
+  },
+  {
+   "q": "Stylistic Suck vs Found Footage",
+   "a": "Found footage needs a diegetic recorder and a reason the tape exists. Stylistic suck can be the movie looking poorly made with no operator character. Blair Witch is both. *Trash Humpers* is suck as voice."
+  },
+  {
+   "q": "When should I use Stylistic Suck?",
+   "a": "When polish would lie. Skip it if you need a recovered-camera plot, if you need vérité respect, or if a single pretty angle would sneak back in."
+  },
+  {
+   "q": "How do I prompt Stylistic Suck for AI image or video?",
+   "a": "Write: Deliberate amateur look on [Subject], bad zoom, cheap video, wrong white balance as a choice, blown practicals. Do not add a timestamp unless the camera is also a story object."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/genre-looks",
+   "title": "Genre Looks"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/genre-looks/found-footage-look",
+   "title": "Found Footage"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/cinema-verite",
+   "title": "Cinéma Vérité"
+  },
+  {
+   "path": "/cinematic-techniques/genre-looks/film-noir",
+   "title": "Film Noir"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/stylistic-suck-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/stylistic-suck-stylistic-suck-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/stylistic-suck.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/stylistic-suck/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/167-found-footage-framing-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/stylistic-suck-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Stylistic Suck: Definition and Examples",
+  "description": "Stylistic suck is deliberate amateur cinematography: hunting zooms, cheap video, and the wrong white balance as a choice of the film's own camera, not necessa",
+  "og_title": "Stylistic Suck: Definition and Examples"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "category": "time-and-motion",
+ "slug": "one-er",
+ "path": "/cinematic-techniques/time-and-motion/one-er",
+ "title": "Oner",
+ "aliases": [
+  "true oner",
+  "stitched oner"
+ ],
+ "definition": "A oner shot is designed to play as if the scene were one take, with no visible edits. It may be a true single take or a stitched oner whose joins hide in whips, darkness, or crossing bodies.",
+ "narrative": [
+  "Use it when geography, breath, and choreography should feel like one continuous push: a backstage spiral, a trench, an extraction through apartments. Hidden cuts are allowed only if they are invisible.",
+  "The audience should not be able to point to the splice. The camera and the blocking are one machine.",
+  "It is the wrong tool when the ethical claim is uncut duration, or when the scene is a quiet two-person talk that only needs a master. A true long take refuses the stitch.",
+  "A oner may use it. Do not call three coverage angles a oner because the editor was smooth."
+ ],
+ "how": [
+  "Choreograph a path that can be performed, then decide where a join could hide if the take cannot be true. Steadicam, crane, and handheld all work if the breath stays consistent.",
+  "Match lighting and eyelines across stitches. Prompt: Apparent oner of [Subject], a whole scene as one take, hidden cuts allowed only if invisible."
+ ],
+ "when": [
+  "Use it when the scene is a ride through connected actions, such as a backstage spiral or a trench crossing. Do not use it for a static conversation that only needs coverage."
+ ],
+ "vs_text": [
+  "A Long Take emphasizes uncut duration as a fact. A oner emphasizes the ride and may be stitched.",
+  "Steadicam is often the support. An Invisible Cut is the join.",
+  "Tracking Shot and Follow Shot can exist inside a oner without making every track a oner."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is ordinary coverage, or a Long Take you secretly cut. The tell is a change of breath, a jump in extra positions, or a whip that does not match.",
+  "Fix: one visible path, matched energy across any hidden join, and no insert that admits the splice."
+ ],
+ "prompt_intro": [
+  "Write a whole scene as one take. Still: a frame from the path, not proof.",
+  "Video: A continuous oner following [Subject] through connected actions without a visible cut. Name rooms, turns, and the human anchor.",
+  "Hidden cuts only if they would not read."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/long-take",
+   "title": "Long Take",
+   "blurb": "Do not let the audience leave the room."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "A continuous oner following [Subject] through connected actions without a visible cut.",
+ "prompt_video_link": "/ai-video-generator?prompt=A+continuous+oner+following+[Subject]+through+connected+actions+without+a+visible+cut.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Birdman* plays backstage panic as one apparent breath, stitches hidden. *1917* connects trench and field into a continuous war path, also stitched.",
+  "*Extraction* runs apartment and vehicle action as a designed single-take sequence. Compare those with *Russian Ark*, a true feature-length take, if the claim is uncut fact rather than ride."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Oner in film?",
+   "a": "A oner is a shot designed to play without visible edits, whether it is a true single take or a stitched sequence whose joins do not read."
+  },
+  {
+   "q": "Oner vs Long Take",
+   "a": "A long take is continuous recorded duration. A oner is the ride: it can be true or stitched, as long as the audience cannot see the cut."
+  },
+  {
+   "q": "When should I use Oner?",
+   "a": "When the scene should feel like one breath through connected spaces and actions, and coverage would leak the charge."
+  },
+  {
+   "q": "How do I prompt Oner for AI image or video?",
+   "a": "Write a continuous oner following [Subject] through connected actions with no visible cut. Name the path. Allow hidden cuts only if they stay invisible."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/long-take",
+   "title": "Long Take"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/026-social-access-tracking-oner-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/one-er-026-social-access-tracking-oner-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/one-er.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/one-er/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/026-social-access-tracking-oner-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/031-genuine-feature-length-continuous-take-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Oner Shot: Definition and Examples",
+  "description": "A oner shot is designed to play as if the scene were one take, with no visible edits. It may be a true single take or a stitched oner whose joins hide in whip",
+  "og_title": "Oner Shot: Definition and Examples"
+ }
+}

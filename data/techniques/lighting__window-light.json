@@ -1,0 +1,121 @@
+{
+ "category": "lighting",
+ "slug": "window-light",
+ "path": "/cinematic-techniques/lighting/window-light",
+ "title": "Window Light",
+ "aliases": [],
+ "definition": "Window light in window light cinematography is illumination shaped to appear as light entering through a window: a large, directional source with falloff into the room. The architecture is the modifier.",
+ "narrative": [
+  "Day interiors without looking lit. A figure sits in the falloff, one side toward glass, the far wall dying.",
+  "Painterly rooms, period houses, and quiet dramas use the window as the only key so the hour is readable. It is the wrong tool at night (unless moonlight through glass is the story), or when you need a hard bulb.",
+  "A window is not automatically bounce ; bounce happens after the light hits a wall. A window can be hard if the sun is direct and small in the frame of the glass."
+ ],
+ "how": [
+  "Use real sky or a large source outside the glass, plus sheers if you want wrap. Direction is the window's side.",
+  "Hardness: overcast or north light is soft; direct sun through dirty glass is harder and may throw a patch. Color is daylight, cooler if north sky, warmer late.",
+  "Let inverse-square and flags create falloff toward the room. Prompt: Window light as the only key on [Subject], large soft directional source, falloff into the room, painterly interior."
+ ],
+ "when": [
+  "Use it for a day interior that should not look studio-lit, a sitting room, a workshop. Do not use a frontal silk that ignores the window's actual wall."
+ ],
+ "vs_text": [
+  "Soft light is the usual quality of north windows. Motivated lighting is the logic that lets you hide a source outside that window.",
+  "Bounce is the wall ricochet after entry. Available light uses the real window without adding.",
+  "Golden hour through a window is a specific color and angle of this source."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a frontal soft key that does not match the window wall, or a hard gobo of blinds when you asked for wrap. The tell is a key from a blank wall.",
+  "Fix it by putting the bright side on the glass and letting the room fall off."
+ ],
+ "prompt_intro": [
+  "Make the window the only key. Use: \"Window light as the only key on [Subject], large soft directional source, falloff into the room, painterly interior.\" Name which wall holds the glass and whether the sky is overcast or late sun."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light",
+   "blurb": "Beauty, memory, or kindness."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/motivated-lighting",
+   "title": "Motivated Lighting",
+   "blurb": "Realism with control. Light like a world, not a studio."
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting",
+   "blurb": "Teachable portrait. Start here, then break it."
+  }
+ ],
+ "prompt_example": "Window light as the only key on [Subject], large soft directional source, falloff into the room, painterly interior.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Window+light+as+the+only+key+on+[Subject],+large+soft+directional+source,+falloff+into+the+room,+painterly+interior.",
+ "in_film_text": [
+  "*Girl with a Pearl Earring* (2003) builds interiors as if Vermeer's window were the key. *The Danish Girl* uses large directional day interiors with falloff.",
+  "The grammar is glass, falloff, and one side, not a painting to clone."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is window light in film?",
+   "a": "Light shaped as if it enters through a window: large, directional, with falloff into the room. The window is the source and the modifier."
+  },
+  {
+   "q": "Window light vs bounce light",
+   "a": "Window light is the entry from glass and sky. Bounce is a ricochet off a surface, which a window may cause once it hits a wall, but bounce is not the window itself."
+  },
+  {
+   "q": "When should I use window light?",
+   "a": "Use it for day interiors that should feel architectural rather than studio-lit. Skip it when the story is a night bulb."
+  },
+  {
+   "q": "How do I prompt window light for AI image or video?",
+   "a": "State window light as the only key, large directional source, falloff into the room. Name the window wall and the sky condition."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/soft-light",
+   "title": "Soft Light"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/motivated-lighting",
+   "title": "Motivated Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/lighting/three-point-lighting",
+   "title": "Three-Point Lighting"
+  }
+ ],
+ "assets": {
+  "video_main": "",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/window-light.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/window-light/hero.jpg",
+  "famous": [],
+  "all_videos": []
+ },
+ "meta": {
+  "title": "Window Light Cinematography: Definition and Examples",
+  "description": "Window light in window light cinematography is illumination shaped to appear as light entering through a window: a large, directional source with falloff into",
+  "og_title": "Window Light Cinematography: Definition and Examples"
+ }
+}

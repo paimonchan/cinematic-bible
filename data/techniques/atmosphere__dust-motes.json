@@ -1,0 +1,127 @@
+{
+ "category": "atmosphere",
+ "slug": "dust-motes",
+ "path": "/cinematic-techniques/atmosphere/dust-motes",
+ "title": "Dust Motes",
+ "aliases": [],
+ "definition": "Dust motes are discrete particles hanging in a shaft of light, slow enough to read as time in still air. They are matter you can almost count; they live in the beam, not as a veil across the whole room.",
+ "narrative": [
+  "A window cuts a wedge through a closed parlor. Specks drift, rise, fall.",
+  "Stillness that is still alive. The room has been shut; time is visible because the air has a population.",
+  "Use it when quiet should not be empty: a church, a bedroom, a barn in late sun. It is the wrong tool when the air is a ribbon from a cigarette ( Smoke ) or a soup that hides the far wall ( Fog ).",
+  "It is the wrong tool when the particles are on fire ( Sparks and Embers ). If the whole room is milky, you filled it.",
+  "Motes need a dark surround and a hard beam."
+ ],
+ "how": [
+  "Create a shaft (window, slats, a cut HMI) and keep off-beam air darker. Introduce fine particles (real dust, atmosphere in small amounts).",
+  "Backlight or sidelight the beam; motes are seen by scatter toward camera. Slow movement: convection, not wind.",
+  "Prompt: dust motes hanging in a shaft of light around [Subject], slow particles, a room that has been closed, time made visible."
+ ],
+ "when": [
+  "Use it for a pause, a prayer, a house that remembers. Do not use it in a gale or a nightclub wash.",
+  "If the camera is racing, motes become streaks or noise. Pair with Slow Motion only if you want to inventory the specks."
+ ],
+ "vs_text": [
+  "Volumetric Light is the shaft; dust motes are the countable inhabitants of that shaft. Smoke is a continuous volume.",
+  "Sparks and Embers are incandescent and short-lived. Atmospheric Haze pales the far plane.",
+  "Motes are slow, discrete, and local to the beam."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Smoke fill or Volumetric Light with no specks. The tell: milky room, no shaft, or sparks.",
+  "The fix: a hard beam, dark off-beam, countable slow particles, backlight."
+ ],
+ "prompt_intro": [
+  "Dust motes hanging in a shaft of light around [Subject], slow particles, a room that has been closed, time made visible. Name the window or slat, the dark surround, and that particles are discrete, not a fog fill.",
+  "For video, slow drift inside the beam only."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light",
+   "blurb": "Air has to be photographed, not just the subject."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain",
+   "blurb": "Make the air visible and the ground reflective."
+  }
+ ],
+ "prompt_example": "Dust motes hanging in a shaft of light around [Subject], slow particles, a room that has been closed, time made visible.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=Dust+motes+hanging+in+a+shaft+of+light+around+[Subject],+slow+particles,+a+room+that+has+been+closed,+time+made+visible.",
+ "in_film_text": [
+  "*The Assassination of Jesse James* by the Coward Robert Ford lets window light populate air so interiors feel timed. *The Tree of Life* hangs specks in domestic and cosmic shafts.",
+  "Use beam plus specks, not a dusty grade on a flatly lit room."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is Dust Motes in film?",
+   "a": "Dust motes are individual particles visible in a shaft of light. They make still air readable as matter and time, without turning the whole room into fog."
+  },
+  {
+   "q": "Dust Motes vs Volumetric Light",
+   "a": "Volumetric light is the visible beam. Dust motes are the specks inside it. You can have a shaft with smooth haze, or a shaft with countable motes; the mote look insists on the specks."
+  },
+  {
+   "q": "When should I use Dust Motes?",
+   "a": "Use them when stillness should still be alive: closed rooms, late sun, churches. Do not fill the entire volume, and do not substitute fire sparks."
+  },
+  {
+   "q": "How do I prompt Dust Motes for AI image or video?",
+   "a": "Put specks in a shaft, not soup in a room. Example: dust motes hanging in a shaft of light around [Subject], slow particles, a room that has been closed. Dark surround, backlight, no fog fill."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/atmosphere",
+   "title": "Atmosphere and Weather"
+  },
+  {
+   "path": "/cinematic-techniques/lighting",
+   "title": "Lighting"
+  },
+  {
+   "path": "/cinematic-techniques/color",
+   "title": "Color and Film Look"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/lighting/volumetric-light",
+   "title": "Volumetric Light"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  },
+  {
+   "path": "/cinematic-techniques/atmosphere/rain",
+   "title": "Rain"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/dust-motes.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/dust-motes/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Dust Motes Cinematography: Definition and Examples",
+  "description": "Dust motes are discrete particles hanging in a shaft of light, slow enough to read as time in still air. They are matter you can almost count; they live in th",
+  "og_title": "Dust Motes Cinematography: Definition and Examples"
+ }
+}

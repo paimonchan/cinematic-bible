@@ -1,0 +1,126 @@
+{
+ "category": "camera-angles",
+ "slug": "profile",
+ "path": "/cinematic-techniques/camera-angles/profile",
+ "title": "Profile",
+ "aliases": [],
+ "definition": "A profile shot places the camera at 90 degrees to the head so one ear, the jaw, and the nose read as architecture, with the look offscreen. It is a true side view, not a three-quarter face and not a stamped coin if the living head still breathes.",
+ "narrative": [
+  "Turn the skull until the far eye disappears. What remains is silhouette, secrecy, and a sightline that refuses us.",
+  "A statue, a cameo, a don who will not grant the lens his other eye: profile withholds. The nose becomes a line against the background; the mouth can hide.",
+  "It is the wrong tool for most talk. Both eyes are how we read a lie.",
+  "If the beat needs charm, pain, or a clear listen, use Three-Quarter Angle . If they look into the lens, you wanted Fourth Wall , not a side."
+ ],
+ "how": [
+  "Orbit until the camera sits on a line perpendicular to the subject's median plane. Keep height at Eye Level unless you are adding rank on purpose.",
+  "Light can graze the profile so the nose and brow separate from the field, or it can swallow the face into silhouette. Leave look-space in the direction of the nose.",
+  "Prompt: true profile, camera at 90 degrees to the head, one ear, nose as architecture, looking offscreen."
+ ],
+ "when": [
+  "Use it for statue, secrecy, or a nose as architecture. Concrete beat: a seated power figure in side view, looking toward an offscreen petitioner, one ear and a cigar.",
+  "Do not use it as default coverage of a two-person argument; you will lose the eyes."
+ ],
+ "vs_text": [
+  "Three-Quarter Angle turns the face about 45 degrees so both eyes stay visible and the cheek recedes. Eye Level is a height, not a facing; a profile is often eye-level and 90 degrees yaw.",
+  "Point of View is the view they see, not the side of their head. Fourth Wall aims the eyes at us, the opposite of an offscreen profile look."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is Three-Quarter Angle : both eyes sneak back in. Tell: far iris visible, cheek still facing us.",
+  "Fix: rotate until the far eye is gone and the nose breaks the cheek line. The other failure is a paper cut-out with no skull volume.",
+  "Ask for a living head, skin, and one ear."
+ ],
+ "prompt_intro": [
+  "Lock the yaw. Quote: True profile of [Subject], camera at 90 degrees to the head, one ear, the nose as architecture, looking offscreen.",
+  "A human face, not a stamped portrait. Add: far eye hidden, horizon level unless you intend a cant, look-space in front of the nose."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/camera-angles/three-quarter",
+   "title": "Three-Quarter Angle",
+   "blurb": "Most flattering narrative portrait."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level",
+   "blurb": "Default honesty. Do not look down or up unless you mean it."
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle",
+   "blurb": "Vulnerability, surveillance, or a map of a room."
+  }
+ ],
+ "prompt_example": "True profile of [Subject], camera at 90 degrees to the head, one ear, the nose as architecture, looking offscreen. A human face, not a stamped portrait.",
+ "prompt_video_link": "",
+ "prompt_image_link": "/ai-image-generator?prompt=True+profile+of+[Subject],+camera+at+90+degrees+to+the+head,+one+ear,+the+nose+as+architecture,+looking+offscreen.+A+human+face,+not+a+stamped+portrait.",
+ "in_film_text": [
+  "*Barry Lyndon* uses painterly side views so court faces sit like plates without becoming cartoons. *The Godfather* often parks Vito in profile at the desk, looking toward petitioners rather than toward us.",
+  "Borrow the 90-degree head, the offscreen look, and a human face, not a cut-out."
+ ],
+ "scenes": [],
+ "faq": [
+  {
+   "q": "What is a profile shot in film?",
+   "a": "A profile places the camera at 90 degrees to the head. You get one ear, the nose in side view, and a look offscreen; the far eye is hidden."
+  },
+  {
+   "q": "Profile vs three-quarter angle",
+   "a": "Profile is a true side: one ear, far eye gone. Three-quarter turns the face about 45 degrees so both eyes remain and the far cheek recedes."
+  },
+  {
+   "q": "When should I use a profile shot?",
+   "a": "Use it for concealment, formality, or a sightline that belongs offscreen. Do not use it when you need both eyes to carry a line."
+  },
+  {
+   "q": "How do I prompt a profile for AI image or video?",
+   "a": "Write: True profile of [Subject], camera at 90 degrees to the head, one ear, nose as architecture, looking offscreen, far eye hidden. Say a human face, not a stamped portrait."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/camera-angles",
+   "title": "Camera Angles"
+  },
+  {
+   "path": "/cinematic-techniques/framing",
+   "title": "Framing and Shot Size"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/composition",
+   "title": "Composition"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/camera-angles/three-quarter",
+   "title": "Three-Quarter Angle"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/eye-level",
+   "title": "Eye Level"
+  },
+  {
+   "path": "/cinematic-techniques/camera-angles/high-angle",
+   "title": "High Angle"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/profile.webp",
+  "strip": "",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/profile/hero.jpg",
+  "famous": [],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/044-high-angle-vulnerability-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Profile Shot: Definition and Examples",
+  "description": "A profile shot places the camera at 90 degrees to the head so one ear, the jaw, and the nose read as architecture, with the look offscreen. It is a true side ",
+  "og_title": "Profile Shot: Definition and Examples"
+ }
+}

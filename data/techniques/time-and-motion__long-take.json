@@ -1,0 +1,173 @@
+{
+ "category": "time-and-motion",
+ "slug": "long-take",
+ "path": "/cinematic-techniques/time-and-motion/long-take",
+ "title": "Long Take",
+ "aliases": [
+  "plan sequence",
+  "extended take",
+  "long-duration shot",
+  "true long take",
+  "simulated long take",
+  "The Atonement beach tableau"
+ ],
+ "definition": "Long take cinematography is an unusually extended shot that preserves continuous performance, space, action, or duration without an overt cut. Blocking and camera share one sentence so the audience cannot leave the room.",
+ "narrative": [
+  "Use it when incompatible facts must coexist in one geography: boredom beside danger, a joke beside a wound, a bomb in a trunk while people chat. The eye scans a functioning world instead of consuming an insert.",
+  "Duration is the tension. A dense crowd is not enough.",
+  "Each zone needs an intelligible action timed to the camera. It is the wrong tool when the scene is a virtuoso ride that may hide joins, or when coverage should isolate a face.",
+  "A oner is designed to play as one take and may be stitched. A long take's claim is continuous time.",
+  "Do not hold a static close-up for two minutes and call the endurance a panorama."
+ ],
+ "how": [
+  "Block foreground, midground, and background on a shared timeline. Give the camera a clear route (Steadicam, crane, handheld, or studio dolly) and vary its attention without losing the human anchor.",
+  "Rehearse contacts, eyelines, and extra business so the take can survive. Prompt: Long take covering [Subject] without a cut, duration as tension, blocking and camera choreographed as one sentence."
+ ],
+ "when": [
+  "Use it when the audience must stay in the room, such as a car that cannot cut away from incoming gunfire. Do not use it to show off a corridor walk with nothing happening in depth."
+ ],
+ "vs_text": [
+  "A long take emphasizes continuous duration. A Oner is designed to play without visible edits and may hide stitches.",
+  "Steadicam is a support, not a duration claim. An Invisible Cut is how some oners cheat.",
+  "A Master Shot covers the action so the scene can be cut. A long take often is the scene."
+ ],
+ "mistakes": [
+  "The usual wrong cousin is a stitched Oner sold as uncut truth, or a crowded wide with no timed business. The tell is a whip into darkness, a crossing truck, or extras who only occupy space.",
+  "Fix: one overt take, distinct actions in depth, a camera route, and a human anchor."
+ ],
+ "prompt_intro": [
+  "Write unbroken duration and what happens in depth. Still: a wide ensemble with a readable route, not proof of a take.",
+  "Video: An unbroken long take following [Subject] through the space with no cut. Name foreground, midground, and background actions on one timeline."
+ ],
+ "cousins": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner",
+   "blurb": "The scene is a ride."
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam",
+   "blurb": "Long connecting moves through architecture. Neither handheld nor dolly."
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion",
+   "blurb": "A second contains a scene."
+  }
+ ],
+ "prompt_example": "Follow a harbor nurse through an improvised waiting area after a storm. In one flowing shot, pass people playing cards, repairing a radio, tending injuries and staring silently at the sea. No disaster spectacle; distinct actions continue independently in depth. Keep the nurse as a loose visual anchor.",
+ "prompt_video_link": "/ai-video-generator?prompt=Follow+a+harbor+nurse+through+an+improvised+waiting+area+after+a+storm.+In+one+flowing+shot,+pass+people+playing+cards,+repairing+a+radio,+tending+injuries+and+staring+silently+at+the+sea.+No+disaster+spectacle;+distinct+actions+continue+independently+in+depth.+Keep+the+nurse+as+a+loose+visual+anchor.",
+ "prompt_image_link": "",
+ "in_film_text": [
+  "*Children of Men* keeps car and birth passages inside continuous danger. *The Player* opens by walking conversations across a studio lot in one moving sentence.",
+  "*Touch of Evil* follows a bomb car while nearby people remain unaware. *Atonement*'s *Dunkirk* beach moves among soldiers, wreckage, and stranded activity.",
+  "*Russian Ark* and *Victoria* extend the wager to feature length."
+ ],
+ "scenes": [
+  {
+   "film": "Atonement",
+   "year": "2007",
+   "note": "The Dunkirk beach passage moves among soldiers, wreckage and stranded activity.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-atonement-2007.jpg"
+  },
+  {
+   "film": "The Player",
+   "year": "1992",
+   "note": "The opening moves between conversations across the studio lot.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/long-take/famous/01-the-player-1992.jpg"
+  },
+  {
+   "film": "Touch of Evil",
+   "year": "1958",
+   "note": "The opening follows a car after a bomb is placed in its trunk, while nearby people remain unaware.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-touch-of-evil-1958.jpg"
+  },
+  {
+   "film": "Russian Ark",
+   "year": "2002",
+   "note": "The journey through the Hermitage is presented as one continuous feature-length take.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-russian-ark-2002.jpg"
+  },
+  {
+   "film": "Victoria",
+   "year": "2015",
+   "note": "The night out and subsequent events unfold in a continuous feature-length take.",
+   "image": "https://asset.melies.co/cinematic-techniques/still/long-take/famous/01-victoria-2015.jpg"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Long Take in film?",
+   "a": "A long take is an unusually extended shot that keeps performance, space, and duration continuous without an overt cut."
+  },
+  {
+   "q": "Long Take vs Oner",
+   "a": "A long take claims continuous recorded time. A oner is designed to play as one take and may include invisible stitches as long as the joins do not read."
+  },
+  {
+   "q": "When should I use Long Take?",
+   "a": "When leaving the room would leak tension, and the world in depth must keep working around the people we follow."
+  },
+  {
+   "q": "How do I prompt Long Take for AI image or video?",
+   "a": "Write an unbroken take with no cut, a camera route, and separate actions in foreground, midground, and background. Name the human anchor."
+  }
+ ],
+ "see_also": [
+  {
+   "path": "/cinematic-techniques/time-and-motion",
+   "title": "Time and Motion"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement",
+   "title": "Camera Movement"
+  },
+  {
+   "path": "/cinematic-techniques/editing",
+   "title": "Editing and Transitions"
+  },
+  {
+   "path": "/cinematic-techniques/effects",
+   "title": "In-Camera and Optical Effects"
+  }
+ ],
+ "related": [
+  {
+   "path": "/cinematic-techniques/time-and-motion/one-er",
+   "title": "Oner"
+  },
+  {
+   "path": "/cinematic-techniques/camera-movement/steadicam",
+   "title": "Steadicam"
+  },
+  {
+   "path": "/cinematic-techniques/time-and-motion/slow-motion",
+   "title": "Slow Motion"
+  }
+ ],
+ "assets": {
+  "video_main": "https://asset.melies.co/cinematic-techniques/mini/031-genuine-feature-length-continuous-take-mini.mp4",
+  "thumb": "https://asset.melies.co/cinematic-techniques/thumb/long-take-031-genuine-feature-length-continuous-take-mini.webp",
+  "strip": "https://asset.melies.co/cinematic-techniques/strips/long-take.jpg",
+  "hero": "https://asset.melies.co/cinematic-techniques/still/long-take/hero.jpg",
+  "famous": [
+   "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-atonement-2007.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/long-take/famous/01-the-player-1992.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-touch-of-evil-1958.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/long-take/famous/00-russian-ark-2002.jpg",
+   "https://asset.melies.co/cinematic-techniques/still/long-take/famous/01-victoria-2015.jpg"
+  ],
+  "all_videos": [
+   "https://asset.melies.co/cinematic-techniques/mini/026-social-access-tracking-oner-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/031-genuine-feature-length-continuous-take-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/077-slow-motion-mini.mp4",
+   "https://asset.melies.co/cinematic-techniques/mini/steadicam-mini.mp4"
+  ]
+ },
+ "meta": {
+  "title": "Long Take Cinematography: Definition and Examples",
+  "description": "Long take cinematography is an unusually extended shot that preserves continuous performance, space, action, or duration without an overt cut. Blocking and ca",
+  "og_title": "Long Take Cinematography: Definition and Examples"
+ }
+}
