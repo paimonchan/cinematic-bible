@@ -38,7 +38,11 @@ def sitemap_urls():
 
 
 def slug_of(path):
-    return path.rstrip("/").split("/cinematic-techniques/")[1].replace("/", "__") if path.rstrip("/") != "/cinematic-techniques" else "__index"
+    """URL path → snapshot filename. The section root is stored as index.html, which parse.py
+    treats as a (list-less) category page and filters out."""
+    if path.rstrip("/") == "/cinematic-techniques":
+        return "index"
+    return path.rstrip("/").split("/cinematic-techniques/")[1].replace("/", "__")
 
 
 def get_one(path):
