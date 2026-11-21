@@ -174,7 +174,8 @@ def main():
     os.makedirs(os.path.join(OUT, "techniques"), exist_ok=True)
     files = sorted(os.listdir(SRC))
     techs = [parse_technique(f) for f in files if "__" in f]
-    cats = [parse_category(f) for f in files if "__" not in f]
+    # index.html is the section landing page (its 424 tiles duplicate the catalog), not a category
+    cats = [parse_category(f) for f in files if "__" not in f and f != "index.html"]
 
     for t in techs:
         json.dump(t, open(os.path.join(OUT, "techniques", f"{t['category']}__{t['slug']}.json"), "w"),
