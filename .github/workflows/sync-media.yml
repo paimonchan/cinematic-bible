@@ -1,0 +1,59 @@
+name: sync-media
+
+# Mirror the source CDN's media into our own R2 bucket. GitHub stores nothing: assets are
+# streamed straight from asset.melies.co to R2 inside the runner, so no third-party media ever
+# lands in this repository or in Actions artifacts.
+#
+# Required repository secrets:
+#   CLOUDFLARE_API_TOKEN   (R2 write on the target bucket)
+#   CLOUDFLARE_ACCOUNT_ID
+# Optional:
+#   R2_BUCKET              (default: cinematic-bible-media)
+#
+# Read LEGAL.md first. Default scope deliberately excludes the third-party film stills and the
+# oversized hero images: thumb + strip + video are the source's own production assets (~60 MB).
+
+on:
+  workflow_dispatch:
+    inputs:
+      kinds:
+        description: "thumb,strip,video,hero,famous_still or all"
+        default: "thumb,strip,video"
+        required: true
+      force:
+        description: "re-upload objects that already exist"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 3 1 * *"   # monthly, keeps the mirror in step with the source
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync media to R2
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET || 'cinematic-bible-media' }}
+        run: |
+          python3 tools/sync_media.py \
+            --kinds "${{ github.event.inputs.kinds || 'thumb,strip,video' }}" \
+            ${{ github.event.inputs.force == 'true' && '--force' || '' }} \
+            --workers 12
+
+      - name: Verify a sample object is publicly readable
+        env:
+          BASE: https://pub-01b2ef222a2b4c16bc5e16661c82b828.r2.dev
+        run: |
+          for f in thumb/paper.webp mini/push-in-mini.mp4; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/$f" || true)
+            echo "$f -> $code"
+            [ "$code" = "200" ] || { echo "::warning::$f not served ($code)"; }
+          done

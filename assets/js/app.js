@@ -8,8 +8,9 @@
    'none'   → no media, typographic placeholders only
    ------------------------------------------------------------------------- */
 window.CB_CONFIG = {
-  assetMode: 'remote',
-  remoteBase: 'https://asset.melies.co/cinematic-techniques/',
+  assetMode: 'mirror',                                                 // 'mirror' | 'remote' | 'local' | 'none'
+  remoteBase: 'https://asset.melies.co/cinematic-techniques/',          // source CDN (= fallback)
+  mirrorBase: 'https://pub-01b2ef222a2b4c16bc5e16661c82b828.r2.dev/',  // our own mirror of that CDN
   localBase: './assets/media/'
 };
 
@@ -23,9 +24,24 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<':
 /** Media URL resolver — single switch for asset strategy. */
 function media(url) {
   if (!url) return '';
-  if (CFG.assetMode === 'remote') return url.startsWith(REMOTE_ORIGIN) ? url : url;
   if (CFG.assetMode === 'none') return '';
-  return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
+  if (CFG.assetMode === 'local') return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
+  if (CFG.assetMode === 'mirror') return CFG.mirrorBase + url.replace(REMOTE_ORIGIN, '');
+  return url;                       // 'remote' — hot-link the source CDN
+}
+
+/** When mirroring, every element carries the source URL so a failed mirror request degrades
+    gracefully instead of leaving a hole in the page. See the capture-phase error listener. */
+function fallbackOf(url) {
+  return (CFG.assetMode === 'mirror' && url) ? url : '';
+}
+
+/** src + data-fallback pair, pre-escaped for template literals. The fallback must be derived
+    from the ORIGINAL url (the source CDN), never from the already-rewritten mirror url. */
+function mediaAttrs(url) {
+  const primary = media(url);
+  const fb = fallbackOf(url);
+  return `src="${esc(primary)}"${fb && fb !== primary ? ` data-fallback="${esc(fb)}"` : ''}`;
 }
 
 /** Inline copy → html. Supports [label](/cinematic-techniques/cat/slug) and *Film*. */
@@ -127,8 +143,8 @@ function tile(item, { badge = '', plain = false } = {}) {
   }
   return `<a class="tile" href="#/t/${item.category}/${item.slug}" data-preview>
     <span class="tile__media">
-      <img src="${esc(thumb)}" alt="${esc(item.title)}" loading="lazy" decoding="async">
-      ${video ? `<video src="${esc(video)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}
+      <img ${mediaAttrs(item.thumb)} alt="${esc(item.title)}" loading="lazy" decoding="async">
+      ${video ? `<video ${mediaAttrs(item.video)} muted loop playsinline preload="none" data-preview-video></video>` : ''}
     </span>
     <span class="tile__scrim"></span>
     ${badge ? `<span class="tile__badge">${esc(badge)}</span>` : ''}
@@ -244,7 +260,7 @@ async function viewTechnique(category, slug) {
           const th = item ? media(item.thumb) : '';
           const vd = item ? media(item.video) : '';
           return `<li><a class="cousin" href="#/t/${key}" data-preview>
-            <span class="cousin__media">${th ? `<img src="${esc(th)}" alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video src="${esc(vd)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
+            <span class="cousin__media">${th ? `<img ${mediaAttrs(item.thumb)} alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video ${mediaAttrs(item.video)} muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
             <span class="cousin__copy"><strong>${esc(c.title)}</strong><span>${esc(c.blurb)}</span></span>
           </a></li>`;
         }).join('')}
@@ -259,7 +275,7 @@ async function viewTechnique(category, slug) {
         ${t.scenes.map(s => {
           const img = media(s.image);
           return `<li class="scene">
-            <span class="scene__img">${img ? `<img src="${esc(img)}" alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
+            <span class="scene__img">${img ? `<img ${mediaAttrs(s.image)} alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
             <span class="scene__copy">
               <span class="scene__film">${esc(s.film)} <span>${esc(s.year)}</span></span>
               <span class="scene__note">${esc(s.note)}</span>
@@ -306,7 +322,7 @@ async function viewTechnique(category, slug) {
           ${t.aliases.length ? `<div class="sheet__also">${t.aliases.map(a => `<span class="chip chip--alias">${esc(a)}</span>`).join('')}</div>` : ''}
           <p class="sheet__lede" id="definition">${inline(t.definition)}</p>
         </header>
-        ${strip ? `<figure class="strip"><img src="${esc(strip)}" alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
+        ${strip ? `<figure class="strip"><img ${mediaAttrs(t.assets.strip)} alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
         <div class="copy-col">
           ${secHtml}
           ${cousins}
@@ -325,8 +341,8 @@ async function viewTechnique(category, slug) {
         <div class="card">
           <div class="shot">
             <div class="shot__frame" id="shot-frame">
-              ${video ? `<video src="${esc(video)}" muted loop playsinline autoplay preload="metadata"></video>` : `<img src="${esc(media(t.assets.thumb))}" alt="${esc(t.title)}">`}
-              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-caption="${esc(t.title)}">Expand ⤢</button>
+              ${video ? `<video ${mediaAttrs(t.assets.video_main)} muted loop playsinline autoplay preload="metadata"></video>` : `<img ${mediaAttrs(t.assets.thumb)} alt="${esc(t.title)}">`}
+              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-lightbox-fallback="${esc(t.assets.video_main || t.assets.thumb)}" data-caption="${esc(t.title)}">Expand ⤢</button>
             </div>
             <div class="shot__meta">
               <span>${video ? 'Motion demo' : 'Still'}</span><span class="spacer"></span>
@@ -396,13 +412,14 @@ function bindPreviewHover(root = document) {
   });
 }
 
-function openLightbox(src, caption) {
+function openLightbox(src, caption, original) {
   const lb = $('#lightbox');
   const stage = $('#lightbox-stage');
   const isVideo = /\.mp4(\?|$)/.test(src);
+  const fb = original && original !== src ? ` data-fallback="${esc(original)}"` : '';
   stage.innerHTML = isVideo
-    ? `<video src="${esc(src)}" autoplay controls loop playsinline></video>`
-    : `<img src="${esc(src)}" alt="${esc(caption || '')}">`;
+    ? `<video src="${esc(src)}"${fb} autoplay controls loop playsinline></video>`
+    : `<img src="${esc(src)}" alt="${esc(caption || '')}"${fb}>`;
   lb.classList.add('is-open');
   document.body.classList.add('is-locked');
   $('#lightbox-cap').textContent = caption || '';
@@ -515,7 +532,7 @@ async function boot() {
     }
     if (e.target.closest('[data-lightbox]')) {
       const el = e.target.closest('[data-lightbox]');
-      return openLightbox(el.dataset.lightbox, el.dataset.caption);
+      return openLightbox(el.dataset.lightbox, el.dataset.caption, el.dataset.lightboxFallback);
     }
     if (e.target.closest('.lightbox__close') || e.target.id === 'lightbox') return closeLightbox();
     const jump = e.target.closest('[data-jump]');
@@ -579,6 +596,17 @@ async function boot() {
       if (bm) { const on = isBookmarked(t.path); bm.classList.toggle('is-on', on); bm.textContent = on ? '★ Saved' : '☆ Bookmark'; }
     }
   });
+
+  /* media fallback: if a mirrored asset 404s/403s, swap in the source CDN URL once.
+     'error' does not bubble, so this must listen in the capture phase. */
+  document.addEventListener('error', e => {
+    const el = e.target;
+    if (!el || !el.dataset || !el.dataset.fallback) return;
+    const fb = el.dataset.fallback;
+    el.removeAttribute('data-fallback');
+    if (el.tagName === 'VIDEO') { el.src = fb; el.load(); el.play?.().catch(() => {}); }
+    else el.src = fb;
+  }, true);
 
   /* sticky topbar border + active TOC */
   const obs = new IntersectionObserver(es => {

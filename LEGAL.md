@@ -84,6 +84,23 @@ To take down: delete the deployment, or switch `assetMode` to `'none'`.
 
 ---
 
+## 4b. Mirroring the media ourselves (what was checked)
+
+The viewer can serve media from a bucket we control instead of hot-linking. Facts verified
+2026-11-21/12-04:
+
+| | |
+|---|---|
+| **Cloudflare R2** | Free tier: 10 GB-month storage, 1M Class A + 10M Class B ops/month, **egress free**. No card required. Public access can be enabled (verified: bucket created, `PUT` object, public `r2.dev` URL returns 200). |
+| **R2 `r2.dev` caveat** | Cloudflare's docs call the managed `r2.dev` subdomain *"intended for non-production traffic"* — no WAF, cache or bot management. Use a custom domain for anything real. |
+| **Cloudflare own terms** | SSA §2.7 forbids storing *"content that infringe[s] on any person's intellectual property rights"*, and §2.5.4 makes you warrant the same. Termination clause: they may *"Suspend"* or *"terminate your user account upon receiving any number of DMCA notifications"*. **Blast radius: this CF account also holds `paimonku-prod` / `paimonku-local`.** (`paimonchan.com` is NOT on Cloudflare DNS — it is on jagoanweb/beonintermedia nameservers — so the domain is unaffected.) |
+| **Backblaze B2** | 10 GB free with **no card**, but a **public** bucket requires email verification *and* payment history or a one-time fee — Backblaze's own UI: *"To create this public bucket, a one-time fee or a payment history is required."* Private bucket + a proxy Worker is the card-free route. |
+| **GitHub** | Storing or proxying the media here hits the same account that hosts every other repo, so the mirror is deliberately kept in the bucket and **not** in this repository. Actions only streams bytes through the runner. |
+
+Default mirror scope is **`thumb,strip,video` (~60 MB)** — the source's own production assets — and
+deliberately **excludes** the 424 hero images and the 166 "In film" stills (those are frames from
+third-party films, i.e. the highest-risk and largest part of the 235 MB inventory).
+
 ## 5. Provenance
 
 Captured 2026-11-21 by `tools/fetch.py` (440 pages) and parsed by `tools/parse.py`.
