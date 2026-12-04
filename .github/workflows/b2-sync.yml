@@ -1,0 +1,43 @@
+name: b2-sync
+
+# Copies the source CDN's media into our private B2 bucket. GitHub stores nothing: the bytes are
+# streamed from the source straight into Backblaze inside the runner, so no media lands in this
+# repository or in Actions artifacts.
+#
+# Default scope is thumb + strip + video (~60 MB): the source's own production assets. The 424
+# hero images and the 166 "In film" stills (frames from third-party films) are deliberately left
+# out; see LEGAL.md. Reads work either way, because unmirrored assets fall back to the source CDN.
+#
+# Secrets: B2_KEY_ID, B2_APPLICATION_KEY (needs listBuckets + writeFiles), optional B2_BUCKET.
+
+on:
+  workflow_dispatch:
+    inputs:
+      kinds:
+        description: "thumb,strip,video,hero,famous_still or all"
+        default: "thumb,strip,video"
+  schedule:
+    - cron: "41 3 1 * *"   # monthly
+
+permissions:
+  contents: read
+
+concurrency:
+  group: b2-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mirror media into the private bucket
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+          B2_BUCKET: ${{ secrets.B2_BUCKET || 'cinematic-bible' }}
+        run: |
+          python3 tools/b2_sync.py --kinds "${{ github.event.inputs.kinds || 'thumb,strip,video' }}" --workers 8
+          python3 tools/b2_sync.py --list

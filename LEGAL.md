@@ -84,25 +84,22 @@ To take down: delete the deployment, or switch `assetMode` to `'none'`.
 
 ---
 
-## 4b. Mirroring the media ourselves (what was checked)## 4b. Serving the media from our own storage: evaluated, not used
+## 4b. Mirroring the media ourselves (what was checked)## 4b. Serving the media from our own private bucket
 
-Everything below was checked hands-on (2026-11-21 / 12-04) while weighing whether to stop
-hot-linking. The route was built, tested end to end, then **rolled back**: no copy of any of this
-media is hosted anywhere except the source CDN. The findings are kept because they settle the
-question if it ever comes up again.
+The viewer serves media from a **private** Backblaze B2 bucket (`cinematic-bible`) through a
+download authorization token that GitHub Actions re-mints every 3 days. Findings from building and
+testing this (2026-11-21 / 12-04), kept here because they are the reason for every choice made:
 
 | | |
 |---|---|
-| **Cloudflare R2** | Free tier: 10 GB-month storage, 1M Class A + 10M Class B ops/month, **egress free**, no card. Public access works out of the box (bucket + object + public URL verified; 75/75 sampled objects byte-identical to the source). |
-| **R2 `r2.dev` caveat** | Cloudflare's docs call the managed `r2.dev` subdomain *"intended for non-production traffic"*: no WAF, no cache, no bot management, and it throttles bursts (transient 403s showed up during testing). A custom domain is required for anything real. |
-| **Cloudflare's own terms** | SSA §2.7 forbids storing *"content that infringe[s] on any person's intellectual property rights"*, §2.5.4 makes you warrant the same, and they may *"terminate your user account upon receiving any number of DMCA notifications"*. **Blast radius: that account also holds `paimonku-prod` / `paimonku-local`.** (`paimonchan.com` is not on Cloudflare DNS: it sits on jagoanweb/beonintermedia nameservers, so the domain is unaffected.) |
-| **Backblaze B2** | 10 GB free with **no card**, but a **public** bucket needs email verification *and* payment history or a one-time fee: *"To create this public bucket, a one-time fee or a payment history is required."* |
-| **B2 private + rotating URLs** | Card-free on paper: private bucket (`b2_get_download_authorization`) with URLs refreshed by cron. Two hard limits make it fragile here: tokens last at most **7 days** (604800 s), and GitHub **disables scheduled workflows after 60 days of repo inactivity**. On top of that, free egress is only **3x stored bytes/month** (~178 MB for a 60 MB mirror) and the overage needs a payment method. |
-| **GitHub** | Storing or proxying the media here would hit the same account that hosts every other repo, so media is deliberately kept out of this repository entirely. |
-
-If it is ever revisited, the scope worth mirroring is **`thumb,strip,video` (~60 MB)**: the source's
-own production assets, and deliberately **not** the 424 hero images or the 166 "In film" stills
-(frames from third-party films, i.e. the highest-risk and largest part of the 235 MB inventory).
+| **Bucket is private** | Nothing in it is reachable without a token: a request without one gets HTTP 401. A public bucket was not an option: Backblaze's own dialog says *"To create this public bucket, a one-time fee or a payment history is required."* |
+| **Token scope** | `b2_get_download_authorization` grants **downloads only** (it cannot list, upload or delete), lives at most **7 days** (604800 s), and is minted with the `shareFiles` capability. Ours is refreshed every 3 days. |
+| **The token is public** | This repository is public, so `data/b2-token.json` is readable by anyone: in effect a read-only window over the bucket, rotated every few days. Accepted knowingly; it cannot exfiltrate anything beyond the media itself, and it cannot write. |
+| **Egress budget** | Backblaze's free allowance is **3x the bytes stored per month** (~178 MB for a 60 MB mirror), then $0.01/GB, which needs a payment method. Flipping `assetMode` to `'remote'` turns the bucket off in one line. |
+| **Key hygiene** | A B2 key holding `writeKeys` can mint a key with capabilities it does not itself have (verified: a key limited to `writeKeys`+`readFiles` produced a key with `deleteBuckets`+`writeFiles`). `writeKeys` is therefore equivalent to a master key. Use bucket-scoped keys for routine work. |
+| **What is mirrored** | `thumb,strip,video` (~60 MB): the source's own production assets. Deliberately **not** the 424 hero images or the 166 "In film" stills (frames from third-party films: the highest-risk and largest part of the 235 MB inventory). Unmirrored assets fall back to the source CDN. |
+| **Cloudflare R2** | Also evaluated: unlimited free egress and no card, but the account is shared with `paimonku-prod`/`paimonku-local`, and Cloudflare's SSA lets them *"terminate your user account upon receiving any number of DMCA notifications"*. Rejected to keep this content off an account that holds live projects. |
+| **GitHub** | No media is stored or proxied here. Actions only streams bytes from the source CDN into Backblaze inside the runner. |
 
 ## 5. Provenance
 

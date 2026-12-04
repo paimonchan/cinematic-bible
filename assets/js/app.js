@@ -3,12 +3,18 @@
    ========================================================================== */
 
 /* ---- config: how media is served -----------------------------------------
-   'remote' → hotlink the original CDN (default; nothing is stored in this repo)
+   'b2'     → our own PRIVATE Backblaze bucket, read through a download authorization
+              token in ./data/b2-token.json (regenerated every few days by Actions)
+   'remote' → hotlink the original CDN (fallback; nothing is stored in this repo)
    'local'  → use ./assets/media/<same path>  (for a private/offline copy)
    'none'   → no media, typographic placeholders only
+
+   In 'b2' mode every media element also carries the source CDN URL as data-fallback, so an
+   expired or missing token degrades to the original CDN instead of breaking the page.
    ------------------------------------------------------------------------- */
 window.CB_CONFIG = {
-  assetMode: 'remote',
+  assetMode: 'b2',
+  tokenUrl: './data/b2-token.json',
   remoteBase: 'https://asset.melies.co/cinematic-techniques/',
   localBase: './assets/media/'
 };
@@ -23,9 +29,27 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<':
 /** Media URL resolver: single switch for asset strategy. */
 function media(url) {
   if (!url) return '';
-  if (CFG.assetMode === 'remote') return url.startsWith(REMOTE_ORIGIN) ? url : url;
   if (CFG.assetMode === 'none') return '';
-  return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
+  if (CFG.assetMode === 'local') return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
+  const b2 = CFG._b2;
+  if (CFG.assetMode === 'b2' && b2) {
+    const key = url.replace(REMOTE_ORIGIN, '');
+    return `${b2.downloadUrl}/file/${b2.bucket}/${key}?Authorization=${encodeURIComponent(b2.token)}`;
+  }
+  return url;                                  // 'remote', or 'b2' without a usable token
+}
+
+/** The source CDN URL for an asset, used as the one-shot fallback when the mirror fails. */
+function fallbackOf(url) {
+  if (!url) return '';
+  return (CFG.assetMode === 'b2' && CFG._b2) ? url : '';
+}
+
+/** src plus its fallback, pre-escaped for template literals. */
+function mediaAttrs(url) {
+  const primary = media(url);
+  const fb = fallbackOf(url);
+  return `src="${esc(primary)}"${fb && fb !== primary ? ` data-fallback="${esc(fb)}"` : ''}`;
 }
 
 /** Inline copy → html. Supports [label](/cinematic-techniques/cat/slug) and *Film*. */
@@ -127,8 +151,8 @@ function tile(item, { badge = '', plain = false } = {}) {
   }
   return `<a class="tile" href="#/t/${item.category}/${item.slug}" data-preview>
     <span class="tile__media">
-      <img src="${esc(thumb)}" alt="${esc(item.title)}" loading="lazy" decoding="async">
-      ${video ? `<video src="${esc(video)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}
+      <img ${mediaAttrs(item.thumb)} alt="${esc(item.title)}" loading="lazy" decoding="async">
+      ${video ? `<video ${mediaAttrs(item.video)} muted loop playsinline preload="none" data-preview-video></video>` : ''}
     </span>
     <span class="tile__scrim"></span>
     ${badge ? `<span class="tile__badge">${esc(badge)}</span>` : ''}
@@ -241,10 +265,12 @@ async function viewTechnique(category, slug) {
           const parts = c.path.split('/').filter(Boolean);
           const key = `${parts[1]}/${parts[2]}`;
           const item = state.byPath.get(key);
-          const th = item ? media(item.thumb) : '';
-          const vd = item ? media(item.video) : '';
+          const thOrig = item ? item.thumb : '';
+          const vdOrig = item ? item.video : '';
+          const th = thOrig ? media(thOrig) : '';
+          const vd = vdOrig ? media(vdOrig) : '';
           return `<li><a class="cousin" href="#/t/${key}" data-preview>
-            <span class="cousin__media">${th ? `<img src="${esc(th)}" alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video src="${esc(vd)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
+            <span class="cousin__media">${th ? `<img ${mediaAttrs(thOrig)} alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video ${mediaAttrs(vdOrig)} muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
             <span class="cousin__copy"><strong>${esc(c.title)}</strong><span>${esc(c.blurb)}</span></span>
           </a></li>`;
         }).join('')}
@@ -259,7 +285,7 @@ async function viewTechnique(category, slug) {
         ${t.scenes.map(s => {
           const img = media(s.image);
           return `<li class="scene">
-            <span class="scene__img">${img ? `<img src="${esc(img)}" alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
+            <span class="scene__img">${img ? `<img ${mediaAttrs(s.image)} alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
             <span class="scene__copy">
               <span class="scene__film">${esc(s.film)} <span>${esc(s.year)}</span></span>
               <span class="scene__note">${esc(s.note)}</span>
@@ -306,7 +332,7 @@ async function viewTechnique(category, slug) {
           ${t.aliases.length ? `<div class="sheet__also">${t.aliases.map(a => `<span class="chip chip--alias">${esc(a)}</span>`).join('')}</div>` : ''}
           <p class="sheet__lede" id="definition">${inline(t.definition)}</p>
         </header>
-        ${strip ? `<figure class="strip"><img src="${esc(strip)}" alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
+        ${strip ? `<figure class="strip"><img ${mediaAttrs(t.assets.strip)} alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
         <div class="copy-col">
           ${secHtml}
           ${cousins}
@@ -325,8 +351,8 @@ async function viewTechnique(category, slug) {
         <div class="card">
           <div class="shot">
             <div class="shot__frame" id="shot-frame">
-              ${video ? `<video src="${esc(video)}" muted loop playsinline autoplay preload="metadata"></video>` : `<img src="${esc(media(t.assets.thumb))}" alt="${esc(t.title)}">`}
-              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-caption="${esc(t.title)}">Expand ⤢</button>
+              ${video ? `<video ${mediaAttrs(t.assets.video_main)} muted loop playsinline autoplay preload="metadata"></video>` : `<img ${mediaAttrs(t.assets.thumb)} alt="${esc(t.title)}">`}
+              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-lightbox-fallback="${esc(t.assets.video_main || t.assets.thumb)}" data-caption="${esc(t.title)}">Expand ⤢</button>
             </div>
             <div class="shot__meta">
               <span>${video ? 'Motion demo' : 'Still'}</span><span class="spacer"></span>
@@ -396,13 +422,14 @@ function bindPreviewHover(root = document) {
   });
 }
 
-function openLightbox(src, caption) {
+function openLightbox(src, caption, original) {
   const lb = $('#lightbox');
   const stage = $('#lightbox-stage');
   const isVideo = /\.mp4(\?|$)/.test(src);
+  const fb = original && media(original) !== src ? ` data-fallback="${esc(media(original))}"` : '';
   stage.innerHTML = isVideo
-    ? `<video src="${esc(src)}" autoplay controls loop playsinline></video>`
-    : `<img src="${esc(src)}" alt="${esc(caption || '')}">`;
+    ? `<video src="${esc(src)}"${fb} autoplay controls loop playsinline></video>`
+    : `<img src="${esc(src)}" alt="${esc(caption || '')}"${fb}>`;
   lb.classList.add('is-open');
   document.body.classList.add('is-locked');
   $('#lightbox-cap').textContent = caption || '';
@@ -493,6 +520,7 @@ function afterRender() {
 /* ---------------- boot ---------------- */
 
 async function boot() {
+  await loadB2Token();
   await loadData();
   renderSidebar('');
 
@@ -515,7 +543,7 @@ async function boot() {
     }
     if (e.target.closest('[data-lightbox]')) {
       const el = e.target.closest('[data-lightbox]');
-      return openLightbox(el.dataset.lightbox, el.dataset.caption);
+      return openLightbox(el.dataset.lightbox, el.dataset.caption, el.dataset.lightboxFallback);
     }
     if (e.target.closest('.lightbox__close') || e.target.id === 'lightbox') return closeLightbox();
     const jump = e.target.closest('[data-jump]');
@@ -597,7 +625,38 @@ async function boot() {
     if (bar) bar.classList.toggle('is-stuck', window.scrollY > 8);
   }, { passive: true });
 
+  /* one-shot fallback: a private bucket needs a live token, so any failing asset (expired
+     token, missing object, throttling) silently switches that element to the source CDN.
+     'error' does not bubble, hence the capture phase. */
+  document.addEventListener('error', e => {
+    const el = e.target;
+    if (!el || !el.dataset || !el.dataset.fallback) return;
+    const fb = el.dataset.fallback;
+    el.removeAttribute('data-fallback');
+    if (el.tagName === 'VIDEO') { el.src = fb; el.load(); el.play?.().catch(() => {}); }
+    else el.src = fb;
+  }, true);
+
   document.body.style.visibility = 'visible';
+}
+
+/** Load the signed-download token for 'b2' mode. Any failure (missing file, expired, bad JSON)
+    drops the whole viewer back to hot-linking the source CDN rather than showing broken media. */
+async function loadB2Token() {
+  if (CFG.assetMode !== 'b2') return;
+  try {
+    const res = await fetch(`${CFG.tokenUrl}?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`b2 token: HTTP ${res.status}`);
+    const t = await res.json();
+    if (!t.token || !t.bucket || !t.downloadUrl) throw new Error('b2 token: incomplete');
+    if (t.expiresAt && Date.now() > t.expiresAt) throw new Error('b2 token: expired');
+    CFG._b2 = t;
+    const days = t.expiresAt ? (t.expiresAt - Date.now()) / 86400000 : null;
+    if (days !== null && days < 2) console.warn(`b2 token expires in ${days.toFixed(1)} days`);
+  } catch (err) {
+    console.warn(`${err.message} → falling back to ${CFG.remoteBase}`);
+    CFG.assetMode = 'remote';
+  }
 }
 
 boot().catch(err => {

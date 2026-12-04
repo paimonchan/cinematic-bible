@@ -1,0 +1,74 @@
+name: b2-signed-urls
+
+# The media bucket is PRIVATE, so the site reads it through a B2 download authorization token.
+# Backblaze caps that token at 7 days, so this workflow mints a fresh one, verifies it against a
+# real object, and commits data/b2-token.json. Pages picks the commit up and the site keeps
+# working with zero manual steps.
+#
+# Trade-off to be explicit about: this repository is public, so data/b2-token.json is public too.
+# The token is download-only (it cannot list, upload or delete) and it expires within 7 days, so
+# the effect is "a public read-only window over the bucket, rotated every few days".
+#
+# A commit every run also counts as repository activity, which is what stops GitHub from
+# disabling this schedule after 60 quiet days.
+#
+# Secrets: B2_KEY_ID, B2_APPLICATION_KEY (key needs shareFiles + listBuckets), optional B2_BUCKET.
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "token lifetime in days (Backblaze max 7)"
+        default: "7"
+  schedule:
+    - cron: "23 4 */3 * *"   # every 3 days, comfortably inside the 7-day limit
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b2-signed-urls
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mint a download authorization token
+        env:
+          B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+          B2_BUCKET: ${{ secrets.B2_BUCKET || 'cinematic-bible' }}
+        run: python3 tools/b2_sign.py --days "${{ github.event.inputs.days || 7 }}"
+
+      - name: Verify a real object is readable with the new token
+        run: |
+          python3 - <<'PY'
+          import json, sys, urllib.request, urllib.error
+          t = json.load(open("data/b2-token.json"))
+          for key in ("mini/01-slow-zoom-in-v2-mini.mp4", "thumb/paper.webp"):
+              url = f"{t['downloadUrl']}/file/{t['bucket']}/{key}?Authorization={t['token']}"
+              req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(f"  {key} -> {r.status} ({r.headers.get('content-length')} bytes)")
+              except urllib.error.HTTPError as e:
+                  if e.code in (401, 403):
+                      sys.exit(f"::error::{key} not authorized with the new token (HTTP {e.code})")
+                  print(f"::warning::{key} -> HTTP {e.code} (object missing, token itself is accepted)")
+          PY
+
+      - name: Commit the refreshed token
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/b2-token.json
+          if git diff --cached --quiet; then
+            echo "token unchanged; nothing to commit"
+          else
+            git commit -m "chore(b2): refresh signed-download token [skip ci]"
+            git push
+          fi

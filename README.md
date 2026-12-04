@@ -28,6 +28,8 @@ data/audit/asset-inventory.json   provenance: every media URL, its size and wher
 tools/fetch.py              polite crawler → tools/html/  (raw snapshots, gitignored)
 tools/parse.py              snapshot → data/*.json  (deterministic re-parse)
 tools/size_assets.py        HEAD every asset URL → data/audit/asset-inventory.json
+tools/b2_sync.py            source CDN → private B2 bucket (resumable, stdlib only)
+tools/b2_sign.py            mint a 7-day download token → data/b2-token.json
 serve.sh                    local preview server
 ```
 
@@ -71,23 +73,64 @@ Bookmarks live in `localStorage`: per browser, no account, no backend.
 
 ---
 
-## Media: three modes
+## Media: four modes, served from a private bucket by default
 
 Media is resolved through a single switch in `assets/js/app.js`:
 
 ```js
 window.CB_CONFIG = {
-  assetMode: 'remote',                                            // 'remote' | 'local' | 'none'
-  remoteBase: 'https://asset.melies.co/cinematic-techniques/',    // hot-link (default)
-  localBase: './assets/media/'                                    // your own copy
+  assetMode: 'b2',                                            // 'b2' | 'remote' | 'local' | 'none'
+  tokenUrl: './data/b2-token.json',                           // signed-download token
+  remoteBase: 'https://asset.melies.co/cinematic-techniques/', // fallback CDN
+  localBase: './assets/media/'
 };
 ```
 
-- **`remote`** (default): media is hot-linked from the source CDN. Nothing is stored in this repo.
+- **`b2`** (default): media is served from our own **private** Backblaze B2 bucket through a
+  download authorization token. Every `<img>`/`<video>` also carries the source CDN URL in
+  `data-fallback`, and a capture-phase `error` listener swaps to it once, so an expired token, a
+  missing object or a throttled request degrades quietly instead of leaving holes in the page.
+  A missing, malformed or expired token drops the whole viewer back to `remote`.
+- **`remote`**: hot-link the source CDN; nothing is served from our storage.
 - **`local`**: expects files under `assets/media/<same path>` (e.g.
   `assets/media/thumb/slow-zoom-in-01-slow-zoom-in-v2-mini.webp`). Use this only for a private,
   offline copy; see `LEGAL.md` for why that copy must not be published.
 - **`none`**: typographic placeholders only.
+
+### Mirror it and sign it
+
+```bash
+python3 tools/b2_sync.py              # mirror thumb + strip + video into the bucket (~60 MB)
+python3 tools/b2_sync.py --list       # what is in the bucket right now
+python3 tools/b2_sign.py --days 7     # mint a download authorization -> data/b2-token.json
+```
+
+`tools/b2_sync.py` streams each asset from the source CDN straight into the private bucket and
+skips keys that already exist, so it is resumable and safe to re-run. `tools/b2_sign.py` mints a
+download-only token (Backblaze caps these at **7 days**) and writes `data/b2-token.json`, which the
+viewer fetches at boot.
+
+Two workflows automate this, and **GitHub stores no media either way**: the bytes move from the
+source CDN into Backblaze inside the runner, never through this repository or its artifacts.
+
+- `.github/workflows/b2-sync.yml`: `workflow_dispatch` plus a monthly cron, refreshes the mirror.
+- `.github/workflows/b2-signed-urls.yml`: every **3 days** plus `workflow_dispatch`. It mints a new
+  token, checks it against a real object, commits `data/b2-token.json`, and Pages deploys it. The
+  commit also counts as repository activity, which is what stops GitHub from disabling the schedule
+  after 60 quiet days.
+
+Secrets: `B2_KEY_ID`, `B2_APPLICATION_KEY` (the key needs `listBuckets`, `writeFiles`, `shareFiles`),
+optional `B2_BUCKET`.
+
+Three things to know:
+
+1. This repository is public, so `data/b2-token.json` is public too. The effect is a read-only
+   window over the bucket that rotates every few days; the token cannot list, upload or delete.
+2. Without a live token nothing in the bucket is reachable, and the site falls back to the source
+   CDN rather than breaking.
+3. Backblaze's free egress allowance is **3x the bytes stored per month** (roughly 178 MB for a
+   60 MB mirror); beyond that it is $0.01/GB and requires a payment method on the account. Setting
+   `assetMode: 'remote'` turns the bucket off entirely, in one line.
 
 `data/audit/asset-inventory.json` lists every referenced file: 1,514 URLs, 235.4 MB total
 (424 thumbs ≈ 5.8 MB, 250 clips ≈ 41 MB, 250 strips ≈ 12.7 MB, 424 heroes ≈ 122.6 MB,
