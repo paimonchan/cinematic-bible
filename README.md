@@ -100,7 +100,8 @@ window.CB_CONFIG = {
 ### Mirror it and sign it
 
 ```bash
-python3 tools/b2_sync.py              # mirror thumb + strip + video into the bucket (~60 MB)
+python3 tools/b2_sync.py              # mirror every asset into the bucket (1,514 files, 235 MB)
+python3 tools/b2_sync.py --kinds thumb,strip,video   # or just the lighter subset (~60 MB)
 python3 tools/b2_sync.py --list       # what is in the bucket right now
 python3 tools/b2_sign.py --days 7     # mint a download authorization -> data/b2-token.json
 ```
@@ -128,8 +129,8 @@ Three things to know:
    window over the bucket that rotates every few days; the token cannot list, upload or delete.
 2. Without a live token nothing in the bucket is reachable, and the site falls back to the source
    CDN rather than breaking.
-3. Backblaze's free egress allowance is **3x the bytes stored per month** (roughly 178 MB for a
-   60 MB mirror); beyond that it is $0.01/GB and requires a payment method on the account. Setting
+3. Backblaze's free egress allowance is **3x the bytes stored per month** (roughly 706 MB for a
+   235 MB mirror); beyond that it is $0.01/GB and requires a payment method on the account. Setting
    `assetMode: 'remote'` turns the bucket off entirely, in one line.
 
 `data/audit/asset-inventory.json` lists every referenced file: 1,514 URLs, 235.4 MB total

@@ -4,9 +4,9 @@ name: b2-sync
 # streamed from the source straight into Backblaze inside the runner, so no media lands in this
 # repository or in Actions artifacts.
 #
-# Default scope is thumb + strip + video (~60 MB): the source's own production assets. The 424
-# hero images and the 166 "In film" stills (frames from third-party films) are deliberately left
-# out; see LEGAL.md. Reads work either way, because unmirrored assets fall back to the source CDN.
+# Scope is every asset: 1,514 files / 235.4 MB (thumb, strip, video, hero and the 166 "In film"
+# stills). The stills are frames from third-party films and are stored knowingly; see LEGAL.md.
+# Any asset that is not in the bucket yet simply falls back to the source CDN.
 #
 # Secrets: B2_KEY_ID, B2_APPLICATION_KEY (needs listBuckets + writeFiles), optional B2_BUCKET.
 
@@ -15,7 +15,7 @@ on:
     inputs:
       kinds:
         description: "thumb,strip,video,hero,famous_still or all"
-        default: "thumb,strip,video"
+        default: "all"
   schedule:
     - cron: "41 3 1 * *"   # monthly
 
@@ -39,5 +39,5 @@ jobs:
           B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY }}
           B2_BUCKET: ${{ secrets.B2_BUCKET || 'cinematic-bible' }}
         run: |
-          python3 tools/b2_sync.py --kinds "${{ github.event.inputs.kinds || 'thumb,strip,video' }}" --workers 8
+          python3 tools/b2_sync.py --kinds "${{ github.event.inputs.kinds || 'all' }}" --workers 6
           python3 tools/b2_sync.py --list

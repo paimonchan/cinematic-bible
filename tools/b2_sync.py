@@ -4,8 +4,8 @@
 The bucket stays private: nothing here is readable without a download authorization token
 (see tools/b2_sign.py). Skipping already-uploaded keys makes this resumable.
 
-    python3 tools/b2_sync.py                     # thumb + strip + video (~60 MB)
-    python3 tools/b2_sync.py --kinds all         # everything
+    python3 tools/b2_sync.py                     # everything (1,514 files, 235 MB)
+    python3 tools/b2_sync.py --kinds thumb,strip,video   # lighter subset (~60 MB)
     python3 tools/b2_sync.py --list              # just report what is already in the bucket
 
 Env: B2_KEY_ID, B2_APPLICATION_KEY, B2_BUCKET (default cinematic-bible).
@@ -115,7 +115,7 @@ def work(sess, bid, item, skip):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kinds", default="thumb,strip,video")
+    ap.add_argument("--kinds", default="all")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--list", action="store_true", help="report bucket contents and exit")
     args = ap.parse_args()
