@@ -47,8 +47,11 @@ can grant rights to redistribute them.
 | | |
 |---|---|
 | ✅ **Included** | Structured text parsed from public pages: names, aliases, definitions, explanatory prose, prompt text, FAQ, film references, cross-links, and the source URLs of media. |
-| ❌ **Not included** | No media binaries (no MP4/JPG/WebP). No Melies CSS, JS, fonts or brand assets. No crawled HTML snapshots (`tools/html/` is gitignored). |
-| 🔗 **At runtime** | Media is hot-linked from `asset.melies.co`, i.e. served by the source's own CDN, not copied here. |
+| ❌ **Not included** | No media binaries in this repository (no MP4/JPG/WebP). No Melies CSS, JS, fonts or brand assets. No crawled HTML snapshots (`tools/html/` is gitignored). |
+| 🔗 **At runtime** | Media is served from **our own private B2 bucket**: a full copy of the source's assets (1,514 files, 235.4 MB), reached through a rotating download token. The original CDN URL is still carried per element, but only as a fallback. |
+
+That copy does not live in this repository. It sits in a private bucket on the owner's account, which is
+what lets the viewer run without touching the source's CDN.
 
 Even so, the prose and the media URLs are *derived* from a site whose terms say its original content
 belongs to YUKI CAPITAL and whose automation clause forbids scraping. A private, unattributed mirror
@@ -62,11 +65,13 @@ is one thing; a **public** deployment is what creates real exposure.
 |---|---|---|---|---|---|
 | 1 | **Rewrite text in our own words + own/licensed media** (public-domain film clips from Internet Archive/Prelinger, CC0 stock, or assets we generate) | no | no (rewritten) | 🟢 clean | Most work, but the only clearly publishable version. Facts/technique names are not copyrightable; their sentences are. |
 | 2 | **Keep this build, hot-link media, publish publicly** | no | yes | 🟡 grey | Closest to the original with least copying; attribution + `rel="noopener"` links are present. Still uses their text and their bandwidth; can break if they block hotlinking. |
+| 2b | **Serve a copy from our own private bucket** (what this build does now: 1,514 assets mirrored, token-gated, `assetMode: 'b2'`) | yes, a second copy, kept private and token-gated | yes | 🟠 grey | Removes the dependence on their bandwidth and hotlink policy, at the cost of holding a copy of their media, including the 166 third-party film stills that are the riskiest part of it. |
 | 3 | **Private mirror with media downloaded** (`assetMode: 'local'`) | yes (privately) | yes | 🟠 private-only | Fine for personal/offline use; must never be made public or deployed. |
 | 4 | **Ask permission**: `hello@melies.co` | n/a | n/a | 🟢 if granted | Cheapest de-risking step: a short email asking whether a credited, hot-linking reference viewer (or a licensed copy of the clips) is acceptable. |
 
-Recommendation: send **4**, and in the meantime keep this repo **private** with `assetMode: 'remote'`
-(option 2's mechanics, option 3's blast radius). If the answer is no, invest in path 1.
+Recommendation: send **4**. Until there is an answer, the deployed mirror stays token-gated and
+switchable in one line (`assetMode: 'remote'` returns the site to plain hot-linking). If the answer
+is no, invest in path 1.
 
 ---
 
