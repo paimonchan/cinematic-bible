@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Cinematic Bible — router, views, interactions (no build step, no deps)
+   Cinematic Bible: router, views, interactions (no build step, no deps)
    ========================================================================== */
 
 /* ---- config: how media is served -----------------------------------------
@@ -8,9 +8,8 @@
    'none'   → no media, typographic placeholders only
    ------------------------------------------------------------------------- */
 window.CB_CONFIG = {
-  assetMode: 'mirror',                                                 // 'mirror' | 'remote' | 'local' | 'none'
-  remoteBase: 'https://asset.melies.co/cinematic-techniques/',          // source CDN (= fallback)
-  mirrorBase: 'https://pub-01b2ef222a2b4c16bc5e16661c82b828.r2.dev/',  // our own mirror of that CDN
+  assetMode: 'remote',
+  remoteBase: 'https://asset.melies.co/cinematic-techniques/',
   localBase: './assets/media/'
 };
 
@@ -21,27 +20,12 @@ const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-/** Media URL resolver — single switch for asset strategy. */
+/** Media URL resolver: single switch for asset strategy. */
 function media(url) {
   if (!url) return '';
+  if (CFG.assetMode === 'remote') return url.startsWith(REMOTE_ORIGIN) ? url : url;
   if (CFG.assetMode === 'none') return '';
-  if (CFG.assetMode === 'local') return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
-  if (CFG.assetMode === 'mirror') return CFG.mirrorBase + url.replace(REMOTE_ORIGIN, '');
-  return url;                       // 'remote' — hot-link the source CDN
-}
-
-/** When mirroring, every element carries the source URL so a failed mirror request degrades
-    gracefully instead of leaving a hole in the page. See the capture-phase error listener. */
-function fallbackOf(url) {
-  return (CFG.assetMode === 'mirror' && url) ? url : '';
-}
-
-/** src + data-fallback pair, pre-escaped for template literals. The fallback must be derived
-    from the ORIGINAL url (the source CDN), never from the already-rewritten mirror url. */
-function mediaAttrs(url) {
-  const primary = media(url);
-  const fb = fallbackOf(url);
-  return `src="${esc(primary)}"${fb && fb !== primary ? ` data-fallback="${esc(fb)}"` : ''}`;
+  return CFG.localBase + url.replace(REMOTE_ORIGIN, '');
 }
 
 /** Inline copy → html. Supports [label](/cinematic-techniques/cat/slug) and *Film*. */
@@ -143,8 +127,8 @@ function tile(item, { badge = '', plain = false } = {}) {
   }
   return `<a class="tile" href="#/t/${item.category}/${item.slug}" data-preview>
     <span class="tile__media">
-      <img ${mediaAttrs(item.thumb)} alt="${esc(item.title)}" loading="lazy" decoding="async">
-      ${video ? `<video ${mediaAttrs(item.video)} muted loop playsinline preload="none" data-preview-video></video>` : ''}
+      <img src="${esc(thumb)}" alt="${esc(item.title)}" loading="lazy" decoding="async">
+      ${video ? `<video src="${esc(video)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}
     </span>
     <span class="tile__scrim"></span>
     ${badge ? `<span class="tile__badge">${esc(badge)}</span>` : ''}
@@ -185,7 +169,7 @@ function viewHome() {
     <header class="hero">
       <p class="eyebrow">Cinematography · Lighting · Prompts</p>
       <h1>Every shot has a job.<br>Learn the move, then prompt it.</h1>
-      <p class="lede">A working reference for camera movement, framing, lighting, composition, colour, editing and look presets — each entry names the narrative job, the physics, the mistakes it gets confused with, and a ready prompt.</p>
+      <p class="lede">A working reference for camera movement, framing, lighting, composition, colour, editing and look presets, each entry names the narrative job, the physics, the mistakes it gets confused with, and a ready prompt.</p>
       <div class="hero__stats">
         <span><span class="stat__num">${state.catalog.length}</span><span class="stat__label">Techniques</span></span>
         <span><span class="stat__num">${cats.length}</span><span class="stat__label">Categories</span></span>
@@ -196,7 +180,7 @@ function viewHome() {
         <button class="btn btn--ghost" data-open-search>Search the bible</button>
       </div>
     </header>
-    <div class="notice"><strong>Attribution &amp; asset policy:</strong> text and media in this viewer come from <a href="https://melies.co/cinematic-techniques" target="_blank" rel="noopener">melies.co/cinematic-techniques</a> and remain © YUKI CAPITAL. Media is hot-linked, not redistributed — read <code>LEGAL.md</code>.</div>
+    <div class="notice"><strong>Attribution &amp; asset policy:</strong> text and media in this viewer come from <a href="https://melies.co/cinematic-techniques" target="_blank" rel="noopener">melies.co/cinematic-techniques</a> and remain © YUKI CAPITAL. Media is hot-linked, not redistributed, read <code>LEGAL.md</code>.</div>
     ${bookmarked.length ? `<div class="section-head"><h2>Your bookmarks</h2><span class="hint">${bookmarked.length} saved locally</span></div>${wall(bookmarked)}` : ''}
     <div class="section-head"><h2>Browse by category</h2><span class="spacer"></span><span class="hint">${cats.length} groups</span></div>
     <div class="cat-grid">${catCards}</div>
@@ -260,7 +244,7 @@ async function viewTechnique(category, slug) {
           const th = item ? media(item.thumb) : '';
           const vd = item ? media(item.video) : '';
           return `<li><a class="cousin" href="#/t/${key}" data-preview>
-            <span class="cousin__media">${th ? `<img ${mediaAttrs(item.thumb)} alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video ${mediaAttrs(item.video)} muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
+            <span class="cousin__media">${th ? `<img src="${esc(th)}" alt="${esc(c.title)}" loading="lazy">` : ''}${vd ? `<video src="${esc(vd)}" muted loop playsinline preload="none" data-preview-video></video>` : ''}</span>
             <span class="cousin__copy"><strong>${esc(c.title)}</strong><span>${esc(c.blurb)}</span></span>
           </a></li>`;
         }).join('')}
@@ -275,7 +259,7 @@ async function viewTechnique(category, slug) {
         ${t.scenes.map(s => {
           const img = media(s.image);
           return `<li class="scene">
-            <span class="scene__img">${img ? `<img ${mediaAttrs(s.image)} alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
+            <span class="scene__img">${img ? `<img src="${esc(img)}" alt="${esc(s.film)} ${esc(s.year)}" loading="lazy">` : ''}</span>
             <span class="scene__copy">
               <span class="scene__film">${esc(s.film)} <span>${esc(s.year)}</span></span>
               <span class="scene__note">${esc(s.note)}</span>
@@ -322,7 +306,7 @@ async function viewTechnique(category, slug) {
           ${t.aliases.length ? `<div class="sheet__also">${t.aliases.map(a => `<span class="chip chip--alias">${esc(a)}</span>`).join('')}</div>` : ''}
           <p class="sheet__lede" id="definition">${inline(t.definition)}</p>
         </header>
-        ${strip ? `<figure class="strip"><img ${mediaAttrs(t.assets.strip)} alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
+        ${strip ? `<figure class="strip"><img src="${esc(strip)}" alt="${esc(t.title)} frames over time" loading="lazy"><figcaption>Frames over time</figcaption></figure>` : ''}
         <div class="copy-col">
           ${secHtml}
           ${cousins}
@@ -341,8 +325,8 @@ async function viewTechnique(category, slug) {
         <div class="card">
           <div class="shot">
             <div class="shot__frame" id="shot-frame">
-              ${video ? `<video ${mediaAttrs(t.assets.video_main)} muted loop playsinline autoplay preload="metadata"></video>` : `<img ${mediaAttrs(t.assets.thumb)} alt="${esc(t.title)}">`}
-              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-lightbox-fallback="${esc(t.assets.video_main || t.assets.thumb)}" data-caption="${esc(t.title)}">Expand ⤢</button>
+              ${video ? `<video src="${esc(video)}" muted loop playsinline autoplay preload="metadata"></video>` : `<img src="${esc(media(t.assets.thumb))}" alt="${esc(t.title)}">`}
+              <button class="shot__expand" data-lightbox="${esc(video || media(t.assets.thumb))}" data-caption="${esc(t.title)}">Expand ⤢</button>
             </div>
             <div class="shot__meta">
               <span>${video ? 'Motion demo' : 'Still'}</span><span class="spacer"></span>
@@ -366,7 +350,7 @@ async function viewTechnique(category, slug) {
         </div>` : ''}
       </aside>
     </div>`;
-  document.title = `${t.title} — Cinematic Bible`;
+  document.title = `${t.title} · Cinematic Bible`;
 }
 
 function viewAll() {
@@ -412,14 +396,13 @@ function bindPreviewHover(root = document) {
   });
 }
 
-function openLightbox(src, caption, original) {
+function openLightbox(src, caption) {
   const lb = $('#lightbox');
   const stage = $('#lightbox-stage');
   const isVideo = /\.mp4(\?|$)/.test(src);
-  const fb = original && original !== src ? ` data-fallback="${esc(original)}"` : '';
   stage.innerHTML = isVideo
-    ? `<video src="${esc(src)}"${fb} autoplay controls loop playsinline></video>`
-    : `<img src="${esc(src)}" alt="${esc(caption || '')}"${fb}>`;
+    ? `<video src="${esc(src)}" autoplay controls loop playsinline></video>`
+    : `<img src="${esc(src)}" alt="${esc(caption || '')}">`;
   lb.classList.add('is-open');
   document.body.classList.add('is-locked');
   $('#lightbox-cap').textContent = caption || '';
@@ -503,7 +486,7 @@ async function route() {
 
 function afterRender() {
   bindPreviewHover();
-  if ($('#view .hero')) document.title = 'Cinematic Bible — cinematography, lighting and prompts';
+  if ($('#view .hero')) document.title = 'Cinematic Bible · cinematography, lighting and prompts';
   closeLightbox();
 }
 
@@ -532,7 +515,7 @@ async function boot() {
     }
     if (e.target.closest('[data-lightbox]')) {
       const el = e.target.closest('[data-lightbox]');
-      return openLightbox(el.dataset.lightbox, el.dataset.caption, el.dataset.lightboxFallback);
+      return openLightbox(el.dataset.lightbox, el.dataset.caption);
     }
     if (e.target.closest('.lightbox__close') || e.target.id === 'lightbox') return closeLightbox();
     const jump = e.target.closest('[data-jump]');
@@ -596,17 +579,6 @@ async function boot() {
       if (bm) { const on = isBookmarked(t.path); bm.classList.toggle('is-on', on); bm.textContent = on ? '★ Saved' : '☆ Bookmark'; }
     }
   });
-
-  /* media fallback: if a mirrored asset 404s/403s, swap in the source CDN URL once.
-     'error' does not bubble, so this must listen in the capture phase. */
-  document.addEventListener('error', e => {
-    const el = e.target;
-    if (!el || !el.dataset || !el.dataset.fallback) return;
-    const fb = el.dataset.fallback;
-    el.removeAttribute('data-fallback');
-    if (el.tagName === 'VIDEO') { el.src = fb; el.load(); el.play?.().catch(() => {}); }
-    else el.src = fb;
-  }, true);
 
   /* sticky topbar border + active TOC */
   const obs = new IntersectionObserver(es => {

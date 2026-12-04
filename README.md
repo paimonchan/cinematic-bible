@@ -1,6 +1,6 @@
 # Cinematic Bible
 
-An independent, fast, static viewer for **cinematography techniques** — camera movement, framing,
+An independent, fast, static viewer for **cinematography techniques**: camera movement, framing,
 camera angles, lighting, composition, lenses, colour, time & motion, in-camera effects, editing,
 atmosphere, genre looks and viral look presets.
 
@@ -27,11 +27,7 @@ data/techniques/*.json      424 full entries (one file per technique, fetched on
 data/audit/asset-inventory.json   provenance: every media URL, its size and where it is used
 tools/fetch.py              polite crawler → tools/html/  (raw snapshots, gitignored)
 tools/parse.py              snapshot → data/*.json  (deterministic re-parse)
-tools/size_assets.py        HEAD every asset URL → sizes in data/audit/asset-inventory.json
-tools/sync_media.py         mirror source media → our own R2 bucket (resumable, no deps)
-tools/deploy_pages.py       Cloudflare Pages direct upload (stdlib, no wrangler)
-tools/validate.py           integrity check (files, schema, cross-links)
-.github/workflows/sync-media.yml   scheduled mirror sync (GitHub stores nothing)
+tools/size_assets.py        HEAD every asset URL → data/audit/asset-inventory.json
 serve.sh                    local preview server
 ```
 
@@ -71,7 +67,7 @@ A static server is required (the app fetches JSON); opening `index.html` via `fi
 | `B` | bookmark current technique |
 | `Esc` | close search or lightbox |
 
-Bookmarks live in `localStorage` — per browser, no account, no backend.
+Bookmarks live in `localStorage`: per browser, no account, no backend.
 
 ---
 
@@ -81,50 +77,31 @@ Media is resolved through a single switch in `assets/js/app.js`:
 
 ```js
 window.CB_CONFIG = {
-  assetMode: 'mirror',                                                 // 'mirror' | 'remote' | 'local' | 'none'
-  remoteBase: 'https://asset.melies.co/cinematic-techniques/',          // source CDN (= fallback)
-  mirrorBase: 'https://pub-…r2.dev/',                                  // our own mirror
-  localBase: './assets/media/'
+  assetMode: 'remote',                                            // 'remote' | 'local' | 'none'
+  remoteBase: 'https://asset.melies.co/cinematic-techniques/',    // hot-link (default)
+  localBase: './assets/media/'                                    // your own copy
 };
 ```
 
-- **`mirror`** (default) — media is served from our own R2 bucket. Every `<img>`/`<video>` also
-  carries `data-fallback="<source url>"`, and a capture-phase `error` listener swaps in the source
-  CDN URL once if a mirrored object is missing. A half-finished or later-emptied mirror therefore
-  degrades quietly instead of leaving holes in the page.
-- **`remote`** — hot-link the source CDN directly; nothing is mirrored.
-- **`local`** — expect files under `assets/media/<same path>` (private/offline copy only).
-- **`none`** — typographic placeholders only.
+- **`remote`** (default): media is hot-linked from the source CDN. Nothing is stored in this repo.
+- **`local`**: expects files under `assets/media/<same path>` (e.g.
+  `assets/media/thumb/slow-zoom-in-01-slow-zoom-in-v2-mini.webp`). Use this only for a private,
+  offline copy; see `LEGAL.md` for why that copy must not be published.
+- **`none`**: typographic placeholders only.
 
-### Mirroring (GitHub Actions → R2)
-
-```bash
-CLOUDFLARE_API_TOKEN=… CLOUDFLARE_ACCOUNT_ID=… python3 tools/sync_media.py            # ~60 MB default
-CLOUDFLARE_API_TOKEN=… CLOUDFLARE_ACCOUNT_ID=… python3 tools/sync_media.py --kinds all  # ~235 MB
-```
-
-`tools/sync_media.py` streams each asset from the source CDN straight into the bucket, skipping keys
-that already exist (resumable) and backing off on Cloudflare 429s. The same script runs in
-`.github/workflows/sync-media.yml` (`workflow_dispatch` + monthly cron), so the mirror can be
-refreshed without touching this repo: **GitHub only streams the bytes through the runner — no media is
-ever stored in the repository or in Actions artifacts.** Secrets: `CLOUDFLARE_API_TOKEN`,
-`CLOUDFLARE_ACCOUNT_ID`, optional `R2_BUCKET`.
-
-`data/audit/asset-inventory.json` lists every referenced file — 1,514 URLs, 235.4 MB total
+`data/audit/asset-inventory.json` lists every referenced file: 1,514 URLs, 235.4 MB total
 (424 thumbs ≈ 5.8 MB, 250 clips ≈ 41 MB, 250 strips ≈ 12.7 MB, 424 heroes ≈ 122.6 MB,
-166 film stills ≈ 53.2 MB) — and all of them were verified reachable (HTTP 200) at capture time.
+166 film stills ≈ 53.2 MB), and all of them were verified reachable (HTTP 200) at capture time.
 
 ---
 
 ## Regenerating the data
 
 ```bash
-python3 tools/fetch.py        # crawl ~440 pages → tools/html/   (respectful: 6 workers, local cache)
-python3 tools/parse.py        # parse snapshots → data/*.json
-python3 tools/size_assets.py  # refresh byte sizes for every asset URL
-python3 tools/sync_media.py   # mirror media → R2 (see above)
-python3 tools/validate.py     # integrity check: files, schema, cross-links
+python3 tools/fetch.py     # crawl ~440 pages → tools/html/   (respectful: 6 workers, local cache)
+python3 tools/parse.py     # parse snapshots → data/*.json
+python3 tools/validate.py  # integrity check: files, schema, cross-links
 ```
 
-Standard library only — no pip installs. `tools/html/` and `assets/media/` are gitignored: the repo
+Standard library only, no pip installs. `tools/html/` and `assets/media/` are gitignored: the repo
 carries structured data, not mirrored HTML or media.

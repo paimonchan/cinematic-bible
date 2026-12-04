@@ -67,4 +67,4 @@ if problems:
     for p in problems[:40]:
         print(" -", p)
     sys.exit(1)
-print("OK — all checks passed")
+print("OK: all checks passed")
