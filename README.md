@@ -8,11 +8,11 @@ atmosphere, genre looks and viral look presets.
 
 Zero build step, zero npm dependencies, no framework. Open `index.html` (or serve the folder) and it runs.
 
-> Content and media are sourced from [melies.co/cinematic-techniques](https://melies.co/cinematic-techniques)
-> (© YUKI CAPITAL) and this viewer serves them from **our own private mirror** of those files.
-> Read [`LEGAL.md`](./LEGAL.md) before making
-> this repository public or deploying it. This project is an independent study; it is not affiliated
-> with, endorsed by, or connected to Melies / YUKI CAPITAL.
+> Content and media come from [melies.co/cinematic-techniques](https://melies.co/cinematic-techniques)
+> (© YUKI CAPITAL). This viewer serves **its own copy** of those files from a private bucket, with the
+> source URL kept only as a per-element fallback, so nothing is fetched from their CDN in normal use.
+> Read [`LEGAL.md`](./LEGAL.md) for the terms and the trade-offs that copy implies. This project is an
+> independent study, not affiliated with, endorsed by, or connected to Melies / YUKI CAPITAL.
 
 ---
 

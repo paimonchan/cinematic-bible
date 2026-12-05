@@ -79,17 +79,18 @@ is no, invest in path 1.
 
 1. Set the repository to public and enable GitHub Pages (branch `main`, folder `/`), or deploy the
    folder anywhere static.
-2. Confirm `assetMode: 'remote'` is still in `assets/js/app.js`, so no media binaries are ever committed.
+2. Confirm the repository still holds **no** media binaries: the media lives in the private bucket
+   (`assetMode: 'b2'`), so nothing binary is ever committed here.
 3. Keep the attribution footer in `index.html` and the notice on the home view: they credit
    melies.co, state the content is © YUKI CAPITAL, and state that this is an independent study.
 4. Keep `robots`/`sitemap` out of scope: this viewer should not try to outrank or replace the source.
 5. Add a `LICENSE` for *this* code only (the data is not ours to license).
 
-To take down: delete the deployment, or switch `assetMode` to `'none'`.
+To take down: delete the deployment, switch `assetMode` to `'none'`, or empty and delete the bucket.
 
 ---
 
-## 4b. Mirroring the media ourselves (what was checked)## 4b. Serving the media from our own private bucket
+## 4b. Serving the media from our own private bucket
 
 The viewer serves media from a **private** Backblaze B2 bucket (`cinematic-bible`) through a
 download authorization token that GitHub Actions re-mints every 3 days. Findings from building and
