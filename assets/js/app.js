@@ -204,7 +204,7 @@ function viewHome() {
         <button class="btn btn--ghost" data-open-search>Search the bible</button>
       </div>
     </header>
-    <div class="notice"><strong>Attribution &amp; asset policy:</strong> text and media in this viewer come from <a href="https://melies.co/cinematic-techniques" target="_blank" rel="noopener">melies.co/cinematic-techniques</a> and remain © YUKI CAPITAL. Media is served from our own mirror of those files, read <code>LEGAL.md</code>.</div>
+    <div class="notice"><strong>Attribution &amp; asset policy:</strong> text and media in this viewer come from <a href="https://melies.co/cinematic-techniques" target="_blank" rel="noopener">melies.co/cinematic-techniques</a> and remain © YUKI CAPITAL. Media is served from our own mirror of those files.</div>
     ${bookmarked.length ? `<div class="section-head"><h2>Your bookmarks</h2><span class="hint">${bookmarked.length} saved locally</span></div>${wall(bookmarked)}` : ''}
     <div class="section-head"><h2>Browse by category</h2><span class="spacer"></span><span class="hint">${cats.length} groups</span></div>
     <div class="cat-grid">${catCards}</div>

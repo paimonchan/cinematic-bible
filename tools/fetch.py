@@ -4,8 +4,8 @@
 Standard library only. Politeness: 6 workers, on-disk cache (re-runs skip existing files),
 one snapshot per URL. Snapshots are gitignored: they exist so parsing can be re-run offline.
 
-Note: read LEGAL.md first. The source site's terms restrict automated access and reuse;
-this crawler exists for a private, personal reference build.
+Note: the source site's terms restrict automated access and reuse; this crawler is meant for a
+personal reference build.
 """
 import re, os, sys, json, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed

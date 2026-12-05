@@ -5,7 +5,7 @@ name: b2-sync
 # repository or in Actions artifacts.
 #
 # Scope is every asset: 1,514 files / 235.4 MB (thumb, strip, video, hero and the 166 "In film"
-# stills). The stills are frames from third-party films and are stored knowingly; see LEGAL.md.
+# stills). The stills are frames from third-party films and are stored knowingly.
 # Any asset that is not in the bucket yet simply falls back to the source CDN.
 #
 # Secrets: B2_KEY_ID, B2_APPLICATION_KEY (needs listBuckets + writeFiles), optional B2_BUCKET.
