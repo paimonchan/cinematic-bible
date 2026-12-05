@@ -23,6 +23,6 @@ SOFTWARE.
 --- SCOPE ---
 
 This licence covers the code in this repository only (index.html, assets/css,
-assets/js, tools/). It does NOT cover data/: the technique text and film
-references in data/ are derived from melies.co (© YUKI CAPITAL) and from
-third-party film stills. This repository grants no licence to any of it.
+assets/js, tools/). It does NOT cover data/: the technique text and the film
+stills come from melies.co (© YUKI CAPITAL) and third-party films. No licence
+is granted to any of that material.

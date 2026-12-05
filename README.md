@@ -8,8 +8,8 @@ presets.
 
 Zero build step, zero dependencies, no framework: serve the folder and it runs.
 
-> Technique text and film stills come from [melies.co/cinematic-techniques](https://melies.co/cinematic-techniques)
-> and belong to their respective owners (© YUKI CAPITAL). Independent study, not affiliated with Melies.
+> © YUKI CAPITAL, via [melies.co/cinematic-techniques](https://melies.co/cinematic-techniques).
+> Independent study, not affiliated with Melies.
 
 ## Run
 
